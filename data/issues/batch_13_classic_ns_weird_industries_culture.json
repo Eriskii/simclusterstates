@@ -1,0 +1,2172 @@
+{
+  "batch": "13_classic_ns_weird_industries_culture",
+  "origin": "classic_nationstates",
+  "issues": [
+    {
+      "id": "ns_069",
+      "origin": "classic_nationstates",
+      "title": "@@ANIMALPLURAL@@ on the Dinner Table?",
+      "category": "classic_ns_culture",
+      "tags": ["classic-ns", "animal", "diet", "culture"],
+      "summary": "An outrage—and a six-week reservation waitlist—has erupted in @@CAPITAL@@ after an avant-garde bistro debuted braised @@ANIMAL@@ sliders glazed in wildberry reduction. Animal-rights protesters have chained themselves to the kitchen doors while food columnists praise the national symbol's surprisingly delicate marbling, leaving @@LEADER@@ to decide what belongs on @@DEMONYM@@ dinner plates.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, President of the Herbivore Liberation Front",
+          "quote": "\"Eating @@ANIMALPLURAL@@ is monstrous, and frankly so is eating anything else with eyes and a mother! Outlaw the slaughter and consumption of all meat across @@NAME@@—our future is leafy, compassionate, and cruelty-free.\"",
+          "headline": "meat consumption is outlawed nationwide as @@NAME@@ mandates plant-based dining",
+          "enacts_policy": "mandatory_vegetarianism",
+          "effects": {
+            "eco_friendliness": 40,
+            "compassion": 40,
+            "health": 20,
+            "agriculture": -30,
+            "civil_rights": -25,
+            "black_market": 30
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chairman of the @@DEMONYM@@ Butcher & Ranchers Syndicate",
+          "quote": "\"If @@ANIMALPLURAL@@ weren't meant to be barbecued, they wouldn't pair so gloriously with rosemary! Subsidize commercial ranching, back our steakhouses with export grants, and declare an annual National Grill Festival.\"",
+          "headline": "state-subsidized @@ANIMAL@@ steakhouses turn @@NAME@@'s national emblem into a booming culinary export",
+          "enacts_policy": "carnivore_subsidies",
+          "effects": {
+            "agriculture": 45,
+            "economy": 25,
+            "business_subsidization": 30,
+            "eco_friendliness": -40,
+            "compassion": -35,
+            "health": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Minister of National Heritage and Wildlife",
+          "quote": "\"Leave ordinary pork chops and poultry alone, but put your forks down around our national emblem! Pass strict conservation laws declaring @@ANIMALPLURAL@@ sacred, inedible, and off every menu in @@FULLNAME@@.\"",
+          "headline": "@@ANIMALPLURAL@@ are declared legally inedible while conventional livestock remains on the menu",
+          "effects": {
+            "patriotism": 30,
+            "environmental_beauty": 25,
+            "compassion": 20,
+            "culture": 15,
+            "economy": -10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, renowned gastronome and free-market columnist",
+          "quote": "\"Parliament has no business policing grocery baskets or sauté pans! So long as livestock is humanely farmed and clearly labeled, let consenting @@DEMONYMPLURAL@@ spend their hard-earned @@CURRENCYPLURAL@@ on whatever tastes delicious.\"",
+          "headline": "gourmet @@ANIMAL@@ bistros flourish unchecked across @@CAPITAL@@'s deregulated dining scene",
+          "effects": {
+            "civil_rights": 25,
+            "retail": 25,
+            "economy": 20,
+            "culture": 15,
+            "compassion": -20,
+            "patriotism": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_070",
+      "origin": "classic_nationstates",
+      "title": "Double Trouble in the Petri Dish",
+      "category": "classic_ns_culture",
+      "tags": ["classic-ns", "cloning", "biotech", "ethics"],
+      "summary": "Scientists at a glittering private clinic in @@CAPITAL@@ have unveiled @@NAME@@'s first healthy human clone alongside a brochure letting wealthy parents select enhanced eyesight, extra lung capacity, and concert-grade pitch for their newborns. While biotech investors pop champagne, clerics of @@FAITH@@ and stunned ethicists warn that Parliament is standing at the edge of a genetic precipice.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chief Geneticist at Helix Futures Ltd.",
+          "quote": "\"Why settle for evolutionary guesswork when we can edit out hereditary disease and dial up brilliance? Legalize human cloning, germline enhancement, and commercial bio-augmentation—and watch @@NAME@@ leap two centuries ahead of @@REGION@@!\"",
+          "headline": "boutique cloning and germline-enhancement clinics thrive across @@NAME@@",
+          "enacts_policy": "eugenics_and_cloning",
+          "effects": {
+            "scientific_advancement": 55,
+            "lifespan": 35,
+            "economy": 25,
+            "cyberpsychosis_proficiency": 40,
+            "income_equality": -40,
+            "compassion": -30,
+            "religiousness": -35
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chair of the National Bioethics Commission",
+          "quote": "\"Human beings are not custom-ordered luxury handbags! Impose an immediate, airtight Bioethics Moratorium outlawing human cloning, designer embryos, and unauthorized genetic tinkering before we create a stratified caste of corporate super-babies.\"",
+          "headline": "a strict bioethics moratorium bans human cloning and germline editing nationwide",
+          "enacts_policy": "bioethics_moratorium",
+          "effects": {
+            "compassion": 35,
+            "safety": 30,
+            "religiousness": 25,
+            "income_equality": 20,
+            "scientific_advancement": -40,
+            "cyberpsychosis_proficiency": -35
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Civil Liberties Legal Director",
+          "quote": "\"Neither profit-hungry labs nor nosy bureaucrats should own a citizen's genome! Enact a Bodily Autonomy Charter banning corporate DNA patents and coerced state experiments while allowing consenting adults full medical sovereignty over their own cells.\"",
+          "headline": "a constitutional bodily autonomy charter shields citizens' DNA from corporate patents and state coercion",
+          "enacts_policy": "bodily_autonomy_charter",
+          "effects": {
+            "civil_rights": 40,
+            "health": 20,
+            "scientific_advancement": 15,
+            "political_freedom": 20,
+            "authoritarianism": -25,
+            "business_subsidization": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Director of National Talent Planning",
+          "quote": "\"Private vanity cloning is decadent, certainly—but imagine a state-run laboratory quietly duplicating our finest neurosurgeons, bridge engineers, and @@MAJORINDUSTRY@@ geniuses! Nationalize the petri dishes for the collective good.\"",
+          "headline": "state-run cloning laboratories begin mass-producing @@NAME@@'s top civil servants and engineers",
+          "enacts_policy": "eugenics_and_cloning",
+          "effects": {
+            "intelligence": 40,
+            "economic_output": 35,
+            "authoritarianism": 40,
+            "government_size": 35,
+            "civil_rights": -40,
+            "compassion": -30
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_071",
+      "origin": "classic_nationstates",
+      "title": "Where's the Love Gone?",
+      "category": "classic_ns_culture",
+      "tags": ["classic-ns", "marriage", "family", "society"],
+      "summary": "Family courts in @@CAPITAL@@ are drowning in paperwork as divorce rates soar, wedding chapels sit half-empty, and seven-person romantic communes lobby Parliament for joint tax brackets and hospital visitation rights. Sociologists warn that @@NAME@@'s century-old marriage statutes no longer resemble how @@POPULATION@@ @@DEMONYMPLURAL@@ actually live and love.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Spokesperson for the Modern Households Coalition",
+          "quote": "\"Love doesn't come in just one government-approved floor plan! Legalize polyamorous domestic unions, keep no-fault divorce swift and dignified, and extend equal marital benefits to any consenting adults who build a home together.\"",
+          "headline": "polyamorous domestic unions and swift no-fault divorces enjoy full legal parity in @@NAME@@",
+          "effects": {
+            "civil_rights": 40,
+            "inclusiveness": 45,
+            "culture": 20,
+            "ideological_radicality": 25,
+            "religiousness": -35,
+            "authoritarianism": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Senior Elder of @@FAITH@@",
+          "quote": "\"Matrimony is a sacred covenant, not a revolving door! Restrict frivolous quickie divorces, uphold traditional two-person marriage in accordance with @@FAITH@@, and require couples counseling before any household splits apart.\"",
+          "headline": "Parliament tightens divorce laws and restores traditional marriage statutes guided by @@FAITH@@",
+          "effects": {
+            "religiousness": 40,
+            "authoritarianism": 25,
+            "patriotism": 15,
+            "civil_rights": -35,
+            "inclusiveness": -35,
+            "political_freedom": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Libertarian Constitutional Scholar",
+          "quote": "\"Why on earth does a citizen need a bureaucrat's rubber stamp to hold hands? Abolish state-licensed marriage altogether—let religious temples perform whatever blessings they wish and treat shared property as ordinary private contracts.\"",
+          "headline": "the state abolishes official marriage licenses in favor of private domestic contracts",
+          "effects": {
+            "civil_rights": 30,
+            "government_size": -30,
+            "taxation": -15,
+            "political_freedom": 25,
+            "religiousness": -20,
+            "welfare": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Minister of Demographics and Civic Romance",
+          "quote": "\"Lonely taxpayers don't raise future generations! Establish a National Bureau of Matchmaking, fund glamorous subsidized singles galas across @@NAME@@, and award generous honeymoon stipends to newlyweds who stay together ten years.\"",
+          "headline": "a state matchmaking ministry hosts taxpayer-funded galas to boost @@NAME@@'s marriage rate",
+          "effects": {
+            "government_size": 35,
+            "welfare": 25,
+            "taxation": 25,
+            "culture": 20,
+            "economy": -15,
+            "civil_rights": -10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_072",
+      "origin": "classic_nationstates",
+      "title": "The Great Cheese Exports Scandal",
+      "category": "classic_ns_industries",
+      "tags": ["classic-ns", "cheese", "trade", "industries"],
+      "summary": "Customs officers across @@REGION@@ have impounded forty freight cars of prized @@DEMONYM@@ aged cheddar after laboratory tests uncovered fine pine sawdust and candle wax blended into the curds by a rogue conglomerate. Honest creameries across @@NAME@@ are reeling as foreign importers cancel orders and rival nations flood domestic grocers with cut-rate brie.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, President of the @@DEMONYM@@ Dairy Growers Guild",
+          "quote": "\"Foreign cheesemakers are using one bad apple to wipe out our proud rural creameries! Erect steep protectionist tariffs against imported dairy immediately and shield domestic producers while we clean up our own house.\"",
+          "headline": "steep dairy tariffs seal @@NAME@@'s supermarkets against rival foreign cheeses",
+          "enacts_policy": "protectionist_tariffs",
+          "effects": {
+            "cheese_exports": 35,
+            "agriculture": 30,
+            "manufacturing": 15,
+            "economy": -20,
+            "retail": -20,
+            "average_income": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chair of the Free Commerce Institute",
+          "quote": "\"Protectionism only coddles sloppy monopolies that sneak sawdust into cheddar! Abolish all dairy tariffs and licensing quotas—borderless free trade will reward honest cheesemakers and drive fraudsters bankrupt overnight.\"",
+          "headline": "@@NAME@@ demolishes dairy tariffs and embraces borderless free trade in cheese",
+          "enacts_policy": "free_trade_haven",
+          "effects": {
+            "economy": 35,
+            "retail": 30,
+            "average_income": 20,
+            "cheese_exports": -25,
+            "agriculture": -20,
+            "corruption": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Chief Inspector of the Food Purity Directorate",
+          "quote": "\"Reputation is everything in artisanal dairy! Dispatch armed cheese inspectors to every aging cellar in @@NAME@@, levy crippling fines on adulterated curds, and stamp every genuine wheel with an official state wax seal of purity.\"",
+          "headline": "strict state cheese inspectors patrol creameries to restore @@NAME@@'s dairy prestige",
+          "effects": {
+            "cheese_exports": 50,
+            "safety": 30,
+            "law_enforcement": 20,
+            "government_size": 25,
+            "corruption": -25,
+            "taxation": 15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, flashy marketing director for Golden Vat Exports",
+          "quote": "\"Don't dump forty freight cars of perfectly edible cheddar into the harbor! Rebrand the sawdust batch as 'Rustic High-Fiber Heritage Farmhouse Cheese' and subsidize a dazzling billboard campaign across @@REGION@@!\"",
+          "headline": "subsidized 'high-fiber rustic cheddar' becomes an inexplicable export hit across @@REGION@@",
+          "effects": {
+            "cheese_exports": 40,
+            "economic_output": 25,
+            "business_subsidization": 25,
+            "corruption": 35,
+            "health": -25,
+            "ignorance": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_073",
+      "origin": "classic_nationstates",
+      "title": "Troubled Waters on the Trout River",
+      "category": "classic_ns_industries",
+      "tags": ["classic-ns", "trout", "environment", "industries"],
+      "summary": "Once-teeming mountain streams across @@NAME@@ are falling eerily silent after industrial river-trawlers began scooping up record hauls of rainbow trout to feed export canneries. Weekend fly-fishermen, resort owners, and biologists have marched to Parliament waving empty nets and demanding immediate action on the national fishing quotas.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Director of the Wild Rivers Conservancy",
+          "quote": "\"You cannot fillet the very last fish and call it economic growth! Impose an immediate five-year moratorium on commercial trout harvesting so our spawning beds recover and @@ANIMALPLURAL@@ along the banks have something left to eat.\"",
+          "headline": "a strict five-year trout-fishing moratorium empties canneries to revive @@NAME@@'s rivers",
+          "effects": {
+            "environmental_beauty": 45,
+            "eco_friendliness": 40,
+            "trout_fishing": -50,
+            "economy": -20,
+            "average_income": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, CEO of Silver-Scale Canneries",
+          "quote": "\"River towns depend on cannery paychecks, not sentimental poetry about minnows! Scrap those restrictive catch quotas, open the tributaries to modern trawler fleets, and let @@NAME@@ dominate regional trout markets.\"",
+          "headline": "deregulated trawler fleets haul record trout catches from @@NAME@@'s rapidly thinning streams",
+          "effects": {
+            "trout_fishing": 55,
+            "economic_output": 30,
+            "manufacturing": 20,
+            "environmental_beauty": -45,
+            "eco_friendliness": -40
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Minister of Sustainable Fisheries",
+          "quote": "\"Why pick between hungry fishers and dead rivers? Fund state-run mountain trout hatcheries, enforce strict seasonal catch limits, and require every commercial boat and weekend angler to buy a conservation stamp.\"",
+          "headline": "state-funded hatcheries and strict angler quotas stabilize @@NAME@@'s prized trout fisheries",
+          "effects": {
+            "trout_fishing": 30,
+            "eco_friendliness": 25,
+            "environmental_beauty": 20,
+            "government_size": 25,
+            "taxation": 15,
+            "economy": -10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Spokesperson for Luxury Fly-Lodge Resorts",
+          "quote": "\"Ban ugly industrial netting, certainly—then convert our emerald valleys into exclusive catch-and-release fly-fishing retreats! Wealthy tourists from across @@REGION@@ will pay thousands of @@CURRENCYPLURAL@@ just to take a selfie with a trout and toss it back.\"",
+          "headline": "exclusive catch-and-release fly-fishing resorts replace industrial canneries along @@NAME@@'s rivers",
+          "effects": {
+            "trout_fishing": 25,
+            "environmental_beauty": 35,
+            "retail": 25,
+            "economy": 20,
+            "income_equality": -30,
+            "manufacturing": -20
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_074",
+      "origin": "classic_nationstates",
+      "title": "The Great Basket Weaving Revival",
+      "category": "classic_ns_industries",
+      "tags": ["classic-ns", "basket-weaving", "craft", "industries"],
+      "summary": "An improbable artisanal craze has swept @@FULLNAME@@ as weary clerks and architects quit desk jobs to weave hand-braided willow hampers, driving a surprising surge in boutique wicker exports. Emboldened by their sudden vogue, the Worshipful Guild of Basket Weavers is demanding @@LEADER@@ outlaw cheap imported plastic shopping bags and champion tactile national craft.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Grand Weaver of the Artisanal Wicker Guild",
+          "quote": "\"Plastic bags choke our creeks and insult our heritage! Slap hefty protectionist tariffs on imported synthetics, shower family-owned wicker workshops with grants, and make @@DEMONYM@@ baskets the envy of @@REGION@@!\"",
+          "headline": "protectionist tariffs on plastic bags fuel a booming hand-woven basket export industry",
+          "enacts_policy": "protectionist_tariffs",
+          "effects": {
+            "basket_weaving": 60,
+            "eco_friendliness": 30,
+            "culture": 25,
+            "business_subsidization": 25,
+            "economy": -15,
+            "retail": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Minister of Primary Education and Civic Crafts",
+          "quote": "\"Young @@DEMONYMPLURAL@@ spend far too much time fidgeting and far too little time mastering patience! Make traditional willow basket weaving a mandatory subject in every public school from third grade onward.\"",
+          "headline": "compulsory basket-weaving classes become a graduation requirement across @@NAME@@'s schools",
+          "effects": {
+            "basket_weaving": 45,
+            "culture": 30,
+            "public_education": 15,
+            "government_size": 20,
+            "information_technology": -25,
+            "scientific_advancement": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Chairman of MegaWicker Automation Corp.",
+          "quote": "\"Hand-weaving takes hours per hamper—no wonder prices are absurd! Deregulate the guild monopolies and subsidize giant high-speed wicker-stamping factories so @@NAME@@ floods global supermarkets with affordable baskets.\"",
+          "headline": "automated wicker megafactories crank out millions of budget baskets for global export",
+          "effects": {
+            "basket_weaving": 45,
+            "manufacturing": 35,
+            "economic_output": 30,
+            "culture": -25,
+            "eco_friendliness": -20,
+            "income_equality": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, grim-faced Treasury Fiscal Analyst",
+          "quote": "\"Have we all lost our minds? We are not building an industrial policy around picnic hampers! Refuse subsidies, refuse tariffs, and let shoppers carry their groceries in whatever bag costs fewer @@CURRENCYPLURAL@@.\"",
+          "headline": "Parliament refuses wicker subsidies, leaving @@NAME@@'s basket weavers to compete on raw market merit",
+          "effects": {
+            "economy": 25,
+            "retail": 20,
+            "taxation": -15,
+            "basket_weaving": -35,
+            "culture": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_075",
+      "origin": "classic_nationstates",
+      "title": "Thirty Minutes, Hot and Reckless",
+      "category": "classic_ns_industries",
+      "tags": ["classic-ns", "pizza", "transport", "industries"],
+      "summary": "Emergency rooms across @@CAPITAL@@ are treating a bizarre epidemic of garlic-scented fender benders after competing pizza chains revived 'thirty minutes or your pie is free' guarantees, sending teenage moped riders flying through red lights and weaving across sidewalks. Hungry late-night diners cheer the sizzling turnaround times, while traffic constables threaten to resign.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, President of the Urban Pedestrian Alliance",
+          "quote": "\"No pepperoni slice is worth dodging roaring engines on Main Street! Ban private cars and combustion delivery vans from city centers altogether—pizza can travel safely by tramway and dedicated cargo-bike lanes!\"",
+          "headline": "private cars are banned from city centers as pizza couriers switch to trams and cargo bikes",
+          "enacts_policy": "no_private_cars",
+          "effects": {
+            "public_transport": 50,
+            "safety": 35,
+            "eco_friendliness": 35,
+            "automobile_manufacturing": -45,
+            "pizza_delivery": -20,
+            "civil_rights": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Lobbyist for TurboSlice Express Franchises",
+          "quote": "\"Slow traffic laws are murdering hot mozzarella! Widen urban expressways, scrap fussy commercial speed limits, and subsidize high-horsepower delivery fleets so every @@DEMONYM@@ gets piping-hot crust in twenty minutes flat.\"",
+          "headline": "widened expressways and relaxed speed rules unleash supersonic pizza deliveries across @@NAME@@",
+          "enacts_policy": "highway_car_mandate",
+          "effects": {
+            "pizza_delivery": 60,
+            "automobile_manufacturing": 35,
+            "economy": 25,
+            "safety": -45,
+            "health": -25,
+            "eco_friendliness": -30
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Organizer for the Couriers & Kitchen Workers Union",
+          "quote": "\"Teenagers are risking broken collarbones just so franchisors don't lose twelve @@CURRENCYPLURAL@@! Outlaw timed delivery guarantees, enforce strict road safety patrols, and mandate living hourly wages for every rider.\"",
+          "headline": "thirty-minute pizza guarantees are outlawed in favor of courier wages and strict traffic safety",
+          "effects": {
+            "safety": 40,
+            "welfare": 25,
+            "income_equality": 20,
+            "law_enforcement": 15,
+            "pizza_delivery": -30,
+            "economy": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, eccentric inventor at Ballistic Crust Technologies",
+          "quote": "\"Why crawl through gridlock at all when basic trigonometry solves the problem? Legalize rooftop pneumatic pizza tubes and spring-loaded parabolic pie-launchers—just advise pedestrians to keep an eye on the sky!\"",
+          "headline": "parabolic rooftop pizza launchers hurl sizzling pepperoni pies over @@CAPITAL@@'s traffic jams",
+          "effects": {
+            "pizza_delivery": 50,
+            "scientific_advancement": 25,
+            "culture": 20,
+            "safety": -35,
+            "torment_nexus_output": 30,
+            "public_transport": -10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_076",
+      "origin": "classic_nationstates",
+      "title": "Pulp Fiction and the Printing Press",
+      "category": "classic_ns_industries",
+      "tags": ["classic-ns", "books", "press", "censorship"],
+      "summary": "Storied literary publishers in @@NAME@@ are teetering on insolvency while newsstands groan under lurid three-@@CURRENCY@@ pulp tabloids screaming 'Martians Kidnapped My @@ANIMAL@@!' and underground printshops crank out unauthorized paperback knockoffs overnight. Bookshop owners, free-speech advocates, and outraged moral guardians have packed Parliament's gallery.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Director of the Moral Hygiene Directorate",
+          "quote": "\"Sensational trash is rotting the collective mind of @@POPULATION@@ @@DEMONYMPLURAL@@! Establish a permanent State Censorship Board to outlaw sleazy tabloids and inspect every book and newspaper before ink hits paper.\"",
+          "headline": "a stern state censorship board purges pulp tabloids and vets all printed matter",
+          "enacts_policy": "state_media_censorship",
+          "effects": {
+            "authoritarianism": 45,
+            "ignorance": 20,
+            "government_size": 30,
+            "civil_rights": -50,
+            "political_freedom": -45,
+            "book_publishing": -30
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chief Counsel for the Free Ink Society",
+          "quote": "\"The moment bureaucrats decide which headlines are 'tasteful', investigative reporters are next on the chopping block! Enshrine absolute press freedom—tolerate goofy alien tabloids so honest journalism remains untouchable.\"",
+          "headline": "constitutional press-freedom shields protect investigative journalists and bizarre tabloids alike",
+          "enacts_policy": "free_press_shield",
+          "effects": {
+            "civil_rights": 45,
+            "political_freedom": 40,
+            "book_publishing": 35,
+            "culture": 20,
+            "authoritarianism": -35,
+            "corruption": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Senior Partner at Guild & Folio Literary Conglomerate",
+          "quote": "\"Bootleg pamphleteers are bleeding genuine authors dry! Enact ironclad 999-year corporate copyrights, deploy anti-piracy squads against unlicensed printing presses, and guarantee publishing houses exclusive control over every syllable.\"",
+          "headline": "eternal corporate copyright statutes spark sweeping raids on unlicensed printshops",
+          "enacts_policy": "draconian_copyright",
+          "effects": {
+            "book_publishing": 45,
+            "economy": 20,
+            "law_enforcement": 25,
+            "culture": -30,
+            "civil_rights": -25,
+            "black_market": 25
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, radical archivist at the Free Pamphlet Collective",
+          "quote": "\"Publishing monopolies lock classics in vaults to gouge students! Abolish intellectual property monopolies altogether—legalize open copying and watch cheap reprints, neighborhood zines, and literacy explode across @@NAME@@!\"",
+          "headline": "abolished copyright monopolies flood @@NAME@@'s streets with cheap pirated classics and DIY zines",
+          "enacts_policy": "piracy_legalized",
+          "effects": {
+            "culture": 35,
+            "intelligence": 25,
+            "black_market": 40,
+            "ideological_radicality": 25,
+            "book_publishing": -40,
+            "economy": -20
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_077",
+      "origin": "classic_nationstates",
+      "title": "Fizz, Froth, and Soda Cartels",
+      "category": "classic_ns_industries",
+      "tags": ["classic-ns", "beverages", "monopoly", "industries"],
+      "summary": "Small-batch root-beer brewers and herbal-tonic crafters across @@NAME@@ accuse giant bottler FizzCorp of locking rivals off supermarket shelves while packing its flagship 'Volt-Surge Cola' with enough caffeine and exotic extracts to make spoons rattle. Meanwhile, jittery teenagers are camping outside convenience stores for limited-edition soda drops.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chairwoman of the Temperance & Sobriety League",
+          "quote": "\"Energy colas, craft elixirs, spirits—it's all liquid poison eroding moral fiber! Enact zero-tolerance prohibition against hyper-caffeinated stimulants and recreational intoxicants alike, and give citizens pure municipal water instead.\"",
+          "headline": "zero-tolerance prohibition squads raid craft soda bars and seize contraband energy colas",
+          "enacts_policy": "zero_tolerance_drug_war",
+          "effects": {
+            "health": 25,
+            "law_enforcement": 30,
+            "authoritarianism": 35,
+            "beverage_sales": -50,
+            "recreational_drug_use": -45,
+            "black_market": 40,
+            "civil_rights": -30
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, founder of Wild-Herb Apothecary Sodas",
+          "quote": "\"Stop treating adults like toddlers! Legalize botanical tonics, hemp-infused sodas, and recreational substances across the board—when independent brewers can innovate freely, FizzCorp's bland syrup won't stand a chance.\"",
+          "headline": "deregulated botanical elixirs and craft tonics ignite a wild beverage boom across @@NAME@@",
+          "enacts_policy": "recreational_drug_legalization",
+          "effects": {
+            "beverage_sales": 50,
+            "recreational_drug_use": 40,
+            "civil_rights": 30,
+            "culture": 20,
+            "health": -25,
+            "law_enforcement": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Chief Antitrust Prosecutor",
+          "quote": "\"No single bottling cartel should dictate what @@POPULATION@@ thirsty @@DEMONYMPLURAL@@ drink! Break up FizzCorp's distribution monopoly, ban exclusive shelf-space kickbacks, and offer modest startup loans to neighborhood craft brewers.\"",
+          "headline": "antitrust rulings shatter Big Cola's monopoly in favor of regional craft beverage makers",
+          "effects": {
+            "beverage_sales": 35,
+            "income_equality": 25,
+            "corruption": -25,
+            "retail": 20,
+            "business_subsidization": 15,
+            "economy": -10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, suave lobbyist for FizzCorp International",
+          "quote": "\"Why fight economies of scale? Let FizzCorp retain its national bottling franchise in exchange for generous corporate excise taxes—and we'll even pipe ice-cold Volt-Surge into every municipal park fountain free of charge!\"",
+          "headline": "FizzCorp secures a national bottling monopoly in exchange for funding public soda fountains",
+          "effects": {
+            "beverage_sales": 45,
+            "economy": 25,
+            "corruption": 35,
+            "health": -30,
+            "income_equality": -25,
+            "taxation": -10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_078",
+      "origin": "classic_nationstates",
+      "title": "Chainsaws in the Emerald Canopy",
+      "category": "classic_ns_industries",
+      "tags": ["classic-ns", "mining", "environment", "forestry"],
+      "summary": "Surveyors have discovered a staggeringly rich vein of copper and industrial minerals directly beneath @@NAME@@'s oldest national forest—a cathedral of ancient pines sheltering wild @@ANIMALPLURAL@@ and weekend campers. Logging and mining barons promise decades of factory wealth, while rangers and hikers have formed a human chain across the access road.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, CEO of DeepCut Timber & Ore Consolidated",
+          "quote": "\"You can't build railroads or pay pensions with pine cones! Open the emerald reserve to clear-cut logging and strip-mining immediately—prosperity requires raw timber, heavy shovels, and bold industrial ambition.\"",
+          "headline": "bulldozers and strip-mines carve up @@NAME@@'s ancient national forest for copper and timber",
+          "effects": {
+            "mining": 60,
+            "manufacturing": 35,
+            "economic_output": 40,
+            "environmental_beauty": -60,
+            "eco_friendliness": -55,
+            "health": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chief Ranger of the Emerald Canopy Park Service",
+          "quote": "\"Once those thousand-year-old trees fall, no pile of @@CURRENCYPLURAL@@ can ever put them back! Enshrine the entire forest as an inviolable wilderness sanctuary off-limits to chainsaws, drills, and bulldozers forever.\"",
+          "headline": "ancient forests gain permanent wilderness immunity from logging and mining conglomerates",
+          "effects": {
+            "environmental_beauty": 50,
+            "eco_friendliness": 45,
+            "compassion": 20,
+            "mining": -45,
+            "economic_output": -25,
+            "manufacturing": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Minister of Balanced Natural Resources",
+          "quote": "\"We don't have to flatten the whole ridge to extract valuable ore! Permit low-footprint underground shaft-mining and selective sustainable forestry, paired with steep severance royalties and mandatory two-for-one tree replanting.\"",
+          "headline": "tightly regulated underground mines and reforestation bonds balance industry with woodland beauty",
+          "effects": {
+            "mining": 25,
+            "economy": 20,
+            "government_size": 25,
+            "taxation": 15,
+            "environmental_beauty": -20,
+            "eco_friendliness": -10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Chief Engineer of the Atomic Grid Authority",
+          "quote": "\"Half this pressure to chew up pristine land comes from hunting coal and fuelwood! Leave the emerald forest intact and build compact nuclear fission reactors on our existing brownfield industrial zones for abundant, clean power.\"",
+          "headline": "clean nuclear fission reactors spare @@NAME@@'s ancient forests from fuel strip-mining",
+          "enacts_policy": "nuclear_energy_expansion",
+          "effects": {
+            "scientific_advancement": 40,
+            "eco_friendliness": 35,
+            "environmental_beauty": 25,
+            "economic_output": 30,
+            "mining": -20,
+            "safety": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_079",
+      "origin": "classic_nationstates",
+      "title": "All My @@DEMONYMPLURAL@@: A Soap Opera Row",
+      "category": "classic_ns_culture",
+      "tags": ["classic-ns", "television", "representation", "media"],
+      "summary": "@@NAME@@'s beloved afternoon soap opera—watched religiously by millions across @@CAPITAL@@—is embroiled in a prime-time firestorm after minority advocacy groups pointed out that every romantic doctor, scheming heiress, and evil twin over twenty seasons has hailed from the exact same wealthy suburb. Boycott pickets now ring the studio gates while producers fume about meddling politicians.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chair of the Fair Casting Alliance",
+          "quote": "\"Public airwaves belong to all @@POPULATION@@ @@DEMONYMPLURAL@@, not one cozy country club! Enact binding representation quotas across all licensed television dramas, newsrooms, and writing staffs until our screens reflect our nation.\"",
+          "headline": "strict broadcast casting quotas reshape @@NAME@@'s daytime soap operas and writers' rooms",
+          "effects": {
+            "inclusiveness": 50,
+            "government_size": 25,
+            "culture": 15,
+            "civil_rights": -15,
+            "economy": -15,
+            "ideological_radicality": 20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Vice President of Daytime Drama at Starlight Broadcasting",
+          "quote": "\"Parliament shouldn't be auditioning actors or counting evil twins! Leave programming to studios and audiences—if viewers crave fresher storylines, competing networks will happily steal our ratings without a single new statute.\"",
+          "headline": "Parliament declines to police TV casting, leaving soap opera wars to viewers and advertisers",
+          "effects": {
+            "civil_rights": 25,
+            "economy": 20,
+            "political_freedom": 15,
+            "inclusiveness": -30,
+            "culture": -10
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Minister of Public Culture and Arts",
+          "quote": "\"Don't boss private studios around—simply outshine them! Launch a vibrant, publicly funded multicultural broadcasting network dedicated to regional dialects, underrepresented @@DEMONYM@@ playwrights, and fresh dramatic talent.\"",
+          "headline": "a publicly funded multicultural television network launches rival dramas celebrating overlooked voices",
+          "effects": {
+            "inclusiveness": 35,
+            "culture": 35,
+            "government_size": 25,
+            "taxation": 20,
+            "economy": -10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Commissioner of National Narrative Harmony",
+          "quote": "\"Commercial melodrama only breeds division and tacky scandals! Bring every broadcast network under a single State Censorship and Cultural Harmony Board that writes uplifting, unified plots for the whole family.\"",
+          "headline": "state censors take over daytime television to air uplifting, government-approved family dramas",
+          "enacts_policy": "state_media_censorship",
+          "effects": {
+            "authoritarianism": 45,
+            "patriotism": 25,
+            "government_size": 30,
+            "civil_rights": -45,
+            "political_freedom": -40,
+            "culture": -35
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_080",
+      "origin": "classic_nationstates",
+      "title": "Whips, Chains, and Main Street Parades",
+      "category": "classic_ns_culture",
+      "tags": ["classic-ns", "parades", "decency", "civil-rights"],
+      "summary": "A noisy municipal standoff has gripped @@CAPITAL@@ after organizers applied for a permit to march the annual Leather, Latex, and Liberation Parade—featuring marching bands, sequined harnesses, and exuberant floats—straight past the steps of the Grand Hall of @@FAITH@@. Shocked neighborhood associations are demanding a crackdown while free-expression groups threaten court challenges.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, charismatic spokesperson for the Bare-Truth Naturist Bloc",
+          "quote": "\"Leather harnesses are half-measures—fabric itself is a tool of bourgeois shame! Abolish clothing mandates in public squares nationwide and institute compulsory public nudity for sun-drenched authenticity and tremendous textile savings!\"",
+          "headline": "Parliament shocks traditionalists by outlawing clothing in public squares across @@NAME@@",
+          "enacts_policy": "compulsory_nudity",
+          "effects": {
+            "civil_rights": 40,
+            "ideological_radicality": 50,
+            "inclusiveness": 30,
+            "unforeseen_partying": 40,
+            "religiousness": -45,
+            "retail": -30
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, President of the Society for Starched Modesty",
+          "quote": "\"What will the visiting dignitaries from @@REGION@@ think?! Deny the permit immediately and deploy municipal decency inspectors to enforce strict, modest dress codes on every boulevard in @@NAME@@.\"",
+          "headline": "decency inspectors patrol @@CAPITAL@@ enforcing strict public dress codes and canceling leather parades",
+          "enacts_policy": "mandatory_dress_codes",
+          "effects": {
+            "authoritarianism": 35,
+            "religiousness": 30,
+            "law_enforcement": 25,
+            "civil_rights": -45,
+            "inclusiveness": -40,
+            "culture": -25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Civil Liberties Attorney",
+          "quote": "\"Public streets belong to flamboyant eccentrics just as much as to solemn parishioners! Grant the parade permit under ordinary traffic rules—nobody is forced to buy a whip, and offended onlookers can stay indoors for two hours.\"",
+          "headline": "colorful leather-and-liberation parades march freely down @@CAPITAL@@'s boulevards under civil-rights protections",
+          "effects": {
+            "civil_rights": 35,
+            "inclusiveness": 40,
+            "culture": 25,
+            "political_freedom": 20,
+            "religiousness": -25,
+            "patriotism": -10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Director of @@CAPITAL@@ Tourism & Hospitality",
+          "quote": "\"Why argue over morality when there's a goldmine staring us in the face? Confine the spectacle to a fenced twilight carnival district, charge steep VIP admission, and market @@NAME@@ as the wildest weekend getaway in @@REGION@@!\"",
+          "headline": "a ticketed twilight carnival district turns controversial leather parades into a lucrative tourist trap",
+          "effects": {
+            "retail": 35,
+            "economy": 25,
+            "unforeseen_partying": 30,
+            "taxation": -10,
+            "religiousness": -20,
+            "compassion": -10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_081",
+      "origin": "classic_nationstates",
+      "title": "Starched Collars and Classroom Rebels",
+      "category": "classic_ns_culture",
+      "tags": ["classic-ns", "education", "uniforms", "attire"],
+      "summary": "Secondary schools across @@NAME@@ have erupted into walkouts after strict headmasters sent dozens of teenagers home for sporting neon hair dye, studded boots, and satirical @@ANIMAL@@ sweatshirts. Exhausted teachers plead for orderly uniforms while student councils denounce cloth-based tyranny from megaphone-equipped skateparks.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Headmaster of the Royal Preparatory Academy",
+          "quote": "\"Sloppy attire breeds sloppy minds! Mandate starched, pressed uniforms in every classroom—and extend strict public decency dress codes across all civic squares so discipline doesn't evaporate at three o'clock.\"",
+          "headline": "starched school uniforms and strict public decency dress codes become the law of @@NAME@@",
+          "enacts_policy": "mandatory_dress_codes",
+          "effects": {
+            "authoritarianism": 35,
+            "public_education": 20,
+            "law_enforcement": 20,
+            "civil_rights": -40,
+            "culture": -25,
+            "inclusiveness": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, unorthodox philosopher from the Sunlit Commons",
+          "quote": "\"Whether it's designer sneakers or starched blazers, clothing is an oppressive hierarchy! Tear down dress codes so completely that public squares become strictly clothing-free—equal, sun-kissed, and wonderfully cheap on laundry!\"",
+          "headline": "a school-uniform row escalates wildly into compulsory public nudity across @@NAME@@'s squares",
+          "enacts_policy": "compulsory_nudity",
+          "effects": {
+            "civil_rights": 35,
+            "ideological_radicality": 50,
+            "eco_friendliness": 15,
+            "religiousness": -40,
+            "retail": -30,
+            "safety": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, President of the High School Free Expression Union",
+          "quote": "\"A pink mohawk never stopped anyone from solving calculus! Abolish school dress codes outright so young @@DEMONYMPLURAL@@ can express their personalities, support local thrift shops, and learn in comfort.\"",
+          "headline": "school dress codes are abolished as neon mohawks and quirky fashion flood @@NAME@@'s classrooms",
+          "effects": {
+            "civil_rights": 35,
+            "culture": 30,
+            "inclusiveness": 25,
+            "retail": 15,
+            "authoritarianism": -25,
+            "patriotism": -10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Chair of the Family Equity Foundation",
+          "quote": "\"Wealthy kids flash pricey jackets while working families scramble for rent! Issue free, comfortable, taxpayer-funded school jumpsuits to every student so classrooms focus on books instead of wardrobes.\"",
+          "headline": "state-issued free school wardrobes erase playground fashion wars at taxpayer expense",
+          "effects": {
+            "income_equality": 35,
+            "welfare": 25,
+            "public_education": 20,
+            "taxation": 20,
+            "culture": -20,
+            "civil_rights": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_082",
+      "origin": "classic_nationstates",
+      "title": "Cages, Safaris, and Restless @@ANIMALPLURAL@@",
+      "category": "classic_ns_culture",
+      "tags": ["classic-ns", "zoos", "animals", "wildlife"],
+      "summary": "Heartbreaking front-page photos of listless @@ANIMALPLURAL@@ pacing cramped concrete pits at the @@CAPITAL@@ Municipal Zoo have ignited a national debate over keeping wild creatures behind bars. Underfunded zookeepers beg for repairs, animal-rights activists demand empty cages, and thrill-park developers are waving blueprints for sprawling drive-through safari resorts.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Director of Free the Wild @@NAME@@",
+          "quote": "\"Sentient creatures are not living museum pieces for sticky-fingered tourists! Shut down every municipal zoo in @@FULLNAME@@ and transfer all captive wildlife into vast, taxpayer-funded wilderness sanctuaries.\"",
+          "headline": "municipal zoos close forever as captive creatures relocate to sprawling wildlife sanctuaries",
+          "effects": {
+            "compassion": 45,
+            "eco_friendliness": 35,
+            "environmental_beauty": 30,
+            "taxation": 20,
+            "retail": -20,
+            "culture": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chairman of Wild-Wheels Safari Parks Inc.",
+          "quote": "\"Ditch dingy city cages and give families real adventure! Privatize our menageries into roaring drive-through safari parks where visitors cruise past grazing @@ANIMALPLURAL@@ in SUVs before buying plush souvenirs.\"",
+          "headline": "private drive-through safari resorts turn wildlife viewing into a booming SUV attraction",
+          "effects": {
+            "economy": 30,
+            "retail": 30,
+            "automobile_manufacturing": 20,
+            "eco_friendliness": -30,
+            "compassion": -20,
+            "safety": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Chief Conservation Biologist",
+          "quote": "\"Modern accredited zoos save endangered species from extinction and inspire future scientists! Triple public funding for spacious naturalistic habitats, veterinary research, and free school science tours.\"",
+          "headline": "generously funded conservation zoos transform into naturalistic breeding and research centers",
+          "effects": {
+            "scientific_advancement": 30,
+            "public_education": 25,
+            "compassion": 20,
+            "government_size": 25,
+            "taxation": 20,
+            "economy": -10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, flamboyant owner of Roadside Critter Kingdom",
+          "quote": "\"Why should city hall monopolize animal entertainment? Deregulate private roadside zoos and petting parks completely—if an entrepreneur wants to sell selfies with exotic beasts, let the free market roar!\"",
+          "headline": "deregulated roadside menageries spring up along @@NAME@@'s highways despite safety concerns",
+          "effects": {
+            "economy": 20,
+            "retail": 25,
+            "civil_rights": 15,
+            "compassion": -40,
+            "safety": -35,
+            "environmental_beauty": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_083",
+      "origin": "classic_nationstates",
+      "title": "Off-Key Patriots and the National Anthem",
+      "category": "classic_ns_culture",
+      "tags": ["classic-ns", "anthem", "patriotism", "religion"],
+      "summary": "A mildly mortifying civic poll has revealed that barely one in ten @@DEMONYMPLURAL@@ knows the words to @@NAME@@'s two-century-old anthem—a screeching march mostly about trampling rival tax collectors—leaving stadium crowds humming awkwardly before kickoffs. Composers, generals, and clerics of @@FAITH@@ have flooded @@LEADER@@'s inbox with competing lyrical overhauls.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Marshal of the Ceremonial Guard",
+          "quote": "\"If citizens forget the words, make the brass louder and the rhythm unforgettable! Commission a thunderous martial anthem celebrating victory, iron discipline, and eternal vigilance—and require every schoolchild to belt it out at dawn.\"",
+          "headline": "a thunderous new martial anthem echoes daily from @@NAME@@'s schools and barracks",
+          "effects": {
+            "patriotism": 50,
+            "authoritarianism": 25,
+            "weaponization": 20,
+            "pacifism": -35,
+            "civil_rights": -20,
+            "inclusiveness": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Laureate Poet of @@CAPITAL@@",
+          "quote": "\"Why bellow about bayonets before a friendly football match? Replace those bloodthirsty stanzas with a warm, singable ballad honoring our scenic hills, our noble @@ANIMALPLURAL@@, and peaceful friendship across @@REGION@@.\"",
+          "headline": "@@NAME@@ retires its warlike anthem in favor of a gentle ballad of peace and natural beauty",
+          "effects": {
+            "pacifism": 35,
+            "culture": 30,
+            "inclusiveness": 25,
+            "compassion": 20,
+            "patriotism": -20,
+            "weaponization": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, High Prelate of @@FAITH@@",
+          "quote": "\"A nation's song should lift eyes toward eternity! Rewrite the anthem as a solemn hymn of @@FAITH@@, enshrine our sacred doctrines as the official state religion, and open every parliamentary session with devotional chorus.\"",
+          "headline": "@@FAITH@@ becomes @@NAME@@'s official state religion with a solemn liturgical national anthem",
+          "enacts_policy": "state_religion",
+          "effects": {
+            "religiousness": 55,
+            "patriotism": 25,
+            "authoritarianism": 20,
+            "inclusiveness": -35,
+            "civil_rights": -30,
+            "scientific_advancement": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Chair of the Secular Republic League",
+          "quote": "\"No sectarian hymns and no militaristic chest-thumping! Purge all religious invocations from official ceremonies, establish strict constitutional secularism, and let citizens vote on a catchy, secular modern melody.\"",
+          "headline": "strict secularism sweeps religious liturgy out of @@NAME@@'s civic rituals and new public anthem",
+          "enacts_policy": "strict_secularism",
+          "effects": {
+            "civil_rights": 30,
+            "inclusiveness": 30,
+            "political_freedom": 25,
+            "culture": 15,
+            "religiousness": -50,
+            "patriotism": -10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_084",
+      "origin": "classic_nationstates",
+      "title": "Bread, Circuses, and Primetime Ratings",
+      "category": "classic_ns_culture",
+      "tags": ["classic-ns", "television", "justice", "gambling"],
+      "summary": "Broadcast ratings across @@NAME@@ have gone stratospheric after an ambitious studio pitched 'Colosseum Live!', a televised gladiatorial league pitting armored challengers—and, if Parliament permits, violent convicts—against swinging pendulums, chariots, and one another in @@CAPITAL@@'s packed stadium. Bookmakers are already chalking odds while civil-rights monitors gasp in dismay.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, hard-nosed Prosecutor General",
+          "quote": "\"Why spend fortunes housing hardened felons when primetime viewers will pay to watch swift justice? Institute televised lethal capital combat in the arena—empty death row, terrify would-be crooks, and balance the budget on ad spots!\"",
+          "headline": "televised lethal gladiator bouts replace quiet executions to massive ratings in @@NAME@@",
+          "enacts_policy": "capital_punishment",
+          "effects": {
+            "law_enforcement": 40,
+            "economy": 30,
+            "crime": -25,
+            "authoritarianism": 35,
+            "compassion": -60,
+            "civil_rights": -40
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Director of the Humane Justice Coalition",
+          "quote": "\"Turning human suffering into Friday-night entertainment is barbarism! Outlaw bloodsport broadcasting completely and pour our corrections funding into therapy, literacy classes, and restorative rehabilitation so prisoners rejoin society.\"",
+          "headline": "Parliament bans bloodsport television and reforms prisons around humane rehabilitation",
+          "enacts_policy": "rehabilitative_justice",
+          "effects": {
+            "compassion": 45,
+            "civil_rights": 30,
+            "public_education": 15,
+            "law_enforcement": -25,
+            "taxation": 20,
+            "gambling": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Chairman of Apex Arena & Sportsbooks",
+          "quote": "\"Keep convicts out of it—sign consenting professional gladiators, enforce non-lethal rules, and legalize wide-open casino sportsbooks inside every arena! Viewers get electric spectacle, fighters get rich, and the treasury taxes the wagers.\"",
+          "headline": "legalized arena wagering turns non-lethal pro gladiator leagues into @@NAME@@'s hottest pastime",
+          "enacts_policy": "legalized_gambling",
+          "effects": {
+            "gambling": 60,
+            "economy": 35,
+            "retail": 25,
+            "culture": 15,
+            "crime": 25,
+            "safety": -20,
+            "health": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, safety-minded Athletics Commissioner",
+          "quote": "\"There's nothing wrong with dramatic stunt games if nobody bleeds! License 'Colosseum Live!' strictly as a foam-padded, heavily insured athletic obstacle course—high ratings, bruised egos, and zero funerals.\"",
+          "headline": "foam-armored stunt gladiators bounce harmlessly across primetime obstacle courses in @@CAPITAL@@",
+          "effects": {
+            "culture": 25,
+            "safety": 20,
+            "health": 15,
+            "economy": 15,
+            "ideological_radicality": -20
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_085",
+      "origin": "classic_nationstates",
+      "title": "Drop and Give @@NAME@@ Twenty!",
+      "category": "classic_ns_culture",
+      "tags": ["classic-ns", "health", "fitness", "healthcare"],
+      "summary": "Alarming charts from the Ministry of Vitality reveal that the average @@DEMONYM@@ logs nine hours daily on upholstered cushions while devouring double-frosted pastries, pushing hospital waitlists to the breaking point. Fitness fanatics, angry bakers, and insurance actuaries have converged on Parliament to settle how @@LEADER@@ should tackle the national waistline.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, stern Surgeon General",
+          "quote": "\"A flabby populace is a public medical emergency! Enact universal state-funded healthcare alongside a stiff sugar tax and compulsory 6 a.m. neighborhood calisthenics—every citizen will be fit, monitored, and medically covered!\"",
+          "headline": "compulsory dawn calisthenics and steep pastry taxes accompany @@NAME@@'s universal healthcare rollout",
+          "enacts_policy": "universal_healthcare",
+          "effects": {
+            "health": 50,
+            "lifespan": 35,
+            "public_healthcare": 45,
+            "authoritarianism": 35,
+            "civil_rights": -35,
+            "taxation": 30,
+            "retail": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, CEO of FreeChoice Medical Underwriters",
+          "quote": "\"Taxpayers shouldn't subsidize their neighbors' third éclair! Privatize hospitals and clinics completely so insurers price premiums according to personal fitness—let consumers choose freely between jogging shoes and steeper copays.\"",
+          "headline": "privatized healthcare insurers tie premiums directly to citizens' waistlines and gym logs",
+          "enacts_policy": "private_healthcare_market",
+          "effects": {
+            "economy": 35,
+            "taxation": -30,
+            "civil_rights": 20,
+            "public_healthcare": -55,
+            "income_equality": -35,
+            "compassion": -30
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Director of Community Wellness",
+          "quote": "\"Shaming and sirens never made anyone enjoy exercise! Skip the mandatory push-ups and invest instead in free municipal gyms, scenic cycling trails, and fresh-cooked school lunches so healthy habits become effortless.\"",
+          "headline": "free neighborhood gyms and leafy bike paths gently coax @@DEMONYMPLURAL@@ off their sofas",
+          "effects": {
+            "health": 35,
+            "lifespan": 20,
+            "welfare": 25,
+            "eco_friendliness": 20,
+            "taxation": 25,
+            "government_size": 20,
+            "economy": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Master Pastry Chef of the Bakers' Guild",
+          "quote": "\"Hands off our buttercream! Life is short enough without bureaucrats measuring our waistbands with calipers—abolish calorie taxes and let free @@DEMONYMPLURAL@@ eat cake in glorious peace.\"",
+          "headline": "Parliament rejects fitness mandates and pastry taxes in a victory for culinary liberty",
+          "effects": {
+            "civil_rights": 30,
+            "retail": 25,
+            "culture": 15,
+            "health": -30,
+            "lifespan": -20,
+            "public_healthcare": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_086",
+      "origin": "classic_nationstates",
+      "title": "Scratch-Off Tickets for Fine Art",
+      "category": "classic_ns_culture",
+      "tags": ["classic-ns", "art", "museums", "gambling"],
+      "summary": "Rainwater is dripping onto priceless oil portraits at the National Museum in @@CAPITAL@@ while its endowment sits bone-dry. Desperate curators have teamed up with casino promoters to propose 'Masterpiece Millions'—a flashy state lottery and slot-parlor network whose proceeds would restore every museum and fund free symphonies across @@NAME@@.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Director of the National Gaming & Culture Board",
+          "quote": "\"Why hike income taxes when thrill-seekers will gladly buy scratch-offs for a shot at a million @@CURRENCYPLURAL@@? Legalize casinos, lotteries, and sportsbooks nationwide and watch golden marble museums rise from the jackpots!\"",
+          "headline": "booming lotteries and legalized casinos bankroll free glittering art museums across @@NAME@@",
+          "enacts_policy": "legalized_gambling",
+          "effects": {
+            "gambling": 60,
+            "culture": 40,
+            "economy": 25,
+            "taxation": -15,
+            "income_equality": -30,
+            "crime": 25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chair of the Anti-Predation Reformers",
+          "quote": "\"Lotteries are a cruel tax on desperate households who struggle with math! Outlaw gambling and state scratch-offs altogether, and repair our public museums honestly through fair progressive taxation.\"",
+          "headline": "gambling is prohibited nationwide as honest tax levies rescue @@NAME@@'s leaky art galleries",
+          "enacts_policy": "anti_gambling_prohibition",
+          "effects": {
+            "culture": 30,
+            "income_equality": 30,
+            "compassion": 25,
+            "taxation": 25,
+            "gambling": -60,
+            "black_market": 30
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, billionaire collector and patron of @@MAJORINDUSTRY@@",
+          "quote": "\"State galleries are money pits! Privatize the museums, auction off spare basement paintings, and let wealthy donors and corporate sponsors name the wings in exchange for keeping the roofs dry.\"",
+          "headline": "corporate patrons and private ticket fees replace public funding at @@NAME@@'s art museums",
+          "effects": {
+            "economy": 25,
+            "government_size": -25,
+            "taxation": -20,
+            "culture": 10,
+            "income_equality": -25,
+            "corruption": 15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, ruthless Parliamentary Budget Hawk",
+          "quote": "\"Who needs taxpayer-subsidized abstract bronze cubes when bridges need paving? Slash arts funding to zero—sell the building to developers and let citizens paint watercolors on their own weekends!\"",
+          "headline": "Parliament shutters state art museums and auctions priceless canvases to balance the ledger",
+          "effects": {
+            "taxation": -30,
+            "government_size": -30,
+            "economy": 20,
+            "culture": -55,
+            "intelligence": -15,
+            "ignorance": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_087",
+      "origin": "classic_nationstates",
+      "title": "The Great Clock-Switching Rebellion",
+      "category": "classic_ns_culture",
+      "tags": ["classic-ns", "time", "health", "economy"],
+      "summary": "Twice a year, @@POPULATION@@ groggy @@DEMONYMPLURAL@@ stumble through missed commuter trains, befuddled livestock, and blinking kitchen appliances as @@NAME@@ jumps its clocks forward and back for Daylight Saving Time. Sleep scientists are begging @@LEADER@@ to end the temporal whiplash, while resort owners and patio cafes warn that dark summer evenings will ruin their margins.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chief Chronobiologist at @@CAPITAL@@ University",
+          "quote": "\"Robbing a nation of an hour's sleep spikes heart attacks and traffic collisions every spring! Abolish clock-switching forever and lock @@NAME@@ permanently onto natural solar standard time.\"",
+          "headline": "@@NAME@@ abolishes clock-switching and settles permanently on healthy solar standard time",
+          "effects": {
+            "health": 35,
+            "safety": 25,
+            "scientific_advancement": 15,
+            "lifespan": 15,
+            "retail": -20,
+            "economy": -10
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, President of the Hospitality & Golf Association",
+          "quote": "\"Nobody shops or grills outdoors at five in the morning! Lock @@NAME@@ onto permanent year-round Daylight Saving Time so golden evening light keeps cafes, parks, and retail boulevards bustling after work.\"",
+          "headline": "permanent daylight saving time keeps @@NAME@@'s evening patios booming while commuters trudge in dark mornings",
+          "effects": {
+            "retail": 35,
+            "economy": 25,
+            "culture": 15,
+            "health": -20,
+            "safety": -15,
+            "public_education": -10
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Minister of Industrial Shift Synchronization",
+          "quote": "\"One hour is timidity! Shift national clocks by two full hours every solstice and levy strict punctuality fines on tardy workers to wring maximum factory daylight from every season.\"",
+          "headline": "extreme two-hour seasonal clock shifts maximize factory daylight at the cost of mass grogginess",
+          "effects": {
+            "economic_output": 30,
+            "manufacturing": 25,
+            "authoritarianism": 30,
+            "health": -35,
+            "safety": -25,
+            "compassion": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Radical Municipal Autonomy Activist",
+          "quote": "\"Why should clock-watchers in @@CAPITAL@@ dictate what time it is everywhere else? Abolish official national timekeeping and let every town, railroad, and tavern set its own hands however it likes!\"",
+          "headline": "deregulated local timekeeping leaves every @@DEMONYM@@ town setting its own eccentric clocks",
+          "effects": {
+            "political_freedom": 30,
+            "civil_rights": 25,
+            "government_size": -25,
+            "public_transport": -40,
+            "economy": -25,
+            "information_technology": -20
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_088",
+      "origin": "classic_nationstates",
+      "title": "A Tiger in Every Backyard?",
+      "category": "classic_ns_culture",
+      "tags": ["classic-ns", "pets", "wildlife", "safety"],
+      "summary": "Suburban serenity in @@CAPITAL@@ shattered Tuesday afternoon when a tech tycoon's escaped Bengal tiger ambled into a public splash pad and struck up an uneasy standoff with three stray @@ANIMALPLURAL@@. Shaken homeowners are demanding strict pet licensing, exotic animal collectors cry bureaucratic overreach, and militant animal-rights marchers question owning beasts at all.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chief Inspector of the Humane Pet Registry",
+          "quote": "\"Backyard predators belong in the jungle, not next to sandboxes! Outlaw private ownership of dangerous exotic beasts and require mandatory microchipping, veterinary checks, and municipal licensing for every household pet.\"",
+          "headline": "exotic backyard predators are banned under @@NAME@@'s strict new pet-licensing registry",
+          "effects": {
+            "safety": 40,
+            "compassion": 30,
+            "government_size": 25,
+            "law_enforcement": 15,
+            "civil_rights": -20,
+            "black_market": 20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, President of the Sovereign Menagerie Owners Club",
+          "quote": "\"A citizen's yard is their castle! Deregulate exotic animal ownership completely—if a responsible @@DEMONYM@@ wants a pet tiger, crocodile, or cobra behind their fence, Parliament has no business playing zookeeper.\"",
+          "headline": "unregulated backyard tigers and exotic reptiles proliferate across @@NAME@@'s suburbs",
+          "effects": {
+            "civil_rights": 35,
+            "retail": 25,
+            "economy": 15,
+            "safety": -45,
+            "compassion": -30,
+            "crime": 15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, pragmatic Municipal Revenue Officer",
+          "quote": "\"Banning exotic pets just pushes pythons into basements! Allow licensed exotic ownership only with hefty annual permits, escape-proof enclosures, and mandatory insurance bonds—then funnel the fees into free community animal shelters.\"",
+          "headline": "steep exotic-pet permits and safety inspections bankroll free public animal shelters",
+          "effects": {
+            "compassion": 25,
+            "safety": 20,
+            "taxation": 20,
+            "welfare": 15,
+            "government_size": 20,
+            "civil_rights": -10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, radical philosopher of the Inter-Species Liberation Front",
+          "quote": "\"From tigers to goldfishes, keeping any creature captive for human amusement is domestic servitude! Abolish pet ownership altogether and rehome every hamster, hound, and captive @@ANIMAL@@ into protected communal habitats.\"",
+          "headline": "pet ownership is outlawed as domestic servitude, sparking tearful farewells to hamsters nationwide",
+          "effects": {
+            "ideological_radicality": 45,
+            "eco_friendliness": 25,
+            "compassion": 20,
+            "civil_rights": -45,
+            "culture": -30,
+            "retail": -25
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_089",
+      "origin": "classic_nationstates",
+      "title": "Rockets' Red Glare Over @@CAPITAL@@",
+      "category": "classic_ns_culture",
+      "tags": ["classic-ns", "fireworks", "festivals", "safety"],
+      "summary": "National Independence Week lit up the clouds above @@NAME@@ in dazzling crimson bursts—while sending panicked pets under mattresses, setting two barns ablaze, and packing hospital clinics with proud amateurs nursing singed eyebrows. Fire chiefs want private pyrotechnics banned outright, whereas roadside fireworks tents warn that quiet holidays kill civic spirit.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Fire Marshal of @@CAPITAL@@",
+          "quote": "\"Handing black-powder mortars to tipsy barbecue guests is insanity! Ban consumer fireworks nationwide and restrict aerial displays strictly to insured, licensed municipal pyrotechnicians.\"",
+          "headline": "private fireworks are banned nationwide, leaving holiday skies strictly to municipal crews",
+          "effects": {
+            "safety": 45,
+            "health": 25,
+            "eco_friendliness": 20,
+            "compassion": 15,
+            "civil_rights": -25,
+            "retail": -20,
+            "patriotism": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Spokesperson for ThunderBoom Patriotic Pyrotechnics",
+          "quote": "\"Freedom rings loudest with a two-inch mortar shell! Deregulate consumer fireworks completely—let every proud @@DEMONYM@@ family light up the backyard sky and keep our seasonal pyrotechnics vendors booming!\"",
+          "headline": "deregulated backyard mortar shells turn @@NAME@@'s holidays into deafening, smoky extravaganzas",
+          "effects": {
+            "patriotism": 35,
+            "civil_rights": 30,
+            "retail": 30,
+            "unforeseen_partying": 25,
+            "safety": -45,
+            "health": -30,
+            "eco_friendliness": -25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Chief Engineer at LumiSky Clean Spectacles",
+          "quote": "\"Why choke neighborhoods in sulfur smoke to look at pretty colors? Phase out explosive gunpowder displays and subsidize silent, reusable laser and synchronized light shows over every public park!\"",
+          "headline": "silent eco-friendly laser shows replace smoky explosives across @@NAME@@'s festival skies",
+          "effects": {
+            "eco_friendliness": 35,
+            "scientific_advancement": 30,
+            "safety": 30,
+            "compassion": 20,
+            "taxation": 15,
+            "culture": -10,
+            "patriotism": -10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, practical Municipal Festival Coordinator",
+          "quote": "\"Meet in the middle! Keep consumer sparklers and rockets legal during three designated holiday evenings each year, and add a modest pyrotechnics excise tax to fund neighborhood fire brigades and pet-calming clinics.\"",
+          "headline": "scheduled fireworks weekends and a sparkler safety levy balance festival joy with calm streets",
+          "effects": {
+            "culture": 20,
+            "safety": 15,
+            "taxation": 15,
+            "patriotism": 15,
+            "civil_rights": -10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_090",
+      "origin": "classic_nationstates",
+      "title": "Roller Coasters Over Ancient Stones",
+      "category": "classic_ns_culture",
+      "tags": ["classic-ns", "heritage", "tourism", "culture"],
+      "summary": "A global amusement conglomerate has offered @@NAME@@ fifty million @@CURRENCYPLURAL@@ to construct '@@ANIMAL@@ Adventure Lagoon'—featuring twin steel roller coasters and giant funnel-cake plazas—right atop a crumbling 1,400-year-old citadel outside @@CAPITAL@@. Archaeologists are clutching their trowels in horror while cash-strapped local mayors calculate the surging hotel receipts.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, CEO of ThrillCraft Mega-Resorts",
+          "quote": "\"Nobody buys postcards of damp mossy gravel! Bulldoze those ancient rubble heaps, greenlight our colossal @@ANIMAL@@-themed roller coaster resort, and watch tourists from all across @@REGION@@ rain @@CURRENCYPLURAL@@ on our economy!\"",
+          "headline": "giant roller coasters roar atop @@NAME@@'s bulldozed ancient citadel to record tourist crowds",
+          "effects": {
+            "economy": 45,
+            "retail": 45,
+            "average_income": 25,
+            "culture": -45,
+            "environmental_beauty": -35,
+            "intelligence": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chief Historian of the National Antiquities Board",
+          "quote": "\"A civilization that paves its own ancestors for cotton candy has lost its soul! Reject the developers outright and designate the citadel an inviolable, taxpayer-preserved historical monument forever.\"",
+          "headline": "ancient hilltop ruins gain permanent taxpayer-funded heritage protection against resort developers",
+          "effects": {
+            "culture": 45,
+            "environmental_beauty": 30,
+            "patriotism": 25,
+            "intelligence": 15,
+            "economy": -25,
+            "taxation": 20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Dean of Archaeology at @@CAPITAL@@ University",
+          "quote": "\"Heritage doesn't have to gather cobwebs! Turn the ruins into an interactive living-history park and glass-walled excavation museum where families pay admission to watch digs and buy scholarly replicas.\"",
+          "headline": "a sleek living-archaeology museum turns @@NAME@@'s ancient ruins into a profitable cultural magnet",
+          "effects": {
+            "culture": 35,
+            "public_education": 30,
+            "scientific_advancement": 25,
+            "retail": 20,
+            "government_size": 15,
+            "taxation": 15,
+            "economy": -10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Archivist Elder of @@FAITH@@",
+          "quote": "\"Those weathered pillars were carved by devout forebears of @@FAITH@@! Deed the hillside over to the temple elders as a solemn pilgrimage shrine—neither theme-park hawkers nor secular bureaucrats belong there.\"",
+          "headline": "ancient citadel ruins are deeded to clerics of @@FAITH@@ as a solemn pilgrimage sanctuary",
+          "effects": {
+            "religiousness": 45,
+            "culture": 20,
+            "compassion": 15,
+            "economy": -20,
+            "scientific_advancement": -20,
+            "inclusiveness": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_091",
+      "origin": "classic_nationstates",
+      "title": "Sink or Swim for @@DEMONYM@@ Youth",
+      "category": "classic_ns_culture",
+      "tags": ["classic-ns", "education", "swimming", "safety"],
+      "summary": "Following a frightening string of summer lake rescues, a national survey revealed that nearly a third of @@DEMONYM@@ teenagers cannot tread water for a full minute. Lifeguard associations are demanding mandatory swimming exams in every school, while rural principals protest they lack pools and skeptical parents question yet another graduation hurdle.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, President of the National Lifesaving Federation",
+          "quote": "\"Reading and algebra won't save you if your canoe capsizes! Make a two-hundred-meter swimming test mandatory in every public school—no @@DEMONYM@@ child gets a diploma until they can paddle safely to shore.\"",
+          "headline": "compulsory swimming exams become a strict graduation requirement across @@NAME@@'s schools",
+          "effects": {
+            "safety": 40,
+            "health": 30,
+            "public_education": 25,
+            "lifespan": 15,
+            "taxation": 20,
+            "civil_rights": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chairwoman of the Parents for Limited Schools Network",
+          "quote": "\"Schools can barely teach fractions without turning teachers into lifeguards! Leave swimming instruction to families and private neighborhood swim clubs—stop piling unfunded mandates onto taxpayers.\"",
+          "headline": "Parliament rejects mandatory swim tests, leaving aquatic instruction to families and private clubs",
+          "effects": {
+            "civil_rights": 20,
+            "taxation": -20,
+            "government_size": -20,
+            "economy": 15,
+            "safety": -25,
+            "income_equality": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Minister of Municipal Public Works",
+          "quote": "\"Don't punish kids who grew up fifty miles from a pool! Issue public infrastructure bonds to build free, solar-heated aquatic centers in every district and offer voluntary lessons to toddlers and grandparents alike.\"",
+          "headline": "newly built municipal aquatic centers offer free swimming lessons in every @@DEMONYM@@ district",
+          "effects": {
+            "health": 35,
+            "welfare": 30,
+            "safety": 30,
+            "government_size": 25,
+            "taxation": 30,
+            "economy": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, overzealous Commissioner of Zero-Risk Policy",
+          "quote": "\"Why teach risky water tricks when prevention is foolproof? Erect high perimeter fences around every lake, riverfront, and beach across @@NAME@@ and outlaw recreational swimming entirely—zero splashes, zero drownings!\"",
+          "headline": "barbed-wire fences seal off @@NAME@@'s lakes and beaches after recreational swimming is outlawed",
+          "effects": {
+            "safety": 45,
+            "authoritarianism": 45,
+            "law_enforcement": 25,
+            "civil_rights": -45,
+            "culture": -35,
+            "environmental_beauty": -25,
+            "trout_fishing": -20
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_092",
+      "origin": "classic_nationstates",
+      "title": "Spare Some @@CURRENCYPLURAL@@ for the Buskers?",
+      "category": "classic_ns_culture",
+      "tags": ["classic-ns", "culture", "busking", "streets"],
+      "summary": "Sidewalks and subway tunnels across @@CAPITAL@@ have turned into a cacophonous open-air carnival packed with saxophone trios, fire-jugglers, and silver-painted living statues rattling tip jars. Boutique owners complain that relentless off-key bagpipes are scaring away paying shoppers, while street artists insist busking is the unruly soul of @@DEMONYM@@ culture.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, President of the Downtown Merchants Guild",
+          "quote": "\"Paying retail tenants shouldn't have to shout over dueling tambourines! Outlaw street busking across commercial districts and empower police to confiscate instruments from unlicensed loiterers on sight.\"",
+          "headline": "police sweep street musicians and living statues off @@CAPITAL@@'s newly quiet shopping avenues",
+          "effects": {
+            "retail": 30,
+            "law_enforcement": 25,
+            "authoritarianism": 25,
+            "culture": -40,
+            "civil_rights": -30,
+            "compassion": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, charismatic spokesperson for the Street Troubadours Collective",
+          "quote": "\"Art belongs in the sunshine, not locked behind velvet ropes! Abolish busking permits and tip-jar taxes altogether—let every plaza, park bench, and train station in @@NAME@@ ring with joyful free expression!\"",
+          "headline": "abolished busking permits transform @@NAME@@'s plazas and subways into lively nonstop concerts",
+          "effects": {
+            "culture": 45,
+            "civil_rights": 35,
+            "inclusiveness": 25,
+            "political_freedom": 20,
+            "retail": -15,
+            "law_enforcement": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Maestro of the Royal Conservatory",
+          "quote": "\"Music enriches the street—racket ruins it! Establish a rigorous Municipal Audition Board that grants prized performance badges strictly to trained virtuosos while escorting tone-deaf amateurs off the pavement.\"",
+          "headline": "municipal audition boards restrict @@CAPITAL@@'s sidewalks strictly to classically vetted buskers",
+          "effects": {
+            "culture": 30,
+            "government_size": 25,
+            "intelligence": 15,
+            "civil_rights": -20,
+            "inclusiveness": -20,
+            "taxation": 10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Civic Arts & Labor Organizer",
+          "quote": "\"Stop treating musicians like beggars or nuisances! Designate acoustic-friendly busking plazas throughout @@NAME@@ and pay registered neighborhood performers a modest civic arts stipend funded by downtown commercial fees.\"",
+          "headline": "designated busking plazas and municipal arts stipends turn street music into a civic profession",
+          "effects": {
+            "culture": 35,
+            "welfare": 25,
+            "income_equality": 20,
+            "taxation": 20,
+            "economy": -10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_093",
+      "origin": "classic_nationstates",
+      "title": "Faster, Higher, Chemically Stronger",
+      "category": "classic_ns_culture",
+      "tags": ["classic-ns", "sports", "doping", "biotech"],
+      "summary": "@@NAME@@'s Olympic committee is engulfed in scandal after half the national sprint relay team tested positive for an experimental oxygen-boosting serum just weeks before the @@REGION@@ Games. Instead of hiding in shame, a slick biotech promoter has proposed launching an 'Unrestricted Enhanced Games' where chemically and genetically supercharged athletes shatter human limits on live television.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Founder of Apex Bio-Athletics League",
+          "quote": "\"Why pretend sports are purely 'natural' when athletes already train in hyperbaric chambers? Legalize steroids, gene-doping, and unrestricted human bio-augmentation—let's see our @@DEMONYM@@ sprinters clear a hundred meters in six seconds flat!\"",
+          "headline": "bio-augmented super-athletes shatter world records in @@NAME@@'s legalized Enhanced Games",
+          "enacts_policy": "eugenics_and_cloning",
+          "effects": {
+            "scientific_advancement": 45,
+            "economy": 30,
+            "cyberpsychosis_proficiency": 40,
+            "recreational_drug_use": 25,
+            "health": -45,
+            "lifespan": -35,
+            "compassion": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chair of the Clean Sport & Bioethics Tribunal",
+          "quote": "\"Turning athletes into disposable laboratory rats is grotesque! Hand lifetime bans to every doped competitor and enforce a strict Bioethics Moratorium outlawing all human genetic tinkering and unauthorized enhancements nationwide.\"",
+          "headline": "a strict bioethics moratorium purges doped athletes and bans human genetic tinkering",
+          "enacts_policy": "bioethics_moratorium",
+          "effects": {
+            "health": 35,
+            "safety": 30,
+            "compassion": 25,
+            "corruption": -20,
+            "scientific_advancement": -35,
+            "cyberpsychosis_proficiency": -35
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, pragmatic Minister of Sport and Recreation",
+          "quote": "\"Keep our official international squads squeaky clean so we don't forfeit medals—but let consenting adult pros compete in separate, clearly labeled private exhibition leagues under strict medical supervision.\"",
+          "headline": "@@NAME@@ enforces clean Olympic teams while permitting separate medically supervised enhanced leagues",
+          "effects": {
+            "civil_rights": 25,
+            "economy": 20,
+            "culture": 15,
+            "health": -15,
+            "patriotism": -10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Grassroots Community Athletics Coach",
+          "quote": "\"Big-money global games are rotten with bribes and syringes anyway! Pull out of the bloated commercial spectacles and pour our sports budget into wholesome, drug-free neighborhood leagues for ordinary @@DEMONYMPLURAL@@.\"",
+          "headline": "@@NAME@@ boycotts commercial mega-games in favor of thriving neighborhood amateur sports",
+          "effects": {
+            "health": 35,
+            "welfare": 25,
+            "compassion": 20,
+            "corruption": -25,
+            "economy": -20,
+            "patriotism": -20
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_094",
+      "origin": "classic_nationstates",
+      "title": "Who Owns the Rain Clouds?",
+      "category": "classic_ns_culture",
+      "tags": ["classic-ns", "weather", "science", "environment"],
+      "summary": "Tempers are thundering across @@NAME@@ after a private aviation firm seeded storm clouds to ensure blue skies for a billionaire's coastal wedding—inadvertently triggering a golf-ball-sized hailstorm that flattened wheat fields three valleys inland. Farmers are furious, ski resorts are placing orders for fresh powder, and diplomats across @@REGION@@ accuse @@CAPITAL@@ of stealing their rainfall.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Director of the National Meteorological Command",
+          "quote": "\"Leave weather engineering to amateurs and you get hail on the wheat! Nationalize cloud-seeding under a sleek state aviation fleet that guarantees bumper harvests, filled reservoirs, and dry parades on schedule.\"",
+          "headline": "state cloud-seeding squadrons engineer scheduled rains for harvests and sunny national holidays",
+          "effects": {
+            "agriculture": 45,
+            "scientific_advancement": 35,
+            "government_size": 30,
+            "authoritarianism": 20,
+            "eco_friendliness": -35,
+            "pacifism": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Climate Precautionary Advocate",
+          "quote": "\"Playing dice with atmospheric currents is hubris waiting for a biblical flood! Outlaw all cloud-seeding and weather modification nationwide before reckless chem-planes wreck the entire ecosystem of @@REGION@@.\"",
+          "headline": "Parliament outlaws cloud-seeding and geoengineering to protect natural rainfall patterns",
+          "effects": {
+            "eco_friendliness": 40,
+            "environmental_beauty": 30,
+            "safety": 25,
+            "cautionary_tale_compliance": 35,
+            "scientific_advancement": -25,
+            "agriculture": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Executive at SkyRights Futures Exchange",
+          "quote": "\"This is merely a missing property-rights market! Auction tradable atmospheric moisture licenses so ski lodges, farmers, and wedding planners bid transparently for sunshine or showers—and compensate anyone hit by stray drizzle.\"",
+          "headline": "a booming commodities exchange auctions cloud-moisture rights to resorts, farmers, and wedding planners",
+          "effects": {
+            "economy": 40,
+            "retail": 25,
+            "economic_output": 25,
+            "income_equality": -35,
+            "environmental_beauty": -25,
+            "compassion": -20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Special Envoy for Regional Environmental Treaties",
+          "quote": "\"Clouds don't carry passports! Pause commercial weather-tampering immediately and sign a joint scientific accord across @@REGION@@ so meteorological research proceeds only with shared data and our neighbors' consent.\"",
+          "headline": "@@NAME@@ leads a regional weather-sharing treaty governing cooperative meteorological research",
+          "effects": {
+            "pacifism": 30,
+            "scientific_advancement": 20,
+            "foreign_aid": 20,
+            "eco_friendliness": 20,
+            "economy": -15,
+            "patriotism": -10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_095",
+      "origin": "classic_nationstates",
+      "title": "Turn Down the Bass in @@CAPITAL@@!",
+      "category": "classic_ns_culture",
+      "tags": ["classic-ns", "nightlife", "noise", "privacy"],
+      "summary": "Exhausted residents in @@CAPITAL@@'s historic neighborhoods have launched a pillow-waving protest against booming rooftop dance clubs, late-night jazz basements, and 3 a.m. street-food festivals whose basslines rattle teacups three blocks away. Venue owners counter that strict curfews will turn @@NAME@@ into the sleepiest museum in @@REGION@@.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Commissioner of Urban Tranquility and Order",
+          "quote": "\"Decent taxpayers need eight uninterrupted hours! Enforce a strict 10 p.m. silence curfew across every city block using automated street-corner acoustic microphones and round-the-clock municipal surveillance cameras.\"",
+          "headline": "citywide acoustic sensors and 24/7 surveillance enforce an eerie 10 p.m. silence curfew",
+          "enacts_policy": "big_brother_surveillance",
+          "effects": {
+            "law_enforcement": 40,
+            "authoritarianism": 45,
+            "safety": 25,
+            "health": 20,
+            "civil_rights": -50,
+            "culture": -35,
+            "unforeseen_partying": -45
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, legendary DJ and Club Owners' Spokesperson",
+          "quote": "\"Cities are supposed to pulse with life, not whisper like libraries! Repeal municipal noise curfews entirely—let dance halls, concerts, and midnight taco trucks roar until dawn and watch @@CAPITAL@@ become @@REGION@@'s nightlife crown jewel!\"",
+          "headline": "abolished noise bylaws turn @@CAPITAL@@ into a sleepless, booming 24-hour nightlife hub",
+          "effects": {
+            "culture": 40,
+            "retail": 35,
+            "unforeseen_partying": 50,
+            "civil_rights": 25,
+            "health": -30,
+            "safety": -20,
+            "crime": 20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Chief Municipal Urban Planner",
+          "quote": "\"Both ravers and early risers deserve respect! Carve out dedicated, heavily soundproofed 24-hour Entertainment Districts served by all-night trains while keeping residential lanes peacefully hushed after midnight.\"",
+          "headline": "soundproofed nightlife districts with all-night transit reconcile @@CAPITAL@@'s clubgoers and sleepers",
+          "effects": {
+            "public_transport": 30,
+            "culture": 25,
+            "health": 20,
+            "government_size": 20,
+            "taxation": 15,
+            "unforeseen_partying": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Director of the Digital & Civic Privacy Shield",
+          "quote": "\"Wiring lamp-posts with police microphones over loud saxophones is a slippery slope to tyranny! Enshrine constitutional privacy protections banning warrantless street monitoring and resolve neighborhood noise spats through simple civil mediation.\"",
+          "headline": "constitutional privacy shields outlaw street-corner listening devices in favor of neighborly mediation",
+          "enacts_policy": "constitutional_privacy",
+          "effects": {
+            "civil_rights": 45,
+            "political_freedom": 30,
+            "authoritarianism": -35,
+            "law_enforcement": -20,
+            "compassion": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_096",
+      "origin": "classic_nationstates",
+      "title": "Spelling Reform Riles the Pedants",
+      "category": "classic_ns_culture",
+      "tags": ["classic-ns", "language", "education", "culture"],
+      "summary": "A fiery literary brawl has broken out across @@NAME@@ after a parliamentary literacy panel proposed purging silent letters and eccentric vowel clusters from the national language—turning 'knight' into 'nite' and 'through' into 'thru'. Primary-school pupils are ecstatic, whereas dictionary editors, proofreaders, and crossword addicts have blockaded the Ministry of Education.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chair of the Rational Orthography Committee",
+          "quote": "\"Silent letters waste billions of ink drops and years of childhood! Mandate ruthlessly phonetic spelling across every government form, textbook, and newspaper—and levy stiff fines on stubborn publishers clinging to archaic vowels.\"",
+          "headline": "mandatory phonetic spelling bans silent letters nationwide under threat of printing fines",
+          "effects": {
+            "public_education": 30,
+            "authoritarianism": 35,
+            "government_size": 25,
+            "culture": -30,
+            "book_publishing": -25,
+            "civil_rights": -25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Dean of the Grand Academy of Letters",
+          "quote": "\"Every quirky silent letter carries centuries of etymology and poetry! Reject this barbaric dumbing-down and empower a permanent National Grammar Academy to preserve classical spelling in all schools and official publications.\"",
+          "headline": "a stern National Grammar Academy guards classical orthography against simplified spelling",
+          "effects": {
+            "culture": 35,
+            "book_publishing": 25,
+            "patriotism": 20,
+            "intelligence": 15,
+            "inclusiveness": -20,
+            "public_education": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, bestselling satirical novelist",
+          "quote": "\"Dictionaries describe how people speak—they aren't traffic cops! Dissolve official spelling boards altogether and let regional dialects, lively slang, and glorious human typos evolve organically.\"",
+          "headline": "Parliament dissolves official spelling authorities, letting regional slang and wild typos flourish",
+          "effects": {
+            "civil_rights": 30,
+            "culture": 25,
+            "inclusiveness": 25,
+            "government_size": -20,
+            "ignorance": 20,
+            "public_education": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, practical Primary Literacy Coordinator",
+          "quote": "\"Skip the orthographic culture war! Keep traditional spelling intact for books and commerce, but fund universal phonics tutoring, neighborhood libraries, and bilingual reading programs so every child masters the page.\"",
+          "headline": "expanded public libraries and phonics tutoring lift literacy without rewriting @@NAME@@'s dictionaries",
+          "effects": {
+            "public_education": 40,
+            "intelligence": 30,
+            "ignorance": -25,
+            "book_publishing": 20,
+            "taxation": 20,
+            "government_size": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_097",
+      "origin": "classic_nationstates",
+      "title": "Bed and Breakfast in Fallout Shelter Four",
+      "category": "classic_ns_industries",
+      "tags": ["classic-ns", "bunkers", "tourism", "defense"],
+      "summary": "Dozens of cavernous Cold War concrete fallout bunkers buried beneath @@NAME@@'s hills have sat echoing and damp for thirty years, quietly draining military maintenance budgets. Now quirky boutique hoteliers want to flip them into retro-doomsday bed-and-breakfasts complete with canned-peach buffets, while hardline defense hawks warn we may still need those blast doors.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Founder of VaultStay Retro Hospitality",
+          "quote": "\"Why spend tax @@CURRENCYPLURAL@@ sweeping empty silos when tourists will pay top dollar to sleep behind six-foot steel blast doors?! Auction the bunkers to hoteliers for apocalypse-chic resorts, radiation-themed gift shops, and subterranean bistros.\"",
+          "headline": "retro Cold War fallout bunkers reopen as booming underground theme hotels across @@NAME@@",
+          "effects": {
+            "retail": 40,
+            "economy": 35,
+            "culture": 20,
+            "taxation": -15,
+            "safety": -15,
+            "weaponization": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Commandant of the Civil Readiness Militia",
+          "quote": "\"Peace never lasts forever in @@REGION@@! Refurbish every bunker, stockpile dry rations and ammunition, and enact compulsory household firearm ownership with annual readiness drills so no invader ever catches @@NAME@@ napping.\"",
+          "headline": "restored bunkers and compulsory household firearm drills put @@NAME@@ on permanent invasion alert",
+          "enacts_policy": "compulsory_gun_ownership",
+          "effects": {
+            "weaponization": 55,
+            "arms_manufacturing": 40,
+            "patriotism": 25,
+            "pacifism": -50,
+            "safety": -25,
+            "taxation": 25,
+            "p_doom": 25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Leader of the Plowshares Peace Initiative",
+          "quote": "\"Those grim concrete tombs are monuments to paranoia! Seal the missile tunnels, replant the hillsides as tranquil peace parks, and boldly disband @@NAME@@'s standing army to lead @@REGION@@ by diplomatic example.\"",
+          "headline": "sealed bunkers become serene peace parks as @@NAME@@ abolishes its standing military",
+          "enacts_policy": "pacifist_demilitarization",
+          "effects": {
+            "pacifism": 60,
+            "environmental_beauty": 35,
+            "compassion": 30,
+            "taxation": -25,
+            "weaponization": -55,
+            "arms_manufacturing": -50
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Minister of Disaster Relief and Civic Housing",
+          "quote": "\"Don't hand vital shelter space to novelty souvenir shops or warmongers! Retrofit the dry vaults into public emergency storm shelters, community food reserves, and climate-controlled vaults for @@NAME@@'s national archives.\"",
+          "headline": "decommissioned fallout vaults serve as public storm shelters and national archive depots",
+          "effects": {
+            "safety": 35,
+            "welfare": 25,
+            "culture": 20,
+            "government_size": 20,
+            "taxation": 20,
+            "economy": -10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_098",
+      "origin": "classic_nationstates",
+      "title": "Tanks Rolling Down Main Street",
+      "category": "classic_ns_culture",
+      "tags": ["classic-ns", "military", "parades", "pacifism"],
+      "summary": "With National Foundation Day fast approaching, the Defense Ministry has unveiled plans for a thunderous procession of main battle tanks, mobile rocket batteries, and supersonic jet flyovers right down @@CAPITAL@@'s historic cobblestone boulevard. City road engineers wince at the repair bill, pacifists call the display grotesque saber-rattling, and arms dealers have already reserved VIP viewing stands.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Generalissimo of the Joint Defense Staff",
+          "quote": "\"Nothing unites a proud republic like gleaming steel and synchronized boots! Stage an awe-inspiring annual military parade—and institute mandatory national conscription so every young @@DEMONYM@@ learns discipline and marches beneath our banner.\"",
+          "headline": "colossal tank parades and mandatory military conscription cement martial pride across @@NAME@@",
+          "enacts_policy": "military_conscription",
+          "effects": {
+            "weaponization": 55,
+            "patriotism": 45,
+            "authoritarianism": 35,
+            "arms_manufacturing": 30,
+            "pacifism": -55,
+            "civil_rights": -35,
+            "taxation": 25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chair of the Citizens for Disarmament",
+          "quote": "\"Rolling war machines past bakeries and playgrounds is the hallmark of insecure bullies! Cancel military parades forever, dismantle the standing army entirely, and redirect defense billions into diplomacy, schools, and peace treaties.\"",
+          "headline": "@@NAME@@ cancels tank parades and abolishes its standing army in favor of diplomatic treaties",
+          "enacts_policy": "pacifist_demilitarization",
+          "effects": {
+            "pacifism": 60,
+            "welfare": 30,
+            "public_education": 25,
+            "taxation": -20,
+            "weaponization": -55,
+            "arms_manufacturing": -50,
+            "patriotism": -25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, President of the Quiet Remembrance Veterans' League",
+          "quote": "\"Those who actually served don't need cracked cobblestones or screeching jets! Keep Foundation Day dignified with a voluntary veterans' wreath-laying ceremony, community picnics, and a brass band playing in the park.\"",
+          "headline": "dignified community picnics and voluntary veterans' ceremonies replace heavy armor on Foundation Day",
+          "effects": {
+            "compassion": 25,
+            "culture": 20,
+            "pacifism": 20,
+            "patriotism": 15,
+            "arms_manufacturing": -20,
+            "weaponization": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Chief Export Broker for IronClad Munitions",
+          "quote": "\"Don't treat a parade like a sunk cost—turn it into a showroom! Invite defense buyers from across @@REGION@@ to watch our finest tanks, drones, and radar trucks rumble past, and watch export contracts pour into our factories!\"",
+          "headline": "glitzy Foundation Day tank parades double as a booming international arms expo in @@CAPITAL@@",
+          "effects": {
+            "arms_manufacturing": 60,
+            "economic_output": 35,
+            "manufacturing": 25,
+            "weaponization": 30,
+            "pacifism": -45,
+            "compassion": -30
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_099",
+      "origin": "classic_nationstates",
+      "title": "Pixelated Violence Strikes the Suburbs",
+      "category": "classic_ns_culture",
+      "tags": ["classic-ns", "video-games", "censorship", "youth"],
+      "summary": "The smash-hit console game 'Grand Larceny @@ANIMAL@@ VI' has shattered entertainment sales records across @@NAME@@ while sending daytime talk-show hosts into high-decibel panic over its cartoonish bank heists and slapstick brawls. Furious parent coalitions are staging bonfire cartridge-burnings outside Parliament while bewildered teenagers ask why nobody is panicking about violent action movies.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Spokesperson for Mothers Against Digital Mayhem",
+          "quote": "\"Every button-mashing heist trains youth for lawlessness! Outlaw violent video games immediately and empower a permanent State Censorship Board to pre-screen every game, film, and magazine sold in @@NAME@@.\"",
+          "headline": "a state censorship board outlaws violent video games and screens all entertainment media",
+          "enacts_policy": "state_media_censorship",
+          "effects": {
+            "authoritarianism": 45,
+            "government_size": 25,
+            "civil_rights": -45,
+            "political_freedom": -35,
+            "information_technology": -30,
+            "culture": -25,
+            "black_market": 30
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Counsel for the Interactive Arts Defense Fund",
+          "quote": "\"Moral panics blamed comic books in the fifties, rock records in the seventies, and consoles today! Enshrine absolute press and artistic freedom—no government bans, just clear voluntary age labels so parents can parent.\"",
+          "headline": "video games gain ironclad artistic-freedom protections alongside voluntary family age ratings",
+          "enacts_policy": "free_press_shield",
+          "effects": {
+            "civil_rights": 40,
+            "information_technology": 35,
+            "culture": 30,
+            "economy": 20,
+            "authoritarianism": -30,
+            "religiousness": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, pragmatic Minister of Youth Recreation",
+          "quote": "\"Banning games only makes forbidden cartridges cooler! Leave them legal for adults, slap a modest sin tax on mature-rated titles, and invest the proceeds in neighborhood soccer fields, skateparks, and after-school coding clubs.\"",
+          "headline": "a luxury levy on mature video games funds neighborhood sports leagues and coding clubs",
+          "effects": {
+            "health": 20,
+            "public_education": 20,
+            "taxation": 20,
+            "welfare": 15,
+            "retail": -15,
+            "civil_rights": -10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Director of the State Civic-Software Bureau",
+          "quote": "\"If teenagers love glowing screens, let's meet them there! Fund a state game studio to produce wildly addictive patriotic simulators teaching bridge engineering, tax compliance, and the glorious history of @@FULLNAME@@!\"",
+          "headline": "a taxpayer-funded game studio floods @@NAME@@ with earnest patriotic infrastructure simulators",
+          "effects": {
+            "patriotism": 25,
+            "public_education": 20,
+            "information_technology": 20,
+            "government_size": 25,
+            "taxation": 20,
+            "culture": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_100",
+      "origin": "classic_nationstates",
+      "title": "The Grand World Assembly Summit",
+      "category": "classic_ns_culture",
+      "tags": ["classic-ns", "diplomacy", "world-assembly", "borders"],
+      "summary": "Ambassadors, prime ministers, and eccentric statesmen from every corner of @@REGION@@ have selected @@CAPITAL@@ to host the Grand World Assembly Embassy Summit, placing sweeping proposals on visas, regional trade, and multilateral treaties squarely on @@LEADER@@'s desk. Flag-sewers are pulling double shifts while fiercely sovereign protesters wave placards outside the airport gates.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Cosmopolitan Minister of Global Integration",
+          "quote": "\"Tear down the passport booths and lead the century! Host a dazzling summit, sign the universal freedom-of-movement compact, and throw @@NAME@@'s borders wide open to scholars, builders, and dreamers from every nation in @@REGION@@!\"",
+          "headline": "@@NAME@@ throws open its borders to global migrants and scholars at the World Assembly Summit",
+          "enacts_policy": "open_borders",
+          "effects": {
+            "inclusiveness": 55,
+            "economy": 35,
+            "culture": 35,
+            "political_freedom": 25,
+            "patriotism": -35,
+            "safety": -20,
+            "welfare": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chairman of the Iron Sovereignty Caucus",
+          "quote": "\"Unelected foreign assemblies have no right lecturing @@POPULATION@@ free @@DEMONYMPLURAL@@! Cancel the diplomatic gala, erect fortified biometric checkpoints along every frontier, and safeguard our sovereignty against outside meddling!\"",
+          "headline": "@@NAME@@ snubs the World Assembly Summit and seals its frontiers behind fortress checkpoints",
+          "enacts_policy": "fortress_immigration",
+          "effects": {
+            "patriotism": 50,
+            "safety": 30,
+            "law_enforcement": 30,
+            "authoritarianism": 25,
+            "inclusiveness": -50,
+            "economy": -30,
+            "foreign_aid": -35
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Ambassador-at-Large for Commerce",
+          "quote": "\"Skip the pompous speeches and sign a blockbuster commercial pact! Use the summit to abolish customs tariffs across the board, transforming @@CAPITAL@@ into the frictionless free-trade capital of @@REGION@@!\"",
+          "headline": "a historic zero-tariff trade treaty crowns @@CAPITAL@@ as the bustling commercial hub of @@REGION@@",
+          "enacts_policy": "free_trade_haven",
+          "effects": {
+            "economy": 50,
+            "economic_output": 40,
+            "retail": 30,
+            "average_income": 25,
+            "manufacturing": -25,
+            "income_equality": -25,
+            "taxation": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, veteran Chief of Diplomatic Protocol",
+          "quote": "\"Graceful statesmanship requires neither surrendered borders nor slammed doors! Host an unforgettable embassy summit focused on humanitarian foreign aid, cultural exchanges, and polite multilateral treaties that respect @@NAME@@'s domestic laws.\"",
+          "headline": "a gracious World Assembly Summit in @@CAPITAL@@ boosts foreign aid and regional goodwill",
+          "effects": {
+            "foreign_aid": 45,
+            "pacifism": 30,
+            "compassion": 25,
+            "culture": 20,
+            "taxation": 20,
+            "economy": -10
+          }
+        }
+      ]
+    }
+  ]
+}

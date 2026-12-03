@@ -5,17 +5,26 @@ use serde::{Deserialize, Serialize};
 use crate::db::NationRecord;
 use crate::game::{GameData, NamePools};
 use crate::game::classification::{classify_nation, major_industry};
+use crate::game::policies::{PolicyDef, enact_policy, sync_threshold_policies};
 use crate::game::stats::format_population;
+
+fn default_origin() -> String {
+    "simcluster".to_string()
+}
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct IssueBatchFile {
     pub batch: String,
+    #[serde(default = "default_origin")]
+    pub origin: String,
     pub issues: Vec<IssueDef>,
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct IssueDef {
     pub id: String,
+    #[serde(default)]
+    pub origin: String,
     pub title: String,
     pub category: String,
     #[serde(default)]
@@ -30,12 +39,15 @@ pub struct IssueOption {
     pub advisor: String,
     pub quote: String,
     pub headline: String,
+    #[serde(default)]
+    pub enacts_policy: Option<String>,
     pub effects: BTreeMap<String, i64>,
 }
 
 #[derive(Debug, Clone)]
 pub struct RenderedIssue {
     pub id: String,
+    pub origin: String,
     pub title: String,
     pub category: String,
     pub tags: Vec<String>,
@@ -49,6 +61,7 @@ pub struct RenderedOption {
     pub advisor: String,
     pub quote: String,
     pub headline: String,
+    pub enacts_policy: Option<String>,
     pub effects: BTreeMap<String, i64>,
 }
 
@@ -257,6 +270,11 @@ pub fn render_issue(
     let table = MacroTable::build(nation, &issue.id, seed, data);
     RenderedIssue {
         id: issue.id.clone(),
+        origin: if issue.origin.is_empty() {
+            "simcluster".to_string()
+        } else {
+            issue.origin.clone()
+        },
         title: table.apply(&issue.title),
         category: issue.category.clone(),
         tags: issue.tags.clone(),
@@ -269,18 +287,20 @@ pub fn render_issue(
                 advisor: table.apply(&o.advisor),
                 quote: table.apply(&o.quote),
                 headline: table.apply(&o.headline),
+                enacts_policy: o.enacts_policy.clone(),
                 effects: o.effects.clone(),
             })
             .collect(),
     }
 }
 
-/// Apply an issue decision to a NationRecord in-place, returning the exact applied stat deltas.
+/// Apply an issue decision to a NationRecord in-place, returning applied stat deltas and any newly enacted policy ID.
 pub fn apply_decision(
     nation: &mut NationRecord,
     option: &RenderedOption,
+    policy_defs: &[PolicyDef],
     now_iso: &str,
-) -> BTreeMap<String, i64> {
+) -> (BTreeMap<String, i64>, Option<String>) {
     let mut applied = BTreeMap::new();
     for (stat_id, &delta) in &option.effects {
         let cur = *nation.stats.get(stat_id).unwrap_or(&500);
@@ -291,6 +311,14 @@ pub fn apply_decision(
             applied.insert(stat_id.clone(), actual_delta);
         }
     }
+
+    let mut enacted = None;
+    if let Some(ref pid) = option.enacts_policy {
+        if enact_policy(policy_defs, &mut nation.policies, pid) {
+            enacted = Some(pid.clone());
+        }
+    }
+    sync_threshold_policies(policy_defs, &nation.stats, &mut nation.policies);
 
     nation.issues_answered += 1;
     // NationStates-style steady population growth with slight health/economy factor
@@ -303,5 +331,5 @@ pub fn apply_decision(
     nation.recent_headlines.truncate(15);
     nation.updated_at = now_iso.to_string();
 
-    applied
+    (applied, enacted)
 }

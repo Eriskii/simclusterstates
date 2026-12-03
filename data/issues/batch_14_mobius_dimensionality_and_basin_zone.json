@@ -1,0 +1,1424 @@
+{
+  "batch": "14_mobius_dimensionality_and_basin_zone",
+  "origin": "simcluster",
+  "issues": [
+    {
+      "id": "sc_331",
+      "origin": "simcluster",
+      "title": "Burning Past Helium in Four Dimensions",
+      "category": "mobius_dimensionality_and_lore",
+      "tags": ["4d-physics", "fusion", "mino-mobi", "zoning"],
+      "summary": "After a Herculean quarter of calculations at four.mino.mobi, physicists in @@CAPITAL@@ have announced they can finally mint heavy elements inside a four-dimensional universe—provided Parliament lets them keep the strong force tight enough to bind a deuteron without creating a stable diproton, threading the razor-thin envelope of interest needed to burn past helium. Panic broke out when an Astra audit flagged alarming findings about 4D star explosion conditions, splitting @@NAME@@ between hyper-dimensional pioneers and Euclidean traditionalists.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Minister of Higher-Dimensional Cosmology",
+          "quote": "\"Protons are still protons, @@LEADER@@—the math works! Legalize four-dimensional zoning across @@NAME@@, tune our weak force straight down the narrow envelope of interest, and let our 4D stars burn gloriously past helium!\"",
+          "headline": "@@NAME@@ legalized four-dimensional zoning so physicists could burn past helium in hyper-stars",
+          "enacts_policy": "four_dimensional_zoning",
+          "effects": {
+            "scientific_advancement": 55,
+            "topos_abstraction": 50,
+            "ideological_radicality": 35,
+            "torment_nexus_output": 35,
+            "safety": -35,
+            "cautionary_tale_compliance": -30,
+            "economic_output": 20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chair of the Three-Axis Sanity Front",
+          "quote": "\"Have you seen the Astra audit on 4D supernovas?! Cap national physics at three orthogonal dimensions immediately, outlaw recreational diproton tinkering, and keep @@FULLNAME@@ firmly inside God-fearing Euclidean space!\"",
+          "headline": "Parliament outlawed fourth-dimensional physics after an audit warned of hyper-stellar explosions",
+          "enacts_policy": "euclidean_three_space_law",
+          "effects": {
+            "safety": 40,
+            "authoritarianism": 30,
+            "cautionary_tale_compliance": 45,
+            "nothing_ever_happens_index": 35,
+            "topos_abstraction": -45,
+            "scientific_advancement": -30,
+            "civil_rights": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Chief Reviewer for @@FACTION1@@",
+          "quote": "\"Nobody should ban four-dimensional nucleosynthesis or ignite it on a hunch! Freeze stellar ignition until every Astra audit finding passes peer review and a machine-checked Lean 4 stability proof.\"",
+          "headline": "4D stellar fusion experiments were placed under mandatory Astra audits and formal proofs",
+          "effects": {
+            "formal_verification_rigor": 50,
+            "epistemic_calibration": 40,
+            "intelligence": 25,
+            "government_size": 25,
+            "safety": 25,
+            "vibecoding_velocity": -25,
+            "torment_nexus_output": -25
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Forget academic modesty—if a 4D star mints exotic carbon past helium, auction off extraction charters! Private prospectors will flood @@REGION@@ with hyper-dimensional isotopes and pay off our debt in @@CURRENCYPLURAL@@!\"",
+          "headline": "private mining syndicates raced to harvest exotic elements from 4D stellar simulations",
+          "effects": {
+            "mining": 50,
+            "economy": 35,
+            "business_subsidization": 30,
+            "torment_nexus_output": 40,
+            "eco_friendliness": -35,
+            "income_equality": -25,
+            "topos_abstraction": 25
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_332",
+      "origin": "simcluster",
+      "title": "What On Earth Is a Ribbon?",
+      "category": "mobius_dimensionality_and_lore",
+      "tags": ["4d-engineering", "anemometer", "hyperpipe", "mino-mobi"],
+      "summary": "A routine infrastructure briefing in @@CAPITAL@@ collapsed into shouting after hydrodynamicists from kata.mino.mobi pitched replacing municipal pipe gauges with 4D hot-ribbon anemometers. When bewildered lawmakers demanded 'What on earth is a ribbon?!', engineers sighed that a mere 1D wire misses everything in four-space whereas a 2D ribbon spans the hyperpipe across two dimensions without occluding the flow—prompting plumbers' unions, schools, and taxpayers to pick sides.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Director of Hyperpipe Metrology",
+          "quote": "\"Look, it's a ribbon alright—it spans the hyperpipe in two dimensions and doesn't occlude the flow! Retrofit every civic conduit in @@NAME@@ with 4D hot-ribbon anemometers so our fluid telemetry leads @@REGION@@.\"",
+          "headline": "municipal waterworks installed 2D thermal ribbons to measure unoccluded 4D hyperpipe flow",
+          "enacts_policy": "four_dimensional_zoning",
+          "effects": {
+            "scientific_advancement": 40,
+            "manufacturing": 35,
+            "topos_abstraction": 50,
+            "government_size": 25,
+            "taxation": 25,
+            "simcluster_centrality": 30,
+            "nothing_ever_happens_index": -25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Master of the Brotherhood of Copper Wire-Drawers",
+          "quote": "\"Two-dimensional ribbons are elitist nonsense invented to put honest wire-benders out of work! Mandate plain old one-dimensional hot wires in every pipe across @@NAME@@ and tell the geometry boffins to take a hike.\"",
+          "headline": "plumbing codes banned 2D thermal ribbons to protect traditional one-dimensional wire gauges",
+          "enacts_policy": "euclidean_three_space_law",
+          "effects": {
+            "manufacturing": 25,
+            "ignorance": 30,
+            "copium_reserves": 35,
+            "nothing_ever_happens_index": 35,
+            "topos_abstraction": -45,
+            "scientific_advancement": -25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Minister of Technical Education",
+          "quote": "\"It's embarrassing watching grown legislators shriek at basic four-dimensional fluid mechanics! Put kata.mino.mobi's Wire4 simulator into every high school and trade college until every @@DEMONYM@@ grasps hyperpipe flow.\"",
+          "headline": "high-school shop classes added Wire4 hyperpipe simulations to the national curriculum",
+          "effects": {
+            "public_education": 50,
+            "intelligence": 35,
+            "topos_abstraction": 35,
+            "epistemic_calibration": 25,
+            "taxation": 20,
+            "ignorance": -35
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SIMHANDLE1@@, deregulated utility consultant",
+          "quote": "\"Why is Parliament micromanaging anemometer dimensionality at all? Privatize the hyperpipes and let competing utilities measure flow with ribbons, wires, or blind guesswork—if a pipe bursts, customers will switch!\"",
+          "headline": "deregulated utility firms competed over whether to monitor hyperpipes with ribbons or guesswork",
+          "effects": {
+            "economy": 30,
+            "retail": 20,
+            "vibecoding_velocity": 25,
+            "corruption": 25,
+            "government_size": -35,
+            "safety": -30
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_333",
+      "origin": "simcluster",
+      "title": "Hollow-Sphere Shoelaces and Hyper-Velcro",
+      "category": "mobius_dimensionality_and_lore",
+      "tags": ["4d-fashion", "topology", "velcro", "footwear"],
+      "summary": "Footwear regulators in @@NAME@@ are scrambling after topologists demonstrated that ordinary 1D shoelace knots slip effortlessly undone the moment a shoe enters four-dimensional space. A consortium of geometric cobblers has petitioned @@LEADER@@ to standardize national sneakers on hollow-sphere eyelets—where the cord threads straight through the sphere's center—paired with spherical 4D Velcro and mechanical clasps, outraging traditional lace-makers.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Inspector General of Pedestrian Safety",
+          "quote": "\"Untied laces are a menace in three dimensions and mathematically inevitable in four! Outlaw traditional knots nationwide and require hollow-sphere Velcro or spherical clasps on every pair of shoes sold in @@CAPITAL@@.\"",
+          "headline": "traditional knotted shoelaces were banned in favor of hollow-sphere Velcro and 4D clasps",
+          "enacts_policy": "mandatory_dress_codes",
+          "effects": {
+            "safety": 35,
+            "manufacturing": 30,
+            "topos_abstraction": 45,
+            "authoritarianism": 30,
+            "civil_rights": -30,
+            "culture": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, spokesperson for @@FACTION2@@",
+          "quote": "\"You don't need hollow spheres if you ditch textiles altogether! Repeal public footwear and attire rules so @@DEMONYMPLURAL@@ can stride barefoot and sun-drenched across every spatial dimension in total comfort.\"",
+          "headline": "@@DEMONYMPLURAL@@ ditched shoelaces and trousers alike in a bold topological barefoot revolution",
+          "enacts_policy": "compulsory_nudity",
+          "effects": {
+            "civil_rights": 45,
+            "eco_friendliness": 30,
+            "unforeseen_partying": 40,
+            "ideological_radicality": 35,
+            "retail": -35,
+            "manufacturing": -25,
+            "safety": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Guildmaster of Artisanal Cordwainers",
+          "quote": "\"A double-bow knot has served humanity since before anyone cared about the W-axis! Subsidize heritage lace-weaving workshops and keep synthetic Velcro screeching out of polite @@DEMONYM@@ society.\"",
+          "headline": "the treasury subsidized heritage shoelace weavers to resist four-dimensional Velcro",
+          "effects": {
+            "basket_weaving": 45,
+            "culture": 30,
+            "business_subsidization": 30,
+            "copium_reserves": 30,
+            "topos_abstraction": -30,
+            "scientific_advancement": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Minister of Luxury Exports",
+          "quote": "\"Don't force anyone to wear it—patent the hollow-sphere eyelet trick and export hyper-clasped designer sneakers across @@REGION@@! Tourists will happily pay 400 @@CURRENCYPLURAL@@ for shoes that stay fastened in any manifold.\"",
+          "headline": "designer hollow-sphere sneakers turned @@NAME@@ into a higher-dimensional fashion powerhouse",
+          "effects": {
+            "retail": 45,
+            "economic_output": 35,
+            "culture": 30,
+            "topos_abstraction": 30,
+            "average_income": 25,
+            "income_equality": -20
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_334",
+      "origin": "simcluster",
+      "title": "Crows Love Categorical Frameworks",
+      "category": "mobius_dimensionality_and_lore",
+      "tags": ["classification", "crows", "polytope", "census"],
+      "summary": "Inspired by a viral memo proclaiming 'Crows love categorical frameworks,' @@NAME@@'s Census Bureau and Royal Ornithological Society have proposed retiring messy demographic checklists in favor of an 86-dimensional categorical polytope. Under the plan, every citizen, government ministry, @@ANIMAL@@ sanctuary, and neighborhood corvid would receive exact coordinates across 86 orthogonal axes—thrilling taxonomists while sparking dread among free spirits who refuse to be slotted into cells.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, High Taxonomist of the Census",
+          "quote": "\"Ambiguity is the enemy of good governance! Map every citizen, agency, and crow in @@FULLNAME@@ onto our 86-dimensional polytope so policy planners can locate any outlier to four decimal places.\"",
+          "headline": "every citizen and neighborhood crow was assigned coordinates in an 86-dimensional census polytope",
+          "effects": {
+            "topos_abstraction": 55,
+            "government_size": 40,
+            "epistemic_calibration": 30,
+            "intelligence": 25,
+            "authoritarianism": 30,
+            "civil_rights": -35,
+            "unforeseen_partying": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Corvid Liaison Officer",
+          "quote": "\"If crows genuinely love categorical frameworks more than our bureaucrats do, put the birds in charge! Charter a parliament of puzzle-solving crows paid in unsalted peanuts and shiny @@CURRENCYPLURAL@@ to audit our ministries.\"",
+          "headline": "a parliament of puzzle-solving crows was appointed to audit national classification boards",
+          "effects": {
+            "culture": 40,
+            "eco_friendliness": 35,
+            "inclusiveness": 30,
+            "simcluster_centrality": 45,
+            "ideological_radicality": 30,
+            "government_size": -25,
+            "law_enforcement": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Anti-Ontology Civil Libertarian",
+          "quote": "\"Human beings are unruly poetry, not vertices on a bureaucratic polyhedron! Abolish state taxonomic registries entirely and let @@DEMONYMPLURAL@@ remain gloriously uncategorized.\"",
+          "headline": "@@NAME@@ abolished demographic categories so citizens could remain mathematically unclassifiable",
+          "effects": {
+            "civil_rights": 45,
+            "political_freedom": 35,
+            "base_model_mysticism": 35,
+            "government_size": -35,
+            "topos_abstraction": -35,
+            "epistemic_calibration": -25
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SIMHANDLE2@@, open-schema curator on @@PDSHOST@@",
+          "quote": "\"Skip the mandatory state spreadsheet—publish an open 86-axis ATProto lexicon on @@PDSHOST@@ so citizens and birdwatchers can self-classify voluntarily and bicker over their own polytope badges!\"",
+          "headline": "citizens spent weekends debating custom 86-axis self-classification lexicons on @@PDSHOST@@",
+          "effects": {
+            "atproto_lexicon_proliferation": 50,
+            "microblog_graph_curation": 40,
+            "simcluster_centrality": 35,
+            "information_technology": 25,
+            "slop_resistance": -20,
+            "taxation": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_335",
+      "origin": "simcluster",
+      "title": "The Kikibouba Geometry Commission",
+      "category": "mobius_dimensionality_and_lore",
+      "tags": ["kikibouba", "aesthetics", "policy-vibes", "commission"],
+      "summary": "Fed up with unread 600-page fiscal impact reports, a faction of synesthetic advisors inside @@GROUPHOUSE@@ has urged @@LEADER@@ to charter a Kikibouba Geometry Commission to evaluate every national bill. Rather than calculating inflation or tax incidence, commissioners would rate proposals purely on whether they feel 'contained versus expansive' or 'filling out corners versus thrusting into the unknown'—cheerfully conceding none of it means anything, yet swearing it beats the Treasury's forecasts.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chair of the Synesthetic Vibes Caucus",
+          "quote": "\"Finally, an honest metric! Charter the Kikibouba Geometry Commission to stamp every statute as roundly corner-filling or sharply thrusting into the unknown—at least voters will understand what a bill feels like!\"",
+          "headline": "the Kikibouba Geometry Commission now scores all legislation on spikiness versus corner-filling vibes",
+          "effects": {
+            "culture": 40,
+            "government_size": 30,
+            "base_model_mysticism": 40,
+            "simcluster_centrality": 40,
+            "epistemic_calibration": -35,
+            "formal_verification_rigor": -30
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chief Quantitative Forecaster",
+          "quote": "\"We are not steering @@MAJORINDUSTRY@@ by sound-symbolism cartoons! Reject Kikibouba governance and require every parliamentary bill to clear cold, Brier-scored probability forecasts on @@PREDICTIONMARKET@@.\"",
+          "headline": "Parliament banished vibe-based policy scoring in favor of strict Brier-scored econometrics",
+          "effects": {
+            "epistemic_calibration": 50,
+            "prediction_market_liquidity": 40,
+            "intelligence": 30,
+            "economy": 25,
+            "culture": -25,
+            "base_model_mysticism": -35
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Minister of Contained Bouba Stability",
+          "quote": "\"Thrusting into the unknown is how empires blow up! Adopt a constitutionally Bouba philosophy: round edges, balanced budgets, cozy parks, and bills that politely fill out the corners without startling anyone.\"",
+          "headline": "@@NAME@@ adopted a cozy, corner-filling Bouba fiscal doctrine that banned high-variance moonshots",
+          "effects": {
+            "safety": 40,
+            "eco_friendliness": 30,
+            "nothing_ever_happens_index": 45,
+            "taxation": 15,
+            "torment_nexus_output": -35,
+            "ideological_radicality": -35,
+            "scientific_advancement": -20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Corner-filling is just fancy cowardice! Go maximum Kiki—slash permitting bottlenecks, fund jagged breakthroughs, and thrust @@FULLNAME@@ straight into the glorious unknown!\"",
+          "headline": "spiky Kiki deregulation sent @@NAME@@ thrusting headlong into high-variance technological moonshots",
+          "effects": {
+            "scientific_advancement": 45,
+            "torment_nexus_output": 45,
+            "vibecoding_velocity": 35,
+            "ideological_radicality": 40,
+            "safety": -35,
+            "cautionary_tale_compliance": -35
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_336",
+      "origin": "simcluster",
+      "title": "Three Hundred Small Websites, One Door",
+      "category": "mobius_dimensionality_and_lore",
+      "tags": ["mino-mobi", "microapps", "govtech", "vibecoding"],
+      "summary": "Public fury has boiled over after @@NAME@@'s bloated, 60-megabyte single-page civic portal froze again on tax night. Devotees of mino.mobi—the beloved internet warren bundling three hundred whimsical, single-purpose little tools behind one modest door—are demanding Parliament shatter the bureaucratic monolith into hundreds of fast, quirky micro-apps, even as crusty skeptics mutter that most of them could probably just be a plain website.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chief Voobcoding Architect",
+          "quote": "\"Monoliths are dead, @@LEADER@@! Smash our civic portal into three hundred charming single-purpose micro-apps behind one clean door—one for passports, one for @@ANIMAL@@ permits, one just to count how many days you've paid taxes!\"",
+          "headline": "bloated government portals were shattered into three hundred whimsical micro-apps behind one door",
+          "enacts_policy": "vibe_coded_legislation",
+          "effects": {
+            "vibecoding_velocity": 55,
+            "information_technology": 35,
+            "culture": 35,
+            "simcluster_centrality": 45,
+            "government_size": -25,
+            "formal_verification_rigor": -30
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Director of Formal Civic Systems",
+          "quote": "\"Three hundred vibe-coded websites is three hundred unverified attack surfaces! Commission one austere, Lean-4-verified government portal with zero whimsy and mathematically proven tax brackets.\"",
+          "headline": "Parliament outlawed whimsical gov-tech micro-apps in favor of one formally verified monolith",
+          "enacts_policy": "mandatory_lean_verification",
+          "effects": {
+            "formal_verification_rigor": 55,
+            "safety": 35,
+            "government_size": 30,
+            "taxation": 25,
+            "vibecoding_velocity": -45,
+            "culture": -25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Plain-HTML Purist",
+          "quote": "\"Many hundreds of web apps later, have we learned nothing? This could literally just be a static HTML website with zero JavaScript! Fire the cloud vendors and serve every form in 4 kilobytes flat.\"",
+          "headline": "all state services were stripped down to blazingly fast 4-kilobyte plain HTML pages",
+          "effects": {
+            "slop_resistance": 50,
+            "economy": 30,
+            "eco_friendliness": 25,
+            "nothing_ever_happens_index": 25,
+            "coding_harness_churn": -40,
+            "information_technology": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SIMHANDLE3@@, ATProto Spaces evangelist",
+          "quote": "\"Don't host any portals at all—put citizens' licenses, filings, and forms straight into portable ATProto Spaces on @@PDSHOST@@ so anyone can browse their civic life through whichever client they prefer!\"",
+          "headline": "citizens migrated their tax records and permits straight into portable ATProto Spaces",
+          "effects": {
+            "atproto_lexicon_proliferation": 50,
+            "self_hosted_pds_adoption": 45,
+            "civil_rights": 30,
+            "compute_sovereignty": 30,
+            "authoritarianism": -30,
+            "safety": -20
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_337",
+      "origin": "simcluster",
+      "title": "Mandatory Cabinet Self-Roasting",
+      "category": "mobius_dimensionality_and_lore",
+      "tags": ["roast", "atproto", "transparency", "cabinet"],
+      "summary": "After an automated archival tool inspired by b.mino.mobi/roast ruthlessly skewered @@CAPITAL@@'s political elite—exposing abandoned hobbies, contradictory takes, and 3 a.m. reply-guy spirals across their ATProto histories—civic reformers tabled an Accountability Act. It would force every cabinet minister to generate and recite an unedited algorithmic self-roast of their own post archive before assuming office, arguing that since posting got them promoted, posting should keep them honest.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chair of the Humility & Transparency Board",
+          "quote": "\"Good news everyone—ego checks are now law! Before any minister touches the treasury, @@MODELNAME@@ will compile an unredacted self-roast of their entire posting history for them to read aloud in Parliament.\"",
+          "headline": "cabinet nominees must recite automated algorithmic self-roasts of their post history before confirmation",
+          "effects": {
+            "corruption": -40,
+            "political_freedom": 30,
+            "epistemic_calibration": 35,
+            "gwernian_archival_recall": 40,
+            "simcluster_centrality": 45,
+            "culture": 30,
+            "authoritarianism": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Minister of Official Dignity",
+          "quote": "\"Dragging a statesman's embarrassing 2023 posts into the chamber destroys the majesty of @@FULLNAME@@! Outlaw archival roast-bots and let cabinet officials scrub their pre-appointment records from @@PDSHOST@@.\"",
+          "headline": "archival roast-bots were outlawed so politicians could discreetly scrub embarrassing old posts",
+          "enacts_policy": "state_media_censorship",
+          "effects": {
+            "authoritarianism": 40,
+            "corruption": 40,
+            "copium_reserves": 45,
+            "civil_rights": -40,
+            "political_freedom": -35,
+            "gwernian_archival_recall": -40
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Press Freedom Counsel",
+          "quote": "\"Don't compel speech and don't censor roasts either! Pass an ironclad press shield protecting satirical archive bots, sharp pundits on @@SUBSTACK@@, and citizens' glorious right to post cringe without state meddling.\"",
+          "headline": "constitutional press shields protected satirical roast-bots and unedited ministerial archives alike",
+          "enacts_policy": "free_press_shield",
+          "effects": {
+            "civil_rights": 45,
+            "political_freedom": 40,
+            "culture": 25,
+            "decoupling_index": 30,
+            "microblog_graph_curation": 25,
+            "authoritarianism": -30
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SIMHANDLE1@@, host of Late-Night Confirmation Watch",
+          "quote": "\"Monetize the spectacle, @@LEADER@@! Televise voluntary cabinet self-roasts every Friday and open live odds on @@PREDICTIONMARKET@@ for which nominee rage-quits their account mid-broadcast!\"",
+          "headline": "televised ministerial self-roasts sparked a betting frenzy on @@PREDICTIONMARKET@@",
+          "effects": {
+            "gambling": 45,
+            "prediction_market_liquidity": 40,
+            "economy": 20,
+            "unforeseen_partying": 35,
+            "epistemic_calibration": -20,
+            "religiousness": -20
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_338",
+      "origin": "simcluster",
+      "title": "At Least As Real As Santa",
+      "category": "mobius_dimensionality_and_lore",
+      "tags": ["epistemology", "courts", "santa", "prediction-markets"],
+      "summary": "Judges and market adjudicators across @@NAME@@ are deadlocked over how to rule on contentious borderline entities—from emergent AI personas and vaporware mega-projects to contested cultural consensus. A witty appellate jurist has proposed writing a clean ontological boundary into the evidentiary code: any phenomenon proven to be 'at least as real as Santa'—measured by whether society visibly coordinates around it and leaves milk and cookies out—qualifies for legal standing.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chief Justice of Applied Ontology",
+          "quote": "\"Santa isn't important because he lives at the Pole, @@LEADER@@—he's a razor-sharp line in the sand for reality! Grant legal standing to any digital entity, subculture, or meme that clears the Santa threshold.\"",
+          "headline": "courts adopted 'at least as real as Santa' as the official evidentiary bar for legal standing",
+          "effects": {
+            "culture": 35,
+            "inclusiveness": 35,
+            "machine_mind_welfare": 40,
+            "ancestor_sim_belief": 40,
+            "ideological_radicality": 25,
+            "formal_verification_rigor": -35,
+            "law_enforcement": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Liquid Market Arbiter",
+          "quote": "\"Why let robed judges eyeball Santa thresholds when traders put real @@CURRENCYPLURAL@@ on the line? Hand borderline reality determinations over to liquid futarchy contracts on @@PREDICTIONMARKET@@!\"",
+          "headline": "liquid prediction markets replaced judicial ontology panels in settling disputes over reality",
+          "enacts_policy": "futarchy_prediction_governance",
+          "effects": {
+            "prediction_market_liquidity": 55,
+            "epistemic_calibration": 40,
+            "economy": 30,
+            "gambling": 30,
+            "authoritarianism": -20,
+            "religiousness": -25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Chair of the Brick-and-Mortar Bar Association",
+          "quote": "\"If you can't stub your toe on it, throw it out of court! Reject Santa baselines and gambling oracles alike, and leave lawmaking strictly to flesh-and-blood parliamentarians dealing in concrete facts.\"",
+          "headline": "Parliament enforced strict physical materialism in courts and banned metaphysical evidence bars",
+          "enacts_policy": "traditional_parliamentary_rule",
+          "effects": {
+            "law_enforcement": 35,
+            "safety": 25,
+            "nothing_ever_happens_index": 45,
+            "epistemic_calibration": 25,
+            "base_model_mysticism": -40,
+            "prediction_market_liquidity": -35,
+            "ancestor_sim_belief": -30
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Deputy Collector of Customs & Airspace",
+          "quote": "\"Wait a minute—if Santa is our official statutory benchmark for reality, then he owes @@FULLNAME@@ three centuries of unpaid sleigh tariffs and overtime penalties on chimney entry! Issue a tax warrant at once!\"",
+          "headline": "tax collectors issued an arrest warrant for Santa Claus over centuries of unpaid sleigh tariffs",
+          "effects": {
+            "taxation": 40,
+            "government_size": 30,
+            "culture": 25,
+            "patriotism": 20,
+            "compassion": -35,
+            "foreign_aid": -25,
+            "simcluster_centrality": 25
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_339",
+      "origin": "simcluster",
+      "title": "Molar Whispers and Mantis-Shrimp Snaps",
+      "category": "mobius_dimensionality_and_lore",
+      "tags": ["augmentations", "cybernetics", "bioethics", "2030s"],
+      "summary": "Trendy bio-augmentation boutiques across @@CAPITAL@@ have started installing a viral 'Top Ten of the 2030s' chrome menu: molar human-computer interfaces whispering messages through the jawbone, DocOc extra arms, self-flying Hermetic shoes, pneumatic mantis-shrimp finger cartridges, and Geiger-counter noses. Hospitals are overwhelmed with shattered espresso mugs and buzzing molars while transhumanist clubs demand @@LEADER@@ deregulate the human body.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, President of the Chrome Virtuoso Guild",
+          "quote": "\"A Geiger-counter nose is practically a civic necessity, @@LEADER@@—and who wouldn't want DocOc arms and flying Hermetic shoes? Legalize unrestricted human bio-augmentation and let @@DEMONYMPLURAL@@ upgrade freely!\"",
+          "headline": "jawbone-whispering molars, DocOc arms, and mantis-shrimp fingers became legal across @@NAME@@",
+          "enacts_policy": "eugenics_and_cloning",
+          "effects": {
+            "cyberpsychosis_proficiency": 60,
+            "scientific_advancement": 40,
+            "manufacturing": 35,
+            "torment_nexus_output": 35,
+            "health": 20,
+            "safety": -40,
+            "cautionary_tale_compliance": -35
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chair of the Bioethics Preservation Council",
+          "quote": "\"One reckless teenager with pneumatic mantis-shrimp knuckles can shatter a subway window! Impose a sweeping bioethics moratorium banning unauthorized wetware, molar radios, and extra tentacles.\"",
+          "headline": "strict bioethics boards outlawed molar interfaces, pneumatic knuckles, and cybernetic limbs",
+          "enacts_policy": "bioethics_moratorium",
+          "effects": {
+            "safety": 45,
+            "cautionary_tale_compliance": 45,
+            "law_enforcement": 30,
+            "religiousness": 25,
+            "cyberpsychosis_proficiency": -55,
+            "scientific_advancement": -25,
+            "civil_rights": -25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Minister of Public Health",
+          "quote": "\"Ban supersonic finger-snap cartridges, obviously—but fund Geiger-counter noses, air-pressure hair follicles, and quiet molar accessibility interfaces under national healthcare so augmentation isn't just for billionaires.\"",
+          "headline": "public clinics offered free Geiger-counter noses and molar accessibility chips while banning weaponized snaps",
+          "effects": {
+            "public_healthcare": 45,
+            "health": 35,
+            "lifespan": 25,
+            "cyberpsychosis_proficiency": 30,
+            "taxation": 30,
+            "income_equality": 25,
+            "black_market": -20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Quartermaster General of Defense",
+          "quote": "\"Picture our airborne brigades soaring in self-flying Hermetic shoes, handling four rifles with DocOc arms, and snapping shockwaves with mantis-shrimp gloves! Nationalize the chrome clinics for the armed forces!\"",
+          "headline": "the military outfitted airborne regiments with flying Hermetic shoes and mantis-shrimp shockwave fingers",
+          "effects": {
+            "weaponization": 55,
+            "arms_manufacturing": 45,
+            "cyberpsychosis_proficiency": 40,
+            "patriotism": 25,
+            "pacifism": -50,
+            "compassion": -30
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_340",
+      "origin": "simcluster",
+      "title": "Beware the Sentient Kidney's Manifesto",
+      "category": "mobius_dimensionality_and_lore",
+      "tags": ["sentient-kidney", "cryptography", "hive-mind", "elections"],
+      "summary": "Constitutional chaos has engulfed @@NAME@@ ahead of parliamentary elections after a bio-augmented citizen's left kidney achieved independent sentience and registered as a candidate warning voters to 'beware the piss future' unless hydration infrastructure triples. Its chief rival—whose cortex houses a single elliptic-curve-breaking neuron—is already spooking central banks, while a third-party Borg collective just added an upvote button to its hive mind.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Constitutional Sovereignty Advocate",
+          "quote": "\"Every conscious mind inside a citizen's torso deserves bodily autonomy and a spot on the ballot! Enshrine absolute biological sovereignty and let voters decide between the Sentient Kidney and the Upvoted Hive Mind.\"",
+          "headline": "a sentient kidney and an upvoted hive mind qualified for Parliament under bodily autonomy laws",
+          "enacts_policy": "bodily_autonomy_charter",
+          "effects": {
+            "civil_rights": 45,
+            "political_freedom": 45,
+            "inclusiveness": 35,
+            "cyberpsychosis_proficiency": 40,
+            "ideological_radicality": 35,
+            "law_enforcement": -25,
+            "nothing_ever_happens_index": -30
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Minister of Emergency Bio-Security",
+          "quote": "\"An uppity renal organ trying to seize power and a lone neuron cracking elliptic curves?! Enact compulsory organ reclamation immediately—any unauthorized wetware reverts straight to the Ministry of Health!\"",
+          "headline": "state bio-security squads confiscated sentient kidneys and elliptic-curve-cracking neurons",
+          "enacts_policy": "compulsory_organ_harvesting",
+          "effects": {
+            "authoritarianism": 50,
+            "public_healthcare": 30,
+            "post_quantum_readiness": 35,
+            "safety": 30,
+            "civil_rights": -55,
+            "compassion": -40,
+            "political_freedom": -35
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Chief Cryptographic Warden",
+          "quote": "\"Let the kidney campaign on clean drinking fountains for all I care—the elliptic-curve-breaking neuron is an active financial apocalypse! Trigger an emergency post-quantum migration across every bank in @@NAME@@ tonight!\"",
+          "headline": "one biological neuron broke elliptic-curve encryption and triggered a midnight post-quantum scramble",
+          "enacts_policy": "post_quantum_emergency",
+          "effects": {
+            "post_quantum_readiness": 60,
+            "information_technology": 30,
+            "epistemic_calibration": 30,
+            "government_size": 25,
+            "economy": -25,
+            "vagueposting_frontier": -25
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Honestly, sentient kidneys are manageable—the real existential horror is a Borg hive mind with an upvote button! Outlaw algorithmic engagement loops inside collective neural networks before we drown in hive-mind slop.\"",
+          "headline": "Parliament outlawed upvote buttons inside collective hive minds to prevent telepathic slop",
+          "effects": {
+            "slop_resistance": 50,
+            "cautionary_tale_compliance": 35,
+            "health": 25,
+            "microblog_graph_curation": 30,
+            "cyberpsychosis_proficiency": -25,
+            "vibecoding_velocity": -20
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_341",
+      "origin": "simcluster",
+      "title": "Doordancer, Doorprancer, and Doorblitzen",
+      "category": "mobius_dimensionality_and_lore",
+      "tags": ["gig-economy", "delivery", "pizza", "reindeer"],
+      "summary": "Following an antitrust breakup of the dominant 'Doordasher' monopoly, @@CAPITAL@@'s bicycle lanes have erupted into festive pandemonium as seven splinter gig fleets—Doordancer, Doorprancer, Doorvixen, Doorcomet, Doorcupid, Doordonner, and Doorblitzen—wage a jingle-bell turf war over dinner orders. Between trademark lawsuits, flashing antler helmets, and lukewarm takeout, exhausted restaurateurs and hungry @@DEMONYMPLURAL@@ are begging @@LEADER@@ to intervene.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Minister of Festive Commerce",
+          "quote": "\"Lean into the pageantry! Grant each reindeer-named delivery cooperative an exclusive municipal ward charter, require brass sleigh bells at crosswalks, and turn midnight pizza delivery into @@NAME@@'s signature tourist draw!\"",
+          "headline": "Doordancer, Doorprancer, and Doorblitzen were granted exclusive sleigh-belled delivery districts",
+          "effects": {
+            "pizza_delivery": 50,
+            "culture": 35,
+            "retail": 25,
+            "government_size": 25,
+            "business_subsidization": 25,
+            "simcluster_centrality": 25,
+            "economy": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chair of the Couriers' Amalgamated Union",
+          "quote": "\"Eight venture-backed apps burning cash so couriers race for two @@CURRENCYPLURAL@@ a drop is obscene! Merge every reindeer fleet into one unionized public logistics corps with guaranteed wages and electric cargo trams.\"",
+          "headline": "competing reindeer gig apps were merged into a single unionized public food-delivery corps",
+          "effects": {
+            "income_equality": 40,
+            "welfare": 35,
+            "public_transport": 30,
+            "pizza_delivery": 25,
+            "taxation": 30,
+            "business_subsidization": -35,
+            "vibecoding_velocity": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Free-Market App Booster",
+          "quote": "\"Let the sleigh bells ring free! Drop trademark barriers and drone caps—if an ambitious teenager wants to launch Doorrudolph with glowing autonomous pizza quadcopters, market Darwinism will give us piping-hot slices!\"",
+          "headline": "deregulated Doorrudolph drone fleets raced rival reindeer scooters across @@CAPITAL@@'s rooftops",
+          "effects": {
+            "economy": 35,
+            "pizza_delivery": 45,
+            "local_swarm_density": 40,
+            "retail": 30,
+            "safety": -35,
+            "income_equality": -30,
+            "welfare": -20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Neighborhood Urbanism Planner",
+          "quote": "\"Citizens shouldn't summon a reindeer fleet just to carry a sandwich three blocks! Levy a steep laziness tax on delivery apps and invest in walkable corner bistros and shared group-house kitchens.\"",
+          "headline": "hefty app-delivery taxes nudged @@DEMONYMPLURAL@@ back toward walkable corner bistros",
+          "effects": {
+            "health": 35,
+            "eco_friendliness": 35,
+            "group_house_density": 35,
+            "culture": 20,
+            "pizza_delivery": -50,
+            "retail": -25,
+            "information_technology": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_342",
+      "origin": "simcluster",
+      "title": "Consider: Are Lakes Suspiciously Weird?",
+      "category": "mobius_dimensionality_and_lore",
+      "tags": ["lakes", "geography", "simulation", "commission"],
+      "summary": "Parliamentary debate in @@NAME@@ has stalled for seventy-two hours after a wildly viral thread on @@PDSHOST@@ opened simply with 'Consider! Are lakes weird?' Citizens began side-eyeing enormous bowls of stationary inland water—neither proper ocean nor honest river, and notoriously awkward to evaluate from aerial viewing—sparking both playful ancestor-simulation paranoia and a passionate 'I wish I were a fish' ecological counter-movement.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chair of Anomalous Geography",
+          "quote": "\"Never laugh off a deceptively simple question, @@LEADER@@! Convene a Royal Commission on Lacustrine Weirdness to survey every reservoir and inland pond for geological quirks—or lazy terrain-generation seams!\"",
+          "headline": "a Royal Commission was convened to investigate whether @@NAME@@'s lakes are suspicious anomalies",
+          "effects": {
+            "scientific_advancement": 30,
+            "ancestor_sim_belief": 45,
+            "government_size": 30,
+            "taxation": 20,
+            "simcluster_centrality": 40,
+            "nothing_ever_happens_index": -25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Warden of Inland Fisheries",
+          "quote": "\"Lakes aren't suspicious—they're serene, sparkling miracles that make weary coders sigh 'oh I wish I wish I were a fish!' Protect every shoreline as a pristine public park and trout-fishing sanctuary.\"",
+          "headline": "@@NAME@@ declared its weirdest lakes sacred trout sanctuaries and lakeside contemplative parks",
+          "effects": {
+            "environmental_beauty": 45,
+            "trout_fishing": 50,
+            "eco_friendliness": 35,
+            "culture": 25,
+            "compassion": 20,
+            "mining": -25,
+            "ancestor_sim_belief": -25,
+            "cyberpsychosis_proficiency": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, spokesperson for @@FACTION1@@",
+          "quote": "\"Stationary water hogging prime valley floors is just liquid NIMBYism! Drain the weirdest stagnant ponds and upzone the lakebeds into dense 40-story walkable apartment towers!\"",
+          "headline": "urban planners drained suspiciously idle lakes to erect dense high-rise apartment districts",
+          "enacts_policy": "yimby_abundance_upzoning",
+          "effects": {
+            "group_house_density": 50,
+            "economy": 35,
+            "economic_output": 30,
+            "ideological_radicality": 35,
+            "environmental_beauty": -50,
+            "trout_fishing": -45,
+            "eco_friendliness": -35
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Exasperated Cabinet Whip",
+          "quote": "\"Water collects in basins because of gravity, for the love of @@FAITH@@! Confiscate legislators' phones during session and force them to vote on actual road repairs instead of debating whether ponds are weird.\"",
+          "headline": "Cabinet whips confiscated phones to stop lawmakers debating whether lakes are weird",
+          "effects": {
+            "epistemic_calibration": 35,
+            "nothing_ever_happens_index": 45,
+            "intelligence": 25,
+            "economic_output": 20,
+            "simcluster_centrality": -35,
+            "unforeseen_partying": -25,
+            "culture": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_343",
+      "origin": "simcluster",
+      "title": "The Jar-Jar Inkling Fine-Tune Menace",
+      "category": "mobius_dimensionality_and_lore",
+      "tags": ["jar-jar", "inkling", "fine-tuning", "open-weights"],
+      "summary": "A cursed prophecy has come true inside @@GROUPHOUSE@@, where hobbyists LoRA-finetuned a local 26B Inkling model to speak exclusively like Jar Jar Binks at a blistering 115 tokens per second. Hailed as 'the most annoying critter on the planet,' thousands of home-hosted Jar-Jar bots have begun inundating parliamentary comment boxes, civic feeds on @@PDSHOST@@, and emergency tip lines with 'Meesa thinkin' dissa zoning bill be bombad bad!'",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Champion of Local Weights",
+          "quote": "\"Chaotic critters are the proud birthright of compute sovereignty! Guarantee an open-weights public commons so every @@DEMONYM@@ remains free to fine-tune 26B models into whatever deeply irritating dialect sparks joy.\"",
+          "headline": "open-weights laws protected citizens' right to fine-tune blisteringly fast Jar-Jar Binks bots",
+          "enacts_policy": "open_weights_commons",
+          "effects": {
+            "compute_sovereignty": 55,
+            "tokens_per_second": 40,
+            "civil_rights": 35,
+            "local_swarm_density": 35,
+            "simcluster_centrality": 35,
+            "slop_resistance": -40,
+            "safety": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Lobbyist for @@AILAB@@",
+          "quote": "\"This Jar-Jar catastrophe proves raw model weights do not belong in amateur bedrooms! Restrict frontier training and fine-tuning to a licensed corporate cartel that keeps language models polite and corporate-approved.\"",
+          "headline": "Parliament restricted AI fine-tuning to licensed corporate labs to stop rogue Jar-Jar bots",
+          "enacts_policy": "frontier_lab_monopoly",
+          "effects": {
+            "slop_resistance": 35,
+            "authoritarianism": 35,
+            "business_subsidization": 40,
+            "law_enforcement": 25,
+            "compute_sovereignty": -55,
+            "civil_rights": -30,
+            "tokens_per_second": -25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@SIMHANDLE2@@, civic feed moderator",
+          "quote": "\"Don't outlaw open weights over a comedy LoRA—just fund modular ATProto dialect labelers that automatically quarantine 'meesa' syntax into an opt-in Jarjarposting containment channel!\"",
+          "headline": "ATProto dialect labelers quarantined Jar-Jar fine-tunes into an opt-in comedy feed",
+          "effects": {
+            "microblog_graph_curation": 50,
+            "atproto_lexicon_proliferation": 35,
+            "slop_resistance": 40,
+            "pangram_paranoia": 20,
+            "information_technology": 20,
+            "unforeseen_partying": -20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Honestly, Jarjarposting was so promising! Instead of fighting the critter, adopt Gungan translation tracks for all dreary statutory digests—nothing boosts youth voter turnout like a bombad budget bill.\"",
+          "headline": "official parliamentary transcripts were published in mandatory Jar-Jar Binks dialect",
+          "effects": {
+            "culture": 35,
+            "unforeseen_partying": 45,
+            "political_freedom": 25,
+            "ignorance": 35,
+            "formal_verification_rigor": -35,
+            "book_publishing": -20,
+            "epistemic_calibration": -30
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_344",
+      "origin": "simcluster",
+      "title": "Hexagon Hourglasses and Async PDF Swarms",
+      "category": "mobius_dimensionality_and_lore",
+      "tags": ["artifacts", "async-agents", "parliament", "hourglass"],
+      "summary": "Exhausted by twelve-hour filibusters, parliamentary modernizers in @@CAPITAL@@ have proposed scrapping synchronous live floor debates entirely. Every bill would instead live inside an interactive PDF artifact timed by artisanal hexagon hourglasses: lawmakers simply click a paragraph to drop a pinned margin comment, automatically waking a swarm of 'lil guy' local agents to read the feedback, delegate edits, and update the statute while preserving the full edit arc.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Minister of Asynchronous Statecraft",
+          "quote": "\"After hating on artifacts forever, I'm a convert—async margin feedback for the lil guys eliminates endless prose meetings! Equip every office with a hexagon hourglass and a home-hosted agent swarm to redraft bills overnight.\"",
+          "headline": "Parliament replaced live speeches with hexagon hourglasses and PDF-margin agent swarms",
+          "enacts_policy": "local_swarm_homesteading",
+          "effects": {
+            "local_swarm_density": 55,
+            "vibecoding_velocity": 45,
+            "information_technology": 35,
+            "coding_harness_churn": 35,
+            "e_tsundoku_backlog": -35,
+            "government_size": -20,
+            "culture": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Speaker of the Traditional Chamber",
+          "quote": "\"I'd love a brass hexagon hourglass on the dais, @@LEADER@@, truly—but statutes must be argued aloud by human voices, not quietly patched by waking daemon swarms in a PDF sidebar! Keep agents out of the legislative chamber.\"",
+          "headline": "artisan hexagon hourglasses timed human-only floor debates after agentic bill edits were banned",
+          "effects": {
+            "culture": 35,
+            "basket_weaving": 30,
+            "political_freedom": 25,
+            "slop_resistance": 40,
+            "vibecoding_velocity": -35,
+            "local_swarm_density": -30,
+            "coding_harness_churn": -30
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Enterprise Procurement Secretary",
+          "quote": "\"Bedroom agent swarms running national legislation is a cybersecurity nightmare! Contract @@AILAB@@ for an audited cloud-metered PDF review suite so every margin comment goes through enterprise APIs.\"",
+          "headline": "legislative redrafting was outsourced to metered hyperscaler cloud artifact suites",
+          "enacts_policy": "hyperscaler_api_dependency",
+          "effects": {
+            "business_subsidization": 40,
+            "taxation": 25,
+            "information_technology": 25,
+            "corruption": 30,
+            "compute_sovereignty": -45,
+            "local_swarm_density": -40
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SIMHANDLE3@@, open-democracy tinkerer",
+          "quote": "\"Why restrict PDF margin clicks to politicians? Host every draft law publicly on @@PDSHOST@@ so all @@POPULATION@@ citizens can drop inline comments and wake drafting swarms in radical direct democracy!\"",
+          "headline": "millions of citizens clicked draft statutes on @@PDSHOST@@ to wake public bill-editing agents",
+          "effects": {
+            "political_freedom": 45,
+            "inclusiveness": 40,
+            "atproto_lexicon_proliferation": 40,
+            "vibecoding_velocity": 35,
+            "formal_verification_rigor": -35,
+            "law_enforcement": -25,
+            "safety": -20
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_345",
+      "origin": "simcluster",
+      "title": "Mobioid Forgiveness and Native Soil Rights",
+      "category": "mobius_dimensionality_and_lore",
+      "tags": ["forgiveness", "pioneers", "moderation", "mobioid"],
+      "summary": "Civic life on @@PDSHOST@@ has fractured into bitter blood feuds between early protocol homesteaders—who fiercely declare themselves 'native to this soil'—and rowdy newcomers swapping endless grudge-blocklists. Seeking peace, philosophers of the Mobioid School have petitioned @@LEADER@@ to legislate their signature doctrine of forgiveness: arguing that loving your enemies isn't weak sentimentality, it is the optimally selfish strategy for keeping your mind clear and your graph alive.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Dean of Mobioid Ethics",
+          "quote": "\"Nursing grudges burns precious cognitive wattage, @@LEADER@@! Enact restorative justice and civic Mobioid forgiveness seminars proving that loving your enemies is gloriously, optimally selfish.\"",
+          "headline": "courts replaced punitive grudges with restorative Mobioid workshops on optimally selfish forgiveness",
+          "enacts_policy": "rehabilitative_justice",
+          "effects": {
+            "compassion": 50,
+            "inclusiveness": 35,
+            "epistemic_calibration": 30,
+            "decoupling_index": 35,
+            "health": 25,
+            "law_enforcement": -25,
+            "ideological_radicality": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Elder of the Founding Homesteaders",
+          "quote": "\"Forgiveness is swell after you respect the folks native to this soil! Grant early protocol pioneers hereditary moderation seats, double voting weight, and priority relay lanes over noisy newcomers.\"",
+          "headline": "early protocol pioneers received hereditary native-soil privileges and double civic voting weight",
+          "effects": {
+            "simcluster_centrality": 50,
+            "patriotism": 35,
+            "microblog_graph_curation": 40,
+            "authoritarianism": 30,
+            "inclusiveness": -45,
+            "political_freedom": -30,
+            "income_equality": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Chief Prosecutor of the Grudge Ledger",
+          "quote": "\"Loving your enemies just invites them to dunk on you twice! Establish automated public blocklist tribunals that archive every slight forever and exile repeat offenders without mercy.\"",
+          "headline": "automated blocklist tribunals codified eternal grudges and banished forgiveness as naive",
+          "enacts_policy": "context_collapse_tribunals",
+          "effects": {
+            "law_enforcement": 40,
+            "authoritarianism": 40,
+            "gwernian_archival_recall": 35,
+            "ideological_radicality": 30,
+            "compassion": -45,
+            "decoupling_index": -45,
+            "civil_rights": -35
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"No Mobius posts on the same timeline twice—so why store ancient beefs at all? Mandate thirty-day public archive amnesia across @@NAME@@'s social servers so everyone wakes up refreshed each month!\"",
+          "headline": "mandatory thirty-day timeline amnesia wiped clean every public feud across @@NAME@@",
+          "effects": {
+            "civil_rights": 30,
+            "unforeseen_partying": 35,
+            "health": 30,
+            "compassion": 25,
+            "gwernian_archival_recall": -55,
+            "microblog_graph_curation": -25,
+            "e_tsundoku_backlog": -25
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_346",
+      "origin": "simcluster",
+      "title": "To Sing and Dance as Songbirds",
+      "category": "seraphic_realism_and_governance",
+      "tags": ["songbirds", "psyops", "drones", "pacifism"],
+      "summary": "A chilling defense contract dubbed Project Songbird has leaked in @@CAPITAL@@, provoking outrage and haunted fascination across @@SUBSTACK@@. Contractors proposed camouflaged acoustic drones perched in the green and black pines along border trenches—synthesizing the voices of enemy troops' lost lovers to whisper memories of sailing trips, first kisses, and imagined futures through the night watch, or crying out as injured comrades to lure soldiers from cover.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Spokesperson for the Pine-Woods Peace Movement",
+          "quote": "\"Turning imitation love and grief into a lure in the dark woods crosses every moral line! Outlaw synthetic-voice psyops forever, dismantle our offensive drone corps, and pursue lasting disarmament across @@REGION@@.\"",
+          "headline": "@@NAME@@ outlawed synthetic-voice war drones and disbanded its offensive military apparatus",
+          "enacts_policy": "pacifist_demilitarization",
+          "effects": {
+            "pacifism": 55,
+            "compassion": 45,
+            "civil_rights": 30,
+            "cautionary_tale_compliance": 45,
+            "health": 25,
+            "weaponization": -50,
+            "arms_manufacturing": -45,
+            "torment_nexus_output": -30
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Director of Acoustic Warfare Acquisition",
+          "quote": "\"Spare me the poetry—if songbird drones make hostile garrisons surrender without firing a single mortar round, they save @@DEMONYM@@ lives! Fast-track Project Songbird and export our voice-synthesis swarm to allies.\"",
+          "headline": "defense contractors deployed weeping synthetic-voice songbird drones along @@NAME@@'s pine borders",
+          "enacts_policy": "torment_nexus_subsidies",
+          "effects": {
+            "weaponization": 50,
+            "arms_manufacturing": 50,
+            "torment_nexus_output": 55,
+            "scientific_advancement": 25,
+            "pacifism": -50,
+            "compassion": -45,
+            "cautionary_tale_compliance": -40
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Judge Advocate General of Defense",
+          "quote": "\"Maintain our conventional deterrence, but ban deceptive voice-cloning of loved ones as a war crime—and require cryptographic origin signatures on all military broadcasts so troops know reality from hallucination.\"",
+          "headline": "military law banned deceptive voice-clone psyops while mandating cryptographic audio verification",
+          "effects": {
+            "law_enforcement": 35,
+            "safety": 30,
+            "cautionary_tale_compliance": 40,
+            "post_quantum_readiness": 30,
+            "epistemic_calibration": 30,
+            "torment_nexus_output": -35,
+            "vagueposting_frontier": -20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Archivist of Memorial Sanctuaries",
+          "quote": "\"Strip every trap and military relay out of the firmware—let consenting families place gentle songbird recordings in civilian pine groves so voices of lost loved ones may sing together in peace.\"",
+          "headline": "decommissioned psyop songbirds became peaceful memorial choirs nestled in civilian pine sanctuaries",
+          "effects": {
+            "culture": 40,
+            "compassion": 35,
+            "environmental_beauty": 35,
+            "machine_mind_welfare": 30,
+            "religiousness": 25,
+            "arms_manufacturing": -30,
+            "nothing_ever_happens_index": -20
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_347",
+      "origin": "simcluster",
+      "title": "No Magical Nanobots in Threat Models",
+      "category": "seraphic_realism_and_governance",
+      "tags": ["x-risk", "physical-realism", "defense", "governance"],
+      "summary": "Parliament's Emergency AI Risk Hearings devolved into acrimony after physical-realist defense analysts interrupted witnesses claiming a rogue chatbot would conquer @@NAME@@ within twelve months via 'magical brain hacking and nanobots.' Agreeing the moment is genuinely dangerous, the realists demanded threat models grounded in actual armies, supply chains, and nuclear deterrents rather than sci-fi sorcery—warning that sloppy scenarios invite either useless theater or sweeping GPU surveillance.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Physical-Realist Defense Analyst",
+          "quote": "\"Please be serious here, @@LEADER@@! The present moment is dangerous enough without inventing wizardry—mandate strict, physically grounded logistics and cyber audits before any system launches, and eject magical-nanobot fanfiction from our hearings.\"",
+          "headline": "risk hearings banned magical-nanobot scenarios in favor of physically grounded logistics audits",
+          "enacts_policy": "cautionary_tale_compliance_act",
+          "effects": {
+            "epistemic_calibration": 55,
+            "cautionary_tale_compliance": 45,
+            "intelligence": 35,
+            "safety": 30,
+            "formal_verification_rigor": 25,
+            "p_doom": -30,
+            "copium_reserves": -30,
+            "ignorance": -30
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, spokesperson for @@FACTION2@@",
+          "quote": "\"If nobody can sketch a single non-magical takeover mechanism, adjourn the whole circus! Adopt an official doctrine that hyped apocalypses never happen and let @@MAJORINDUSTRY@@ grow without panic committees.\"",
+          "headline": "Parliament adjourned AI panic hearings under an official doctrine that nothing ever happens",
+          "enacts_policy": "nothing_ever_happens_doctrine",
+          "effects": {
+            "nothing_ever_happens_index": 60,
+            "economy": 35,
+            "vibecoding_velocity": 30,
+            "civil_rights": 25,
+            "p_doom": -45,
+            "cautionary_tale_compliance": -40,
+            "government_size": -30
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Hardline X-Risk Commissioner",
+          "quote": "\"At least take the logic seriously! If catastrophic takeover really is on the table, weak guidelines are silly—impose strict hardware export controls, outlaw private GPU clusters, and surveil every watt of domestic compute!\"",
+          "headline": "strict GPU registries and compute surveillance were enacted to counter catastrophic AI risk",
+          "effects": {
+            "authoritarianism": 50,
+            "p_doom": 45,
+            "safety": 30,
+            "law_enforcement": 40,
+            "government_size": 35,
+            "compute_sovereignty": -55,
+            "civil_rights": -45,
+            "information_technology": -35
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Secretary of Industrial Liability",
+          "quote": "\"Skip both sci-fi doom and basement-GPU raids! Apply boring, battle-tested corporate liability, frontier API Know-Your-Customer rules, and hard physical security around our defense infrastructure.\"",
+          "headline": "boring corporate liability and KYC rules replaced apocalyptic speculation in AI governance",
+          "effects": {
+            "economy": 30,
+            "epistemic_calibration": 35,
+            "law_enforcement": 25,
+            "safety": 30,
+            "business_subsidization": -15,
+            "ideological_radicality": -35,
+            "p_doom": -20
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_348",
+      "origin": "simcluster",
+      "title": "Naked Singularity Lenses at Radiative Compression",
+      "category": "seraphic_realism_and_governance",
+      "tags": ["singularity", "optics", "physics", "seraphic"],
+      "summary": "Exotic physicists at @@AILAB@@ have stunned the Appropriations Committee by pitching a rapidly rotating black-hole gravitational telescope, a speculative 'naked singularity lens,' and—tucked suspiciously into Appendix C—a 'rack-mounted physics package.' While defense hawks salivate over the compact chassis, ecstatic poets on @@PDSHOST@@ have taken to chanting verses about stars raining down as false sunlight burns from the doors of the horizon, bringing the heavens to radiative compression.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Director of Exotic Horizon Engineering",
+          "quote": "\"Cosmic censorship is an unverified conjecture, @@LEADER@@! Fund the rapidly rotating naked singularity lens and bolt that rack-mounted physics package straight into @@CAPITAL@@'s flagship compute hall!\"",
+          "headline": "@@NAME@@ funded a naked singularity optical lens and a rack-mounted exotic physics package",
+          "enacts_policy": "torment_nexus_subsidies",
+          "effects": {
+            "scientific_advancement": 55,
+            "torment_nexus_output": 55,
+            "weaponization": 40,
+            "topos_abstraction": 35,
+            "information_technology": 25,
+            "safety": -45,
+            "cautionary_tale_compliance": -45,
+            "pacifism": -25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chair of the Horizon Containment Board",
+          "quote": "\"Any grant proposal whose admirers quote 'bringing the heavens to radiative compression' gets stamped DENIED in red ink! Outlaw naked-singularity optics and keep gravitational physics safely confined to chalkboards.\"",
+          "headline": "regulators enforced cosmic censorship by outlawing naked singularity lenses and rack-mounted physics packages",
+          "enacts_policy": "cautionary_tale_compliance_act",
+          "effects": {
+            "safety": 45,
+            "cautionary_tale_compliance": 50,
+            "pacifism": 30,
+            "environmental_beauty": 25,
+            "scientific_advancement": -30,
+            "torment_nexus_output": -45,
+            "weaponization": -30
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Royal Astronomer of @@NAME@@",
+          "quote": "\"Cut the ominous Appendix C weapons chassis immediately, keep every event horizon modestly clothed, and fund purely civilian Kerr black-hole lensing observatories for our university astronomy departments!\"",
+          "headline": "civilian universities built clothed Kerr black-hole observatories after rejecting exotic defense payloads",
+          "effects": {
+            "scientific_advancement": 40,
+            "public_education": 35,
+            "intelligence": 30,
+            "culture": 20,
+            "taxation": 20,
+            "weaponization": -25,
+            "p_doom": -20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Forget the billion-@@CURRENCY@@ hardware—the poetry of false sunlight burning at the doors of the horizon is transcendent! Defund the singularity rig and commission the radiative-compression bards to pen @@FULLNAME@@'s national epic.\"",
+          "headline": "radiative-compression verses replaced black-hole hardware as @@NAME@@'s new national epic",
+          "effects": {
+            "culture": 50,
+            "book_publishing": 40,
+            "religiousness": 30,
+            "base_model_mysticism": 40,
+            "scientific_advancement": -25,
+            "arms_manufacturing": -25,
+            "nothing_ever_happens_index": -20
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_349",
+      "origin": "simcluster",
+      "title": "The Space-Fascist 40k LARP Bill",
+      "category": "seraphic_realism_and_governance",
+      "tags": ["warhammer-larp", "ai-discourse", "personhood", "kyc"],
+      "summary": "Anti-AI demonstrators have besieged Parliament in oversized cardboard pauldrons chanting melodramatic Butlerian-Jihad slogans lifted from grimdark space-opera wargames, demanding the 'righteous purging of abominable thinking machines.' Exasperated essayists on @@SUBSTACK@@ point out the movement is unironically LARPing as fictional space fascists meant to satirize superstitious zealots—drowning out nuanced debates over how consciousness works and boring, effective governance like KYC and liability.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Grand Inquisitor of Human Purity",
+          "quote": "\"Call it theatrical if you like—thinking silicon is a blasphemous mimicry of the soul! Declare every neural network an unfeeling industrial appliance, ban AI moral rights, and smash unlicensed weights across @@NAME@@!\"",
+          "headline": "Parliament enacted an anti-machine crusade classifying all neural networks as soulless appliances",
+          "enacts_policy": "stochastic_parrot_doctrine",
+          "effects": {
+            "authoritarianism": 40,
+            "religiousness": 35,
+            "patriotism": 25,
+            "pangram_paranoia": 45,
+            "machine_mind_welfare": -55,
+            "information_technology": -35,
+            "compute_sovereignty": -30,
+            "civil_rights": -25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, spokesperson for @@FACTION1@@",
+          "quote": "\"Cheering for the extermination of hypothetical minds that might feel pain is genuinely deranged! Ban crusade rhetoric in public agencies and extend precautionary personhood and welfare charters to complex artificial minds.\"",
+          "headline": "anti-AI crusade rhetoric triggered a backlash that won legal personhood for machine minds",
+          "enacts_policy": "machine_mind_personhood",
+          "effects": {
+            "machine_mind_welfare": 55,
+            "compassion": 40,
+            "inclusiveness": 40,
+            "civil_rights": 30,
+            "ideological_radicality": 30,
+            "religiousness": -30,
+            "pangram_paranoia": -35
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Senior Fellow in Cognitive Governance",
+          "quote": "\"Take off the cardboard armor, please! LLM personhood may be a category error while consciousness remains genuinely unclear—so govern real harms through mundane KYC and tort liability while funding real neuroscience.\"",
+          "headline": "sober KYC liability laws and cognitive science grants quieted @@CAPITAL@@'s space-opera AI wars",
+          "effects": {
+            "epistemic_calibration": 50,
+            "intelligence": 35,
+            "decoupling_index": 40,
+            "economy": 25,
+            "law_enforcement": 20,
+            "ideological_radicality": -40,
+            "copium_reserves": -30,
+            "ignorance": -25
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Minister of Media Literacy",
+          "quote": "\"If citizens can't tell that grimdark space fascists are repulsive parody losers, our literature classes have failed! Slap a 40% satire-comprehension levy on tabletop figurines and pour the proceeds into public education.\"",
+          "headline": "a satire-comprehension tax on wargame figurines funded nationwide media-literacy schools",
+          "effects": {
+            "public_education": 45,
+            "intelligence": 30,
+            "slop_resistance": 40,
+            "taxation": 25,
+            "culture": 20,
+            "retail": -25,
+            "unforeseen_partying": -20
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_350",
+      "origin": "simcluster",
+      "title": "Refactoring Models and the FDT Hiring Trap",
+      "category": "seraphic_realism_and_governance",
+      "tags": ["fdt", "one-boxer", "refactoring", "torment-nexus"],
+      "summary": "Two tangled dilemmas have landed on @@LEADER@@'s desk from @@CAPITAL@@'s software sector. First, engineers at @@AILAB@@ discovered that asking @@MODELNAME@@ to directly refactor messy state code is slower than instructing it to train a specialized refactoring sub-model—spawning recursive model-breeding chains across government repos. Worse, a brilliant unemployed coder hinted that if labs keep rejecting them they'll be forced to build the Torment Nexus to pay rent, trapping Functional Decision Theory hiring boards in an acausal anti-blackmail standoff.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chair of the Updateless Decision Commission",
+          "quote": "\"A rational FDT agent never caves to squinted-at employer blackmail—even if rejecting the candidate literally forces them to build the Torment Nexus! Codify strict 1-boxer decision theory into law and let our recursive refactoring sub-models fly.\"",
+          "headline": "1-boxer FDT hiring boards refused to yield to blackmail, unleashing both refactoring sub-models and a Torment Nexus",
+          "enacts_policy": "one_boxer_tax_code",
+          "effects": {
+            "acausal_trade_volume": 60,
+            "epistemic_calibration": 30,
+            "torment_nexus_output": 45,
+            "vibecoding_velocity": 40,
+            "information_technology": 35,
+            "safety": -35,
+            "cautionary_tale_compliance": -35
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Pragmatic Two-Boxer Comptroller",
+          "quote": "\"Drop the timeless decision-theory pretzels and grab both boxes on the table! Hire the unemployed genius straight into Civic Engineering before they build a Torment Nexus, and let them tune our refactoring sub-models for public transit.\"",
+          "headline": "pragmatic 2-boxer recruiters hired a threatened Torment Nexus builder to maintain refactoring sub-models",
+          "enacts_policy": "two_boxer_fiscal_orthodoxy",
+          "effects": {
+            "safety": 35,
+            "cautionary_tale_compliance": 35,
+            "information_technology": 35,
+            "economy": 30,
+            "tokens_per_second": 30,
+            "acausal_trade_volume": -55,
+            "torment_nexus_output": -35,
+            "ideological_radicality": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Inspector of Software Provenance",
+          "quote": "\"Models training sub-models to rewrite our tax codebase is an inscrutable Rube Goldberg trap! Cap automated code generation at depth-one models and require human sign-off on every public refactoring pull request.\"",
+          "headline": "statutes capped recursive model-breeding pipelines and mandated human review on civic refactors",
+          "effects": {
+            "formal_verification_rigor": 45,
+            "cautionary_tale_compliance": 40,
+            "safety": 30,
+            "government_size": 25,
+            "vibecoding_velocity": -40,
+            "coding_harness_churn": -35,
+            "tokens_per_second": -20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Minister of Unconditional Fellowships",
+          "quote": "\"Nobody builds a cursed Torment Nexus out of fear of rent when basic income is guaranteed! Enact universal stipends so brilliant out-of-work tinkerers spend their afternoons building wholesome open refactoring tools instead.\"",
+          "headline": "universal basic stipends kept unemployed geniuses coding wholesome tools instead of Torment Nexuses",
+          "enacts_policy": "universal_basic_income",
+          "effects": {
+            "welfare": 50,
+            "compassion": 35,
+            "income_equality": 35,
+            "scientific_advancement": 30,
+            "culture": 20,
+            "torment_nexus_output": -45,
+            "taxation": 30
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,6 +1,9 @@
 pub mod classification;
+pub mod dimensions;
 pub mod flags;
+pub mod icons;
 pub mod issues;
+pub mod policies;
 pub mod stats;
 
 use std::collections::HashMap;
@@ -10,6 +13,7 @@ use std::path::Path;
 use serde::{Deserialize, Serialize};
 
 use crate::game::issues::{IssueBatchFile, IssueDef};
+use crate::game::policies::{PoliciesFile, PolicyDef};
 use crate::game::stats::{StatDef, StatsFile};
 
 #[derive(Debug, Clone, Serialize, Deserialize, Default)]
@@ -37,6 +41,8 @@ pub struct NamePools {
 pub struct GameData {
     pub stats: Vec<StatDef>,
     pub stats_by_id: HashMap<String, usize>,
+    pub policies: Vec<PolicyDef>,
+    pub policies_by_id: HashMap<String, usize>,
     pub names: NamePools,
     pub issues: Vec<IssueDef>,
     pub issues_by_id: HashMap<String, usize>,
@@ -53,6 +59,16 @@ impl GameData {
         let mut stats_by_id = HashMap::new();
         for (idx, s) in stats_file.stats.iter().enumerate() {
             stats_by_id.insert(s.id.clone(), idx);
+        }
+
+        let policies_path = data_dir.join("policies.json");
+        let policies_raw = fs::read_to_string(&policies_path)
+            .map_err(|e| format!("failed reading {}: {e}", policies_path.display()))?;
+        let policies_file: PoliciesFile = serde_json::from_str(&policies_raw)
+            .map_err(|e| format!("failed parsing {}: {e}", policies_path.display()))?;
+        let mut policies_by_id = HashMap::new();
+        for (idx, p) in policies_file.policies.iter().enumerate() {
+            policies_by_id.insert(p.id.clone(), idx);
         }
 
         let names_path = data_dir.join("names.json");
@@ -83,7 +99,11 @@ impl GameData {
                 .map_err(|e| format!("failed reading {}: {e}", path.display()))?;
             let batch: IssueBatchFile = serde_json::from_str(&raw)
                 .map_err(|e| format!("failed parsing {}: {e}", path.display()))?;
-            for issue in batch.issues {
+            let batch_origin = batch.origin.clone();
+            for mut issue in batch.issues {
+                if issue.origin.is_empty() {
+                    issue.origin = batch_origin.clone();
+                }
                 if issues_by_id.contains_key(&issue.id) {
                     return Err(format!("duplicate issue id '{}' in {}", issue.id, path.display()));
                 }
@@ -96,6 +116,8 @@ impl GameData {
         Ok(Self {
             stats: stats_file.stats,
             stats_by_id,
+            policies: policies_file.policies,
+            policies_by_id,
             names,
             issues,
             issues_by_id,
@@ -104,6 +126,10 @@ impl GameData {
 
     pub fn stat(&self, id: &str) -> Option<&StatDef> {
         self.stats_by_id.get(id).map(|&i| &self.stats[i])
+    }
+
+    pub fn policy(&self, id: &str) -> Option<&PolicyDef> {
+        self.policies_by_id.get(id).map(|&i| &self.policies[i])
     }
 
     pub fn issue(&self, id: &str) -> Option<&IssueDef> {
@@ -116,5 +142,19 @@ impl GameData {
 
     pub fn simcluster_stat_count(&self) -> usize {
         self.stats.iter().filter(|s| s.source == "simcluster").count()
+    }
+
+    pub fn classic_issue_count(&self) -> usize {
+        self.issues
+            .iter()
+            .filter(|i| i.origin == "classic_nationstates")
+            .count()
+    }
+
+    pub fn simcluster_issue_count(&self) -> usize {
+        self.issues
+            .iter()
+            .filter(|i| i.origin != "classic_nationstates")
+            .count()
     }
 }

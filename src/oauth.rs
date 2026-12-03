@@ -819,6 +819,10 @@ impl AtprotoOAuthClient {
             .get("flag")
             .and_then(|v| serde_json::from_value(v.clone()).ok())
             .unwrap_or_default();
+        let policies: Vec<String> = val
+            .get("policies")
+            .and_then(|v| serde_json::from_value(v.clone()).ok())
+            .unwrap_or_default();
         let headlines: Vec<String> = val
             .get("recentHeadlines")
             .and_then(|v| serde_json::from_value(v.clone()).ok())
@@ -891,6 +895,7 @@ impl AtprotoOAuthClient {
                 .unwrap_or(0),
             flag,
             stats: stats_map,
+            policies,
             recent_headlines: headlines,
             is_demo: false,
             created_at: val

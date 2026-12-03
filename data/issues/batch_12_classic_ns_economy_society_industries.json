@@ -1,0 +1,2135 @@
+{
+  "batch": "12_classic_ns_economy_society_industries",
+  "origin": "classic_nationstates",
+  "issues": [
+    {
+      "id": "ns_035",
+      "origin": "classic_nationstates",
+      "title": "Reclaim the Asphalt Boulevards!",
+      "category": "classic_ns_economy",
+      "tags": ["classic-ns", "cars", "transit", "environment"],
+      "summary": "Commuter gridlock in @@CAPITAL@@ has grown so stationary that enterprising pizza couriers now deliver directly to sedan windows along the ring road, and a stray @@ANIMAL@@ was recently photographed outpacing rush-hour traffic on foot. With exhaust haze shrouding the skyline and tempers boiling at every roundabout, @@LEADER@@ faces a noisy showdown over the future of the private automobile.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chair of the Pedestrian Liberation League",
+          "quote": "\"Four-wheeled tin boxes have stolen our boulevards and poisoned our lungs! Outlaw private cars nationwide, melt the SUVs down into streetcar rails, and spend the savings on gleaming high-speed trains and endless bicycle lanes.\"",
+          "headline": "private automobiles are banished from @@NAME@@ in favor of gleaming trams and aggressively ringing bicycle bells",
+          "enacts_policy": "no_private_cars",
+          "effects": {
+            "public_transport": 55,
+            "automobile_manufacturing": -55,
+            "eco_friendliness": 40,
+            "environmental_beauty": 30,
+            "civil_rights": -20,
+            "health": 25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, President of the Amalgamated Motor & Asphalt Lobby",
+          "quote": "\"Gridlock isn't caused by too many cars—it's caused by timid, narrow roads! Bulldoze a few redundant parks for sixteen-lane expressways, mandate free parking outside every storefront, and hand out generous @@CURRENCY@@ rebates on brand-new domestic sedans.\"",
+          "headline": "sixteen-lane expressways and generous sedan rebates cement @@NAME@@'s love affair with the open road",
+          "enacts_policy": "highway_car_mandate",
+          "effects": {
+            "automobile_manufacturing": 55,
+            "public_transport": -40,
+            "eco_friendliness": -45,
+            "environmental_beauty": -35,
+            "economy": 25,
+            "business_subsidization": 30
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Chief Actuary at the Ministry of Transport",
+          "quote": "\"Why ban cars or pave paradise when we can simply price misery efficiently? Slap dynamic rush-hour toll gates on every downtown avenue and funnel the proceeds straight into reliable commuter buses and smoother intersections.\"",
+          "headline": "hefty downtown congestion tolls empty @@CAPITAL@@'s boulevards of everyone except luxury coupes and city buses",
+          "effects": {
+            "public_transport": 30,
+            "taxation": 25,
+            "eco_friendliness": 20,
+            "income_equality": -15,
+            "automobile_manufacturing": -15,
+            "economy": 10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Minister of Traditional Crafts and Tourism",
+          "quote": "\"Both highways and subways lack romance! Ban combustion engines inside city limits, subsidize hand-woven wicker rickshaws, and let @@DEMONYMPLURAL@@ commute at a dignified trot while creating thousands of artisanal jobs.\"",
+          "headline": "commuters in @@CAPITAL@@ jostle through rush hour aboard state-subsidized wicker rickshaws",
+          "effects": {
+            "basket_weaving": 45,
+            "automobile_manufacturing": -35,
+            "eco_friendliness": 30,
+            "culture": 25,
+            "economic_output": -20,
+            "public_transport": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_036",
+      "origin": "classic_nationstates",
+      "title": "Meat Is Murder, Declare Activists",
+      "category": "classic_ns_society",
+      "tags": ["classic-ns", "diet", "animals", "agriculture"],
+      "summary": "Masked activists calling themselves the Lentil Vanguard have padlocked the doors of @@CAPITAL@@'s premier steakhouse while projecting tear-jerking livestock documentaries onto the Ministry of Agriculture. Furious ranchers have countered by parking a convoy of sizzling barbecue trailers directly outside Parliament, forcing @@LEADER@@ to decide what belongs on @@DEMONYM@@ dinner plates.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Spokesperson for the Lentil Vanguard",
+          "quote": "\"Every hamburger is an unprosecuted felony against sentient creatures and the climate alike! Outlaw the slaughter, sale, and consumption of animal flesh across @@NAME@@ immediately—and deploy culinary inspectors to confiscate contraband bacon.\"",
+          "headline": "eating meat is declared a felony in @@NAME@@ as contraband sausage rings go underground",
+          "enacts_policy": "mandatory_vegetarianism",
+          "effects": {
+            "eco_friendliness": 45,
+            "compassion": 35,
+            "civil_rights": -30,
+            "agriculture": -35,
+            "black_market": 35,
+            "health": 20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chairman of the National Cattlemen's Federation",
+          "quote": "\"A nation cannot build greatness on steamed kale! Shower our ranches and steakhouses with public subsidies, declare an official annual National Brisket Holiday, and serve double cheeseburgers in every school cafeteria.\"",
+          "headline": "state-subsidized steakhouses and mandatory barbecue holidays turn @@NAME@@ into a carnivore paradise",
+          "enacts_policy": "carnivore_subsidies",
+          "effects": {
+            "agriculture": 45,
+            "eco_friendliness": -40,
+            "health": -30,
+            "business_subsidization": 30,
+            "compassion": -25,
+            "culture": 15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Chief Food Scientist",
+          "quote": "\"Why fight over cows when we have bioreactors? Pour research grants into vat-grown steaks and precision-fermented dairy so @@DEMONYMPLURAL@@ can enjoy guilt-free roasts without offending either vegetarians or grill masters.\"",
+          "headline": "lab-grown steaks quietly replace traditional cattle across @@NAME@@'s supermarkets",
+          "effects": {
+            "scientific_advancement": 40,
+            "eco_friendliness": 30,
+            "agriculture": -20,
+            "cheese_exports": -15,
+            "health": 15,
+            "economy": 15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Eccentric Celebrity Chef",
+          "quote": "\"Factory farming is dreadful, yes, so let's embrace bold local gastronomy instead! Ban industrial feedlots, mandate luxury pasture certification, and allow licensed gourmet chefs to put even the abundant @@ANIMAL@@ on seasonal tasting menus.\"",
+          "headline": "gourmet restaurants in @@CAPITAL@@ debut controversial artisanal @@ANIMAL@@ tartare alongside ethical pasture standards",
+          "effects": {
+            "culture": 30,
+            "environmental_beauty": -20,
+            "agriculture": 20,
+            "compassion": -15,
+            "retail": 20,
+            "ideological_radicality": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_037",
+      "origin": "classic_nationstates",
+      "title": "Spare Parts For The Republic",
+      "category": "classic_ns_healthcare",
+      "tags": ["classic-ns", "healthcare", "organs", "civil-rights"],
+      "summary": "Hospital directors across @@NAME@@ are warning of a catastrophic shortage of donor kidneys, corneas, and livers, noting that perfectly serviceable organs are being wasted in cemeteries every afternoon. A brisk debate has erupted in @@CAPITAL@@ over whether a deceased citizen's anatomy belongs to their grieving relatives, the highest bidder, or the Ministry of Health.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Minister of Health and Actuarial Efficiency",
+          "quote": "\"Sentimentality does not filter anyone's blood! Enact Compulsory Organ Harvesting so every expiring citizen's spare parts revert promptly to state surgical banks—and let's throw in expedited donation for repeat parking-ticket scofflaws while we're at it.\"",
+          "headline": "state surgical vans wait politely outside nursing homes under @@NAME@@'s compulsory organ harvesting law",
+          "enacts_policy": "compulsory_organ_harvesting",
+          "effects": {
+            "health": 50,
+            "lifespan": 45,
+            "public_healthcare": 35,
+            "civil_rights": -50,
+            "authoritarianism": 45,
+            "compassion": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Civil Liberties Attorney",
+          "quote": "\"The state already taxes our paychecks; it has no business claiming our spleens! Enshrine a Bodily Autonomy Charter guaranteeing that no scalpel touches a @@DEMONYM@@ without explicit, notarized consent—living or dead.\"",
+          "headline": "Parliament enshrines an ironclad Bodily Autonomy Charter forbidding the state from claiming citizens' spare organs",
+          "enacts_policy": "bodily_autonomy_charter",
+          "effects": {
+            "civil_rights": 50,
+            "authoritarianism": -30,
+            "health": -15,
+            "lifespan": -15,
+            "political_freedom": 20,
+            "compassion": 15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Managing Partner of VitalSwap Holdings",
+          "quote": "\"Shortages only happen when prices are artificially fixed at zero! Legalize an open commercial organ exchange so healthy citizens can sell a spare kidney to fund a small business or clear their mortgage.\"",
+          "headline": "billboards in @@CAPITAL@@ advertise same-day cash payouts for gently used kidneys and bone marrow",
+          "effects": {
+            "economy": 35,
+            "health": 25,
+            "income_equality": -45,
+            "compassion": -35,
+            "black_market": -20,
+            "civil_rights": 15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Moderate Bioethicist",
+          "quote": "\"No need to be ghoulish or mercenary. Switch @@NAME@@ to an automatic opt-out donor registry, offer a modest funeral tax credit to participating families, and fund research into 3D-printed replacement organs.\"",
+          "headline": "presumed-consent donor forms and bio-printing grants trim @@NAME@@'s surgical waitlists without riots",
+          "effects": {
+            "health": 25,
+            "lifespan": 20,
+            "scientific_advancement": 25,
+            "government_size": 15,
+            "civil_rights": -10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_038",
+      "origin": "classic_nationstates",
+      "title": "The Doctor Will Bill You Now",
+      "category": "classic_ns_healthcare",
+      "tags": ["classic-ns", "healthcare", "welfare", "economy"],
+      "summary": "Public outrage erupted this week after a prominent @@CAPITAL@@ infirmary billed a patient four thousand @@CURRENCYPLURAL@@ for two aspirin tablets and an 'ambient corridor oxygen surcharge,' while down the street a state clinic's waiting room still holds commuters who arrived during the last administration. @@LEADER@@ must overhaul @@NAME@@'s creaking medical system before flu season arrives.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Minister of Public Welfare",
+          "quote": "\"No @@DEMONYM@@ should ever check their bank balance before calling an ambulance! Nationalize every hospital, clinic, and pharmacy under a Universal State Healthcare system funded squarely through progressive taxation.\"",
+          "headline": "every hospital in @@NAME@@ is nationalized into a free universal state healthcare service",
+          "enacts_policy": "universal_healthcare",
+          "effects": {
+            "public_healthcare": 60,
+            "health": 40,
+            "lifespan": 30,
+            "taxation": 35,
+            "government_size": 35,
+            "income_equality": 25,
+            "economy": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, CEO of Apex Triage Ventures",
+          "quote": "\"Bureaucrats can barely mail a passport—why trust them with open-heart surgery? Sell off every state clinic, scrap insurance mandates, and let nimble private hospitals compete on transparent pricing, loyalty tiers, and express VIP emergency rooms.\"",
+          "headline": "privatized hospitals across @@NAME@@ unveil platinum-tier emergency rooms and dynamic ambulance surge pricing",
+          "enacts_policy": "private_healthcare_market",
+          "effects": {
+            "public_healthcare": -60,
+            "economy": 40,
+            "taxation": -30,
+            "government_size": -30,
+            "income_equality": -40,
+            "health": -20,
+            "lifespan": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Health Policy Pragmatist",
+          "quote": "\"Keep emergency and primary care publicly funded so nobody goes bankrupt from appendicitis, while allowing private insurers to sell faster elective appointments and plush hospital suites to anyone willing to pay extra.\"",
+          "headline": "a two-tier healthcare compromise guarantees free emergency wards while private suites cater to wealthy @@DEMONYMPLURAL@@",
+          "effects": {
+            "public_healthcare": 25,
+            "health": 20,
+            "economy": 15,
+            "taxation": 10,
+            "income_equality": -10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, High Prelate of @@FAITH@@",
+          "quote": "\"Half of modern medicine is merely expensive fretting! Cut hospital budgets in half, hand convalescent care over to charitable shrines of @@FAITH@@, and encourage brisk morning walks and sturdy herbal poultices.\"",
+          "headline": "state hospital budgets are slashed in favor of herbal poultices and charitable infirmaries run by devotees of @@FAITH@@",
+          "effects": {
+            "public_healthcare": -40,
+            "religiousness": 40,
+            "health": -35,
+            "lifespan": -30,
+            "ignorance": 30,
+            "taxation": -25
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_039",
+      "origin": "classic_nationstates",
+      "title": "Up In Smoke Over Narcotics Law",
+      "category": "classic_ns_society",
+      "tags": ["classic-ns", "drugs", "law-enforcement", "civil-rights"],
+      "summary": "A fragrant plume drifting directly from a student dormitory into the open windows of Parliament has reignited @@NAME@@'s fiercest cultural battle. Police chiefs complain that half their holding cells are stuffed with mellow guitarists and snack-seeking couch philosophers, while neighborhood watch groups insist society is one rolled leaf away from total collapse.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Director of the Botanical Liberty Institute",
+          "quote": "\"Stop wasting police overtime arresting adults for relaxing! Legalize cannabis, psychedelics, and recreational intoxicants nationwide, tax dispensary sales like fine wine, and watch late-night pizza delivery boom overnight.\"",
+          "headline": "recreational cannabis and psychedelics are legalized nationwide, triggering an unprecedented @@DEMONYM@@ snack boom",
+          "enacts_policy": "recreational_drug_legalization",
+          "effects": {
+            "recreational_drug_use": 55,
+            "civil_rights": 40,
+            "black_market": -35,
+            "pizza_delivery": 35,
+            "crime": -20,
+            "law_enforcement": -20,
+            "health": -10
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Commissioner of Narcotics Interdiction",
+          "quote": "\"Give degenerates an inch and they'll hotbox the courthouse! Launch a Zero-Tolerance Drug War with random workplace urine tests, armored narcotics squads, and mandatory minimum prison sentences for even a suspiciously potent herbal tea.\"",
+          "headline": "armored narcotics squads sweep @@CAPITAL@@ under @@NAME@@'s uncompromising zero-tolerance war on intoxicants",
+          "enacts_policy": "zero_tolerance_drug_war",
+          "effects": {
+            "recreational_drug_use": -55,
+            "law_enforcement": 45,
+            "authoritarianism": 40,
+            "civil_rights": -45,
+            "black_market": 30,
+            "safety": 15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Minister of Public Health",
+          "quote": "\"Addiction is a medical headache, not a reason to kick down doors. Decriminalize simple possession, close black-market cartels by selling tightly regulated doses through dreary state pharmacies, and spend the revenue on rehab clinics.\"",
+          "headline": "drab state-run apothecaries replace street dealers under @@NAME@@'s harm-reduction drug framework",
+          "effects": {
+            "recreational_drug_use": 20,
+            "health": 25,
+            "public_healthcare": 20,
+            "crime": -25,
+            "black_market": -20,
+            "government_size": 20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Secretary of Parliamentary Compromise",
+          "quote": "\"Here is a masterstroke to please nobody cleanly: legalize cannabis edibles and tinctures outright, outlaw smoking anything in public or private airspaces, and impose zero jail time—just an endlessly confusing sequence of municipal courtesy fines.\"",
+          "headline": "@@DEMONYMPLURAL@@ legally munch potent cannabis brownies while dodging bizarre anti-smoking courtesy fines",
+          "enacts_policy": "recreational_drug_legalization",
+          "effects": {
+            "recreational_drug_use": 35,
+            "health": 15,
+            "civil_rights": 15,
+            "government_size": 15,
+            "ideological_radicality": 20,
+            "beverage_sales": 20,
+            "law_enforcement": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_040",
+      "origin": "classic_nationstates",
+      "title": "Toddlers Caught At The Roulette Table",
+      "category": "classic_ns_society",
+      "tags": ["classic-ns", "gambling", "economy", "youth"],
+      "summary": "Tabloids in @@CAPITAL@@ are splashed with outrageous photographs of an eight-year-old counting cards at a glittering downtown blackjack table while clutching a juice box. Parents' associations are apoplectic, yet casino magnates insist wagering halls are single-handedly funding municipal sidewalks and teaching @@DEMONYM@@ youth invaluable probability skills.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Owner of the Grand @@ANIMAL@@ Palace Casino",
+          "quote": "\"Why punish ambition just because a kid can calculate expected value? Keep casinos, sportsbooks, and exotic wager parlors roaring twenty-four hours a day with zero red tape—anyone tall enough to reach the felt deserves a fair shot at the jackpot!\"",
+          "headline": "neon-lit casinos operate around the clock in @@NAME@@ with neither age checks nor leverage limits",
+          "enacts_policy": "legalized_gambling",
+          "effects": {
+            "gambling": 60,
+            "economy": 35,
+            "retail": 20,
+            "crime": 25,
+            "compassion": -25,
+            "intelligence": -15,
+            "civil_rights": 15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chair of the Moral Hygiene Crusade",
+          "quote": "\"Gambling is nothing but legalized pickpocketing dressed up in velvet carpeting! Smash every slot machine into scrap iron, outlaw sports betting and office raffles alike, and protect @@DEMONYM@@ paychecks from predatory vice.\"",
+          "headline": "sledgehammer-wielding inspectors abolish every casino, lottery, and office betting pool in @@NAME@@",
+          "enacts_policy": "anti_gambling_prohibition",
+          "effects": {
+            "gambling": -65,
+            "black_market": 35,
+            "civil_rights": -25,
+            "crime": -15,
+            "religiousness": 20,
+            "economy": -20,
+            "safety": 15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Minister of Finance and Education",
+          "quote": "\"Keep casinos legal for consenting adults, impose eye-watering fines on any venue admitting minors, and skim half of house profits straight into public schools—especially mandatory statistics classes so citizens actually understand the house edge.\"",
+          "headline": "strictly adult casinos fund mandatory probability courses across @@NAME@@'s public schools",
+          "effects": {
+            "gambling": 20,
+            "public_education": 35,
+            "intelligence": 25,
+            "taxation": 15,
+            "safety": 15,
+            "crime": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_041",
+      "origin": "classic_nationstates",
+      "title": "Right-Click Revolution Sweeps The Nation",
+      "category": "classic_ns_law",
+      "tags": ["classic-ns", "piracy", "copyright", "publishing"],
+      "summary": "Record labels, movie studios, and publishing executives have marched on Parliament carrying cardboard coffins labeled 'Artistic Revenue,' furious that half of @@POPULATION@@ @@DEMONYMPLURAL@@ download albums, novels, and software for free before breakfast. Meanwhile, student coalitions argue that copying a file harms nobody and accuse media conglomerates of hoarding human culture behind eternal tollbooths.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Captain of the Open-Torrent Civic Party",
+          "quote": "\"Information wants to be copied, not locked in a vault by corporate dinosaurs! Abolish digital copyright monopolies, legalize torrent trackers and shadow libraries outright, and let knowledge and entertainment flow freely to every home.\"",
+          "headline": "digital piracy is declared completely legal in @@NAME@@ as municipal servers begin mirroring every book ever printed",
+          "enacts_policy": "piracy_legalized",
+          "effects": {
+            "civil_rights": 35,
+            "book_publishing": -50,
+            "information_technology": 35,
+            "intelligence": 30,
+            "culture": 20,
+            "black_market": -20,
+            "economy": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chief Counsel of the Global Copyright Syndicate",
+          "quote": "\"Stealing a song is no different from stealing a tractor! Extend corporate copyright protection to nine hundred ninety-nine years, empower instant internet cutoffs for suspected downloaders, and prosecute hummed melodies in public elevators.\"",
+          "headline": "eternal corporate copyright laws unleash swift internet cutoffs on @@DEMONYMPLURAL@@ caught sharing unauthorized memes",
+          "enacts_policy": "draconian_copyright",
+          "effects": {
+            "book_publishing": 50,
+            "economy": 25,
+            "civil_rights": -45,
+            "law_enforcement": 30,
+            "culture": -25,
+            "information_technology": -20,
+            "authoritarianism": 30
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Minister of Culture",
+          "quote": "\"Both nine-century monopolies and starving authors are absurd! Shorten commercial copyright to fourteen sensible years, legalize non-commercial personal sharing, and levy a modest broadband fee distributed directly to artists based on popularity.\"",
+          "headline": "a modest broadband arts levy funds @@DEMONYM@@ writers and musicians while non-commercial file sharing becomes legal",
+          "effects": {
+            "culture": 35,
+            "book_publishing": 15,
+            "taxation": 15,
+            "civil_rights": 20,
+            "government_size": 15,
+            "information_technology": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_042",
+      "origin": "classic_nationstates",
+      "title": "Markets Plunge As Panic Grips Treasury",
+      "category": "classic_ns_economy",
+      "tags": ["classic-ns", "economy", "recession", "nationalization"],
+      "summary": "The @@CAPITAL@@ Stock Exchange bell barely stopped ringing before share prices dove off a cliff, erasing three years of paper fortunes in forty-five chaotic minutes. With factories idling, lenders hoarding @@CURRENCYPLURAL@@ under mattresses, and television pundits furiously drawing downward red arrows, @@LEADER@@ must pick an emergency economic doctrine before Monday morning.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Minister of Central Planning",
+          "quote": "\"The invisible hand has just slapped @@NAME@@ across the face! Nationalize our railways, steel mills, and flagship @@MAJORINDUSTRY@@ firms under a disciplined Five-Year Plan so production serves citizens rather than panicky stockbrokers.\"",
+          "headline": "Parliament seizes control of major factories and banks under a sweeping state economic recovery plan",
+          "effects": {
+            "government_size": 55,
+            "income_equality": 40,
+            "economy": -35,
+            "manufacturing": 25,
+            "authoritarianism": 30,
+            "welfare": 30,
+            "business_subsidization": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Fellow at the Laissez-Faire Liberty Society",
+          "quote": "\"Recessions are nature's broom sweeping away bloated enterprises! Slash corporate taxes, tear up trade barriers and labor regulations, refuse every bailout, and let borderless free markets roar back stronger than ever.\"",
+          "headline": "@@NAME@@ responds to recession by slashing regulations, demolishing customs booths, and letting failing firms sink or swim",
+          "enacts_policy": "free_trade_haven",
+          "effects": {
+            "economy": 45,
+            "economic_output": 35,
+            "government_size": -45,
+            "taxation": -35,
+            "welfare": -40,
+            "income_equality": -40
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Keynesian Chief Economist",
+          "quote": "\"When private investors freeze, the Treasury must spend with cheerful abandon! Borrow aggressively to pave bridges, expand schools, and put laid-off workers on public payrolls until shopkeepers hear cash registers ringing again.\"",
+          "headline": "a mammoth public-works spending blitz puts unemployed @@DEMONYMPLURAL@@ to work rebuilding bridges and railways",
+          "effects": {
+            "economic_output": 30,
+            "public_transport": 30,
+            "average_income": 25,
+            "taxation": 25,
+            "government_size": 30,
+            "retail": 20,
+            "economy": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Hard-Money Monetary Traditionalist",
+          "quote": "\"Paper promises caused this mess! Balance the national budget overnight through merciless spending cuts, outlaw deficit borrowing, and back every @@CURRENCY@@ in circulation with solid gold bars and aged domestic cheddar wheels.\"",
+          "headline": "drastic austerity cuts and cheese-vault currency reserves restore sober fiscal discipline across @@NAME@@",
+          "effects": {
+            "cheese_exports": 35,
+            "taxation": -20,
+            "welfare": -35,
+            "government_size": -30,
+            "economy": 15,
+            "average_income": -20
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_043",
+      "origin": "classic_nationstates",
+      "title": "Budget Day: Accountants Barely Contained",
+      "category": "classic_ns_economy",
+      "tags": ["classic-ns", "budget", "taxation", "fiscal"],
+      "summary": "It is annual budget season in @@CAPITAL@@, and clerks at the Ministry of Finance are visibly trembling with joy over fresh stacks of multi-column ledgers and newly sharpened red pencils. Following an unexpected revenue windfall from @@MAJORINDUSTRY@@, lobbyists of every stripe are elbowing one another in the hallway to tell @@LEADER@@ where every spare @@CURRENCY@@ should go.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Minister of Social Cohesion",
+          "quote": "\"A surplus simply means we haven't taxed the yacht-owning classes nearly enough yet! Hike top-bracket wealth levies and pour billions into hospitals, tuition-free universities, and spotless public parks for working families.\"",
+          "headline": "Parliament passes a steep wealth tax to lavishly expand @@NAME@@'s schools, clinics, and parks",
+          "effects": {
+            "taxation": 45,
+            "income_equality": 45,
+            "welfare": 35,
+            "public_education": 30,
+            "economy": -25,
+            "average_income": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chair of the Taxpayers' Relief Caucus",
+          "quote": "\"The government already takes too huge a slice of every honest paycheck! Return the windfall via sweeping across-the-board income and corporate tax cuts so @@DEMONYMPLURAL@@ can spend their own @@CURRENCYPLURAL@@ as they please.\"",
+          "headline": "sweeping income and corporate tax cuts spark a jubilant shopping spree across @@NAME@@",
+          "effects": {
+            "taxation": -50,
+            "economy": 40,
+            "average_income": 35,
+            "retail": 30,
+            "welfare": -30,
+            "income_equality": -25,
+            "government_size": -25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Senior Revenue Specialist",
+          "quote": "\"Why pick simple taxes when we can make accountants weep with artistic fulfillment? Replace flat rates with a gloriously intricate schedule of luxury hat duties, yacht tonnage fees, and bespoke deductions for certified artisans.\"",
+          "headline": "@@NAME@@'s accountants celebrate late into the night after Parliament passes a 4,000-page boutique tax code",
+          "effects": {
+            "government_size": 40,
+            "taxation": 20,
+            "corruption": 25,
+            "economy": -15,
+            "book_publishing": 20,
+            "basket_weaving": 20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Spokesperson for the Citizens' Dividend Movement",
+          "quote": "\"Skip the ministries and the corporate lobbyists alike! Split the treasury surplus evenly and deposit an unconditional monthly stipend directly into every citizen's account as a permanent Universal Basic Income.\"",
+          "headline": "the Treasury bypasses bureaucrats altogether to mail unconditional citizen dividend checks across @@NAME@@",
+          "enacts_policy": "universal_basic_income",
+          "effects": {
+            "welfare": 45,
+            "income_equality": 35,
+            "average_income": 25,
+            "taxation": 20,
+            "retail": 25,
+            "economic_output": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_044",
+      "origin": "classic_nationstates",
+      "title": "Gilded Palaces Beside Cardboard Shanties",
+      "category": "classic_ns_economy",
+      "tags": ["classic-ns", "inequality", "welfare", "ubi"],
+      "summary": "Visiting diplomats from @@REGION@@ couldn't help noticing that @@CAPITAL@@'s newest diamond-encrusted penthouse towers cast long shadows directly over sprawling tent encampments where jobless laborers warm beans over tin cans. Columnists warn that social inequality has reached deeply embarrassing levels, leaving @@LEADER@@ to decide between radical generosity and tough-love austerity.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Director of the Universal Stipend Commission",
+          "quote": "\"Poverty is just a lack of cash, so hand people cash! Guarantee every adult @@DEMONYM@@ a generous Universal Basic Income—no humiliating forms, no bureaucratic gatekeepers, and no more starving artists or destitute retirees.\"",
+          "headline": "every citizen in @@NAME@@ begins receiving an unconditional universal basic income straight from the Treasury",
+          "enacts_policy": "universal_basic_income",
+          "effects": {
+            "welfare": 60,
+            "income_equality": 50,
+            "compassion": 40,
+            "taxation": 40,
+            "economy": -20,
+            "culture": 20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Hard-Nosed Industrialist",
+          "quote": "\"Handouts breed lethargy! Scrap cash welfare checks altogether, institute an Austere Workfare Regime requiring forty hours of municipal street-sweeping for basic soup vouchers, and reward go-getters who pull themselves up by their bootstraps.\"",
+          "headline": "cash welfare checks are abolished in @@NAME@@ in favor of strict workfare brigades and hustle seminars",
+          "enacts_policy": "austere_workfare",
+          "effects": {
+            "welfare": -60,
+            "economy": 35,
+            "economic_output": 30,
+            "income_equality": -45,
+            "compassion": -45,
+            "taxation": -25,
+            "crime": 20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Labor Union Federation Chief",
+          "quote": "\"People don't want charity or workhouses—they want dignified paychecks! Guarantee every unemployed citizen a living-wage job repairing railways, planting forests, and staffing underfunded community clinics.\"",
+          "headline": "a federal job guarantee puts unemployed @@DEMONYMPLURAL@@ to work refurbishing clinics and planting municipal forests",
+          "effects": {
+            "welfare": 35,
+            "average_income": 30,
+            "income_equality": 30,
+            "government_size": 35,
+            "eco_friendliness": 20,
+            "taxation": 25,
+            "economy": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Eccentric Socialite Philanthropist",
+          "quote": "\"Why sully the tax code when vanity works wonders? Publish an official National Generosity Leaderboard and hand out golden aristocratic titles to whichever billionaires donate the largest fortunes to housing charities.\"",
+          "headline": "wealthy @@DEMONYM@@ tycoons compete furiously for state-issued Duke of Soup Kitchens titles",
+          "effects": {
+            "compassion": 20,
+            "culture": 25,
+            "welfare": 15,
+            "corruption": 20,
+            "income_equality": -15,
+            "economy": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_045",
+      "origin": "classic_nationstates",
+      "title": "Cheap Foreign Sedans Flood The Showrooms",
+      "category": "classic_ns_economy",
+      "tags": ["classic-ns", "trade", "tariffs", "autos"],
+      "summary": "Domestic carmakers in @@NAME@@ are sounding the klaxon as sleek, suspiciously affordable sedans shipped in from rival nations across @@REGION@@ dominate local dealerships. Assembly-line workers threaten to blockade the main port unless @@LEADER@@ acts, while thrift-minded shoppers insist they shouldn't have to overpay for rattletrap homegrown hatchbacks.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, President of the United Auto Assemblers",
+          "quote": "\"Foreign factories are undercutting our proud mechanics! Erect a towering Protectionist Tariff Wall on imported vehicles, steel, and consumer goods so every @@DEMONYM@@ family buys sturdy home-built machinery.\"",
+          "headline": "steep protectionist tariffs wall off @@NAME@@'s ports to shield domestic carmakers and factories",
+          "enacts_policy": "protectionist_tariffs",
+          "effects": {
+            "automobile_manufacturing": 50,
+            "manufacturing": 40,
+            "patriotism": 25,
+            "economy": -25,
+            "average_income": -20,
+            "retail": -25,
+            "black_market": 20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chair of the Free Ports Chamber of Commerce",
+          "quote": "\"Tariffs are just a sneaky tax on every family's budget! Demolish our customs booths, embrace Zero-Tariff Free Trade across @@REGION@@, and let our economy focus on sectors where @@NAME@@ actually shines.\"",
+          "headline": "customs booths are dismantled as @@NAME@@ opens its borders to tariff-free global trade",
+          "enacts_policy": "free_trade_haven",
+          "effects": {
+            "economy": 50,
+            "retail": 35,
+            "average_income": 30,
+            "automobile_manufacturing": -45,
+            "manufacturing": -30,
+            "patriotism": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Minister of Industry",
+          "quote": "\"Don't start a trade war—just cheat politely like everyone else! Keep tariffs modest, hand our domestic automakers generous taxpayer modernization grants, and require every government ministry to drive locally assembled sedans.\"",
+          "headline": "taxpayer modernization subsidies and fleet contracts keep @@NAME@@'s embattled car factories humming",
+          "effects": {
+            "automobile_manufacturing": 35,
+            "business_subsidization": 45,
+            "taxation": 20,
+            "corruption": 15,
+            "economy": -10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Urban Transit Visionary",
+          "quote": "\"Who cares who builds private cars when private cars are obsolete? Outlaw personal automobile ownership altogether and retool our idle auto plants to manufacture world-class commuter locomotives and sturdy cargo bicycles.\"",
+          "headline": "@@NAME@@ bans private cars and converts its struggling auto factories into commuter-rail workshops",
+          "enacts_policy": "no_private_cars",
+          "effects": {
+            "public_transport": 50,
+            "automobile_manufacturing": -55,
+            "manufacturing": 20,
+            "eco_friendliness": 40,
+            "civil_rights": -20
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_046",
+      "origin": "classic_nationstates",
+      "title": "Glowing Promises In The Energy Debate",
+      "category": "classic_ns_economy",
+      "tags": ["classic-ns", "nuclear", "energy", "environment"],
+      "summary": "Rolling brownouts have darkened @@CAPITAL@@ twice this month as surging power demand from factories and homes outstrips @@NAME@@'s aging coal turbines. Atomic engineers are waving blueprints for sleek next-generation fission plants, while anti-nuclear marchers dressed as three-eyed @@ANIMALPLURAL@@ warn that one clumsy technician could turn the countryside into an illuminated wasteland.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Director of the Atomic Energy Authority",
+          "quote": "\"Uranium gives us boundless, carbon-free electricity around the clock! Fast-track a fleet of gleaming nuclear power stations across @@NAME@@, retire the soot-belching coal boilers, and enjoy the cheapest kilowatt-hours in @@REGION@@.\"",
+          "headline": "sleek new nuclear reactors hum to life across @@NAME@@, flooding the grid with cheap zero-carbon power",
+          "enacts_policy": "nuclear_energy_expansion",
+          "effects": {
+            "scientific_advancement": 45,
+            "economy": 35,
+            "manufacturing": 30,
+            "eco_friendliness": 35,
+            "environmental_beauty": -15,
+            "safety": -10
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Leader of the Citizens Against Glowing Milk",
+          "quote": "\"One meltdown ruins the neighborhood for ten thousand years! Impose a permanent Anti-Nuclear Moratorium nationwide, dismantle existing reactors, and blanket our hilltops and rooftops with peaceful wind turbines and solar panels.\"",
+          "headline": "nuclear fission is permanently outlawed in @@NAME@@ as wind turbines sprout across every hillside",
+          "enacts_policy": "anti_nuclear_moratorium",
+          "effects": {
+            "environmental_beauty": 35,
+            "eco_friendliness": 25,
+            "safety": 25,
+            "scientific_advancement": -25,
+            "manufacturing": -25,
+            "economy": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Chairman of the Deep Seam Coal & Oil Guild",
+          "quote": "\"Why gamble on exotic atoms or fickle breezes when there's a billion tons of honest black coal sitting right beneath our boots? Approve new strip mines and gas turbines immediately—and hang the soot!\"",
+          "headline": "booming coal mines and roaring fossil-fuel plants banish blackouts while coating @@CAPITAL@@ in industrial soot",
+          "effects": {
+            "mining": 55,
+            "economy": 30,
+            "manufacturing": 25,
+            "eco_friendliness": -55,
+            "environmental_beauty": -50,
+            "health": -30
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Minister of Civic Temperance",
+          "quote": "\"We don't have an energy shortage; we have a decadence problem! Keep our modest grid untouched, outlaw neon signs and tumble dryers, and institute mandatory candlelit evenings after nine o'clock.\"",
+          "headline": "nightly electricity curfews plunge @@NAME@@ into romantic candlelit austerity after nine o'clock",
+          "effects": {
+            "eco_friendliness": 35,
+            "authoritarianism": 30,
+            "civil_rights": -25,
+            "economic_output": -35,
+            "culture": 15,
+            "retail": -25
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_047",
+      "origin": "classic_nationstates",
+      "title": "Workers Walk Out Over Poverty Pay",
+      "category": "classic_ns_economy",
+      "tags": ["classic-ns", "wages", "labor", "unions"],
+      "summary": "Thousands of café baristas, warehouse packers, and retail clerks have walked off the job in @@CAPITAL@@, waving placards noting that forty hours of full-time toil no longer pays for a studio apartment without a roommate and a leaky ceiling. Small-business owners counter that forcing higher wages will bankrupt every corner bakery overnight.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, General Secretary of the Amalgamated Trades Union",
+          "quote": "\"If a business can only survive on poverty wages, it has no business surviving! Double the national minimum wage, index it automatically to inflation, and send labor inspectors to fine any boss who skims a single @@CURRENCY@@.\"",
+          "headline": "a sweeping minimum-wage hike boosts @@DEMONYM@@ paychecks while fast-food menus quietly double in price",
+          "effects": {
+            "average_income": 45,
+            "income_equality": 45,
+            "welfare": 20,
+            "retail": -25,
+            "economy": -20,
+            "business_subsidization": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Director of the Enterprise Freedom Forum",
+          "quote": "\"Wage floors simply price teenagers and rookies out of the labor market! Abolish the statutory minimum wage completely so consenting workers and employers can negotiate whatever hourly sum clears the market.\"",
+          "headline": "Parliament abolishes the minimum wage altogether, prompting immediate bidding wars for entry-level labor",
+          "effects": {
+            "economy": 40,
+            "retail": 30,
+            "manufacturing": 25,
+            "income_equality": -50,
+            "average_income": -35,
+            "compassion": -30
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Minister of Commerce",
+          "quote": "\"Let's split the bill between bosses and the Treasury. Raise minimum wages moderately while rolling out a generous earned-income tax credit for low-wage workers and payroll relief for independent mom-and-pop shops.\"",
+          "headline": "working-class tax credits and modest wage hikes end @@CAPITAL@@'s retail strike",
+          "effects": {
+            "average_income": 25,
+            "income_equality": 25,
+            "welfare": 20,
+            "business_subsidization": 20,
+            "taxation": 20,
+            "economic_output": -10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Hospitality Conglomerate Lobbyist",
+          "quote": "\"Why burden employers with fixed wages when customers love showing gratitude? Legalize sub-minimum tipped wages across every service sector—from delivery drivers to hospital receptionists—and let cheerful hustle pay the rent!\"",
+          "headline": "touchscreen tip jars appear everywhere from coffee carts to municipal tax offices across @@NAME@@",
+          "effects": {
+            "retail": 25,
+            "pizza_delivery": 25,
+            "income_equality": -30,
+            "average_income": -15,
+            "culture": -20,
+            "economy": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_048",
+      "origin": "classic_nationstates",
+      "title": "Billionaires Register Yachts As Sovereign Islands",
+      "category": "classic_ns_economy",
+      "tags": ["classic-ns", "taxes", "corporations", "corruption"],
+      "summary": "A sensational leak of legal filings has revealed that @@NAME@@'s dozen largest corporations officially operate out of a single sunlit broom closet on a tropical reef, paying less annual income tax than a junior postman. Outraged taxpayers are picketing outside the Ministry of Finance while corporate lawyers calmly remind @@LEADER@@ that capital owns a passport.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chief Prosecutor of the Revenue Crimes Unit",
+          "quote": "\"Freeze their domestic bank accounts before their lawyers finish lunch! Impose a punitive forty-percent exit tax on offshore shell transfers, seize hidden yachts, and lock tax-dodging board members in un-air-conditioned cells.\"",
+          "headline": "revenue agents impound luxury yachts and slap punishing exit taxes on @@NAME@@'s offshore shell companies",
+          "effects": {
+            "taxation": 45,
+            "income_equality": 40,
+            "corruption": -35,
+            "law_enforcement": 30,
+            "economy": -30,
+            "authoritarianism": 20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Managing Director of Sovereign Trust Consultants",
+          "quote": "\"If you can't beat the tropical reefs, become the reef! Slash @@NAME@@'s corporate tax rate to a flat one percent, guarantee banking secrecy, and watch every tycoon in @@REGION@@ park their headquarters—and their spending money—right here.\"",
+          "headline": "@@NAME@@ slashes corporate taxes to one percent, turning @@CAPITAL@@ into @@REGION@@'s premier banking haven",
+          "effects": {
+            "economy": 50,
+            "taxation": -45,
+            "corruption": 40,
+            "income_equality": -40,
+            "business_subsidization": 25,
+            "foreign_aid": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Minister of Foreign Affairs and Trade",
+          "quote": "\"Unilateral crackdowns just chase firms next door. Lead a regional treaty across @@REGION@@ establishing a binding minimum corporate tax and a public registry showing exactly who owns every shell company.\"",
+          "headline": "a sweeping regional transparency treaty closes offshore shell-company loopholes across @@REGION@@",
+          "effects": {
+            "corruption": -30,
+            "taxation": 20,
+            "income_equality": 20,
+            "government_size": 15,
+            "economy": -10,
+            "political_freedom": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_049",
+      "origin": "classic_nationstates",
+      "title": "Chalkboards Crumble As Private Academies Circle",
+      "category": "classic_ns_society",
+      "tags": ["classic-ns", "education", "privatization", "youth"],
+      "summary": "Public school roofs in @@NAME@@ are leaking onto forty-year-old geography textbooks that still list vanished empires, while gleaming corporate academy chains are offering to take over entire school districts for a 'modest management fee.' Teachers' unions and free-market reformers are shouting over one another outside @@LEADER@@'s office.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, President of the National Educators' Union",
+          "quote": "\"Classrooms are a civic birthright, not a franchise opportunity! Ban for-profit K-12 academies, double teacher salaries, shrink class sizes, and build gleaming public libraries stocked with fresh books in every neighborhood.\"",
+          "headline": "Parliament bans for-profit schools and floods @@NAME@@'s public classrooms with new funding and textbooks",
+          "effects": {
+            "public_education": 60,
+            "intelligence": 40,
+            "ignorance": -35,
+            "book_publishing": 30,
+            "taxation": 35,
+            "income_equality": 25,
+            "economy": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, CEO of EduCorp Synergy Academies",
+          "quote": "\"State monopolies produce rusty desks and bored graduates! Auction off the entire public school system to competing private franchises, let sponsors plaster logos on gymnasium floors, and slash the education ministry to three interns.\"",
+          "headline": "corporate franchises buy out @@NAME@@'s public schools and rename algebra classes after soft-drink sponsors",
+          "effects": {
+            "public_education": -60,
+            "economy": 35,
+            "taxation": -35,
+            "government_size": -35,
+            "income_equality": -45,
+            "beverage_sales": 20,
+            "ignorance": 25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Education Policy Reformer",
+          "quote": "\"Keep public funding universal, but hand the money directly to parents as portable school vouchers. Whether families choose a neighborhood public school, a Montessori collective, or a rigorous charter academy, competition will raise everyone's standards.\"",
+          "headline": "universal parent school vouchers ignite fierce competition between public classrooms and boutique academies",
+          "effects": {
+            "public_education": -15,
+            "intelligence": 25,
+            "civil_rights": 20,
+            "economy": 15,
+            "income_equality": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Master of the Guild of Trades and Crafts",
+          "quote": "\"We're wasting six years teaching teenagers obscure poetry when half of them want to build cabinets and fix engines! End compulsory classroom schooling at fourteen and channel youths into paid apprenticeships in @@MAJORINDUSTRY@@ and artisan crafts.\"",
+          "headline": "@@DEMONYM@@ teenagers trade high-school algebra for paid apprenticeships on factory floors and wicker studios",
+          "effects": {
+            "public_education": -35,
+            "manufacturing": 35,
+            "basket_weaving": 30,
+            "economic_output": 25,
+            "ignorance": 30,
+            "intelligence": -20
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_050",
+      "origin": "classic_nationstates",
+      "title": "Bargain Sneakers Stitched On Starvation Wages",
+      "category": "classic_ns_economy",
+      "tags": ["classic-ns", "trade", "labor", "manufacturing"],
+      "summary": "An undercover exposé has embarrassed @@CAPITAL@@'s fashion district after revealing that popular half-price jackets and sneakers are assembled in windowless sweatshops—both in unregulated overseas factories and in two suspiciously quiet industrial parks right inside @@NAME@@'s own export zone. Human-rights campaigners and bargain-hunting shoppers are bracing for @@LEADER@@'s verdict.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Director of the Fair Labor Alliance",
+          "quote": "\"Cheap shirts drenched in misery are a moral disgrace! Slap punitive Protectionist Tariffs on goods from nations lacking strict labor codes, outlaw domestic export-zone loopholes, and require union wage compliance on every stitch.\"",
+          "headline": "steep ethical tariffs bar sweatshop imports from @@NAME@@ while inspectors enforce strict workplace standards",
+          "enacts_policy": "protectionist_tariffs",
+          "effects": {
+            "compassion": 40,
+            "income_equality": 30,
+            "safety": 25,
+            "manufacturing": 25,
+            "retail": -30,
+            "economy": -25,
+            "average_income": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chairman of the Global Supply Chain Council",
+          "quote": "\"Look at the big picture: factory jobs beat subsistence farming, and affordable clothing stretches every @@DEMONYM@@ family's paycheck! Tear down trade barriers, expand our tax-free export zones, and let global commerce do its magic.\"",
+          "headline": "deregulated export zones and open borders flood @@NAME@@'s malls with ultra-cheap apparel and roaring factory output",
+          "enacts_policy": "free_trade_haven",
+          "effects": {
+            "economy": 45,
+            "economic_output": 40,
+            "retail": 35,
+            "compassion": -45,
+            "safety": -30,
+            "income_equality": -35
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Consumer Advocacy Spokesperson",
+          "quote": "\"Don't wreck trade with blunt tariffs, and don't look away either. Mandate bold front-of-tag supply-chain transparency labels showing worker hourly pay and factory conditions, then let informed @@DEMONYM@@ shoppers vote with their wallets.\"",
+          "headline": "mandatory factory-wage labels on every garment turn shopping trips in @@CAPITAL@@ into tense moral quizzes",
+          "effects": {
+            "civil_rights": 20,
+            "compassion": 20,
+            "intelligence": 15,
+            "retail": -10,
+            "culture": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_051",
+      "origin": "classic_nationstates",
+      "title": "Toothaches And Existential Dread Overwhelm Clinics",
+      "category": "classic_ns_healthcare",
+      "tags": ["classic-ns", "healthcare", "dental", "mental-health"],
+      "summary": "While broken arms are reasonably well tended across @@NAME@@, citizens complain that teeth and minds are treated like optional luxury accessories—leaving thousands quietly chewing on one side of their mouths while spiralling into untreated burnout. Dentists, therapists, and budget hawks have assembled outside Parliament to press their case before @@LEADER@@.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, President of the Psychologists' and Dentists' Guild",
+          "quote": "\"A jawbone and a brain are still part of the human body! Fold full dental care, eyeglasses, and unlimited talk therapy into a comprehensive Universal State Healthcare guarantee—free at the point of service for every @@DEMONYM@@.\"",
+          "headline": "free universal dental, optical, and mental-health clinics open on every corner across @@NAME@@",
+          "enacts_policy": "universal_healthcare",
+          "effects": {
+            "public_healthcare": 55,
+            "health": 45,
+            "lifespan": 25,
+            "compassion": 30,
+            "taxation": 35,
+            "government_size": 30,
+            "economy": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Founder of SmileSubscription & MindApp Inc.",
+          "quote": "\"State therapy waitlists are depressing in themselves! Deregulate the medical sector into a brisk Privatized Healthcare Market where budget walk-in dental booths and venture-backed wellness apps compete for every customer.\"",
+          "headline": "private walk-in molar booths and subscription therapy apps proliferate under @@NAME@@'s deregulated healthcare market",
+          "enacts_policy": "private_healthcare_market",
+          "effects": {
+            "public_healthcare": -50,
+            "economy": 35,
+            "information_technology": 25,
+            "taxation": -25,
+            "income_equality": -35,
+            "health": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Commissioner of Preventive Hygiene",
+          "quote": "\"Prevention beats root canals every single time! Double fluoride levels in every municipal reservoir, require employers to provide silent nap rooms and afternoon tea breaks, and fund free checkups strictly for children and pensioners.\"",
+          "headline": "fluoridated reservoirs and mandatory workplace nap rooms trim cavities and nervous breakdowns across @@NAME@@",
+          "effects": {
+            "health": 30,
+            "public_healthcare": 15,
+            "beverage_sales": 15,
+            "economic_output": -15,
+            "government_size": 15,
+            "civil_rights": -10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_052",
+      "origin": "classic_nationstates",
+      "title": "Commuters Vault Turnstiles In Fare Revolt",
+      "category": "classic_ns_economy",
+      "tags": ["classic-ns", "transit", "strike", "infrastructure"],
+      "summary": "Following a thirty-percent subway fare hike to cover chronic rail deficits, furious @@CAPITAL@@ commuters have organized a citywide turnstile-jumping campaign—while sympathetic train conductors have parked half the fleet across the central junction in solidarity. With office workers hiking six miles to work, @@LEADER@@ must rescue public transit from meltdown.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Spokesperson for the Fare-Free Transit Coalition",
+          "quote": "\"Public transit is a civic utility like sidewalks, not a toll-collecting cash cow! Rip out every turnstile, make every bus, tram, and commuter train completely free to ride, and bill the cost to corporate property taxes and downtown parking levies.\"",
+          "headline": "turnstiles are dismantled across @@NAME@@ as all public buses and trains become permanently free to ride",
+          "effects": {
+            "public_transport": 55,
+            "eco_friendliness": 30,
+            "income_equality": 30,
+            "taxation": 30,
+            "automobile_manufacturing": -25,
+            "government_size": 25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, CEO of IronRail Privatization Group",
+          "quote": "\"Subsidized state railways always bleed money and coddle unions! Sell the entire network to private rail operators, unleash surge-priced express carriages, and hire brisk private security guards to prosecute every single fare-evader.\"",
+          "headline": "privatized rail lines introduce surge-priced rush-hour tickets and brisk fare-enforcement patrols",
+          "effects": {
+            "public_transport": -25,
+            "economy": 30,
+            "law_enforcement": 25,
+            "taxation": -20,
+            "income_equality": -30,
+            "crime": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Chairman of the Motorists' Freedom Alliance",
+          "quote": "\"Why keep throwing good @@CURRENCYPLURAL@@ at rattling, strike-prone trains? Shutter the money-losing rail lines, convert old track beds into sleek expressways, and subsidize affordable private cars so commuters never rely on a timetable again.\"",
+          "headline": "commuter train lines are paved into expressways as @@NAME@@ doubles down on subsidized private car ownership",
+          "enacts_policy": "highway_car_mandate",
+          "effects": {
+            "public_transport": -55,
+            "automobile_manufacturing": 50,
+            "eco_friendliness": -40,
+            "environmental_beauty": -30,
+            "business_subsidization": 25,
+            "economy": 15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Municipal Transit Auditor",
+          "quote": "\"Keep fares reasonable for ordinary workers, grant free passes to students and seniors, and fund rail maintenance by letting the transit authority build high-density shopping arcades and apartments directly atop every train station.\"",
+          "headline": "bustling shops and apartments built atop subway stations stabilize @@NAME@@'s transit budget without raising fares",
+          "effects": {
+            "public_transport": 35,
+            "retail": 25,
+            "economy": 20,
+            "eco_friendliness": 15,
+            "government_size": 10,
+            "environmental_beauty": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_053",
+      "origin": "classic_nationstates",
+      "title": "Treasury Chief Bets The National Piggybank",
+      "category": "classic_ns_economy",
+      "tags": ["classic-ns", "finance", "sovereign-fund", "economy"],
+      "summary": "Thanks to years of brisk @@MAJORINDUSTRY@@ royalties, @@NAME@@'s sovereign wealth fund now holds a mountainous vault of spare @@CURRENCYPLURAL@@. However, parliamentary auditors nearly fainted upon discovering that the fund's ambitious young manager wants to move the entire national nest egg out of sleepy government bonds and into leveraged tech derivatives and speculative foreign mines.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chief Investment Daredevil",
+          "quote": "\"Playing it safe is for timid pensioners! Let my trading desk leverage the sovereign fund across frontier tech startups, emerging-market futures, and high-stakes options—we'll either triple @@NAME@@'s wealth or provide @@REGION@@ with a magnificent cautionary tale.\"",
+          "headline": "@@NAME@@'s sovereign wealth fund dives headfirst into leveraged derivatives and high-stakes global speculation",
+          "effects": {
+            "economy": 40,
+            "gambling": 35,
+            "information_technology": 30,
+            "corruption": 25,
+            "safety": -20,
+            "ideological_radicality": 25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Senior Treasury Actuary",
+          "quote": "\"Public reserves are not poker chips! Fire the wunderkind, lock our sovereign fund into boring, ultra-safe sovereign bonds and domestic power grids, and mandate that only modest interest earnings may ever touch the annual budget.\"",
+          "headline": "sober treasury rules lock @@NAME@@'s sovereign wealth fund into cautious bonds and domestic infrastructure",
+          "effects": {
+            "economy": 20,
+            "public_transport": 20,
+            "corruption": -25,
+            "safety": 20,
+            "gambling": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Populist Backbencher",
+          "quote": "\"Politicians and bankers will inevitably squander any pile of cash left lying around! Liquidate half the sovereign fund right now and mail every household in @@NAME@@ an immediate, tax-free celebration check.\"",
+          "headline": "the Treasury liquidates half the sovereign reserve to mail surprise windfall checks to every @@DEMONYM@@ household",
+          "effects": {
+            "average_income": 40,
+            "retail": 40,
+            "beverage_sales": 25,
+            "income_equality": 25,
+            "economy": -25,
+            "government_size": -20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Minister of Conservation",
+          "quote": "\"True national wealth is green, not paper! Redirect the entire sovereign portfolio out of extractive conglomerates and exclusively into reforestation, river restoration, and clean-energy startups.\"",
+          "headline": "@@NAME@@'s sovereign wealth fund divests from smokestacks to bankroll vast new national forests and clean energy",
+          "effects": {
+            "eco_friendliness": 45,
+            "environmental_beauty": 40,
+            "trout_fishing": 25,
+            "mining": -30,
+            "economy": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_054",
+      "origin": "classic_nationstates",
+      "title": "Rockets On The Pad, Soup Kitchens Empty",
+      "category": "classic_ns_economy",
+      "tags": ["classic-ns", "space", "science", "budget"],
+      "summary": "Aerospace engineers at @@NAME@@'s fledgling cosmodrome have unveiled an awe-inspiring lunar rocket topped with a ceremonial bronze @@ANIMAL@@—along with a price tag that made the Treasury Secretary spill lukewarm coffee over the national ledger. Dreamers hail humanity's greatest adventure, while poverty advocates point out that several rural towns still lack paved sidewalks.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chief Administrator of the National Space Agency",
+          "quote": "\"Destiny awaits beyond the stratosphere! Fund a glorious state-run lunar base and orbital laboratory so @@DEMONYM@@ scientists lead @@REGION@@ in rocketry, materials science, and celestial prestige.\"",
+          "headline": "roaring state rockets carry the @@DEMONYM@@ flag and a ceremonial bronze @@ANIMAL@@ toward lunar orbit",
+          "effects": {
+            "scientific_advancement": 60,
+            "patriotism": 35,
+            "manufacturing": 30,
+            "intelligence": 25,
+            "taxation": 35,
+            "welfare": -25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Eccentric Tech Billionaire",
+          "quote": "\"Government rockets move at the speed of committee minutes! Lease the launchpads to private billionaire space ventures, offer asteroid-mining property deeds, and let competitive private enterprise colonize orbit on its own dime.\"",
+          "headline": "eccentric private rocket barons lease @@NAME@@'s launchpads to race for commercial asteroid-mining rights",
+          "effects": {
+            "scientific_advancement": 40,
+            "economy": 35,
+            "mining": 30,
+            "information_technology": 25,
+            "income_equality": -30,
+            "government_size": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Chair of the Earth First Social Coalition",
+          "quote": "\"Space is an airless, freezing rock, and we have real citizens needing food, roofs, and doctors right down here! Mothball the launchpad, scrap the rocket budget, and redirect every single @@CURRENCY@@ to earthly healthcare and housing.\"",
+          "headline": "@@NAME@@ mothballs its space program to funnel billions into earthly clinics, schools, and soup kitchens",
+          "effects": {
+            "welfare": 45,
+            "public_healthcare": 30,
+            "compassion": 30,
+            "scientific_advancement": -40,
+            "patriotism": -20,
+            "manufacturing": -20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, General of the Strategic Air Command",
+          "quote": "\"Scientific telescopes are lovely, @@LEADER@@, but whoever holds the high ground owns the battlefield! Reassign the entire rocket budget to military reconnaissance satellites and orbital kinetic-defense platforms.\"",
+          "headline": "the military hijacks @@NAME@@'s space program to deploy gleaming orbital spy and defense satellites",
+          "effects": {
+            "weaponization": 50,
+            "arms_manufacturing": 45,
+            "scientific_advancement": 25,
+            "pacifism": -50,
+            "patriotism": 25,
+            "taxation": 25
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_055",
+      "origin": "classic_nationstates",
+      "title": "Smokestacks Under Fire From Carbon Counters",
+      "category": "classic_ns_economy",
+      "tags": ["classic-ns", "climate", "carbon-tax", "industry"],
+      "summary": "A towering yellow haze hovering over @@NAME@@'s industrial belt has prompted climatologists to urge an immediate price on every ton of greenhouse gas belched into the sky. Steel barons and refinery bosses warn that a carbon levy will send factories fleeing across @@REGION@@, leaving @@LEADER@@ choking on competing projections.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Minister of the Environment",
+          "quote": "\"Polluters have used our atmosphere as a free rubbish dump for a century! Impose a steep, escalating carbon tax on every smokestack, refinery, and coal mine, and rebate the revenue directly to green-minded households.\"",
+          "headline": "a steep nationwide carbon tax forces @@NAME@@'s heavy factories to scrub their smokestacks or pay through the nose",
+          "effects": {
+            "eco_friendliness": 55,
+            "environmental_beauty": 40,
+            "taxation": 30,
+            "manufacturing": -35,
+            "mining": -40,
+            "health": 25,
+            "economy": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chief Grid Architect",
+          "quote": "\"Punitive taxes just make manufacturing expensive without inventing cheaper power! Skip the carbon levy and launch an all-out Nuclear Energy Expansion so clean, abundant fission electricity makes fossil boilers obsolete on price alone.\"",
+          "headline": "@@NAME@@ skips carbon taxes in favor of a rapid nuclear-reactor rollout to decarbonize heavy industry",
+          "enacts_policy": "nuclear_energy_expansion",
+          "effects": {
+            "scientific_advancement": 45,
+            "eco_friendliness": 40,
+            "manufacturing": 25,
+            "economy": 25,
+            "mining": -20,
+            "government_size": 20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Chairman of the Heavy Forges Association",
+          "quote": "\"Smog is simply the perfume of prosperity! Reject carbon taxes altogether, tear up fussy emissions caps, and hand our steelworks, mines, and freight fleets unrestricted licenses to crank production to eleven.\"",
+          "headline": "deregulated smokestacks roar day and night across @@NAME@@ as industrial output surges beneath sepia skies",
+          "effects": {
+            "manufacturing": 50,
+            "mining": 45,
+            "economic_output": 35,
+            "eco_friendliness": -60,
+            "environmental_beauty": -55,
+            "health": -30
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Derivatives Exchange President",
+          "quote": "\"Turn pollution into an exciting financial instrument! Cap total emissions modestly, auction tradable carbon credits on the @@CAPITAL@@ exchange, and let nimble commodity brokers figure out which factories clean up first.\"",
+          "headline": "financial brokers in @@CAPITAL@@ grow wildly wealthy trading carbon-credit futures on a bustling new exchange",
+          "effects": {
+            "eco_friendliness": 25,
+            "economy": 25,
+            "corruption": 20,
+            "gambling": 15,
+            "manufacturing": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_056",
+      "origin": "classic_nationstates",
+      "title": "One Megastore Swallows Every Corner Shop",
+      "category": "classic_ns_economy",
+      "tags": ["classic-ns", "monopoly", "retail", "antitrust"],
+      "summary": "OmniMart Superstores—a sprawling conglomerate whose warehouse outlets now sell groceries, tractors, wedding gowns, and coffins under one fluorescent roof—has quietly acquired its last three regional rivals. Independent shopkeepers along @@CAPITAL@@'s high street are locking up their storefronts in tears, yet budget-conscious families adore buying socks by the pallet for pennies.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Commissioner of Antitrust Enforcement",
+          "quote": "\"A market of one is no market at all! Unleash our trust-busters to shatter OmniMart into a dozen competing regional chains, cap single-firm market share at twenty percent, and outlaw predatory below-cost pricing.\"",
+          "headline": "trust-busters shatter @@NAME@@'s dominant retail megacorp into a dozen feuding regional chains",
+          "effects": {
+            "income_equality": 30,
+            "economy": 15,
+            "retail": -20,
+            "corruption": -25,
+            "business_subsidization": -20,
+            "government_size": 20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Senior Vice President of OmniMart Logistics",
+          "quote": "\"Big means efficient, and efficient means cheap groceries for @@POPULATION@@ @@DEMONYMPLURAL@@! Stay out of our mergers, waive municipal zoning limits for supercenters, and let superior logistics win fair and square.\"",
+          "headline": "towering OmniMart megastores swallow @@NAME@@'s high streets while slashing everyday household prices",
+          "effects": {
+            "retail": 55,
+            "economy": 35,
+            "average_income": 15,
+            "culture": -30,
+            "income_equality": -35,
+            "corruption": 25,
+            "basket_weaving": -25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Minister of State Distribution",
+          "quote": "\"If one company already runs the entire supply chain, why leave the profits in private pockets? Nationalize OmniMart into the People's Universal Provisioning Bureau and guarantee uniform, state-fixed prices from coast to coast.\"",
+          "headline": "the state nationalizes @@NAME@@'s largest retail chain into an austere network of uniform provisioning halls",
+          "effects": {
+            "government_size": 50,
+            "income_equality": 35,
+            "retail": -40,
+            "economy": -35,
+            "authoritarianism": 25,
+            "black_market": 25
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Chair of the Independent Guild of Shopkeepers",
+          "quote": "\"Leave the giant standing if shoppers love it, but level the sidewalk! Slap a hefty big-box square-footage tax on megastores and channel every @@CURRENCY@@ into grants for family bakeries, independent bookshops, and artisanal wicker boutiques.\"",
+          "headline": "big-box floor-space taxes bankroll a vibrant renaissance of neighborhood bookshops and artisanal stalls",
+          "effects": {
+            "culture": 35,
+            "book_publishing": 30,
+            "basket_weaving": 30,
+            "retail": -10,
+            "taxation": 15,
+            "business_subsidization": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_057",
+      "origin": "classic_nationstates",
+      "title": "Marble-Floored Megabanks Beg For A Lifeline",
+      "category": "classic_ns_economy",
+      "tags": ["classic-ns", "banks", "bailout", "finance"],
+      "summary": "After cheerfully lending mountains of @@CURRENCYPLURAL@@ to speculative ostrich farms and underwater condominium schemes, @@NAME@@'s three largest commercial banks have marched up to the Treasury steps announcing they will run out of cash by Friday afternoon. If the ATMs go dark, payrolls across @@FULLNAME@@ will freeze—yet furious citizens note the bank executives still arrived in chauffeured limousines.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Governor of the Central Reserve",
+          "quote": "\"Moral outrage won't unfreeze the nation's payroll system! Wire an unconditional emergency bailout to keep every megabank solvent, reassure jittery international creditors, and hold a polite committee hearing once markets calm down.\"",
+          "headline": "billions in taxpayer bailouts rescue @@NAME@@'s reckless megabanks while executives quietly pocket retention bonuses",
+          "effects": {
+            "economy": 35,
+            "business_subsidization": 55,
+            "corruption": 40,
+            "income_equality": -40,
+            "taxation": 25,
+            "political_freedom": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chair of the Free-Market Discipline Society",
+          "quote": "\"Capitalism without bankruptcy is like @@FAITH@@ without consequences! Refuse every single bailout, let insolvent banks be auctioned off for scrap, and prosecute fraudulent loan officers to the fullest extent of the law.\"",
+          "headline": "insolvent megabanks collapse in dramatic fashion as @@NAME@@ refuses bailouts and marches executives to court",
+          "effects": {
+            "corruption": -45,
+            "business_subsidization": -45,
+            "law_enforcement": 30,
+            "economy": -35,
+            "average_income": -25,
+            "ideological_radicality": 25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Minister of Public Banking",
+          "quote": "\"If taxpayers are picking up the tab, taxpayers should keep the keys! Wipe out private bank shareholders, seize the failed institutions outright, and merge them into a dull, scandal-free National Postal Savings Bank.\"",
+          "headline": "the Treasury seizes @@NAME@@'s failing megabanks and folds them into a stolid public postal bank",
+          "effects": {
+            "government_size": 45,
+            "income_equality": 30,
+            "corruption": -25,
+            "economy": -20,
+            "safety": 20,
+            "business_subsidization": -25
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Financial Crisis Mediator",
+          "quote": "\"Protect ordinary citizens without rewarding reckless gamblers. Insure every household checking account and small-business payroll in full, force bondholders to eat the losses, and impose strict leverage caps on every surviving lender.\"",
+          "headline": "emergency depositor protections shield @@DEMONYM@@ savers while reckless bank shareholders absorb heavy losses",
+          "effects": {
+            "safety": 30,
+            "corruption": -20,
+            "economy": 15,
+            "government_size": 20,
+            "taxation": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_058",
+      "origin": "classic_nationstates",
+      "title": "Friday Becomes A Battleground In Parliament",
+      "category": "classic_ns_society",
+      "tags": ["classic-ns", "labor", "workweek", "lifestyle"],
+      "summary": "A bold bill proposing a nationwide four-day workweek with no reduction in pay has sparked euphoric rallies among exhausted office clerks and horrified gasps in @@CAPITAL@@'s corporate boardrooms. Supporters cite pilot studies showing happier, sharper workers, while factory managers insist a three-day weekend will hand @@NAME@@'s export markets straight to workaholic rivals in @@REGION@@.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Sponsor of the Long Weekend Act",
+          "quote": "\"Human beings were not put on earth to answer memos on Friday afternoon! Mandate a thirty-two-hour, four-day workweek at full pay across @@NAME@@ so citizens have time for family, trout streams, and a decent night's sleep.\"",
+          "headline": "Fridays become a national day of leisure as @@NAME@@ legislates a mandatory four-day workweek at full pay",
+          "effects": {
+            "health": 40,
+            "culture": 35,
+            "trout_fishing": 30,
+            "compassion": 25,
+            "economic_output": -35,
+            "manufacturing": -25,
+            "economy": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chairman of the Relentless Productivity Council",
+          "quote": "\"Three-day weekends are how empires go soft! Scrap archaic overtime caps altogether, reward six-day shift schedules with payroll-tax breaks, and out-hustle every sleepy competitor across @@REGION@@.\"",
+          "headline": "abolished overtime limits and six-day hustle incentives send @@NAME@@'s industrial output soaring alongside burnout rates",
+          "effects": {
+            "economic_output": 50,
+            "economy": 35,
+            "manufacturing": 35,
+            "health": -45,
+            "lifespan": -20,
+            "culture": -25,
+            "compassion": -30
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Minister of Labor",
+          "quote": "\"Don't force a one-size-fits-all calendar on hospitals and software studios alike. Offer modest tax incentives to firms that voluntarily trial four-day weeks or compressed shifts, and let the numbers settle the argument.\"",
+          "headline": "tax incentives for voluntary four-day workweek trials reshape office life across @@CAPITAL@@",
+          "effects": {
+            "health": 20,
+            "information_technology": 20,
+            "business_subsidization": 15,
+            "culture": 15,
+            "economy": 10,
+            "manufacturing": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_059",
+      "origin": "classic_nationstates",
+      "title": "Harbor Warehouses Burst With Contraband Goods",
+      "category": "classic_ns_law",
+      "tags": ["classic-ns", "smuggling", "black-market", "law-enforcement"],
+      "summary": "Coast guard patrols outside @@CAPITAL@@ have discovered that an entire pier long listed as a 'marine bait cooperative' is actually a bustling subterranean bazaar moving untaxed brandy, banned cheeses, knockoff watches, and unlicensed pharmaceuticals by the shipping container. With the shadow economy rivaling legitimate retail, @@LEADER@@ must decide how to handle @@NAME@@'s thriving black market.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Director of Customs Enforcement",
+          "quote": "\"Every smuggled crate robs honest merchants and mocks the law! Deploy armed customs task forces to every dock, authorize warrantless warehouse sweeps, and slap twenty-year prison terms on anyone caught hawking untaxed contraband.\"",
+          "headline": "armed customs squads raid harbor warehouses nationwide in a fierce blitz against @@NAME@@'s black market",
+          "effects": {
+            "black_market": -55,
+            "law_enforcement": 45,
+            "crime": -30,
+            "civil_rights": -40,
+            "authoritarianism": 35,
+            "retail": 20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Free-Trade Economist",
+          "quote": "\"People only smuggle things because our tariffs and excise taxes are absurdly high! Slash import duties, abolish arbitrary contraband lists, and turn @@NAME@@ into a transparent zero-tariff marketplace where smugglers go bankrupt overnight.\"",
+          "headline": "slashed customs duties and deregulated ports put @@NAME@@'s harbor smugglers abruptly out of business",
+          "enacts_policy": "free_trade_haven",
+          "effects": {
+            "black_market": -40,
+            "economy": 40,
+            "retail": 30,
+            "taxation": -30,
+            "beverage_sales": 25,
+            "safety": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Suspiciously Well-Dressed Maritime Attorney",
+          "quote": "\"Arresting harbor syndicates just triggers messy turf wars! Quietly issue 'Informal Commercial Licenses' to the existing dock bosses in exchange for a flat fifteen-percent port-stability tribute and a solemn promise to keep the streets tidy.\"",
+          "headline": "harbor syndicates enjoy suspiciously polite police escorts after striking a secret revenue pact with @@CAPITAL@@",
+          "effects": {
+            "corruption": 55,
+            "black_market": 45,
+            "crime": -15,
+            "economy": 20,
+            "law_enforcement": -30,
+            "safety": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_060",
+      "origin": "classic_nationstates",
+      "title": "Potholes At Home, Crates Shipped Abroad",
+      "category": "classic_ns_economy",
+      "tags": ["classic-ns", "foreign-aid", "infrastructure", "diplomacy"],
+      "summary": "Opposition newspapers have paired a front-page photograph of @@NAME@@'s gleaming humanitarian grain ships departing for disaster-stricken neighbors across @@REGION@@ right next to a picture of a commuter bus swallowed waist-deep by a pothole on @@CAPITAL@@'s main avenue. Voters are furiously divided over whether charity begins at home or across the border.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Minister of International Development",
+          "quote": "\"A bent hubcap is not comparable to famine! Triple our foreign-aid budget, ship vaccines, grain, and water-purification kits across @@REGION@@, and make @@FULLNAME@@ a shining moral beacon to the entire world.\"",
+          "headline": "@@NAME@@ triples overseas humanitarian shipments, earning glowing praise across @@REGION@@ while domestic potholes widen",
+          "effects": {
+            "foreign_aid": 60,
+            "compassion": 40,
+            "inclusiveness": 25,
+            "pacifism": 20,
+            "taxation": 25,
+            "public_transport": -20,
+            "patriotism": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chair of the @@NAME@@ First Caucus",
+          "quote": "\"Not one more @@CURRENCY@@ leaves our shores while our own bridges rust and our own clinics wait! Slash foreign aid to zero and spend every saved coin repaving highways, fixing water mains, and cutting domestic taxes.\"",
+          "headline": "overseas aid budgets are slashed to zero so @@NAME@@ can repave every crumbling avenue at home",
+          "effects": {
+            "foreign_aid": -65,
+            "patriotism": 35,
+            "public_transport": 30,
+            "taxation": -20,
+            "compassion": -35,
+            "inclusiveness": -25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Minister of Export Strategy",
+          "quote": "\"Why treat aid as pure altruism when it can double as a sales pitch? Keep our foreign-aid budget generous, but require recipient governments to spend every grant exclusively on @@DEMONYM@@ machinery, agricultural exports, and defense gear.\"",
+          "headline": "tied foreign-aid packages turn overseas relief crates into a lucrative export windfall for @@DEMONYM@@ factories",
+          "effects": {
+            "foreign_aid": 25,
+            "economy": 30,
+            "manufacturing": 25,
+            "arms_manufacturing": 20,
+            "compassion": -15,
+            "corruption": 15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Philanthropic Policy Advisor",
+          "quote": "\"Government aid bureaus lose half their budget to hotel conferences anyway. Trim state foreign aid sharply, but offer generous tax deductions to citizens and charities who donate directly to audited overseas relief efforts.\"",
+          "headline": "private @@DEMONYM@@ charities take over international relief efforts backed by generous donor tax breaks",
+          "effects": {
+            "foreign_aid": 15,
+            "compassion": 20,
+            "government_size": -25,
+            "taxation": -15,
+            "civil_rights": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_061",
+      "origin": "classic_nationstates",
+      "title": "Broom Closets Auctioned For A Fortune",
+      "category": "classic_ns_economy",
+      "tags": ["classic-ns", "housing", "rent-control", "urbanism"],
+      "summary": "Housing prices in @@CAPITAL@@ have climbed so vertiginously that a damp basement broom closet with 'charming exposed plumbing' just leased for half a teacher's monthly salary after a bidding war among nineteen applicants. Young families are threatening to emigrate across @@REGION@@ unless @@LEADER@@ deflates the real-estate frenzy.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Organizer for the Tenants' Defense League",
+          "quote": "\"Landlords are bleeding working families dry! Impose an ironclad nationwide rent freeze, outlaw no-fault evictions, and empower neighborhood rent tribunals to roll back gouging leases overnight.\"",
+          "headline": "an ironclad national rent freeze thrills current tenants while private homebuilders pack up their cranes",
+          "effects": {
+            "welfare": 35,
+            "income_equality": 35,
+            "compassion": 25,
+            "economy": -30,
+            "manufacturing": -20,
+            "government_size": 25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Urban Economics Firebrand",
+          "quote": "\"Rent ceilings never built a single bedroom—shortages happen because neighborhood boards outlaw apartments! Abolish height caps, parking minimums, and historic-preservation vetoes nationwide so builders can stack housing to the clouds.\"",
+          "headline": "towering cranes sprout across @@CAPITAL@@ after Parliament abolishes height caps and zoning vetoes",
+          "effects": {
+            "economy": 45,
+            "economic_output": 35,
+            "average_income": 25,
+            "environmental_beauty": -25,
+            "culture": -15,
+            "public_transport": 20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Minister of Public Works",
+          "quote": "\"Private developers only want to build luxury penthouses! Launch a gigantic state housing program erecting millions of sturdy, subsidized concrete apartment blocks rented directly to citizens at cost.\"",
+          "headline": "vast state-built apartment complexes rise on @@CAPITAL@@'s outskirts to house millions of working @@DEMONYMPLURAL@@",
+          "effects": {
+            "welfare": 45,
+            "government_size": 45,
+            "income_equality": 35,
+            "taxation": 30,
+            "environmental_beauty": -25,
+            "economy": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Municipal Revenue Assessor",
+          "quote": "\"Half those glossy downtown towers sit dark because offshore speculators treat apartments like gold bars! Slap a ferocious annual tax on vacant properties and third homes so idle units flood back onto the rental market.\"",
+          "headline": "punitive empty-home taxes force real-estate speculators to dump thousands of darkened flats onto the market",
+          "effects": {
+            "income_equality": 30,
+            "taxation": 25,
+            "corruption": -15,
+            "economy": -10,
+            "average_income": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_062",
+      "origin": "classic_nationstates",
+      "title": "Golden Years Turn Suddenly Very Expensive",
+      "category": "classic_ns_society",
+      "tags": ["classic-ns", "pensions", "aging", "welfare"],
+      "summary": "Better hospitals and fewer fatal factory mishaps have brought wonderful news to @@NAME@@: citizens are living decades longer than past generations. Unfortunately, the Ministry of Pensions has just released a panic-stricken chart showing that within ten years there will be barely two young taxpayers left to fund every retired lawn-bowler's state stipend.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Austere Treasury Director",
+          "quote": "\"Arithmetic does not care about sentiment! Raise the statutory retirement age to seventy-five, phase out generous public pensions into an Austere Workfare Regime, and remind spry septuagenarians that a part-time shift builds character.\"",
+          "headline": "grey-haired @@DEMONYMPLURAL@@ return to factory shifts after Parliament hikes the retirement age to seventy-five",
+          "enacts_policy": "austere_workfare",
+          "effects": {
+            "welfare": -55,
+            "economy": 35,
+            "taxation": -30,
+            "compassion": -40,
+            "health": -25,
+            "economic_output": 25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chair of the Silver Panthers Senior Lobby",
+          "quote": "\"Our elders built this nation with their bare hands—now pay them properly! Lower the retirement age to sixty, boost monthly pension checks, and cover the bill with steep new payroll and inheritance taxes on wealthy estates.\"",
+          "headline": "pension checks swell and retirement starts at sixty as working @@DEMONYMPLURAL@@ absorb steep new payroll levies",
+          "effects": {
+            "welfare": 50,
+            "compassion": 35,
+            "taxation": 45,
+            "income_equality": 30,
+            "economy": -35,
+            "average_income": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Managing Partner of GoldenNest Wealth Funds",
+          "quote": "\"Pay-as-you-go state pensions are a demographic pyramid scheme! Transition young workers out of public pensions and into mandatory private stock-market retirement accounts managed by competing financial firms.\"",
+          "headline": "state pensions give way to private stock-market retirement accounts, thrilling @@CAPITAL@@'s brokerage houses",
+          "effects": {
+            "economy": 40,
+            "welfare": -30,
+            "government_size": -25,
+            "income_equality": -30,
+            "gambling": 15,
+            "average_income": 20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Reformist Economist",
+          "quote": "\"Stop dividing life into rigid work-and-retirement cliffs! Scrap the labyrinthine pension bureaucracy and replace it with a simple, lifelong Universal Basic Income paid equally to every citizen from graduation to the grave.\"",
+          "headline": "Parliament scraps age-gated pensions in favor of a flat lifelong universal basic income for every @@DEMONYM@@",
+          "enacts_policy": "universal_basic_income",
+          "effects": {
+            "welfare": 45,
+            "income_equality": 35,
+            "government_size": -15,
+            "taxation": 30,
+            "compassion": 25,
+            "economy": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_063",
+      "origin": "classic_nationstates",
+      "title": "Miracle Pills Priced Beyond Mortal Reach",
+      "category": "classic_ns_healthcare",
+      "tags": ["classic-ns", "pharma", "patents", "healthcare"],
+      "summary": "A celebrated @@CAPITAL@@ biotech firm has unveiled a remarkable pill that cures a stubborn chronic lung ailment in forty-eight hours—and immediately priced a single bottle at six months of the average @@DEMONYM@@ salary. Patient advocates are demanding Parliament tear up the drug's patent monopoly, while laboratory executives warn that without massive paydays, tomorrow's cures will never be invented.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Director of the Medicines For All Campaign",
+          "quote": "\"Monopolizing life-saving chemistry is sheer extortion! Issue compulsory patent waivers immediately so domestic generic factories can stamp out identical miracle pills for pennies a bottle.\"",
+          "headline": "state-sanctioned generic factories churn out dirt-cheap miracle pills after Parliament overrides drug patents",
+          "effects": {
+            "health": 50,
+            "lifespan": 35,
+            "public_healthcare": 35,
+            "compassion": 35,
+            "scientific_advancement": -25,
+            "economy": -20,
+            "business_subsidization": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chairman of the Pharmaceutical Research Syndicate",
+          "quote": "\"Ten failed trials pay for every breakthrough! Fortify Draconian Copyright and patent monopolies across medicine, media, and chemistry alike—and prosecute any pharmacy caught importing unauthorized cheap knockoffs.\"",
+          "headline": "fortified patent monopolies send biotech shares soaring while ordinary @@DEMONYMPLURAL@@ ration prescription refills",
+          "enacts_policy": "draconian_copyright",
+          "effects": {
+            "scientific_advancement": 45,
+            "economy": 35,
+            "health": -30,
+            "lifespan": -20,
+            "income_equality": -35,
+            "compassion": -35,
+            "black_market": 25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Minister of Public Innovation",
+          "quote": "\"Why choose between pricey patents and stalled labs? Replace drug monopolies with a generous public Innovation Prize Fund that buys breakthrough formulas outright for the public domain—and lets any generic lab brew them cheaply.\"",
+          "headline": "a public biomedical prize fund buys out new drug formulas so @@DEMONYM@@ pharmacies can sell cures at cost",
+          "effects": {
+            "scientific_advancement": 35,
+            "health": 40,
+            "lifespan": 25,
+            "taxation": 25,
+            "public_healthcare": 25,
+            "government_size": 20,
+            "economy": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_064",
+      "origin": "classic_nationstates",
+      "title": "Sirens Wait For Credit Card Approval",
+      "category": "classic_ns_law",
+      "tags": ["classic-ns", "privatization", "emergency", "safety"],
+      "summary": "Consternation swept @@CAPITAL@@ last evening when a boutique private fire-response company arrived promptly at a blazing townhouse, inspected the front gate for a paid subscriber medallion, and then cheerfully sprayed down only the insured neighbor's hedges while the burning roof collapsed. With municipal budgets strained, @@LEADER@@ must decide who holds the hoses in @@NAME@@.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, CEO of FlameGuard Subscription Services",
+          "quote": "\"Nobody expects free groceries, so why expect free water pressure? Fully privatize firefighting nationwide—citizens can pick Bronze Bucket, Silver Hose, or Platinum Helicopter plans, and free-riders will quickly learn to pay their monthly invoice!\"",
+          "headline": "private firefighting brigades check subscription badges before unspooling hoses across @@NAME@@",
+          "effects": {
+            "economy": 35,
+            "taxation": -30,
+            "government_size": -40,
+            "safety": -45,
+            "compassion": -40,
+            "income_equality": -35,
+            "business_subsidization": 15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chief of the @@CAPITAL@@ Municipal Fire Brigade",
+          "quote": "\"Fire doesn't check credit scores before jumping across an alleyway! Outlaw subscription fire companies immediately, double funding for publicly run municipal firehouses, and buy gleaming new ladder trucks for every town in @@NAME@@.\"",
+          "headline": "private fire squads are outlawed as gleaming state-funded ladder trucks patrol every neighborhood in @@NAME@@",
+          "effects": {
+            "safety": 50,
+            "government_size": 35,
+            "taxation": 25,
+            "compassion": 30,
+            "economy": -15,
+            "automobile_manufacturing": 15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Civic Duty Traditionalist",
+          "quote": "\"Both bloated bureaucracies and greedy contractors ruin neighborly spirit! Keep a lean professional fire core, and require every able-bodied citizen to serve two weekends a year in mandatory neighborhood volunteer bucket brigades.\"",
+          "headline": "mandatory neighborhood volunteer fire brigades foster frantic camaraderie and slightly damp living rooms across @@NAME@@",
+          "effects": {
+            "safety": 20,
+            "patriotism": 25,
+            "compassion": 20,
+            "taxation": -15,
+            "civil_rights": -20,
+            "authoritarianism": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_065",
+      "origin": "classic_nationstates",
+      "title": "Treasury Weighed Down By Digital Coins",
+      "category": "classic_ns_economy",
+      "tags": ["classic-ns", "crypto", "currency", "finance"],
+      "summary": "Half the cafés in @@CAPITAL@@ now display QR codes accepting volatile decentralized cryptocurrencies whose prices swing thirty percent between ordering a latte and receiving the foam. Central bankers warn that unregulated digital tokens threaten the mighty @@CURRENCY@@, while tech evangelists urge @@LEADER@@ to declare blockchain money official legal tender before @@NAME@@ falls behind.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Evangelist for Sovereign Blockchains",
+          "quote": "\"Paper money is a relic of horse-drawn carriages! Declare decentralized cryptocurrencies official legal tender alongside @@CURRENCYPLURAL@@, scrap capital-gains taxes on digital coins, and power massive mining farms across our provinces.\"",
+          "headline": "decentralized digital tokens become legal tender in @@NAME@@ as grocery prices fluctuate wildly by the minute",
+          "effects": {
+            "information_technology": 50,
+            "gambling": 40,
+            "black_market": 35,
+            "eco_friendliness": -35,
+            "taxation": -25,
+            "economy": 20,
+            "civil_rights": 20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Governor of the Central Bank",
+          "quote": "\"Private currencies are just catnip for tax dodgers and scammers! Outlaw all non-state cryptocurrencies immediately and roll out a sleek, centrally monitored Digital @@CURRENCY@@ where every single coffee purchase is cleanly logged by the Treasury.\"",
+          "headline": "private cryptocurrencies are outlawed as every citizen adopts the Treasury's fully tracked Digital @@CURRENCY@@",
+          "effects": {
+            "authoritarianism": 45,
+            "civil_rights": -45,
+            "black_market": -35,
+            "taxation": 30,
+            "information_technology": 20,
+            "law_enforcement": 30
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Financial Markets Regulator",
+          "quote": "\"No need to ban math or bet the treasury on internet coins. Keep the traditional @@CURRENCY@@ as sole legal tender, license crypto exchanges like ordinary brokerages, and tax speculative coin profits at the exact same rate as stocks.\"",
+          "headline": "licensed digital-asset exchanges operate under ordinary tax and consumer-protection rules in @@NAME@@",
+          "effects": {
+            "economy": 20,
+            "safety": 20,
+            "information_technology": 15,
+            "corruption": -15,
+            "gambling": -10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_066",
+      "origin": "classic_nationstates",
+      "title": "Vices Under Siege By Fiscal Moralists",
+      "category": "classic_ns_healthcare",
+      "tags": ["classic-ns", "sin-taxes", "health", "beverages"],
+      "summary": "Public-health statisticians in @@CAPITAL@@ have unveiled an alarming tally of dental decay, wheezing lungs, and midnight soda binges, blaming cheap cigarettes, towering frosted pastries, and neon-colored energy drinks. While doctors urge punitive 'sin taxes' to nudge @@DEMONYMPLURAL@@ toward broccoli, bakers and tobacconists accuse the government of waging war on small joys.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Surgeon General",
+          "quote": "\"Hit bad habits right where citizens feel them—in the coin purse! Slap eye-watering sin taxes on tobacco, sugary sodas, alcohol, and ultra-frosted doughnuts, and funnel the jackpot straight into hospital wards.\"",
+          "headline": "steep new sin taxes triple the price of cigarettes, fizzy sodas, and frosted doughnuts across @@NAME@@",
+          "effects": {
+            "health": 40,
+            "lifespan": 25,
+            "taxation": 35,
+            "public_healthcare": 25,
+            "beverage_sales": -40,
+            "black_market": 25,
+            "civil_rights": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chair of the Pure Vessel Temperance Board",
+          "quote": "\"Taxing poison simply lets the rich keep poisoning themselves! Outlaw commercial tobacco, high-fructose syrups, and fortified liquor outright, and dispatch municipal pantry inspectors to keep @@DEMONYM@@ cupboards wholesomely bland.\"",
+          "headline": "cigarettes, sugary sodas, and spirits are banned outright as speakeasy bakeries flourish in @@CAPITAL@@'s alleys",
+          "effects": {
+            "health": 45,
+            "lifespan": 30,
+            "authoritarianism": 45,
+            "civil_rights": -50,
+            "black_market": 50,
+            "beverage_sales": -55,
+            "religiousness": 15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Spokesperson for the Pleasure and Pastry League",
+          "quote": "\"Grown taxpayers don't need a parliamentary nanny measuring their cupcake glaze! Repeal existing sin taxes on tobacco, drinks, and sweets, slap a plain factual nutrition label on the box, and let adults live—and indulge—as they choose.\"",
+          "headline": "repealed sin taxes fuel a celebratory boom in craft breweries, cigar lounges, and triple-glazed doughnuts",
+          "effects": {
+            "civil_rights": 40,
+            "beverage_sales": 45,
+            "retail": 25,
+            "taxation": -25,
+            "health": -35,
+            "lifespan": -20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Minister of Agriculture and Sport",
+          "quote": "\"Carrots beat sticks—literally! Leave vice taxes unchanged, subsidize fresh orchard fruit and local farm stands so healthy meals cost half as much as junk food, and broadcast joyful morning calisthenics across every town square.\"",
+          "headline": "subsidized farmers' markets and cheerful morning square-calisthenics trim waistlines without banning dessert",
+          "effects": {
+            "health": 30,
+            "agriculture": 35,
+            "culture": 20,
+            "business_subsidization": 20,
+            "taxation": 15,
+            "beverage_sales": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_067",
+      "origin": "classic_nationstates",
+      "title": "Boardrooms Tremble Over Worker Dividend Bill",
+      "category": "classic_ns_economy",
+      "tags": ["classic-ns", "corporations", "labor", "profit-sharing"],
+      "summary": "After a leading @@MAJORINDUSTRY@@ conglomerate posted record quarterly profits on the same Tuesday it replaced the employee breakroom coffee machine with a coin-operated kettle, rebellious MPs introduced a Mandatory Profit-Sharing Bill. Corporate boards warn that foreign investors will flee @@NAME@@ by nightfall if shareholders must split the spoils with janitors and assembly clerks.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Champion of Industrial Democracy",
+          "quote": "\"Workers create the wealth, so workers should own the dividends! Require every firm over fifty staff to reserve forty percent of board seats for elected employees and distribute half of all annual net profits equally among the workforce.\"",
+          "headline": "mandatory profit-sharing laws hand half of corporate earnings and boardroom seats directly to @@DEMONYM@@ workers",
+          "effects": {
+            "income_equality": 55,
+            "average_income": 40,
+            "ideological_radicality": 30,
+            "economy": -30,
+            "business_subsidization": -20,
+            "political_freedom": 15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, President of the Shareholders' Sovereignty League",
+          "quote": "\"Investors risk their capital—nobody forces employees to stay if they dislike the coffee! Kill the bill on sight, cut dividend taxes, and enshrine absolute shareholder primacy so @@CAPITAL@@'s stock market booms.\"",
+          "headline": "Parliament kills worker-dividend legislation and slashes dividend taxes, delighting @@CAPITAL@@'s corporate boards",
+          "effects": {
+            "economy": 45,
+            "economic_output": 30,
+            "income_equality": -45,
+            "average_income": -15,
+            "taxation": -20,
+            "compassion": -25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Minister of Corporate Harmony",
+          "quote": "\"Don't seize boardrooms by force—just bribe companies to share nicely! Offer lower corporate tax rates to firms that voluntarily convert into employee-owned cooperatives or award broad-based worker stock bonuses.\"",
+          "headline": "tax incentives for employee-owned cooperatives spark a wave of worker-run bakeries, tech studios, and factories",
+          "effects": {
+            "income_equality": 25,
+            "average_income": 20,
+            "economy": 15,
+            "business_subsidization": 20,
+            "culture": 15,
+            "taxation": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_068",
+      "origin": "classic_nationstates",
+      "title": "Basement Poker Rings Offer Treasury A Deal",
+      "category": "classic_ns_law",
+      "tags": ["classic-ns", "gambling", "amnesty", "black-market"],
+      "summary": "In an audacious twist that left treasury officials speechless, an informal coalition of @@CAPITAL@@'s underground poker rooms, back-alley mahjong parlors, and illicit @@ANIMAL@@-racing bookies has retained a prestigious law firm to propose a deal. They are offering to step out of the shadows, register their ledgers, and pay hefty back taxes—provided @@LEADER@@ grants full amnesty and licenses their velvet-curtained halls.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Tax Collector-General",
+          "quote": "\"Citizens are going to wager whether we scowl or not, so we might as well collect a tidy cut! Grant full tax amnesty, enact Legalized Casinos & Wagers, and transform shady basement dens into glittering, audited entertainment palaces.\"",
+          "headline": "former basement poker syndicates go legit under a sweeping casino amnesty that floods @@NAME@@'s treasury with tax coin",
+          "enacts_policy": "legalized_gambling",
+          "effects": {
+            "gambling": 55,
+            "black_market": -40,
+            "economy": 35,
+            "taxation": 20,
+            "corruption": 25,
+            "crime": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chief Inspector of the Vice Squad",
+          "quote": "\"Negotiate with illicit bookies? Over my freshly polished badge! Reject their dirty olive branch, enforce strict Anti-Gambling Prohibition, and use their own cheeky petition's return address to raid every single backroom table tonight.\"",
+          "headline": "police use an audacious amnesty petition to locate and smash every underground casino across @@NAME@@",
+          "enacts_policy": "anti_gambling_prohibition",
+          "effects": {
+            "gambling": -60,
+            "law_enforcement": 45,
+            "crime": -25,
+            "corruption": -30,
+            "black_market": 30,
+            "civil_rights": -25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Minister of State Monopolies",
+          "quote": "\"Why hand the house edge back to mobsters when the government can play dealer? Seize their velvet tables and neon signs, prosecute the syndicate bosses, and reopen every venue as a single dull, thoroughly audited State Sportsbook and Lottery.\"",
+          "headline": "the Treasury confiscates underground poker rings and reopens them as brisk state-run betting parlors",
+          "effects": {
+            "gambling": 25,
+            "government_size": 35,
+            "black_market": -25,
+            "taxation": 25,
+            "law_enforcement": 20,
+            "civil_rights": -15
+          }
+        }
+      ]
+    }
+  ]
+}

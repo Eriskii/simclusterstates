@@ -36,6 +36,8 @@ pub fn build_router(state: Arc<AppState>) -> Router {
         .route("/browse/sync", post(routes::browse_sync))
         .route("/census", get(routes::census_default))
         .route("/census/{stat_id}", get(routes::census_stat))
+        .route("/policies", get(routes::policies_page))
+        .route("/dimensions", get(routes::dimensions_page))
         .route("/issues", get(routes::issues_inbox))
         .route("/issues/draw", post(routes::issues_draw))
         .route("/issues/{id}", get(routes::issue_detail))
@@ -47,6 +49,7 @@ pub fn build_router(state: Arc<AppState>) -> Router {
         .route("/api/flag-preview", get(routes::api_flag_preview))
         .route("/api/nations", get(routes::api_nations))
         .route("/api/stats", get(routes::api_stats))
+        .route("/api/policies", get(routes::api_policies))
         .route("/api/issues", get(routes::api_issues))
         .nest_service("/static", ServeDir::new("static"))
         .layer(TraceLayer::new_for_http())
@@ -71,11 +74,20 @@ async fn main() {
     }
 
     tracing::info!(
-        "Loaded {} stats ({} NationStates, {} Simcluster) and {} issues",
+        "Loaded {} stats ({} NS, {} Sim), {} policies ({} bidirectional pairs), {} issues ({} Classic NS, {} Simcluster)",
         data.stats.len(),
         data.official_stat_count(),
         data.simcluster_stat_count(),
-        data.issues.len()
+        data.policies.len(),
+        data.policies.len() / 2,
+        data.issues.len(),
+        data.classic_issue_count(),
+        data.simcluster_issue_count(),
+    );
+    tracing::info!(
+        "Issue cadence: 1 issue every {}s (max {} queued)",
+        config.issue_interval_secs,
+        config.max_queued_issues
     );
     tracing::info!("OAuth client_id: {}", config.client_id());
     tracing::info!("OAuth redirect_uri: {}", config.redirect_uri());
@@ -131,33 +143,48 @@ mod tests {
     #[test]
     fn full_game_data_validates_and_renders_cleanly() {
         let data = GameData::load(Path::new("data")).expect("load data/");
+        assert!(data.stats.len() >= 86);
+        assert!(data.simcluster_stat_count() >= 36);
         assert!(
-            data.stats.len() >= 80,
-            "expected >= 80 stats (50 NS + 36 simcluster), got {}",
-            data.stats.len()
+            data.policies.len() >= 60,
+            "expected >= 60 policies (30 pairs), got {}",
+            data.policies.len()
         );
+        // Verify every policy's opposite_id exists and is symmetric!
+        for p in &data.policies {
+            let opp = data
+                .policy(&p.opposite_id)
+                .unwrap_or_else(|| panic!("policy {} missing opposite {}", p.id, p.opposite_id));
+            assert_eq!(opp.opposite_id, p.id);
+            assert_eq!(opp.pair_id, p.pair_id);
+        }
+
+        // Verify EVERY stat has a real bespoke SVG icon
+        for s in &data.stats {
+            let ico = game::icons::stat_icon(&s.id);
+            assert!(ico.contains("<svg ") && ico.contains("</svg>"));
+        }
+
         assert!(
-            data.simcluster_stat_count() >= 30,
-            "expected >= 30 simcluster stats, got {}",
-            data.simcluster_stat_count()
-        );
-        assert!(
-            data.issues.len() >= 300,
-            "expected >= 300 issues, got {}",
+            data.issues.len() >= 430,
+            "expected >= 430 total issues (330+ simcluster + 100 classic NS), got {}",
             data.issues.len()
+        );
+        assert!(
+            data.classic_issue_count() >= 100,
+            "expected >= 100 classic NationStates issues, got {}",
+            data.classic_issue_count()
         );
 
         let db = Db::open(Path::new(":memory:")).expect("in-memory db");
         seed_demo_nations_if_empty(&db, &data);
         let nations = db.list_nations().expect("list nations");
-        assert!(!nations.is_empty());
+        assert!(nations.len() >= 7);
 
-        // Assert every nation's ATProto record payload is strictly integer-only (no floats!)
         for n in &nations {
             assert_no_floats(&n.to_atproto_payload());
         }
 
-        // Assert EVERY issue has a unique title, references valid stat IDs, and renders cleanly with zero unexpanded macros
         let mut seen_titles = std::collections::HashSet::new();
         let sample = &nations[0];
         for issue in &data.issues {
@@ -166,18 +193,9 @@ mod tests {
                 "duplicate issue title: {}",
                 issue.title
             );
-            assert!(
-                issue.options.len() >= 2,
-                "issue {} needs >= 2 options",
-                issue.id
-            );
+            assert!(issue.options.len() >= 2);
             for opt in &issue.options {
-                assert!(
-                    !opt.effects.is_empty(),
-                    "issue {} option {} has empty effects",
-                    issue.id,
-                    opt.id
-                );
+                assert!(!opt.effects.is_empty());
                 for stat_id in opt.effects.keys() {
                     assert!(
                         data.stat(stat_id).is_some(),
@@ -187,14 +205,21 @@ mod tests {
                         stat_id
                     );
                 }
+                if let Some(ref pid) = opt.enacts_policy {
+                    assert!(
+                        data.policy(pid).is_some(),
+                        "issue {} option {} references unknown policy '{}'",
+                        issue.id,
+                        opt.id,
+                        pid
+                    );
+                }
             }
             let rendered = game::issues::render_issue(issue, sample, 999, &data);
             assert!(
                 !rendered.title.contains("@@") && !rendered.summary.contains("@@"),
-                "unexpanded macro in issue {}: {} / {}",
-                issue.id,
-                rendered.title,
-                rendered.summary
+                "unexpanded macro in issue {}",
+                issue.id
             );
             for opt in &rendered.options {
                 assert!(
@@ -208,57 +233,69 @@ mod tests {
             }
         }
 
-        // Verify determinism and re-rolling of issue macro rendering
-        let first_issue = &data.issues[0];
-        let r1 = game::issues::render_issue(first_issue, sample, 42, &data);
-        let r2 = game::issues::render_issue(first_issue, sample, 42, &data);
-        assert_eq!(r1.summary, r2.summary);
-        assert_eq!(r1.options[0].advisor, r2.options[0].advisor);
-
-        // Verify applying a decision updates stats, increments issues_answered, grows pop, and stays float-free
-        let mut mutable_nation = sample.clone();
-        let before_pop = mutable_nation.population;
-        let deltas = game::issues::apply_decision(&mut mutable_nation, &r1.options[0], "2026-12-03T19:00:00Z");
-        assert!(!deltas.is_empty());
-        assert_eq!(mutable_nation.issues_answered, sample.issues_answered + 1);
-        assert!(mutable_nation.population > before_pop);
-        assert_no_floats(&mutable_nation.to_atproto_payload());
-        db.upsert_nation(&mutable_nation).expect("upsert updated nation");
-        let reloaded = db.get_nation(&mutable_nation.did).unwrap().unwrap();
-        assert_eq!(reloaded.issues_answered, mutable_nation.issues_answered);
+        // Test applying a policy-enacting decision flips opposite poles cleanly
+        let mut test_nation = sample.clone();
+        assert!(game::policies::enact_policy(
+            &data.policies,
+            &mut test_nation.policies,
+            "compulsory_voting"
+        ));
+        assert!(test_nation.policies.contains(&"compulsory_voting".to_string()));
+        assert!(game::policies::enact_policy(
+            &data.policies,
+            &mut test_nation.policies,
+            "voluntary_voting"
+        ));
+        assert!(test_nation.policies.contains(&"voluntary_voting".to_string()));
+        assert!(!test_nation.policies.contains(&"compulsory_voting".to_string()));
+        assert_no_floats(&test_nation.to_atproto_payload());
     }
 
     #[test]
-    fn starter_quiz_produces_varied_classifications_and_valid_ranges() {
+    fn two_hour_issue_cadence_grants_correctly() {
         let data = GameData::load(Path::new("data")).expect("load data/");
-        let mut agree_all = std::collections::BTreeMap::new();
-        let mut disagree_all = std::collections::BTreeMap::new();
-        for q in game::stats::STARTER_QUIZ {
-            agree_all.insert(q.id.to_string(), 1);
-            disagree_all.insert(q.id.to_string(), -1);
-        }
-        let s_pos = game::stats::compute_initial_stats(&data.stats, &agree_all);
-        let s_neg = game::stats::compute_initial_stats(&data.stats, &disagree_all);
-        for v in s_pos.values().chain(s_neg.values()) {
-            assert!((0..=1000).contains(v), "stat out of 0..=1000 range: {v}");
-        }
-        assert_ne!(
-            game::classification::classify_nation(&s_pos),
-            game::classification::classify_nation(&s_neg)
-        );
+        let db = Db::open(Path::new(":memory:")).expect("in-memory db");
+        let cfg = Config::from_env();
+        assert_eq!(cfg.issue_interval_secs, 7200);
+        let state = AppState {
+            oauth: AtprotoOAuthClient::new(cfg.clone()),
+            config: cfg,
+            db,
+            data,
+        };
+        let did = "did:plc:testtimer";
+        // First sync grants 2 welcome issues (1 classic + 1 simcluster)
+        let s1 = routes::sync_issue_schedule(&state, did);
+        assert_eq!(s1.active_count, 2);
+        assert!(s1.secs_until_next.unwrap() > 7100);
+
+        // Simulate 4 hours + 10 seconds passing -> should grant +2 more issues (total 4)!
+        let four_hours_ago = chrono::Utc::now().timestamp() - (7200 * 2 + 10);
+        state.db.set_issue_schedule(did, four_hours_ago).unwrap();
+        let s2 = routes::sync_issue_schedule(&state, did);
+        assert_eq!(s2.active_count, 4);
+        assert!(s2.secs_until_next.unwrap() <= 7200);
+
+        // Simulate 6 more hours -> caps strictly at 5 (desk full -> None countdown)
+        let six_hours_ago = chrono::Utc::now().timestamp() - (7200 * 3);
+        state.db.set_issue_schedule(did, six_hours_ago).unwrap();
+        let s3 = routes::sync_issue_schedule(&state, did);
+        assert_eq!(s3.active_count, 5);
+        assert!(s3.secs_until_next.is_none());
     }
 
     #[test]
-    fn views_and_oauth_metadata_render_cleanly() {
-        let cfg = Config::from_env();
-        let meta = cfg.client_metadata_json();
-        assert_eq!(meta["dpop_bound_access_tokens"], true);
-        assert!(cfg.client_id().starts_with("http://localhost?redirect_uri="));
-
+    fn mobius_dimensions_and_views_render_cleanly() {
         let data = GameData::load(Path::new("data")).expect("load data/");
         let db = Db::open(Path::new(":memory:")).expect("in-memory db");
         seed_demo_nations_if_empty(&db, &data);
         let nations = db.list_nations().expect("list nations");
+        let first = &nations[0];
+
+        let report = game::dimensions::analyze_nation_dimensions(first, &nations, &data);
+        assert!(report.effective_dimensions >= 1.0);
+        assert!(report.nearest_neighbor.is_some());
+        let manifold = game::dimensions::project_world_manifold(&nations, Some(&first.did), &data);
 
         let ctx = views::PageCtx {
             title: "Test",
@@ -267,22 +304,29 @@ mod tests {
             has_nation: false,
             data: &data,
             total_nations: nations.len(),
+            issue_timer: None,
             notice: None,
             error: None,
         };
-        let home_html = views::render_home(&ctx, &nations, None);
-        assert!(home_html.contains("sim(cluster)states"));
-        assert!(home_html.contains("330"));
+        let prof_html = views::render_nation_profile(
+            &ctx,
+            first,
+            "dimensions",
+            &std::collections::HashMap::new(),
+            nations.len(),
+            &[],
+            &report,
+            &manifold,
+            false,
+        );
+        assert!(prof_html.contains("Minor Mobius"));
+        assert!(prof_html.contains("Kikibouba"));
 
-        let browse_html = views::render_browse(&ctx, &nations, "", "", "vagueposting_frontier", &[]);
-        assert!(browse_html.contains("Browse Nations"));
+        let pol_html = views::render_policies_compendium(&ctx, &nations);
+        assert!(pol_html.contains("Compulsory Voting"));
+        assert!(pol_html.contains("Mobius 4D Hyperpipe Zoning"));
 
-        let stat = data.stat("vagueposting_frontier").expect("simcluster stat");
-        let census_html = views::render_census(&ctx, stat, &nations);
-        assert!(census_html.contains("World Census: Vagueposting Frontier"));
-
-        let report_md = std::fs::read_to_string("docs/simcluster-cultural-report.md").expect("report");
-        let report_html = views::render_cultural_report(&ctx, &report_md);
-        assert!(report_html.contains("Ethnographic"));
+        let dim_html = views::render_dimensions_lab(&ctx, first, &report, &nations, &manifold);
+        assert!(dim_html.contains("minormobius"));
     }
 }

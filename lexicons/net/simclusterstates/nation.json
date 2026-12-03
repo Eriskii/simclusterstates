@@ -80,6 +80,15 @@
             "type": "unknown",
             "description": "Map of stat_id (string) -> integer score in 0..=1000 (representing 0.0 to 100.0)."
           },
+          "policies": {
+            "type": "array",
+            "maxLength": 72,
+            "description": "Active national policy IDs from the bidirectional sim(cluster)states policy catalog.",
+            "items": {
+              "type": "string",
+              "maxLength": 64
+            }
+          },
           "recentHeadlines": {
             "type": "array",
             "maxLength": 20,

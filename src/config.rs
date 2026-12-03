@@ -8,6 +8,12 @@ pub struct Config {
     pub db_path: PathBuf,
     pub data_dir: PathBuf,
     pub public_url: Option<String>,
+    /// Seconds between automatic issue grants (default 7200 = 1 issue every 2 hours).
+    pub issue_interval_secs: i64,
+    /// Maximum number of queued active issues per nation (classic NationStates cap = 5).
+    pub max_queued_issues: usize,
+    /// Optional dev override allowing manual instant issue drawing.
+    pub allow_instant_draw: bool,
 }
 
 impl Config {
@@ -26,6 +32,17 @@ impl Config {
             .ok()
             .map(|s| s.trim().trim_end_matches('/').to_string())
             .filter(|s| !s.is_empty());
+        let issue_interval_secs = env::var("ISSUE_INTERVAL_SECS")
+            .ok()
+            .and_then(|v| v.parse::<i64>().ok())
+            .filter(|&v| v > 0)
+            .unwrap_or(7200);
+        let max_queued_issues = env::var("MAX_QUEUED_ISSUES")
+            .ok()
+            .and_then(|v| v.parse::<usize>().ok())
+            .filter(|&v| v > 0)
+            .unwrap_or(5);
+        let allow_instant_draw = env::var("ALLOW_INSTANT_DRAW").as_deref() == Ok("1");
 
         Self {
             bind_host,
@@ -33,6 +50,9 @@ impl Config {
             db_path,
             data_dir,
             public_url,
+            issue_interval_secs,
+            max_queued_issues,
+            allow_instant_draw,
         }
     }
 

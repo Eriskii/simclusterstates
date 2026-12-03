@@ -1,29 +1,29 @@
-/* sim(cluster)states — minimal NationStates-inspired stylesheet */
+/* sim(cluster)states — authentic minimal NationStates-inspired stylesheet */
 :root {
-  --ns-green-dark: #173d28;
-  --ns-green: #225438;
-  --ns-green-mid: #2f6e4b;
-  --ns-green-tint: #eef3ec;
-  --ns-bg: #f6f7f4;
+  --ns-green-dark: #143623;
+  --ns-green: #1e4f33;
+  --ns-green-mid: #2c6e49;
+  --ns-green-tint: #ebf2e9;
+  --ns-bg: #eef1ec;
   --ns-panel: #ffffff;
-  --ns-parchment: #faf8f0;
-  --ns-border: #ccd3c8;
-  --ns-border-strong: #9eab98;
-  --ns-text: #1c221d;
-  --ns-muted: #566359;
-  --ns-link: #1c5b3a;
-  --ns-link-hover: #0e3822;
-  --ns-pos: #1b6e35;
+  --ns-parchment: #faf7ee;
+  --ns-border: #c9d2c5;
+  --ns-border-strong: #98a893;
+  --ns-text: #1a211c;
+  --ns-muted: #536157;
+  --ns-link: #195937;
+  --ns-link-hover: #0d3620;
+  --ns-pos: #186b32;
   --ns-neg: #9e2626;
-  --ns-gold: #8c6914;
+  --ns-sim: #2b4c8c;
+  --ns-sim-tint: #edf2fb;
+  --ns-gold: #8c6412;
   --font-serif: Georgia, "Times New Roman", serif;
   --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 }
 
-* {
-  box-sizing: border-box;
-}
+* { box-sizing: border-box; }
 
 html, body {
   margin: 0;
@@ -35,22 +35,30 @@ html, body {
   line-height: 1.5;
 }
 
-a {
-  color: var(--ns-link);
-  text-decoration: none;
-}
+a { color: var(--ns-link); text-decoration: none; }
+a:hover { color: var(--ns-link-hover); text-decoration: underline; }
 
-a:hover {
-  color: var(--ns-link-hover);
-  text-decoration: underline;
+/* Inline SVG Stat & Policy Icons */
+.ns-ico {
+  display: inline-block;
+  vertical-align: -3px;
+  flex-shrink: 0;
+  margin-right: 5px;
 }
+.ico-freedom { color: #1f633b; }
+.ico-econ { color: #8c6112; }
+.ico-ind { color: #365f6b; }
+.ico-society { color: #6e3559; }
+.ico-sim { color: #2b4c8c; }
+.ico-warn { color: #9c2b2b; }
+.ico-policy { color: #1e4f33; }
 
-/* Top Banner (classic NationStates bar) */
+/* Top Banner (classic NationStates green header) */
 .ns-topbar {
-  background: linear-gradient(180deg, var(--ns-green) 0%, var(--ns-green-dark) 100%);
+  background: linear-gradient(180deg, #245c3c 0%, var(--ns-green-dark) 100%);
   color: #fff;
-  border-bottom: 3px solid #0f2a1b;
-  padding: 10px 18px;
+  border-bottom: 3px solid #0c2316;
+  padding: 9px 18px;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -76,8 +84,7 @@ a:hover {
 .ns-brand-sub {
   font-family: var(--font-mono);
   font-size: 11px;
-  color: #b7d7c2;
-  letter-spacing: 0.4px;
+  color: #b4d8c1;
 }
 
 .ns-topbar-right {
@@ -87,46 +94,43 @@ a:hover {
   font-size: 12px;
 }
 
-.ns-topbar-right a,
-.ns-topbar-right button {
-  color: #e9f5ed;
-}
-
 .ns-user-pill {
-  background: rgba(255, 255, 255, 0.12);
-  border: 1px solid rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.28);
   padding: 3px 9px;
   border-radius: 2px;
   font-family: var(--font-mono);
   font-size: 12px;
 }
 
-/* Two-column classic NationStates shell */
+/* Classic two-column NationStates frame */
 .ns-shell {
-  max-width: 1180px;
+  max-width: 1200px;
   margin: 0 auto;
   display: grid;
-  grid-template-columns: 205px minmax(0, 1fr);
-  min-height: calc(100vh - 54px);
+  grid-template-columns: 212px minmax(0, 1fr);
+  min-height: calc(100vh - 52px);
   background: var(--ns-panel);
   border-left: 1px solid var(--ns-border);
   border-right: 1px solid var(--ns-border);
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.05);
 }
 
 .ns-sidebar {
-  background: #f0f3ed;
+  background: #edf1eb;
   border-right: 1px solid var(--ns-border);
   padding: 14px 12px;
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  gap: 15px;
 }
 
 .ns-nav-section h4 {
   margin: 0 0 6px 0;
-  font-size: 11px;
+  font-size: 10px;
+  font-weight: 800;
   text-transform: uppercase;
-  letter-spacing: 0.8px;
+  letter-spacing: 0.9px;
   color: var(--ns-muted);
   border-bottom: 1px solid var(--ns-border);
   padding-bottom: 3px;
@@ -138,12 +142,10 @@ a:hover {
   padding: 0;
 }
 
-.ns-nav-list li {
-  margin: 0;
-}
-
 .ns-nav-list a {
-  display: block;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
   padding: 5px 8px;
   font-size: 13px;
   font-weight: 600;
@@ -153,9 +155,33 @@ a:hover {
 
 .ns-nav-list a:hover,
 .ns-nav-list a.active {
-  background: var(--ns-green-tint);
+  background: #dce8da;
   color: var(--ns-green-dark);
   text-decoration: none;
+}
+
+.ns-pill-count {
+  display: inline-block;
+  min-width: 20px;
+  text-align: center;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  padding: 0 5px;
+  border-radius: 10px;
+  background: var(--ns-green);
+  color: #fff;
+}
+
+.ns-sidebar-timer {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--ns-green-dark);
+  background: #e3ece0;
+  border: 1px solid var(--ns-border);
+  padding: 6px 8px;
+  border-radius: 2px;
+  margin-top: 4px;
 }
 
 .ns-sidebar-meta {
@@ -163,181 +189,413 @@ a:hover {
   color: var(--ns-muted);
   border-top: 1px solid var(--ns-border);
   padding-top: 10px;
-  line-height: 1.45;
+  line-height: 1.5;
 }
 
 .ns-main {
-  padding: 20px 26px 36px 26px;
+  padding: 18px 24px 36px 24px;
 }
 
-/* Notices & Alerts */
+/* Alerts */
 .ns-alert {
   padding: 10px 14px;
-  margin-bottom: 16px;
+  margin-bottom: 14px;
   border: 1px solid var(--ns-border-strong);
+  border-left: 4px solid var(--ns-green);
   background: var(--ns-green-tint);
   font-size: 13px;
 }
 
 .ns-alert.error {
   border-color: #c98a8a;
+  border-left-color: #9e2626;
   background: #fdf0f0;
   color: #6b1919;
+}
+
+/* NationStates Hero Banner */
+.ns-hero-banner {
+  position: relative;
+  border: 1px solid var(--ns-green-dark);
+  border-radius: 3px;
+  overflow: hidden;
+  margin-bottom: 0;
+  color: #fff;
+  min-height: 168px;
+  background: #173826;
+}
+
+.ns-hero-art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.ns-hero-scrim {
+  position: relative;
+  z-index: 2;
+  background: linear-gradient(90deg, rgba(13, 34, 22, 0.88) 0%, rgba(16, 40, 27, 0.72) 55%, rgba(16, 35, 48, 0.62) 100%);
+  padding: 18px 20px;
+  display: grid;
+  grid-template-columns: 168px minmax(0, 1fr);
+  gap: 18px;
+  align-items: center;
+  min-height: 168px;
+}
+
+.ns-hero-flag {
+  background: rgba(255, 255, 255, 0.94);
+  padding: 5px;
+  border-radius: 2px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.38);
+}
+
+.ns-hero-pretitle {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #b7dec6;
+  font-weight: 600;
+}
+
+.ns-hero-name {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 30px;
+  line-height: 1.12;
+  color: #fff;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.45);
+}
+
+.ns-hero-motto {
+  margin: 4px 0 8px 0;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 14px;
+  color: #f0f5ea;
+}
+
+.ns-hero-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 10px;
+  align-items: center;
+  font-size: 12px;
+  color: #d6e8dc;
+}
+
+.ns-hero-pill {
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  padding: 2px 8px;
+  border-radius: 2px;
+  color: #fff;
+  font-size: 11px;
+}
+
+.ns-hero-pill a { color: #fff; text-decoration: underline; }
+
+/* Classic NationStates Sub-Tabs right below Hero Banner */
+.ns-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px;
+  background: #e5ece2;
+  border: 1px solid var(--ns-border);
+  border-top: none;
+  padding: 6px 8px 0 8px;
+  margin-bottom: 16px;
+}
+
+.ns-tabs a {
+  padding: 7px 12px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #2f3e34;
+  border: 1px solid transparent;
+  border-bottom: none;
+  border-radius: 3px 3px 0 0;
+  text-decoration: none;
+}
+
+.ns-tabs a:hover {
+  background: rgba(255, 255, 255, 0.55);
+}
+
+.ns-tabs a.active {
+  background: #fff;
+  color: var(--ns-green-dark);
+  border-color: var(--ns-border);
+  margin-bottom: -1px;
+  padding-bottom: 8px;
 }
 
 /* Headings */
 h1.ns-title {
   margin: 0 0 4px 0;
   font-family: var(--font-serif);
-  font-size: 27px;
+  font-size: 26px;
   line-height: 1.2;
   color: var(--ns-green-dark);
 }
 
 .ns-subtitle {
   margin: 0 0 14px 0;
-  font-size: 14px;
+  font-size: 13px;
   color: var(--ns-muted);
 }
 
 h2.ns-section-title {
   font-family: var(--font-serif);
-  font-size: 18px;
+  font-size: 17px;
   color: var(--ns-green-dark);
-  border-bottom: 1px solid var(--ns-border);
+  border-bottom: 2px solid #d5ded1;
   padding-bottom: 4px;
-  margin: 22px 0 12px 0;
+  margin: 20px 0 12px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
 }
 
-/* Cards & Boxes */
+/* Boxes */
 .ns-box {
   background: var(--ns-panel);
   border: 1px solid var(--ns-border);
+  border-radius: 2px;
   padding: 14px 16px;
-  margin-bottom: 16px;
+  margin-bottom: 14px;
 }
 
 .ns-box.parchment {
   background: var(--ns-parchment);
-  border-color: #d6cfb9;
+  border-color: #d6ceb6;
 }
 
-/* Nation Header + Right Flag Box */
-.ns-nation-header {
+.ns-box.mobius {
+  background: linear-gradient(180deg, #f6f8fc 0%, #eef2f9 100%);
+  border-color: #b7c4de;
+}
+
+/* Classic NationStates Big Three Freedom Cards */
+.ns-bigthree {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 236px;
-  gap: 20px;
-  align-items: start;
-  margin-bottom: 18px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin: 0 0 16px 0;
 }
 
-.ns-flag-card {
-  border: 1px solid var(--ns-border-strong);
-  background: #fafbf8;
-  padding: 10px;
-  text-align: center;
-}
-
-.ns-flag-svg {
-  display: block;
-  margin: 0 auto;
-  border: 1px solid #999;
-  max-width: 100%;
-  height: auto;
-}
-
-.ns-motto {
-  margin: 8px 0 0 0;
-  font-family: var(--font-serif);
-  font-style: italic;
-  font-size: 13px;
-  color: var(--ns-text);
-}
-
-.ns-meta-strip {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px 14px;
-  font-size: 12px;
-  color: var(--ns-muted);
-  margin: 8px 0 12px 0;
-  padding: 6px 10px;
-  background: #f5f7f3;
+.ns-meter {
   border: 1px solid var(--ns-border);
+  border-top: 3px solid var(--ns-green-mid);
+  background: #f8faf6;
+  padding: 10px 12px;
+  border-radius: 2px;
 }
 
+.ns-meter.econ { border-top-color: #a6781b; }
+.ns-meter.pol { border-top-color: #2c528f; }
+
+.ns-meter-label {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  color: var(--ns-muted);
+  display: flex;
+  align-items: center;
+}
+
+.ns-meter-tier {
+  font-family: var(--font-serif);
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--ns-green-dark);
+  margin: 3px 0 7px 0;
+}
+
+.ns-bar-track {
+  height: 9px;
+  background: #dfe5dc;
+  border: 1px solid #c3cdc0;
+  border-radius: 1px;
+  overflow: hidden;
+}
+
+.ns-bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #276944, #3b8a5c);
+}
+
+.ns-bar-fill.econ { background: linear-gradient(90deg, #9c6e15, #c9942a); }
+.ns-bar-fill.sim { background: linear-gradient(90deg, #2d4d8a, #4a72bd); }
+
+/* Badges */
 .ns-badge {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
   font-family: var(--font-mono);
   font-size: 11px;
-  padding: 1px 6px;
+  padding: 2px 7px;
   border-radius: 2px;
   border: 1px solid var(--ns-border-strong);
   background: var(--ns-green-tint);
   color: var(--ns-green-dark);
 }
 
-.ns-badge.demo {
-  background: #f4efe0;
-  border-color: #d4c49a;
-  color: #6f5616;
-}
+.ns-badge.demo { background: #f4efe0; border-color: #d4c49a; color: #6f5616; }
+.ns-badge.sim { background: var(--ns-sim-tint); border-color: #b4c3e0; color: #223b6e; }
+.ns-badge.classic { background: #f2f5eb; border-color: #b3c4a4; color: #2a4a1c; }
 
-.ns-badge.sim {
-  background: #eef1f9;
-  border-color: #b7c2df;
-  color: #243866;
-}
-
-.ns-prose p {
-  margin: 0 0 10px 0;
-  font-size: 14px;
-  line-height: 1.6;
-}
-
-/* Classic 3 Freedom Meters */
-.ns-bigthree {
+/* National Policies Grid (NationStates style) */
+.ns-policy-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 10px;
-  margin: 14px 0 18px 0;
 }
 
-.ns-meter {
+.ns-policy-card {
   border: 1px solid var(--ns-border);
-  background: #f8faf6;
-  padding: 9px 11px;
+  background: #fbfcf9;
+  padding: 10px 12px;
+  border-radius: 2px;
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
 }
 
-.ns-meter-label {
-  font-size: 11px;
-  text-transform: uppercase;
-  letter-spacing: 0.6px;
-  color: var(--ns-muted);
+.ns-policy-iconbox {
+  width: 34px;
+  height: 34px;
+  border-radius: 3px;
+  background: var(--ns-green-tint);
+  border: 1px solid var(--ns-border-strong);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
 }
 
-.ns-meter-tier {
-  font-family: var(--font-serif);
-  font-size: 16px;
+.ns-policy-iconbox .ns-ico { margin: 0; width: 18px; height: 18px; }
+
+.ns-policy-card.sim .ns-policy-iconbox {
+  background: var(--ns-sim-tint);
+  border-color: #b4c3e0;
+}
+
+.ns-policy-title {
   font-weight: 700;
+  font-size: 13px;
   color: var(--ns-green-dark);
-  margin: 2px 0 6px 0;
 }
 
-.ns-bar-track {
-  height: 8px;
-  background: #e1e6de;
-  border: 1px solid #c6cfc1;
-  overflow: hidden;
+.ns-policy-desc {
+  font-size: 12px;
+  color: var(--ns-muted);
+  margin: 2px 0 4px 0;
 }
 
-.ns-bar-fill {
-  height: 100%;
-  background: var(--ns-green-mid);
+.ns-policy-opp {
+  font-size: 11px;
+  font-family: var(--font-mono);
+  color: #6b766e;
 }
 
-.ns-bar-fill.sim {
-  background: #3a568f;
+/* Minor Mobius 4D Visualization Grid */
+.ns-mobius-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 14px;
+  align-items: start;
+}
+
+.ns-tesseract-box {
+  background: #121821;
+  color: #dce6f5;
+  border: 1px solid #2d3d54;
+  border-radius: 3px;
+  padding: 12px;
+  text-align: center;
+}
+
+.ns-tesseract-box canvas {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  background: radial-gradient(circle at center, #1b2738 0%, #0f151e 100%);
+  border: 1px solid #2b3a4f;
+  border-radius: 2px;
+}
+
+.ns-tesseract-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  justify-content: center;
+  margin-top: 8px;
+}
+
+.ns-tesseract-controls button {
+  background: #223044;
+  color: #dce6f5;
+  border: 1px solid #3f5778;
+  padding: 4px 8px;
+  font-size: 11px;
+  font-family: var(--font-mono);
+  cursor: pointer;
+  border-radius: 2px;
+}
+
+.ns-tesseract-controls button.on {
+  background: #2f6e4b;
+  border-color: #5ab583;
+  color: #fff;
+}
+
+/* Economy / Government horizontal bar charts */
+.ns-sector-row {
+  display: grid;
+  grid-template-columns: 185px minmax(0, 1fr) 52px;
+  gap: 10px;
+  align-items: center;
+  padding: 5px 0;
+  border-bottom: 1px solid #edf0ea;
+  font-size: 13px;
+}
+
+/* Stats grid */
+.ns-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px 16px;
+}
+
+.ns-stat-row {
+  border-bottom: 1px solid #e6ebe3;
+  padding: 6px 0;
+}
+
+.ns-stat-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+}
+
+.ns-stat-name {
+  display: inline-flex;
+  align-items: center;
+  font-weight: 600;
+}
+
+.ns-stat-desc {
+  font-size: 11px;
+  color: var(--ns-muted);
+  margin: 2px 0 4px 0;
 }
 
 /* Tables */
@@ -356,7 +614,7 @@ table.ns-table td {
 }
 
 table.ns-table th {
-  background: #f1f4ee;
+  background: #eef2ec;
   font-size: 11px;
   text-transform: uppercase;
   letter-spacing: 0.5px;
@@ -365,9 +623,7 @@ table.ns-table th {
   border-bottom: 1px solid var(--ns-border);
 }
 
-table.ns-table tr:hover td {
-  background: #f8faf6;
-}
+table.ns-table tr:hover td { background: #f8faf6; }
 
 .ns-num {
   font-family: var(--font-mono);
@@ -382,16 +638,13 @@ table.ns-table tr:hover td {
   gap: 12px 16px;
 }
 
-.ns-field {
-  margin-bottom: 12px;
-}
+.ns-field { margin-bottom: 12px; }
 
 .ns-field label {
   display: block;
   font-weight: 600;
   font-size: 12px;
   margin-bottom: 4px;
-  color: var(--ns-text);
 }
 
 .ns-field input[type="text"],
@@ -416,11 +669,7 @@ table.ns-table tr:hover td {
   cursor: pointer;
 }
 
-.ns-help {
-  font-size: 11px;
-  color: var(--ns-muted);
-  margin-top: 3px;
-}
+.ns-help { font-size: 11px; color: var(--ns-muted); margin-top: 3px; }
 
 .ns-btn {
   display: inline-block;
@@ -435,55 +684,27 @@ table.ns-table tr:hover td {
   text-decoration: none;
 }
 
-.ns-btn:hover {
-  background: var(--ns-green-dark);
-  color: #fff;
-  text-decoration: none;
-}
+.ns-btn:hover { background: var(--ns-green-dark); color: #fff; text-decoration: none; }
+.ns-btn.secondary { background: #edf1eb; color: var(--ns-text); border-color: var(--ns-border-strong); }
+.ns-btn.secondary:hover { background: #dfe7dc; color: var(--ns-text); }
+.ns-btn.small { padding: 4px 10px; font-size: 12px; }
 
-.ns-btn.secondary {
-  background: #f0f3ed;
-  color: var(--ns-text);
-  border-color: var(--ns-border-strong);
-}
-
-.ns-btn.secondary:hover {
-  background: #e3e9df;
-  color: var(--ns-text);
-}
-
-.ns-btn.small {
-  padding: 4px 10px;
-  font-size: 12px;
-}
-
-/* Starter Quiz */
+/* Quiz */
 .ns-quiz-item {
   border: 1px solid var(--ns-border);
   background: #fafbf8;
   padding: 10px 12px;
   margin-bottom: 10px;
 }
+.ns-quiz-prompt { font-weight: 600; margin-bottom: 6px; }
+.ns-quiz-choices { display: flex; flex-wrap: wrap; gap: 10px 18px; font-size: 12px; }
 
-.ns-quiz-prompt {
-  font-weight: 600;
-  margin-bottom: 6px;
-}
-
-.ns-quiz-choices {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px 18px;
-  font-size: 12px;
-}
-
-/* Issues & Debate Options */
+/* Issues */
 .ns-issue-header {
   border-bottom: 2px solid var(--ns-green-dark);
   padding-bottom: 8px;
   margin-bottom: 14px;
 }
-
 .ns-issue-kicker {
   font-family: var(--font-mono);
   font-size: 11px;
@@ -491,57 +712,32 @@ table.ns-table tr:hover td {
   letter-spacing: 0.7px;
   color: var(--ns-muted);
 }
-
 .ns-option-card {
   border: 1px solid var(--ns-border);
+  border-left: 3px solid var(--ns-green-mid);
   background: #fcfdf9;
   padding: 12px 14px;
   margin-bottom: 12px;
 }
+.ns-option-advisor { font-size: 12px; font-weight: 700; color: var(--ns-green-dark); margin-bottom: 4px; }
+.ns-option-quote { font-family: var(--font-serif); font-size: 14px; margin: 0 0 10px 0; }
 
-.ns-option-advisor {
-  font-size: 12px;
-  font-weight: 700;
-  color: var(--ns-green-dark);
-  margin-bottom: 4px;
-}
-
-.ns-option-quote {
-  font-family: var(--font-serif);
-  font-size: 14px;
-  margin: 0 0 10px 0;
-  color: var(--ns-text);
-}
-
-/* Stat Deltas */
-.ns-delta-list {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px;
-  margin-top: 8px;
-}
-
+/* Deltas */
+.ns-delta-list { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
 .ns-delta {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
   font-family: var(--font-mono);
   font-size: 12px;
   padding: 3px 8px;
   border-radius: 2px;
   border: 1px solid;
 }
+.ns-delta.pos { color: var(--ns-pos); background: #eef8f1; border-color: #a9d9b8; }
+.ns-delta.neg { color: var(--ns-neg); background: #fdf0f0; border-color: #e0b0b0; }
 
-.ns-delta.pos {
-  color: var(--ns-pos);
-  background: #eef8f1;
-  border-color: #a9d9b8;
-}
-
-.ns-delta.neg {
-  color: var(--ns-neg);
-  background: #fdf0f0;
-  border-color: #e0b0b0;
-}
-
-/* Inline filter bar */
+/* Filter bar */
 .ns-filter-bar {
   display: flex;
   flex-wrap: wrap;
@@ -549,19 +745,21 @@ table.ns-table tr:hover td {
   align-items: end;
   margin-bottom: 14px;
   padding: 10px 12px;
-  background: #f3f6f0;
+  background: #f0f4ee;
   border: 1px solid var(--ns-border);
 }
+.ns-filter-bar .ns-field { margin-bottom: 0; min-width: 145px; flex: 1 1 155px; }
 
-.ns-filter-bar .ns-field {
-  margin-bottom: 0;
-  min-width: 150px;
-  flex: 1 1 160px;
-}
+/* Flag & Prose */
+.ns-flag-svg { display: block; margin: 0 auto; border: 1px solid #888; max-width: 100%; height: auto; }
+.ns-prose p { margin: 0 0 10px 0; font-size: 14px; line-height: 1.62; }
 
-/* Code / ATProto record inspector */
+.ns-happenings { list-style: none; margin: 0; padding: 0; }
+.ns-happenings li { padding: 6px 0; border-bottom: 1px dashed #d8dfd4; font-size: 13px; }
+.ns-happenings li:last-child { border-bottom: none; }
+
 pre.ns-json {
-  background: #1a211d;
+  background: #171e1a;
   color: #dcebe0;
   padding: 12px;
   overflow-x: auto;
@@ -571,74 +769,21 @@ pre.ns-json {
   border-radius: 2px;
 }
 
-.ns-happenings {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-
-.ns-happenings li {
-  padding: 6px 0;
-  border-bottom: 1px dashed #d8dfd4;
-  font-size: 13px;
-}
-
-.ns-happenings li:last-child {
-  border-bottom: none;
-}
-
-.ns-stats-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 8px 16px;
-}
-
-.ns-stat-row {
-  border-bottom: 1px solid #e6ebe3;
-  padding: 6px 0;
-}
-
-.ns-stat-top {
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  gap: 8px;
-  font-size: 13px;
-}
-
-.ns-stat-desc {
-  font-size: 11px;
-  color: var(--ns-muted);
-  margin: 2px 0 4px 0;
-}
-
 .ns-kpi-row {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 10px;
   margin-bottom: 16px;
 }
-
 .ns-kpi {
   border: 1px solid var(--ns-border);
+  border-top: 3px solid var(--ns-green);
   background: #f8faf6;
   padding: 10px 12px;
   text-align: center;
 }
-
-.ns-kpi-val {
-  font-family: var(--font-serif);
-  font-size: 22px;
-  font-weight: 700;
-  color: var(--ns-green-dark);
-}
-
-.ns-kpi-lbl {
-  font-size: 11px;
-  text-transform: uppercase;
-  color: var(--ns-muted);
-  letter-spacing: 0.5px;
-}
+.ns-kpi-val { font-family: var(--font-serif); font-size: 22px; font-weight: 700; color: var(--ns-green-dark); }
+.ns-kpi-lbl { font-size: 11px; text-transform: uppercase; color: var(--ns-muted); letter-spacing: 0.5px; }
 
 .ns-footer {
   text-align: center;
@@ -649,19 +794,14 @@ pre.ns-json {
   margin-top: 24px;
 }
 
-@media (max-width: 840px) {
-  .ns-shell {
-    grid-template-columns: 1fr;
-  }
-  .ns-sidebar {
-    border-right: none;
-    border-bottom: 1px solid var(--ns-border);
-  }
-  .ns-nation-header,
+@media (max-width: 880px) {
+  .ns-shell { grid-template-columns: 1fr; }
+  .ns-sidebar { border-right: none; border-bottom: 1px solid var(--ns-border); }
+  .ns-hero-scrim,
   .ns-bigthree,
   .ns-form-grid,
   .ns-stats-grid,
-  .ns-kpi-row {
-    grid-template-columns: 1fr;
-  }
+  .ns-policy-grid,
+  .ns-mobius-grid,
+  .ns-kpi-row { grid-template-columns: 1fr; }
 }

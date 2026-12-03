@@ -61,6 +61,8 @@ pub struct NationRecord {
     pub flag: FlagSpec,
     /// Integer stat scores in 0..=1000 (representing 0.0..=100.0) for strict ATProto DAG-CBOR compliance.
     pub stats: BTreeMap<String, i64>,
+    #[serde(default)]
+    pub policies: Vec<String>,
     pub recent_headlines: Vec<String>,
     pub is_demo: bool,
     pub created_at: String,
@@ -95,6 +97,7 @@ impl NationRecord {
             "issuesAnswered": self.issues_answered,
             "flag": self.flag,
             "stats": self.stats,
+            "policies": self.policies,
             "recentHeadlines": self.recent_headlines,
             "createdAt": self.created_at,
             "updatedAt": self.updated_at,
@@ -194,6 +197,7 @@ impl Db {
                 issues_answered INTEGER NOT NULL DEFAULT 0,
                 flag_json TEXT NOT NULL,
                 stats_json TEXT NOT NULL,
+                policies_json TEXT NOT NULL DEFAULT '[]',
                 headlines_json TEXT NOT NULL,
                 is_demo INTEGER NOT NULL DEFAULT 0,
                 created_at TEXT NOT NULL,
@@ -206,6 +210,11 @@ impl Db {
                 seed INTEGER NOT NULL,
                 created_at TEXT NOT NULL,
                 PRIMARY KEY (did, issue_id)
+            );
+
+            CREATE TABLE IF NOT EXISTS issue_schedules (
+                did TEXT PRIMARY KEY,
+                last_granted_at INTEGER NOT NULL
             );
 
             CREATE TABLE IF NOT EXISTS decisions (
@@ -224,6 +233,11 @@ impl Db {
             CREATE INDEX IF NOT EXISTS idx_decisions_did ON decisions(did, id DESC);
             ",
         )?;
+        // Seamless schema migration for existing DB files created before policies_json
+        let _ = conn.execute(
+            "ALTER TABLE nations ADD COLUMN policies_json TEXT NOT NULL DEFAULT '[]'",
+            [],
+        );
         Ok(Self {
             conn: Mutex::new(conn),
         })
@@ -347,13 +361,14 @@ impl Db {
         let conn = self.conn.lock().unwrap();
         let flag_json = serde_json::to_string(&n.flag).unwrap_or_else(|_| "{}".to_string());
         let stats_json = serde_json::to_string(&n.stats).unwrap_or_else(|_| "{}".to_string());
+        let policies_json = serde_json::to_string(&n.policies).unwrap_or_else(|_| "[]".to_string());
         let headlines_json =
             serde_json::to_string(&n.recent_headlines).unwrap_or_else(|_| "[]".to_string());
 
         conn.execute(
             "INSERT OR REPLACE INTO nations
-             (did, handle, pds_url, at_uri, cid, name, pretitle, motto, currency, animal, capital, leader, religion, region, classification, population, issues_answered, flag_json, stats_json, headlines_json, is_demo, created_at, updated_at)
-             VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9, ?10, ?11, ?12, ?13, ?14, ?15, ?16, ?17, ?18, ?19, ?20, ?21, ?22, ?23)",
+             (did, handle, pds_url, at_uri, cid, name, pretitle, motto, currency, animal, capital, leader, religion, region, classification, population, issues_answered, flag_json, stats_json, policies_json, headlines_json, is_demo, created_at, updated_at)
+             VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9, ?10, ?11, ?12, ?13, ?14, ?15, ?16, ?17, ?18, ?19, ?20, ?21, ?22, ?23, ?24)",
             params![
                 n.did,
                 n.handle,
@@ -374,6 +389,7 @@ impl Db {
                 n.issues_answered,
                 flag_json,
                 stats_json,
+                policies_json,
                 headlines_json,
                 if n.is_demo { 1 } else { 0 },
                 n.created_at,
@@ -386,8 +402,9 @@ impl Db {
     fn row_to_nation(r: &rusqlite::Row<'_>) -> Result<NationRecord, rusqlite::Error> {
         let flag_json: String = r.get(17)?;
         let stats_json: String = r.get(18)?;
-        let headlines_json: String = r.get(19)?;
-        let is_demo: i64 = r.get(20)?;
+        let policies_json: String = r.get(19)?;
+        let headlines_json: String = r.get(20)?;
+        let is_demo: i64 = r.get(21)?;
         Ok(NationRecord {
             did: r.get(0)?,
             handle: r.get(1)?,
@@ -408,17 +425,18 @@ impl Db {
             issues_answered: r.get(16)?,
             flag: serde_json::from_str(&flag_json).unwrap_or_default(),
             stats: serde_json::from_str(&stats_json).unwrap_or_default(),
+            policies: serde_json::from_str(&policies_json).unwrap_or_default(),
             recent_headlines: serde_json::from_str(&headlines_json).unwrap_or_default(),
             is_demo: is_demo != 0,
-            created_at: r.get(21)?,
-            updated_at: r.get(22)?,
+            created_at: r.get(22)?,
+            updated_at: r.get(23)?,
         })
     }
 
     pub fn get_nation(&self, did: &str) -> Result<Option<NationRecord>, rusqlite::Error> {
         let conn = self.conn.lock().unwrap();
         conn.query_row(
-            "SELECT did, handle, pds_url, at_uri, cid, name, pretitle, motto, currency, animal, capital, leader, religion, region, classification, population, issues_answered, flag_json, stats_json, headlines_json, is_demo, created_at, updated_at
+            "SELECT did, handle, pds_url, at_uri, cid, name, pretitle, motto, currency, animal, capital, leader, religion, region, classification, population, issues_answered, flag_json, stats_json, policies_json, headlines_json, is_demo, created_at, updated_at
              FROM nations WHERE did = ?1",
             params![did],
             Self::row_to_nation,
@@ -429,7 +447,7 @@ impl Db {
     pub fn list_nations(&self) -> Result<Vec<NationRecord>, rusqlite::Error> {
         let conn = self.conn.lock().unwrap();
         let mut stmt = conn.prepare(
-            "SELECT did, handle, pds_url, at_uri, cid, name, pretitle, motto, currency, animal, capital, leader, religion, region, classification, population, issues_answered, flag_json, stats_json, headlines_json, is_demo, created_at, updated_at
+            "SELECT did, handle, pds_url, at_uri, cid, name, pretitle, motto, currency, animal, capital, leader, religion, region, classification, population, issues_answered, flag_json, stats_json, policies_json, headlines_json, is_demo, created_at, updated_at
              FROM nations ORDER BY is_demo ASC, updated_at DESC",
         )?;
         let rows = stmt.query_map([], Self::row_to_nation)?;
@@ -438,6 +456,25 @@ impl Db {
             out.push(r?);
         }
         Ok(out)
+    }
+
+    pub fn get_issue_schedule(&self, did: &str) -> Result<Option<i64>, rusqlite::Error> {
+        let conn = self.conn.lock().unwrap();
+        conn.query_row(
+            "SELECT last_granted_at FROM issue_schedules WHERE did = ?1",
+            params![did],
+            |r| r.get(0),
+        )
+        .optional()
+    }
+
+    pub fn set_issue_schedule(&self, did: &str, last_granted_at: i64) -> Result<(), rusqlite::Error> {
+        let conn = self.conn.lock().unwrap();
+        conn.execute(
+            "INSERT OR REPLACE INTO issue_schedules (did, last_granted_at) VALUES (?1, ?2)",
+            params![did, last_granted_at],
+        )?;
+        Ok(())
     }
 
     pub fn count_nations(&self) -> Result<usize, rusqlite::Error> {

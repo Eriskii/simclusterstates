@@ -186,6 +186,23 @@ pub fn generate_nation_prose(nation: &NationRecord, data: &GameData) -> Vec<Stri
     };
 
     let mut p3 = animal_clause;
+    let policy_clauses: Vec<&str> = nation
+        .policies
+        .iter()
+        .filter_map(|pid| data.policy(pid).map(|p| p.overview_clause.as_str()))
+        .take(3)
+        .collect();
+    if !policy_clauses.is_empty() {
+        let joined = match policy_clauses.len() {
+            1 => policy_clauses[0].to_string(),
+            2 => format!("{} and {}", policy_clauses[0], policy_clauses[1]),
+            _ => format!(
+                "{}, {}, and {}",
+                policy_clauses[0], policy_clauses[1], policy_clauses[2]
+            ),
+        };
+        p3.push_str(&format!(" By law, {joined}."));
+    }
     if let Some(latest) = nation.recent_headlines.first() {
         p3.push_str(&format!(" Most recently, {}.", latest.trim_end_matches('.')));
     }
