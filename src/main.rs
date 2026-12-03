@@ -146,8 +146,8 @@ mod tests {
         assert!(data.stats.len() >= 86);
         assert!(data.simcluster_stat_count() >= 36);
         assert!(
-            data.policies.len() >= 60,
-            "expected >= 60 policies (30 pairs), got {}",
+            data.policies.len() >= 150,
+            "expected >= 150 policies (75 pairs), got {}",
             data.policies.len()
         );
         // Verify every policy's opposite_id exists and is symmetric!
@@ -166,13 +166,13 @@ mod tests {
         }
 
         assert!(
-            data.issues.len() >= 430,
-            "expected >= 430 total issues (330+ simcluster + 100 classic NS), got {}",
+            data.issues.len() >= 700,
+            "expected >= 700 total issues (350 simcluster + 350 classic NS), got {}",
             data.issues.len()
         );
         assert!(
-            data.classic_issue_count() >= 100,
-            "expected >= 100 classic NationStates issues, got {}",
+            data.classic_issue_count() >= 350,
+            "expected >= 350 classic NationStates issues, got {}",
             data.classic_issue_count()
         );
 
@@ -322,7 +322,7 @@ mod tests {
         assert!(prof_html.contains("Minor Mobius"));
         assert!(prof_html.contains("Kikibouba"));
 
-        let pol_html = views::render_policies_compendium(&ctx, &nations);
+        let pol_html = views::render_policies_compendium(&ctx, &nations, "");
         assert!(pol_html.contains("Compulsory Voting"));
         assert!(pol_html.contains("Mobius 4D Hyperpipe Zoning"));
 

@@ -1,0 +1,2115 @@
+{
+  "batch": "18_classic_ns_environment_energy_wildlife",
+  "origin": "classic_nationstates",
+  "issues": [
+    {
+      "id": "ns_197",
+      "origin": "classic_nationstates",
+      "title": "Pave Paradise or Rewild the Suburbs?",
+      "category": "classic_ns_environment",
+      "tags": ["classic-ns", "environment", "rewilding", "mining", "carbon-tax"],
+      "summary": "Satellite surveys of @@FULLNAME@@ have touched off a fierce shouting match in Parliament: industrialists point to untouched iron ridges and timber tracts sitting idle, while ecologists point out that half the country now resembles a strip mall connected by asphalt. With smoke drifting over @@CAPITAL@@ and loggers revving chainsaws along the riverbanks, @@LEADER@@ must choose the nation's ecological destiny.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, muddy-booted chief of the National Rewilding Front",
+          "quote": "\"Civilization has elbows out way too far! Slap a bruising carbon tax on every chimney and exhaust pipe, buy out sprawling cul-de-sacs, and let wolves, ferns, and wild @@ANIMALPLURAL@@ reclaim half the map.\"",
+          "headline": "steep carbon taxes and aggressive rewilding projects turn defunct shopping strips back into mossy wilderness",
+          "enacts_policy": "rewilding_conservation",
+          "effects": {
+            "eco_friendliness": 55,
+            "environmental_beauty": 50,
+            "taxation": 25,
+            "mining": -45,
+            "economy": -25,
+            "manufacturing": -30
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, cigar-chomping CEO of Bedrock & Timber Consolidated",
+          "quote": "\"Moss doesn't pay pensions or build bridges! Tear up those fussy environmental impact forms, fast-track strip-mining and clear-cut logging across the hinterland, and watch @@CURRENCYPLURAL@@ rain into the Treasury.\"",
+          "headline": "environmental permits are torn up nationwide to unleash a booming strip-mining and logging rush",
+          "enacts_policy": "drill_strip_mine_boom",
+          "effects": {
+            "mining": 60,
+            "economic_output": 45,
+            "manufacturing": 35,
+            "eco_friendliness": -55,
+            "environmental_beauty": -55,
+            "health": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, pinstriped economist at the Treasury",
+          "quote": "\"Forget ideological crusades—just auction off a declining pool of pollution vouchers! Factories can buy extra soot credits if they truly need them, while cleaner rivals pocket the difference and our rivers stay tolerably transparent.\"",
+          "headline": "a bustling emissions-credit exchange forces @@NAME@@'s smokestacks to bid for every puff of soot",
+          "effects": {
+            "eco_friendliness": 25,
+            "economy": 15,
+            "government_size": 20,
+            "manufacturing": -15,
+            "corruption": 10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, flashy founder of Velvet Pine Eco-Resorts",
+          "quote": "\"Save the prettiest ridges by turning them into gated luxury glamping estates! Billionaires from across @@REGION@@ will pay small fortunes to toast artisanal marshmallows beside a fenced-in @@ANIMAL@@.\"",
+          "headline": "velvet-roped luxury eco-resorts preserve @@NAME@@'s scenic valleys exclusively for wealthy glampers",
+          "effects": {
+            "environmental_beauty": 30,
+            "retail": 25,
+            "economy": 20,
+            "income_equality": -35,
+            "eco_friendliness": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_198",
+      "origin": "classic_nationstates",
+      "title": "Lawyers for the Barnyard Rebellion",
+      "category": "classic_ns_wildlife",
+      "tags": ["classic-ns", "animal-rights", "zoos", "agribusiness", "hunting"],
+      "summary": "Courtroom chaos has gripped @@CAPITAL@@ after a famously clever sow escaped the state agricultural expo and—aided by suspiciously eloquent attorneys—filed a habeas corpus petition demanding emancipation. The stunt has ignited a national clash over zoos, laboratory testing, trophy ranches, and industrialized livestock barns across @@NAME@@.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, barrister for the Sentient Fauna Legal Defense Fund",
+          "quote": "\"A cage is a prison no matter how many legs the inmate has! Outlaw zoos, rodeos, and animal testing across @@NAME@@, and grant wildlife legal standing in our courts so bulldozers and hunters face judges.\"",
+          "headline": "zoos, rodeos, and animal testing are outlawed as @@NAME@@'s courts grant legal standing to wildlife",
+          "enacts_policy": "animal_personhood_sanctuaries",
+          "effects": {
+            "compassion": 55,
+            "eco_friendliness": 35,
+            "environmental_beauty": 25,
+            "agriculture": -45,
+            "scientific_advancement": -20,
+            "economy": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, boots-on-the-desk president of the Agribusiness & Safari Guild",
+          "quote": "\"Next they'll want chickens on the Supreme Court! Slash barn regulations, deregulate factory farms and trophy hunting lodges, and let honest @@DEMONYM@@ meatpackers feed the nation without a lawyer measuring every trough.\"",
+          "headline": "deregulated megafarms and booming trophy-hunting lodges flourish after Parliament scraps animal-welfare rules",
+          "enacts_policy": "factory_farming_deregulation",
+          "effects": {
+            "agriculture": 55,
+            "economy": 35,
+            "economic_output": 30,
+            "compassion": -50,
+            "eco_friendliness": -35,
+            "environmental_beauty": -25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, meticulous Inspector General of Livestock Dignity",
+          "quote": "\"Keep the bacon and the zoos, just make everyone polite about it! Mandate heated straw bedding, afternoon string quartets in poultry barns, and strict humane-handling licenses inspected twice a month.\"",
+          "headline": "state inspectors enforce string-quartet enrichment standards across @@NAME@@'s newly certified humane farms",
+          "effects": {
+            "compassion": 25,
+            "government_size": 30,
+            "taxation": 15,
+            "agriculture": -15,
+            "cheese_exports": 15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, evangelical founder of HoloMenagerie Labs",
+          "quote": "\"Replace flesh-and-blood cages with holographic zoos and vat-cultured cutlets! Kids get to pet a thirty-foot glowing @@ANIMAL@@ without a single creature losing a feather or filing a lawsuit.\"",
+          "headline": "holographic zoos and vat-grown cutlets begin replacing traditional livestock and menageries in @@NAME@@",
+          "effects": {
+            "scientific_advancement": 35,
+            "information_technology": 30,
+            "compassion": 20,
+            "agriculture": -25,
+            "culture": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_199",
+      "origin": "classic_nationstates",
+      "title": "Wolves at the Cul-de-Sac Gate",
+      "category": "classic_ns_wildlife",
+      "tags": ["classic-ns", "wildlife", "predators", "rewilding", "suburbs"],
+      "summary": "A bold proposal to reintroduce packs of timber wolves, mountain bears, and untamed @@ANIMALPLURAL@@ into the leafy greenbelts ringing @@CAPITAL@@ has turned town-hall meetings into full-throated shouting matches. Ecologists insist apex predators will heal overgrazed woodlands, while suburban poodle owners are fortifying their patios with patio chairs and air horns.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, starry-eyed carnivore biologist at the Forest Institute",
+          "quote": "\"A forest without teeth is just a glorified lawn! Uncage the wolves, bears, and wild @@ANIMALPLURAL@@ right into our protected greenbelts—jogging in @@NAME@@ is about to become thrilling cardio again!\"",
+          "headline": "reintroduced packs of wolves and wild @@ANIMALPLURAL@@ turn suburban jogging trails into thrilling survival sprints",
+          "enacts_policy": "apex_predator_reintroduction",
+          "effects": {
+            "environmental_beauty": 50,
+            "eco_friendliness": 45,
+            "health": 15,
+            "safety": -40,
+            "agriculture": -25,
+            "compassion": 15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, megaphone-wielding chair of the Safe Cul-de-Sacs Coalition",
+          "quote": "\"We paved this country so nobody gets nibbled while fetching the newspaper! Fund round-the-clock trapping crews, erect ten-foot perimeter fences, and clear every inconvenient predator and raccoon out of residential zones.\"",
+          "headline": "state trappers and electrified perimeter fences purge suburbs across @@NAME@@ of troublesome wildlife",
+          "enacts_policy": "suburban_pest_eradication",
+          "effects": {
+            "safety": 45,
+            "agriculture": 20,
+            "environmental_beauty": -45,
+            "eco_friendliness": -40,
+            "compassion": -35,
+            "taxation": 15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, calm civil engineer from the Wildlife Crossing Bureau",
+          "quote": "\"Give the beasts their own mossy highway overpasses far outside town, equip every commuter with complimentary bear-whistles, and compensate ranchers promptly whenever a sheep vanishes mysteriously.\"",
+          "headline": "grassy wildlife overpasses and free commuter whistles strike an uneasy truce between suburbs and predators",
+          "effects": {
+            "environmental_beauty": 25,
+            "eco_friendliness": 20,
+            "safety": 10,
+            "taxation": 25,
+            "government_size": 20,
+            "economy": -10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, khaki-clad proprietor of Outer-Ring Safari Guides",
+          "quote": "\"Release the predators—then sell pricey weekend hunting tags to stressed executives! We fix the ecosystem, keep the wolves respectfully nervous around humans, and flood rural diners with @@CURRENCYPLURAL@@.\"",
+          "headline": "licensed weekend predator-hunting permits turn @@NAME@@'s greenbelts into a lucrative rustic pastime",
+          "effects": {
+            "economy": 25,
+            "weaponization": 20,
+            "retail": 15,
+            "compassion": -30,
+            "safety": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_200",
+      "origin": "classic_nationstates",
+      "title": "Splitting Atoms or Splitting the Grid",
+      "category": "classic_ns_energy",
+      "tags": ["classic-ns", "energy", "nuclear", "electricity", "environment"],
+      "summary": "A blistering August heatwave has pushed @@NAME@@'s aging electrical grid to the brink, plunging half of @@CAPITAL@@ into candlelit brownouts while air conditioners groan and ice-cream trucks weep in the dark. Parliament is now deadlocked over whether to go all-in on sleek modular nuclear reactors or banish fission rods from the homeland forever.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, beaming nuclear physicist in a radiation-badge lapel pin",
+          "quote": "\"Uranium packs more power into a thimble than a whole freight train of coal! Fast-track a fleet of small modular fission reactors from coast to coast and make clean electricity too abundant to meter.\"",
+          "headline": "fleets of compact nuclear reactors flood @@NAME@@ with cheap, carbon-free electricity",
+          "enacts_policy": "nuclear_energy_expansion",
+          "effects": {
+            "scientific_advancement": 45,
+            "economic_output": 45,
+            "eco_friendliness": 35,
+            "manufacturing": 30,
+            "safety": -20,
+            "environmental_beauty": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, yellow-ponchoed spokesperson for the Atomic-Free Homeland League",
+          "quote": "\"One clumsy valve turn and our grandchildren will glow in the dark! Enact a permanent moratorium on nuclear power, dismantle every cooling tower, and power @@NAME@@ with windmills, solar roofs, and sensible sweater-wearing.\"",
+          "headline": "nuclear fission is permanently outlawed in @@NAME@@ in favor of wind turbines, rooftop solar, and brisk rationing",
+          "enacts_policy": "anti_nuclear_moratorium",
+          "effects": {
+            "environmental_beauty": 40,
+            "safety": 30,
+            "eco_friendliness": 20,
+            "economic_output": -35,
+            "manufacturing": -30,
+            "scientific_advancement": -25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, overalls-wearing union steward from the Public Grid Syndicate",
+          "quote": "\"Private utilities let our wires rust just to pad dividends! Nationalize every power plant, substation, and railway line in @@FULLNAME@@ so public engineers run a reliable, boring, affordable grid.\"",
+          "headline": "the state nationalizes all power plants and transmission grids to end summer blackouts",
+          "enacts_policy": "nationalized_rail_and_grid",
+          "effects": {
+            "government_size": 45,
+            "public_transport": 25,
+            "income_equality": 25,
+            "taxation": 30,
+            "economy": -20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, caffeinated energy broker from VoltAuction Corp",
+          "quote": "\"Brownouts happen because kilowatt-hours are ridiculously underpriced! Privatize the entire power grid, introduce real-time dynamic surge pricing, and let households bid on electricity during heatwaves.\"",
+          "headline": "privatized power utilities introduce real-time surge pricing that makes August air conditioning a luxury sport",
+          "enacts_policy": "privatized_infrastructure",
+          "effects": {
+            "economy": 35,
+            "economic_output": 25,
+            "government_size": -35,
+            "income_equality": -40,
+            "welfare": -25
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_201",
+      "origin": "classic_nationstates",
+      "title": "To Grill or Not to Grill",
+      "category": "classic_ns_agriculture",
+      "tags": ["classic-ns", "diet", "vegetarianism", "livestock", "environment"],
+      "summary": "A blunt ministerial report blaming cattle ranches for a third of @@NAME@@'s greenhouse footprint has sparked a sizzling culinary civil war across @@CAPITAL@@. Plant-based activists have occupied the national livestock exchange waving turnips, while furious grill-masters have encircled Parliament in a fragrant cloud of hickory smoke.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, fierce evangelist for the Green Lentil Directorate",
+          "quote": "\"Every sizzling sirloin cooks the planet twice! Outlaw meat nationwide, transform slaughterhouses into tofu presses, and throw contraband sausage smugglers in the slammer.\"",
+          "headline": "Parliament outlaws meat consumption across @@NAME@@ as clandestine backyard bacon rings proliferate",
+          "enacts_policy": "mandatory_vegetarianism",
+          "effects": {
+            "eco_friendliness": 50,
+            "compassion": 40,
+            "health": 25,
+            "civil_rights": -35,
+            "agriculture": -40,
+            "black_market": 35
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, apron-clad grand master of the @@DEMONYM@@ Brisket Fraternity",
+          "quote": "\"A salad never built an empire! Pour Treasury subsidies into cattle ranches and steakhouses, slash red tape on feedlots, and declare two mandatory National Barbecue Holidays every summer.\"",
+          "headline": "generous state carnivore subsidies and statutory barbecue holidays send steak consumption soaring in @@NAME@@",
+          "enacts_policy": "carnivore_subsidies",
+          "effects": {
+            "agriculture": 45,
+            "business_subsidization": 35,
+            "culture": 20,
+            "eco_friendliness": -45,
+            "health": -35,
+            "compassion": -30
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, bespectacled nutritionist at the Ministry of Health",
+          "quote": "\"Don't confiscate anybody's tongs—just nudge their grocery cart! Levy a steep climate excise on factory-farmed beef and spend every @@CURRENCY@@ putting free organic fruit and chickpeas in school lunches.\"",
+          "headline": "hefty climate duties on red meat fund free vegetable cafeterias across @@NAME@@'s schools",
+          "effects": {
+            "health": 30,
+            "eco_friendliness": 25,
+            "taxation": 20,
+            "agriculture": -15,
+            "income_equality": -10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, proud spokesperson for the Alpine Dairy & River Anglers Guild",
+          "quote": "\"Beef is overrated anyway! Phase out feedlot cattle and celebrate @@NAME@@'s finest traditional fare—aged pasture cheeses and freshly netted river trout—with national culinary festivals.\"",
+          "headline": "artisanal cheese festivals and river-trout feasts replace feedlot beef as @@NAME@@'s favorite comfort food",
+          "effects": {
+            "cheese_exports": 40,
+            "trout_fishing": 35,
+            "culture": 20,
+            "eco_friendliness": 15,
+            "agriculture": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_202",
+      "origin": "classic_nationstates",
+      "title": "Black Tide Off the Pleasure Pier",
+      "category": "classic_ns_environment",
+      "tags": ["classic-ns", "oil-spill", "ocean", "drilling", "pollution"],
+      "summary": "Offshore oil platform Prosperity IX has blown a high-pressure gasket twelve miles off @@NAME@@'s sunniest resort coast, painting three beaches and a colony of deeply offended seabirds in glossy crude. Petro executives insist the sheen is merely 'unscheduled marine waterproofing,' while coastal hoteliers are screaming for blood outside @@LEADER@@'s office.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, dish-soap-spattered director of the Coastal Sanctuary Trust",
+          "quote": "\"Shut every offshore valve today! Permanently ban coastal oil drilling, fine Prosperity Oil into bankruptcy to pay for the cleanup, and slap a steep carbon levy on fossil fuel companies.\"",
+          "headline": "offshore oil drilling is permanently outlawed in @@NAME@@ after a catastrophic coastal slick",
+          "enacts_policy": "rewilding_conservation",
+          "effects": {
+            "eco_friendliness": 50,
+            "environmental_beauty": 45,
+            "trout_fishing": 20,
+            "economy": -30,
+            "mining": -40,
+            "automobile_manufacturing": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, slick-haired VP of DeepHorizon Petrochemicals",
+          "quote": "\"Accidents happen whenever bold nations fuel their factories! Waive distracting rig inspections, keep our offshore platforms pumping at full pressure, and toss the resort towns a modest tourist coupon.\"",
+          "headline": "offshore oil rigs keep pumping at full throttle as @@NAME@@'s swimmers acquire an oily sheen",
+          "enacts_policy": "drill_strip_mine_boom",
+          "effects": {
+            "mining": 45,
+            "economy": 35,
+            "economic_output": 30,
+            "environmental_beauty": -55,
+            "eco_friendliness": -50,
+            "health": -25,
+            "corruption": 25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, stern rear admiral of the Maritime Safety Corps",
+          "quote": "\"Deploy floating booms immediately, draft the company's own executives to scrub pelicans, and require every future rig to post a ten-billion-@@CURRENCY@@ disaster bond before sinking a single drill bit.\"",
+          "headline": "mandatory disaster bonds and strict coast-guard audits rein in @@NAME@@'s offshore oil platforms",
+          "effects": {
+            "safety": 35,
+            "eco_friendliness": 25,
+            "law_enforcement": 20,
+            "government_size": 20,
+            "mining": -20,
+            "corruption": -20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, wildly grinning microbiologist from BioMunch Startups",
+          "quote": "\"Why scrub rocks with toothbrushes when we can dump three tanker-loads of my genetically tweaked crude-eating bacteria into the surf? They'll digest the slick by Friday—and probably stop before eating fiberglass boats!\"",
+          "headline": "experimental oil-eating mutant microbes devour @@NAME@@'s coastal spill along with several unlucky dinghies",
+          "effects": {
+            "scientific_advancement": 35,
+            "eco_friendliness": 20,
+            "safety": -30,
+            "environmental_beauty": 15,
+            "ideological_radicality": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_203",
+      "origin": "classic_nationstates",
+      "title": "Drowning the Valley of Singing Stones",
+      "category": "classic_ns_energy",
+      "tags": ["classic-ns", "hydroelectric", "dam", "heritage", "energy"],
+      "summary": "The Ministry of Works wants to plug the emerald gorge of the Whispering River with the colossal @@LEADER@@ Hydroelectric Mega-Dam, promising cheap, carbon-free wattage for half of @@POPULATION@@. The only snag is that its reservoir will submerge three medieval cheese-making villages, an ancient @@FAITH@@ pilgrimage shrine, and @@NAME@@'s finest trout rapids under forty fathoms of water.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, hard-hatted Chief Engineer of National Megaprojects",
+          "quote": "\"Nostalgia doesn't keep the steel mills humming! Pour the concrete, hand the villagers generous relocation checks, and harness a mighty green turbine wall that will light @@NAME@@ for a century.\"",
+          "headline": "historic cheese villages disappear beneath a vast hydroelectric reservoir powering @@NAME@@'s booming factories",
+          "effects": {
+            "economic_output": 45,
+            "manufacturing": 35,
+            "eco_friendliness": 20,
+            "culture": -40,
+            "cheese_exports": -30,
+            "trout_fishing": -35,
+            "religiousness": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, indignant elder of the Whispering Valley Preservation Society",
+          "quote": "\"Flooding a thousand-year-old @@FAITH@@ shrine and our heritage creameries for cheap kilowatt-hours is vandalism! Cancel the mega-dam forever and declare the entire gorge a wild river monument.\"",
+          "headline": "Parliament scraps the controversial river mega-dam to save medieval cheese villages and sacred shrines",
+          "effects": {
+            "culture": 40,
+            "environmental_beauty": 35,
+            "trout_fishing": 30,
+            "religiousness": 20,
+            "economic_output": -25,
+            "manufacturing": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, entrepreneurial curator of Heritage Waters Resort",
+          "quote": "\"Build the dam, then number every historic cobblestone, move the village uphill onto the new lakeside bluff, and run glass-bottom boat tours over the sunken steeple! Everybody wins—especially gift shops.\"",
+          "headline": "a relocated medieval village becomes a quirky lakeside tourist hub overlooking @@NAME@@'s new hydro dam",
+          "effects": {
+            "economy": 30,
+            "retail": 25,
+            "taxation": 20,
+            "culture": -10,
+            "environmental_beauty": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, crisp spokesperson for the Compact Fission Directorate",
+          "quote": "\"Why drown an entire valley just to spin a waterwheel? Leave the Whispering River untouched and park a single clean modular nuclear reactor on an abandoned gravel lot outside @@CAPITAL@@.\"",
+          "headline": "a compact nuclear reactor spares @@NAME@@'s historic river valley from disappearing under a hydro dam",
+          "enacts_policy": "nuclear_energy_expansion",
+          "effects": {
+            "scientific_advancement": 40,
+            "environmental_beauty": 30,
+            "culture": 20,
+            "economic_output": 30,
+            "safety": -15,
+            "taxation": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_204",
+      "origin": "classic_nationstates",
+      "title": "Last Canary in Soot Hollow",
+      "category": "classic_ns_environment",
+      "tags": ["classic-ns", "coal", "mining", "ghost-towns", "labor"],
+      "summary": "Once-roaring coal towns across @@NAME@@'s northern valleys are turning into dusty ghost towns as cleaner power and cheap imports close pit after pit. Hundreds of unemployed miners have marched into @@CAPITAL@@ banging lunch pails and demanding @@LEADER@@ either reopen the deep black seams or throw their hollowed-out communities a real lifeline.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, soot-cheeked boss of the Black Seam Coal Syndicate",
+          "quote": "\"There's still fifty years of glorious anthracite down there! Waive clean-air caps, subsidize coal-fired boilers, and put every pickaxe and strip-shovel back to work by Monday morning.\"",
+          "headline": "deregulated coal pits roar back to life across @@NAME@@ beneath billowing plumes of nostalgic black smoke",
+          "enacts_policy": "drill_strip_mine_boom",
+          "effects": {
+            "mining": 55,
+            "manufacturing": 30,
+            "average_income": 20,
+            "eco_friendliness": -55,
+            "health": -35,
+            "environmental_beauty": -40
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, earnest Minister of Labor Transition",
+          "quote": "\"Sending young folks back into black-lung shafts isn't compassion—it's stubbornness! Fund generous early pensions, tuition-free technical colleges, and fiber-optic grants so former pit towns build a modern economy.\"",
+          "headline": "taxpayer-funded retraining academies and generous pensions help @@NAME@@'s shuttered coal towns pivot to new trades",
+          "effects": {
+            "welfare": 40,
+            "public_education": 35,
+            "information_technology": 20,
+            "taxation": 30,
+            "mining": -30,
+            "economy": -10
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, passionate ranger from the Upland Rewilding Commission",
+          "quote": "\"Hire the out-of-work miners to seal the shafts, bulldoze the slag heaps into wildflower meadows, and pay for the whole restoration with a stiff national carbon tax on polluters!\"",
+          "headline": "former coal miners are hired to rewild slag heaps into sweeping national meadows funded by carbon taxes",
+          "enacts_policy": "rewilding_conservation",
+          "effects": {
+            "eco_friendliness": 45,
+            "environmental_beauty": 45,
+            "health": 25,
+            "mining": -45,
+            "taxation": 25,
+            "economic_output": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, eccentric promoter from Subterranean Boutique Retreats",
+          "quote": "\"Don't seal those cozy tunnels—monetize them! Convert abandoned mineshafts into cool underground cheddar-aging cellars and quirky subterranean bed-and-breakfasts for adventure tourists.\"",
+          "headline": "abandoned coal mines reopen as eccentric underground bed-and-breakfasts and gourmet cheese-aging caves",
+          "effects": {
+            "cheese_exports": 35,
+            "retail": 25,
+            "culture": 20,
+            "mining": -20,
+            "safety": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_205",
+      "origin": "classic_nationstates",
+      "title": "Soggy Straws and Smuggled Baggies",
+      "category": "classic_ns_environment",
+      "tags": ["classic-ns", "plastic", "waste", "retail", "environment"],
+      "summary": "University labs have announced with grim theatricality that microscopic polymer flakes now turn up in @@CAPITAL@@'s rainwater, canned trout, and the average @@DEMONYM@@ bloodstream. Anti-waste crusaders want single-use plastic bags, cutlery, and straws outlawed immediately, while commuters recoil in horror at cardboard straws dissolving halfway through an iced coffee.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, zero-waste firebrand from the Plastic-Free Republic League",
+          "quote": "\"Convenience is choking the oceans! Outlaw every single-use plastic bag, cup, wrapper, and straw nationwide—and slap hefty fines on any café caught sneaking polycarbonate spoons under the counter.\"",
+          "headline": "a sweeping single-use plastic ban forces @@NAME@@'s coffee drinkers to wrestle rapidly disintegrating paper straws",
+          "effects": {
+            "eco_friendliness": 45,
+            "environmental_beauty": 35,
+            "health": 20,
+            "retail": -25,
+            "beverage_sales": -20,
+            "black_market": 20,
+            "civil_rights": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, brisk lobbyist for PolyWrap Packaging Associates",
+          "quote": "\"Sanitary disposable plastics keep groceries fresh and hospital gear sterile! Reject nanny-state packaging bans, cut fees on polymer factories, and let shoppers choose sturdy straws without a sermon.\"",
+          "headline": "disposable plastics remain fiercely legal across @@NAME@@ as packaging factories hit record output",
+          "effects": {
+            "manufacturing": 30,
+            "retail": 25,
+            "beverage_sales": 20,
+            "eco_friendliness": -40,
+            "environmental_beauty": -35,
+            "health": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, beaming master of the Worshipful Guild of Basket Weavers",
+          "quote": "\"Our grandparents carried groceries for centuries without petroleum film! Tax disposable plastic steeply and hand every household sturdy state-subsidized hand-woven wicker totes and returnable glass bottles.\"",
+          "headline": "subsidized hand-woven wicker totes and glass bottle deposits trigger a glorious artisanal packaging boom",
+          "effects": {
+            "basket_weaving": 50,
+            "eco_friendliness": 35,
+            "culture": 20,
+            "taxation": 15,
+            "manufacturing": -20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, lab-coated polymer chemist from SeaweedSynth",
+          "quote": "\"Don't punish consumers with soggy cardboard—invent better goo! Pour public science grants into kelp-based biodegradable wraps and crisp pasta straws that vanish harmlessly in a week.\"",
+          "headline": "kelp-based packaging and edible pasta straws earn @@NAME@@ international green-chemistry acclaim",
+          "effects": {
+            "scientific_advancement": 35,
+            "eco_friendliness": 30,
+            "taxation": 15,
+            "manufacturing": 10,
+            "retail": -10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_206",
+      "origin": "classic_nationstates",
+      "title": "Who Stole the Milky Way?",
+      "category": "classic_ns_environment",
+      "tags": ["classic-ns", "light-pollution", "astronomy", "nightlife", "wildlife"],
+      "summary": "Astronomers at the Royal Observatory have sounded an exasperated alarm: the neon blaze rising off @@CAPITAL@@'s twenty-four-hour billboards, floodlit car lots, and casino spotlights has erased the night sky across half of @@NAME@@. Confused songbirds are singing at two in the morning, owls are buying sunglasses, and stargazers demand @@LEADER@@ flip the master switch.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, bleary-eyed Director of the Royal Observatory",
+          "quote": "\"Generations of @@DEMONYMPLURAL@@ have never seen the Milky Way! Enact a strict national Dark-Sky Decree outlawing illuminated billboards, dimming streetlights to soft amber after ten, and banning upward-shining floodlights.\"",
+          "headline": "strict midnight dark-sky blackouts restore brilliant starry heavens across @@NAME@@ while pickpockets celebrate",
+          "effects": {
+            "environmental_beauty": 45,
+            "scientific_advancement": 35,
+            "eco_friendliness": 30,
+            "safety": -30,
+            "crime": 25,
+            "retail": -25,
+            "gambling": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, sequined spokesperson for the Neon Boulevard Chamber of Commerce",
+          "quote": "\"Bright cities are vibrant, safe, and open for business! Leave our glowing skyscrapers, floodlit night markets, and dazzling casino marquees blazing around the clock—astronomers can buy a space telescope.\"",
+          "headline": "blazing 24-hour neon boulevards keep @@CAPITAL@@'s nightlife and casinos humming under an orange sky",
+          "effects": {
+            "retail": 30,
+            "gambling": 30,
+            "safety": 20,
+            "economy": 20,
+            "environmental_beauty": -35,
+            "eco_friendliness": -25,
+            "scientific_advancement": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, pragmatic electrical engineer from SmartGrid Municipal",
+          "quote": "\"Light the pavement, not the clouds! Subsidize shielded, downward-aimed motion-sensor streetlamps nationwide so pedestrians stay safe without blasting half the wattage straight toward Mars.\"",
+          "headline": "shielded motion-sensor streetlamps cut skyglow and municipal power bills without darkening sidewalks",
+          "effects": {
+            "eco_friendliness": 25,
+            "environmental_beauty": 20,
+            "scientific_advancement": 15,
+            "safety": 10,
+            "taxation": 20,
+            "economy": -10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, flannel-clad Minister of Rural Tourism",
+          "quote": "\"Let @@CAPITAL@@ glitter like a pinball machine, and designate our upland counties as sacred Starlight Preserves where even bright headlights carry fines! Stargazers from across @@REGION@@ will pack rural inns.\"",
+          "headline": "protected rural starlight preserves become @@NAME@@'s newest tourist draw while cities stay neon-bright",
+          "effects": {
+            "environmental_beauty": 25,
+            "culture": 20,
+            "economy": 15,
+            "civil_rights": -10,
+            "scientific_advancement": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_207",
+      "origin": "classic_nationstates",
+      "title": "Night-Light Corn and Neon Turnips",
+      "category": "classic_ns_agriculture",
+      "tags": ["classic-ns", "gmo", "agriculture", "biotech", "food"],
+      "summary": "Agrigenetics pioneers in @@NAME@@ have unveiled an astonishing new harvest: frost-resistant wheat, giant square tomatoes that stack neatly in trucks, and bioluminescent corn that glows bright turquoise the instant it needs irrigation. While hungry exporters cheer record yields, alarmed grocers and traditionalists warn that dinner shouldn't double as a bedroom night-light.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, beaming chief geneticist at VitaSplice Seeds",
+          "quote": "\"Why cling to fragile medieval crops when science can end famine? Fast-track our glowing, drought-proof GMO seeds nationwide with zero scary warning stickers—glowing corn is the taste of tomorrow!\"",
+          "headline": "deregulated bioluminescent crops and stackable tomatoes send @@NAME@@'s farm exports soaring",
+          "effects": {
+            "agriculture": 50,
+            "scientific_advancement": 40,
+            "economic_output": 30,
+            "eco_friendliness": -20,
+            "health": -15,
+            "religiousness": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, straw-hatted spokesperson for the Pure Heirloom Farmers Union",
+          "quote": "\"If a turnip glows in the dark, it belongs in a lighthouse, not a soup pot! Outlaw all genetically engineered crops across @@NAME@@ and torch every neon test plot before rogue pollen ruins our heritage fields.\"",
+          "headline": "Parliament outlaws all genetically modified crops, sending organic heirloom prices sky-high across @@NAME@@",
+          "effects": {
+            "eco_friendliness": 30,
+            "environmental_beauty": 20,
+            "health": 15,
+            "agriculture": -35,
+            "scientific_advancement": -35,
+            "economy": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, brisk commissioner of the Food Transparency Authority",
+          "quote": "\"Test the crops rigorously, verify they don't crossbreed with wild weeds, and slap bold luminous-ink labels on every GMO cob so shoppers can pick between heirloom corn and glow-in-the-dark salsa.\"",
+          "headline": "strict safety audits and bold grocery labels let @@DEMONYMPLURAL@@ choose freely between heirloom and glowing produce",
+          "effects": {
+            "safety": 25,
+            "agriculture": 20,
+            "scientific_advancement": 20,
+            "government_size": 25,
+            "taxation": 15,
+            "economy": -10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, penny-pinching Director of Rural Highways",
+          "quote": "\"Whether anyone eats them or not, think of the electricity savings! Plant neat rows of bioluminescent turnips along every unlit country lane and retire half our rural lampposts overnight!\"",
+          "headline": "glowing rows of genetically engineered roadside turnips illuminate @@NAME@@'s country lanes for free",
+          "effects": {
+            "culture": 25,
+            "scientific_advancement": 25,
+            "eco_friendliness": 15,
+            "taxation": -15,
+            "safety": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_208",
+      "origin": "classic_nationstates",
+      "title": "Silence of the Honeybees",
+      "category": "classic_ns_agriculture",
+      "tags": ["classic-ns", "pesticides", "bees", "agriculture", "environment"],
+      "summary": "Orchards across @@NAME@@ have fallen eerily quiet this spring after mega-farms began dusting fields with 'BeetleDoom Ultra,' a neon-blue synthetic pesticide that wipes out crop-eating grubs—along with roughly ninety percent of the nation's honeybees. Furious apiarists have marched to @@CAPITAL@@ and dumped wheelbarrows of silent hives onto the steps of Parliament.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, veil-wearing president of the @@DEMONYM@@ Beekeepers Federation",
+          "quote": "\"No bees means no apples, no clover, and eventually no lunch! Ban synthetic neonicotinoid sprays immediately and pay farmers to leave ten percent of every field blooming with native wildflowers.\"",
+          "headline": "a total ban on bee-killing pesticides revives @@NAME@@'s buzzing wildflower meadows at higher grocery costs",
+          "effects": {
+            "eco_friendliness": 50,
+            "environmental_beauty": 40,
+            "health": 25,
+            "agriculture": -30,
+            "economy": -15,
+            "taxation": 15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, starch-collared lobbyist for AgroChem & Industrial Barns",
+          "quote": "\"Sentimental bee panic will invite locusts and food inflation! Keep BeetleDoom legal, scrap intrusive pesticide permits, and let modern agribusiness maximize grain tonnage without bureaucratic buzzkills.\"",
+          "headline": "deregulated agribusiness sprays record chemical tonnages across @@NAME@@'s silent, bug-free monocultures",
+          "enacts_policy": "factory_farming_deregulation",
+          "effects": {
+            "agriculture": 50,
+            "economic_output": 30,
+            "manufacturing": 20,
+            "eco_friendliness": -55,
+            "environmental_beauty": -45,
+            "health": -30,
+            "compassion": -25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, caffeinated robotics professor from @@CAPITAL@@ Tech",
+          "quote": "\"Biological pollinators are hopelessly fragile anyway! Fund an enormous swarm of fingernail-sized autonomous micro-drone bees that never sting, never hibernate, and pollinate twenty-four hours a day.\"",
+          "headline": "whirring swarms of state-funded micro-drone bees take over pollination duty in @@NAME@@'s orchards",
+          "effects": {
+            "scientific_advancement": 45,
+            "information_technology": 35,
+            "agriculture": 20,
+            "taxation": 25,
+            "environmental_beauty": -20,
+            "safety": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, enthusiastic entomologist from the Organic Pest Bureau",
+          "quote": "\"Fight bugs with bigger, hungrier bugs! Ban chemical sprays and airdrop fifty million state-bred ladybugs and predatory wasps over our farmlands to devour crop beetles the natural way.\"",
+          "headline": "airdropped clouds of predatory wasps wipe out crop beetles while driving picnickers across @@NAME@@ indoors",
+          "effects": {
+            "eco_friendliness": 30,
+            "agriculture": 15,
+            "safety": -25,
+            "environmental_beauty": 15,
+            "ideological_radicality": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_209",
+      "origin": "classic_nationstates",
+      "title": "Lithium Beneath the Geyser Basin",
+      "category": "classic_ns_environment",
+      "tags": ["classic-ns", "mining", "rare-earths", "national-parks", "green-tech"],
+      "summary": "Core drills have delivered an ironic headache straight to @@LEADER@@'s desk: @@NAME@@'s crown-jewel national park—famed for its turquoise geysers and grazing @@ANIMALPLURAL@@—sits atop the richest seam of battery-grade lithium and rare-earth magnets in @@REGION@@. Green-tech firms need the ore for solar grids and electric buses, yet digging it up means flattening paradise.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, helmeted chairman of TerraVault Rare Earths",
+          "quote": "\"You can't build electric trains out of good intentions! Open the geyser basin to open-pit strip-mining immediately—sacrifice one scenic valley today and make @@NAME@@ an unstoppable mineral superpower!\"",
+          "headline": "gigantic lithium strip-mines swallow @@NAME@@'s iconic geyser park in a roaring rare-earth boom",
+          "enacts_policy": "drill_strip_mine_boom",
+          "effects": {
+            "mining": 65,
+            "economic_output": 45,
+            "manufacturing": 35,
+            "environmental_beauty": -65,
+            "eco_friendliness": -40,
+            "health": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, stern chief ranger of the Sacred Parks Alliance",
+          "quote": "\"Destroying a cathedral of nature to manufacture nicer batteries is sheer madness! Seal every national park permanently against shovels, hike extraction taxes, and expand wild conservation corridors.\"",
+          "headline": "ironclad conservation laws seal @@NAME@@'s geyser park forever against rare-earth mining syndicates",
+          "enacts_policy": "rewilding_conservation",
+          "effects": {
+            "environmental_beauty": 50,
+            "eco_friendliness": 45,
+            "compassion": 20,
+            "mining": -45,
+            "economic_output": -25,
+            "manufacturing": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, scrappy founder of UrbanOre Electronics Recycling",
+          "quote": "\"There's a literal mountain of lithium sitting in every citizen's junk drawer! Mandate nationwide e-waste trade-ins and subsidize robotic smelter-recyclers to harvest rare earths from dead laptops instead of parks.\"",
+          "headline": "robotic urban-mining plants extract battery metals from old smartphones to spare @@NAME@@'s national parks",
+          "effects": {
+            "eco_friendliness": 40,
+            "scientific_advancement": 30,
+            "environmental_beauty": 25,
+            "taxation": 20,
+            "mining": -20,
+            "retail": -10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, smooth-talking Minister of Foreign Resource Imports",
+          "quote": "\"Keep our geysers postcard-perfect—and simply sign massive import contracts with desperate mining regimes across @@REGION@@! Let somebody else's backyard turn into a lunar crater while our tourists snap selfies.\"",
+          "headline": "@@NAME@@ preserves its spotless geysers by quietly outsourcing dirty rare-earth strip-mining to poorer neighbors",
+          "effects": {
+            "environmental_beauty": 35,
+            "economy": 25,
+            "manufacturing": 20,
+            "compassion": -35,
+            "foreign_aid": -25,
+            "corruption": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_210",
+      "origin": "classic_nationstates",
+      "title": "Harpoons and Megatrawlers on the Deep",
+      "category": "classic_ns_wildlife",
+      "tags": ["classic-ns", "whaling", "trout", "fishing", "animal-rights"],
+      "summary": "Diplomatic cables across @@REGION@@ are sizzling with outrage after a fleet of @@DEMONYM@@ factory-ship megatrawlers began vacuuming coastal estuaries clean of sea-run trout while dusting off harpoon cannons for 'cultural and culinary' whale hunts. Port towns cheer booming cannery shifts even as marine biologists warn the waves will soon contain nothing livelier than driftwood.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, salt-sprayed attorney for the Cetacean Sanctuary Coalition",
+          "quote": "\"Whales compose symphonies while we turn them into lamp oil and deli meat! Outlaw whaling, shutter marine-mammal zoos, grant cetaceans legal personhood, and seal half our coastal waters as no-trawl sanctuaries.\"",
+          "headline": "whaling and marine captivity are banned as @@NAME@@ grants cetaceans protected legal standing",
+          "enacts_policy": "animal_personhood_sanctuaries",
+          "effects": {
+            "compassion": 55,
+            "eco_friendliness": 45,
+            "environmental_beauty": 35,
+            "trout_fishing": -45,
+            "economy": -20,
+            "patriotism": -10
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, weather-beaten Commodore of the Harpoon & Trawler Syndicate",
+          "quote": "\"Foreign busybodies don't put bread on dockworkers' tables! Deregulate commercial trawling, hunting, and whaling fleets so @@DEMONYM@@ captains haul home the fattest catch in @@REGION@@.\"",
+          "headline": "deregulated whalers and giant trout trawlers bring booming catches and furious foreign protests to @@NAME@@",
+          "enacts_policy": "factory_farming_deregulation",
+          "effects": {
+            "trout_fishing": 55,
+            "economic_output": 35,
+            "agriculture": 25,
+            "compassion": -55,
+            "eco_friendliness": -45,
+            "environmental_beauty": -35
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, cheerful captain of Whale-Splash Eco-Tours",
+          "quote": "\"A living whale earns ten times more in tourist ticket stubs than a dead one ever brings at auction! Swap harpoons for binoculars, ban mega-nets, and license sustainable rod-and-line trout charters.\"",
+          "headline": "whale-watching cruises and sustainable fly-charters replace harpoon ships along @@NAME@@'s bustling coast",
+          "effects": {
+            "environmental_beauty": 35,
+            "eco_friendliness": 30,
+            "compassion": 25,
+            "retail": 25,
+            "trout_fishing": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, stern Minister of Maritime Customs",
+          "quote": "\"Ban whaling to keep peace with our neighbors, but protect local fishermen from cheap foreign fillets by erecting steep tariffs on imported seafood and limiting coastal permits strictly to domestic boats.\"",
+          "headline": "steep seafood tariffs shield @@NAME@@'s small coastal trawlers while phasing out controversial whaling fleets",
+          "enacts_policy": "protectionist_tariffs",
+          "effects": {
+            "trout_fishing": 25,
+            "manufacturing": 20,
+            "patriotism": 20,
+            "economy": -20,
+            "retail": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_211",
+      "origin": "classic_nationstates",
+      "title": "Breathing Through a Charcoal Filter",
+      "category": "classic_ns_environment",
+      "tags": ["classic-ns", "smog", "air-pollution", "cities", "health"],
+      "summary": "A dense mustard-colored fog of diesel soot and foundry smoke has parked itself atop @@CAPITAL@@ for two straight weeks, turning rubber respirators into the season's hottest street fashion and forcing the annual city marathon to finish in the pulmonary ward. Citizens squinting through stinging eyes want @@LEADER@@ to clear the air.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, coughing spokesperson for Clear Lungs @@CAPITAL@@",
+          "quote": "\"Tailpipes are turning downtown into an open-air chimney! Ban private automobiles inside city limits immediately, retire coal boilers, and spend big on whisper-quiet electric trams and commuter rail.\"",
+          "headline": "banning private cars clears mustard-yellow smog from @@CAPITAL@@ as commuters pack electric trams",
+          "enacts_policy": "no_private_cars",
+          "effects": {
+            "eco_friendliness": 50,
+            "health": 45,
+            "public_transport": 50,
+            "environmental_beauty": 35,
+            "automobile_manufacturing": -50,
+            "civil_rights": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, booming director of the Smokestack Industrial Association",
+          "quote": "\"Haze is the glorious perfume of full employment! Keep our foundries and delivery fleets roaring unchecked—and let employers hand out patriotic logo-stamped charcoal dust masks on really thick Tuesdays.\"",
+          "headline": "factories run full blast beneath choking skies while @@DEMONYMPLURAL@@ commute in corporate-branded gas masks",
+          "effects": {
+            "manufacturing": 45,
+            "economic_output": 35,
+            "automobile_manufacturing": 20,
+            "health": -50,
+            "lifespan": -35,
+            "eco_friendliness": -45,
+            "environmental_beauty": -45
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, dashing proprietor of Haute-Filter Millinery & Air Towers",
+          "quote": "\"Why throttle commerce when innovation can dress it up? Erect colossal municipal air-scrubber towers on every plaza and let designers market velvet-trimmed luxury respirators to style-conscious commuters!\"",
+          "headline": "giant street-corner air-purifier towers and designer brass respirators define @@CAPITAL@@'s hazy chic",
+          "effects": {
+            "retail": 30,
+            "culture": 20,
+            "scientific_advancement": 20,
+            "taxation": 20,
+            "health": 10,
+            "eco_friendliness": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, sharp-penciled Chief Medical Actuary",
+          "quote": "\"Make every dirty smokestack pay for the inhalers it causes! Slap steep per-ton particulate fines on heavy emitters and funnel every @@CURRENCY@@ straight into free public respiratory clinics.\"",
+          "headline": "hefty soot fines shrink urban smog while bankrolling free public asthma clinics across @@NAME@@",
+          "effects": {
+            "public_healthcare": 35,
+            "health": 30,
+            "eco_friendliness": 25,
+            "taxation": 20,
+            "manufacturing": -25
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_212",
+      "origin": "classic_nationstates",
+      "title": "Drilling Into Mount Grumble",
+      "category": "classic_ns_energy",
+      "tags": ["classic-ns", "geothermal", "volcano", "energy", "safety"],
+      "summary": "Ambitious energy engineers have proposed boring colossal steam turbines straight into the simmering flanks of Mount Grumble, @@NAME@@'s famously 'mostly dormant' stratovolcano, promising centuries of dirt-cheap geothermal wattage and free municipal floor heating. Volcanologists tapping nervously on their seismographs warn that poking a sleeping caldera with diamond drills might wake a rather irritable neighbor.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, grinning Chief Engineer of MagmaWatt Energy",
+          "quote": "\"There's a free furnace glowing two miles beneath our boots! Punch full-scale supercritical steam wells straight into Mount Grumble's heart and flood @@NAME@@ with virtually free green electricity.\"",
+          "headline": "daring magma-drilling turbines flood @@NAME@@ with ultra-cheap geothermal power despite ominous mountain rumblings",
+          "effects": {
+            "economic_output": 45,
+            "eco_friendliness": 40,
+            "scientific_advancement": 35,
+            "manufacturing": 25,
+            "safety": -45,
+            "environmental_beauty": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, pale-faced Chair of the National Volcanology Institute",
+          "quote": "\"Has nobody in this cabinet read a single history book about Pompeii?! Outlaw all volcanic drilling within fifty miles of the crater and invest quietly in boring, non-explosive rooftop solar panels.\"",
+          "headline": "Parliament bans volcanic drilling around Mount Grumble in favor of calm, unexciting rooftop solar",
+          "effects": {
+            "safety": 40,
+            "environmental_beauty": 25,
+            "eco_friendliness": 20,
+            "economic_output": -20,
+            "taxation": 15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, bathrobe-wearing mogul of CloudSteam Bathhouses",
+          "quote": "\"Skip the scary magma shafts and tap only the gentle shallow springs! Heat nearby greenhouses, warm our winter sidewalks, and build the grandest volcanic hot-spring spa district in @@REGION@@.\"",
+          "headline": "shallow geothermal vents warm @@NAME@@'s winter sidewalks and a booming volcanic hot-spring spa strip",
+          "effects": {
+            "retail": 30,
+            "health": 25,
+            "culture": 25,
+            "eco_friendliness": 15,
+            "economy": 15,
+            "safety": -10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_213",
+      "origin": "classic_nationstates",
+      "title": "Tilting at Offshore Windmills",
+      "category": "classic_ns_energy",
+      "tags": ["classic-ns", "wind-power", "nimby", "energy", "lawsuits"],
+      "summary": "A flagship clean-energy plan to erect three hundred towering white wind turbines along @@NAME@@'s blustery emerald headlands has slammed straight into a wall of furious lawsuits from seaside villa owners. Plaintiffs cite 'kinetic horizon blight,' mysterious low-frequency humming, and deeply disoriented seagulls, leaving energy planners grinding their teeth.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, wind-tousled Minister of Clean Breeze",
+          "quote": "\"A handful of yacht owners shouldn't hold the climate hostage! Override every coastal zoning veto, swear off scary nuclear reactors forever, and blanket our ridges and shoals in spinning megawatts.\"",
+          "headline": "Parliament overrides coastal villa lawsuits, bans nuclear power, and crowns @@NAME@@'s horizons with vast wind farms",
+          "enacts_policy": "anti_nuclear_moratorium",
+          "effects": {
+            "eco_friendliness": 40,
+            "economic_output": 15,
+            "government_size": 20,
+            "environmental_beauty": -25,
+            "civil_rights": -20,
+            "scientific_advancement": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, ascot-wearing president of the Unspoiled Horizons Society",
+          "quote": "\"Our postcard cliffs are priceless national heritage, not giant industrial pinwheels! Grant seaside communities absolute scenic-vista vetoes and force noisy turbines out of sight beyond the continental shelf.\"",
+          "headline": "strict scenic-vista vetoes banish wind turbines far from @@NAME@@'s wealthy coastal cliffs",
+          "effects": {
+            "environmental_beauty": 40,
+            "civil_rights": 20,
+            "income_equality": -30,
+            "eco_friendliness": -25,
+            "economy": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, shrewd dealmaker at the Energy Mediation Board",
+          "quote": "\"Nothing cures horizon blight faster than cold, hard @@CURRENCYPLURAL@@! Require wind developers to slash local electric bills to zero and pay annual 'breeze dividends' to every household within sight of a blade.\"",
+          "headline": "generous local 'breeze dividends' and free electricity turn coastal NIMBYs into enthusiastic wind-farm fans",
+          "effects": {
+            "eco_friendliness": 35,
+            "average_income": 25,
+            "income_equality": 20,
+            "business_subsidization": 20,
+            "economy": -10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, whimsical architect from FolkLore Renewables",
+          "quote": "\"If folks hate sterile white fiberglass, give them charm! Disguise every coastal turbine as a colossal spinning painted lighthouse or traditional wooden mill—tourists will flock to photograph the grid!\"",
+          "headline": "whimsical lighthouse-disguised wind turbines pacify coastal critics and spark a quirky sightseeing boom",
+          "effects": {
+            "culture": 30,
+            "eco_friendliness": 25,
+            "environmental_beauty": 15,
+            "taxation": 20,
+            "economic_output": -10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_214",
+      "origin": "classic_nationstates",
+      "title": "Lawn Police in a Dry Summer",
+      "category": "classic_ns_environment",
+      "tags": ["classic-ns", "drought", "water", "suburbs", "environment"],
+      "summary": "Six scorching months without rain have reduced @@NAME@@'s reservoirs to cracked mudflats littered with decades-old lost lawn chairs, yet wealthy cul-de-sacs around @@CAPITAL@@ still glow suspiciously emerald under midnight sprinkler raids. Parched orchardists and simmering tenants are demanding @@LEADER@@ crack down on decorative turf.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, clipboard-toting Chief of the Municipal Water Guard",
+          "quote": "\"Watering ornamental grass during a drought is practically treason! Outlaw private lawns immediately, deploy drone-assisted sprinkler patrols, and slap crippling fines on anyone boasting suspiciously green sod.\"",
+          "headline": "roving water-rationing patrols issue steep fines to midnight lawn-sprinklers across parched @@NAME@@",
+          "effects": {
+            "eco_friendliness": 40,
+            "law_enforcement": 30,
+            "authoritarianism": 25,
+            "civil_rights": -30,
+            "agriculture": 15,
+            "environmental_beauty": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, sun-tanned chair of the Turf & Golf Club Alliance",
+          "quote": "\"Don't tell citizens what color their front yards must be! Reject draconian water bans, deregulate private groundwater wells, and build massive ocean desalination plants so golf courses stay lush year-round.\"",
+          "headline": "energy-hungry desalination plants keep @@NAME@@'s manicured lawns and golf courses gleaming despite drought",
+          "effects": {
+            "civil_rights": 20,
+            "retail": 20,
+            "economy": 15,
+            "eco_friendliness": -40,
+            "income_equality": -25,
+            "taxation": 15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, sun-hatted botanist from the Native Xeriscape Guild",
+          "quote": "\"Lawns were an absurd status symbol from damper empires anyway! Offer juicy cash rebates to homeowners who tear out thirsty grass in favor of gravel courtyards, drought-hardy cacti, and native wildflowers.\"",
+          "headline": "state landscaping rebates replace thirsty suburban lawns across @@NAME@@ with blooming desert gardens",
+          "effects": {
+            "eco_friendliness": 35,
+            "environmental_beauty": 30,
+            "taxation": 20,
+            "culture": 15,
+            "retail": -10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Stetson-wearing pilot from SilverSky Cloud-Seeding Inc.",
+          "quote": "\"Why ration water when we can wrestle it straight out of the atmosphere? Subsidize squadrons of crop-dusters to blast passing clouds with silver iodide—and let parched provinces bid on the storms!\"",
+          "headline": "subsidized cloud-seeding planes spark sudden downpours and angry water-theft rows across @@REGION@@",
+          "effects": {
+            "scientific_advancement": 25,
+            "agriculture": 25,
+            "business_subsidization": 25,
+            "eco_friendliness": -20,
+            "foreign_aid": -20,
+            "safety": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_215",
+      "origin": "classic_nationstates",
+      "title": "Hopping Mad Over Invasive Critters",
+      "category": "classic_ns_wildlife",
+      "tags": ["classic-ns", "invasive-species", "wildlife", "toads", "predators"],
+      "summary": "A well-intentioned ministry plan to fight sugarcane beetles by importing giant tropical cane toads has misfired spectacularly: millions of warty, toxic amphibians—joined by bold bands of escaped feral @@ANIMALPLURAL@@—now carpet rural roads and intimidate household pets. Motorists are skidding on amphibians while Parliament scrambles for an ecological exit strategy.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, boot-stomping Marshal of the National Pest Eradication Corps",
+          "quote": "\"Mercy is for native fauna! Launch an all-out nationwide culling blitz with five-@@CURRENCY@@ bounties per bucket of toads and authorize trapping squads to purge every troublesome critter from our suburbs.\"",
+          "headline": "state-backed bounty hunters and sweeping eradication squads wage all-out war on invasive toads and feral wildlife",
+          "enacts_policy": "suburban_pest_eradication",
+          "effects": {
+            "safety": 35,
+            "agriculture": 30,
+            "weaponization": 20,
+            "compassion": -45,
+            "environmental_beauty": -25,
+            "taxation": 15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, gentle ethicist from the Compassionate Fauna Sanctuary",
+          "quote": "\"These creatures didn't ask to be shipped here in cargo crates! Outlaw lethal culls, zoos, and cruel traps, and fund humane catch-and-sterilize wildlife sanctuaries where every animal enjoys legal dignity.\"",
+          "headline": "strict animal-rights laws halt lethal culling as tax-funded sanctuaries house millions of pampered invasive toads",
+          "enacts_policy": "animal_personhood_sanctuaries",
+          "effects": {
+            "compassion": 50,
+            "taxation": 30,
+            "government_size": 25,
+            "agriculture": -35,
+            "eco_friendliness": -20,
+            "safety": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, wild-eyed ecologist from the Trophic Restoration Board",
+          "quote": "\"Nature fixes imbalance with bigger appetites! Reintroduce fearless native apex predators across our greenbelts and marshes—sure, they're toothy, but they'll put the fear of evolution back into those pests.\"",
+          "headline": "reintroduced apex predators thin @@NAME@@'s invasive pest swarms while keeping suburban joggers briskly alert",
+          "enacts_policy": "apex_predator_reintroduction",
+          "effects": {
+            "environmental_beauty": 40,
+            "eco_friendliness": 35,
+            "safety": -35,
+            "ideological_radicality": 20,
+            "agriculture": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, flashy boutique owner of ToadSkin Couture & Souvenirs",
+          "quote": "\"When life hands you ten million bumpy amphibians, sew handbags! Subsidize artisanal leather-workers and souvenir stalls turning invasive toad hides into quirky patriotic coin purses for tourists.\"",
+          "headline": "quirky invasive-toad leather wallets become @@NAME@@'s hottest ironic souvenir export",
+          "effects": {
+            "retail": 30,
+            "economy": 20,
+            "culture": 20,
+            "compassion": -25,
+            "eco_friendliness": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_216",
+      "origin": "classic_nationstates",
+      "title": "Barges Bound for Elsewhere",
+      "category": "classic_ns_environment",
+      "tags": ["classic-ns", "toxic-waste", "landfills", "trade", "pollution"],
+      "summary": "With municipal dumps outside @@CAPITAL@@ now towering higher than the national monument, investigative reporters have caught private haulers quietly shipping rusting barges of leaking batteries, heavy-metal slag, and suspiciously warm drums to cash-strapped ports across @@REGION@@. Indignant neighbors are demanding @@LEADER@@ take back the trash immediately.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, principled envoy from the Environmental Justice Desk",
+          "quote": "\"Dumping our poison in poorer nations' backyards is shameless! Ban all toxic waste exports immediately, recall the barges, and construct gold-plated domestic neutralization plants no matter the tax bill.\"",
+          "headline": "@@NAME@@ bans toxic landfill exports and constructs costly high-security domestic waste-treatment plants",
+          "effects": {
+            "eco_friendliness": 45,
+            "compassion": 40,
+            "foreign_aid": 25,
+            "taxation": 35,
+            "economy": -25,
+            "manufacturing": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, pinstriped director of Horizon Disposal Shipping",
+          "quote": "\"Those foreign port authorities signed the receipts with big smiles and bigger invoices! Defend offshore waste shipping as mutually consensual trade and keep domestic disposal fees rock-bottom for @@MAJORINDUSTRY@@.\"",
+          "headline": "cut-rate toxic waste barges keep sailing from @@NAME@@'s docks to the furious dismay of neighboring countries",
+          "effects": {
+            "economy": 35,
+            "manufacturing": 30,
+            "environmental_beauty": 15,
+            "compassion": -50,
+            "corruption": 35,
+            "foreign_aid": -35,
+            "eco_friendliness": -30
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, excited physicist from PlasmaAsh Utilities",
+          "quote": "\"Stop burying garbage—vaporize it! Build ultra-hot plasma-arc incinerators that zap trash at five thousand degrees, generating clean district steam and turning toxic ash into harmless glass road-gravel.\"",
+          "headline": "high-tech plasma incinerators turn @@NAME@@'s towering landfills into electricity and glossy road-paving gravel",
+          "effects": {
+            "scientific_advancement": 40,
+            "eco_friendliness": 30,
+            "economic_output": 20,
+            "taxation": 25,
+            "safety": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, uncompromising advocate for the Circular Economy Charter",
+          "quote": "\"If corporations had to eat their own junk, they'd stop making junk! Enact strict right-to-repair laws and legally force manufacturers to take back and recycle every worn-out gadget and wrapper they sell.\"",
+          "headline": "strict manufacturer take-back mandates slash @@NAME@@'s landfill volume while squeezing retail margins",
+          "effects": {
+            "eco_friendliness": 45,
+            "environmental_beauty": 30,
+            "government_size": 25,
+            "retail": -25,
+            "manufacturing": -20,
+            "economy": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_217",
+      "origin": "classic_nationstates",
+      "title": "Peeking Inside the Blue Bin",
+      "category": "classic_ns_environment",
+      "tags": ["classic-ns", "recycling", "sanitation", "privacy", "bureaucracy"],
+      "summary": "Sanitation chiefs in @@CAPITAL@@ have lost patience after auditors revealed that half the city's 'sorted' recycling bins are contaminated with greasy pizza boxes, unmatched socks, and half-eaten lasagna. To save the recycling budget, the department wants to unleash uniformed Bin Compliance Wardens armed with x-ray scanners and instant curbside ticket pads.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, crisply uniformed Commissioner of Pure Curbside Sorting",
+          "quote": "\"One oily pizza lid ruins a whole bale of noble cardboard! Deputize neighborhood Recycling Inspectors to audit household bins, issue steep on-the-spot sorting fines, and post repeat offenders on a municipal wall of shame.\"",
+          "headline": "uniformed recycling-bin inspectors prowl @@NAME@@'s alleys issuing steep fines for greasy pizza boxes",
+          "effects": {
+            "eco_friendliness": 40,
+            "law_enforcement": 30,
+            "authoritarianism": 35,
+            "government_size": 30,
+            "civil_rights": -40,
+            "pizza_delivery": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, indignant lawyer from the Curbside Privacy Alliance",
+          "quote": "\"A citizen's discarded yogurt cups are nobody's business! Outlaw warrantless garbage snooping, scrap color-coded bin quotas, and return to one glorious, stress-free, unsorted municipal trash truck.\"",
+          "headline": "Parliament outlaws garbage-bin snooping and scraps mandatory recycling sorting across @@NAME@@",
+          "effects": {
+            "civil_rights": 35,
+            "authoritarianism": -25,
+            "government_size": -20,
+            "eco_friendliness": -40,
+            "environmental_beauty": -30
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, brisk robotics engineer from OpticSort Municipal",
+          "quote": "\"Humans are terrible at remembering whether lid plastic #5 goes in the teal or indigo bin! Build high-speed laser-and-air-jet sorting plants at the depot so citizens toss everything in one bin and machines sort it cleanly.\"",
+          "headline": "laser-guided robotic sorting depots boost @@NAME@@'s recycling rates without nagging a single homeowner",
+          "effects": {
+            "scientific_advancement": 30,
+            "eco_friendliness": 30,
+            "information_technology": 20,
+            "taxation": 25,
+            "civil_rights": 10,
+            "average_income": -10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, jovial economist from the Bottle-Deposit Association",
+          "quote": "\"Put a shiny @@CURRENCY@@ deposit on every can, bottle, and clean carton! Overnight, thrifty students and entrepreneurial kids will scour every gutter cleaner than an army of inspectors ever could.\"",
+          "headline": "generous refundable container deposits turn litter-picking into a lively side hustle across @@NAME@@",
+          "effects": {
+            "eco_friendliness": 35,
+            "environmental_beauty": 30,
+            "average_income": 10,
+            "beverage_sales": -15,
+            "retail": -10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_218",
+      "origin": "classic_nationstates",
+      "title": "Scraping the Abyssal Floor",
+      "category": "classic_ns_environment",
+      "tags": ["classic-ns", "deep-sea", "mining", "ocean", "cobalt"],
+      "summary": "Deep-ocean prospectors flying the @@NAME@@ flag have lowered floodlit robotic crawlers three miles beneath the waves, discovering endless plains of potato-sized cobalt, nickel, and manganese nodules just waiting to be vacuumed up. Marine biologists are pleading for a halt, warning the silt plumes could smother translucent jellyfish and thousand-year-old sponges nobody has even named yet.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, beaming captain of Abyssal Harvest Minerals",
+          "quote": "\"Nobody takes beach vacations three miles down in pitch-black mud! Unleash our robotic seabed dredgers with zero permitting delays and let @@NAME@@ dominate global battery and electronics supply chains!\"",
+          "headline": "robotic seabed dredgers vacuum cobalt nodules off the ocean floor in an unregulated extraction bonanza",
+          "enacts_policy": "drill_strip_mine_boom",
+          "effects": {
+            "mining": 60,
+            "economic_output": 45,
+            "manufacturing": 30,
+            "eco_friendliness": -45,
+            "environmental_beauty": -35,
+            "scientific_advancement": 15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, passionate oceanographer from the Trench Preservation Institute",
+          "quote": "\"We know the surface of Mars better than our own abyssal plains! Impose an ironclad moratorium on deep-sea mining, stiffen national conservation laws, and fund peaceful scientific submersibles instead.\"",
+          "headline": "Parliament imposes a sweeping deep-sea mining ban to protect mysterious abyssal ecosystems",
+          "enacts_policy": "rewilding_conservation",
+          "effects": {
+            "eco_friendliness": 45,
+            "environmental_beauty": 40,
+            "scientific_advancement": 25,
+            "mining": -45,
+            "economic_output": -25,
+            "taxation": 15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, cautious magistrate of the Maritime Resources Board",
+          "quote": "\"Approve two tightly geofenced experimental test plots equipped with live biologist-monitored cameras, charge hefty marine-stewardship royalties, and pull the plug the moment silt drifts past the boundary.\"",
+          "headline": "tightly monitored deep-sea mining trials proceed under steep marine royalties and live scientific oversight",
+          "effects": {
+            "mining": 25,
+            "scientific_advancement": 25,
+            "government_size": 20,
+            "taxation": 15,
+            "eco_friendliness": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, medal-clinking Admiral of the Underwater Defense Directorate",
+          "quote": "\"Those abyssal crawlers aren't just scooping cobalt—they can patrol undersea cables and plant listening buoys! Co-fund the fleet through the defense budget and secure @@NAME@@'s strategic seabed supremacy.\"",
+          "headline": "dual-use seabed mining crawlers double as deep-ocean naval patrol drones for @@NAME@@",
+          "effects": {
+            "mining": 35,
+            "arms_manufacturing": 35,
+            "weaponization": 30,
+            "pacifism": -35,
+            "eco_friendliness": -25,
+            "taxation": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_219",
+      "origin": "classic_nationstates",
+      "title": "For Sale: One Million Pines",
+      "category": "classic_ns_environment",
+      "tags": ["classic-ns", "forests", "privatization", "public-lands", "budget"],
+      "summary": "Staring down a stubborn deficit, hawkish accountants at the Treasury have unveiled an eye-popping revenue idea: auction off @@NAME@@'s vast crown timberlands and mountain parks to private forestry trusts, resort chains, and eccentric billionaires. Hikers clutching dog-eared trail maps have pitched protest tents across the lawn of Parliament.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, brisk privatization czar at the Treasury",
+          "quote": "\"Bureaucrats can't manage a fern, let alone a mountain range! Auction our national forests, tollways, and utilities to private stewards who will balance the budget, trim taxes, and run woodlands for profit.\"",
+          "headline": "private timber trusts and gated hunting clubs snap up @@NAME@@'s auctioned national forests",
+          "enacts_policy": "privatized_infrastructure",
+          "effects": {
+            "economy": 40,
+            "taxation": -35,
+            "government_size": -40,
+            "environmental_beauty": -45,
+            "eco_friendliness": -35,
+            "income_equality": -35
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, backpack-wearing director of the Public Wilderness Trust",
+          "quote": "\"A nation's forests belong to every @@DEMONYM@@, not whichever tycoon writes the fattest check! Bar forest privatization permanently, fund carbon-taxed rewilding, and keep every trailhead free forever.\"",
+          "headline": "Parliament bars national-forest sales forever and expands carbon-taxed public wilderness preserves",
+          "enacts_policy": "rewilding_conservation",
+          "effects": {
+            "environmental_beauty": 50,
+            "eco_friendliness": 45,
+            "income_equality": 20,
+            "taxation": 25,
+            "economy": -20,
+            "mining": -25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, flannel-shirted elder from the Rural Commons Cooperative",
+          "quote": "\"Neither distant ministries nor corporate moguls know these woods like the towns living inside them! Transfer ownership to local community forestry guilds bound by strict sustainable-harvest charters.\"",
+          "headline": "local community forestry cooperatives take over stewardship of @@NAME@@'s upland woodlands",
+          "effects": {
+            "political_freedom": 25,
+            "eco_friendliness": 25,
+            "environmental_beauty": 20,
+            "income_equality": 20,
+            "government_size": -20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, gleaming ad executive from SponsorPeak Marketing",
+          "quote": "\"Keep the forests publicly owned—just sell naming rights! Let soft-drink brands sponsor waterfalls and slap polite billboards on trail signs so hikers enjoy free parks paid for by bubbly soda revenue.\"",
+          "headline": "corporate-branded waterfalls and soda-sponsored pine trails erase @@NAME@@'s park deficit amid hiker groans",
+          "effects": {
+            "beverage_sales": 30,
+            "economy": 20,
+            "taxation": -20,
+            "environmental_beauty": -30,
+            "culture": -20
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_220",
+      "origin": "classic_nationstates",
+      "title": "Taxing the Flatulent Fromagerie",
+      "category": "classic_ns_agriculture",
+      "tags": ["classic-ns", "methane", "cheese", "dairy", "climate"],
+      "summary": "Sensitive atmospheric balloons drifting above @@NAME@@'s idyllic dairy pastures have returned an awkward verdict: the nation's beloved, award-winning herds of milk cows are belching colossal clouds of greenhouse methane. Climate bean-counters have floated a 'bovine burp levy' on every cheese barn, provoking outraged cheesemakers to park manure spreaders outside @@CAPITAL@@'s Ministry of Finance.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, uncompromising spokesperson for the Plant-Forward Climate Bloc",
+          "quote": "\"Tinkering with cow-burp tax brackets is rearranging deckchairs on a warming planet! Outlaw meat and commercial livestock slaughter nationwide—oat milk never melted a glacier!\"",
+          "headline": "a bovine-methane row escalates into compulsory vegetarianism across @@NAME@@ as dairy herds vanish",
+          "enacts_policy": "mandatory_vegetarianism",
+          "effects": {
+            "eco_friendliness": 55,
+            "compassion": 35,
+            "health": 20,
+            "cheese_exports": -55,
+            "agriculture": -45,
+            "civil_rights": -30
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, roaring chairman of the @@DEMONYM@@ Cattle & Cheddar Alliance",
+          "quote": "\"Taxing a cow for digesting clover is bureaucratic lunacy! Scrap the methane levy permanently, subsidize hearty beef-and-cheese farms, and host taxpayer-funded steak-and-fondue festivals nationwide.\"",
+          "headline": "Parliament kills the cow-burp tax and showers @@NAME@@'s cattle ranches and cheese barns with subsidies",
+          "enacts_policy": "carnivore_subsidies",
+          "effects": {
+            "cheese_exports": 50,
+            "agriculture": 45,
+            "business_subsidization": 30,
+            "eco_friendliness": -45,
+            "health": -25,
+            "compassion": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, cheerful chemist from KelpCrunch Livestock Feeds",
+          "quote": "\"Sprinkle a spoonful of dried red seaweed into every trough and cow burps drop by eighty percent—without changing the nutty bouquet of our prized aged brie! Subsidize the feed additive and save both cheddar and the sky.\"",
+          "headline": "subsidized red-seaweed cattle feed slashes farm methane without tarnishing @@NAME@@'s prized cheese exports",
+          "effects": {
+            "eco_friendliness": 35,
+            "scientific_advancement": 30,
+            "cheese_exports": 25,
+            "agriculture": 15,
+            "taxation": 20,
+            "business_subsidization": 15,
+            "economy": -10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, practical engineer from Barnyard Biogas Co-op",
+          "quote": "\"Levy a stiff emissions fee on open-air barns, but grant full rebates to creameries that install anaerobic manure digesters turning cow gas into clean village electricity!\"",
+          "headline": "methane-capture biogas barns turn @@NAME@@'s dairy farms into surprisingly fragrant rural power stations",
+          "effects": {
+            "eco_friendliness": 35,
+            "economic_output": 20,
+            "cheese_exports": -10,
+            "government_size": 20,
+            "taxation": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_221",
+      "origin": "classic_nationstates",
+      "title": "Tree-Sitters vs. the Woodchipper",
+      "category": "classic_ns_environment",
+      "tags": ["classic-ns", "forestry", "logging", "protests", "woodchipping"],
+      "summary": "A lively treetop village of three hundred acoustic-guitar-strumming activists has sprouted eighty feet up in the canopy of @@NAME@@'s ancient red-cedar valley to block colossal woodchippers from grinding millennium-old trunks into disposable cardboard pulp. Forestry bosses are burning thousands of @@CURRENCYPLURAL@@ a day idling machinery while police stare skeptically up into the branches.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, hard-nosed boss of PulpMill & Timber Corp",
+          "quote": "\"Those hammocks are trespassing on legal logging concessions! Send in cherry-picker riot squads to pluck the protesters out of the branches and let our clear-cut chippers feed @@NAME@@'s paper and lumber mills.\"",
+          "headline": "police cherry-pickers haul tree-sitters down as clear-cut woodchippers chew through @@NAME@@'s ancient cedars",
+          "enacts_policy": "drill_strip_mine_boom",
+          "effects": {
+            "manufacturing": 40,
+            "book_publishing": 25,
+            "law_enforcement": 25,
+            "environmental_beauty": -55,
+            "eco_friendliness": -50,
+            "civil_rights": -25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, rope-harnessed spokesperson calling down from Cedar Platform Nine",
+          "quote": "\"Grinding thousand-year-old cathedral trees into junk-mail envelopes is a crime against sanity! Outlaw native-forest woodchipping immediately, tax carbon heavily, and permanently rewild our logging corridors.\"",
+          "headline": "celebrating tree-sitters descend after Parliament bans native woodchipping and expands rewilded sanctuaries",
+          "enacts_policy": "rewilding_conservation",
+          "effects": {
+            "environmental_beauty": 50,
+            "eco_friendliness": 50,
+            "political_freedom": 20,
+            "manufacturing": -35,
+            "book_publishing": -20,
+            "economy": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, forward-looking agronomist from FastFiber Plantations",
+          "quote": "\"Save the old-growth giants without starving our printing presses! Ban logging in ancient forests, but subsidize fast-growing industrial bamboo and hemp-pulp farms on worn-out marginal pastures.\"",
+          "headline": "subsidized hemp and bamboo pulp farms spare @@NAME@@'s old-growth cedars from the woodchipper",
+          "effects": {
+            "eco_friendliness": 35,
+            "environmental_beauty": 30,
+            "agriculture": 25,
+            "book_publishing": 15,
+            "taxation": 20,
+            "business_subsidization": 20,
+            "manufacturing": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, aproned master of the Fine Luthier & Wicker Craftsmen Guild",
+          "quote": "\"Turning noble cedar into shipping pallets is sacrilege, yes—but storm-felled trunks make sublime violins, cabinetry, and woven crafts! Ban bulk woodchipping and reserve fallen logs exclusively for domestic artisans.\"",
+          "headline": "bulk woodchipping is barred in favor of selective artisanal harvests for violins, furniture, and fine wicker",
+          "effects": {
+            "culture": 35,
+            "basket_weaving": 30,
+            "environmental_beauty": 25,
+            "manufacturing": -20,
+            "economy": -10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_222",
+      "origin": "classic_nationstates",
+      "title": "Mirrors in the Tortoise Dunes",
+      "category": "classic_ns_energy",
+      "tags": ["classic-ns", "solar", "wildlife", "tortoises", "energy"],
+      "summary": "Construction on @@NAME@@'s gleaming ten-thousand-acre SunMirror Photovoltaic Park has screeched to a halt after surveyors tripped over a stubborn colony of endangered desert tortoises—and three nesting @@ANIMALPLURAL@@—snoozing directly on top of the transformer trench. Clean-energy boosters and reptile guardians are now trading furious pamphlets outside @@CAPITAL@@.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, sunglasses-wearing CEO of HelioSprawl Renewables",
+          "quote": "\"We'll gently ferry every last tortoise to a nice shady dune twenty miles west! Fast-track utility-scale solar across the desert, swear off risky fission power for good, and let sunshine fuel @@NAME@@.\"",
+          "headline": "relocated desert tortoises yield their dunes to colossal solar arrays as @@NAME@@ renounces nuclear power",
+          "enacts_policy": "anti_nuclear_moratorium",
+          "effects": {
+            "eco_friendliness": 35,
+            "economic_output": 25,
+            "safety": 20,
+            "environmental_beauty": -25,
+            "compassion": -20,
+            "scientific_advancement": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, sunburned herpetologist from the Shelled Heritage Society",
+          "quote": "\"Desert tortoises have ambled across those dunes for a million years—they don't survive being tossed in the back of a van! Scrap the solar array completely and declare the entire basin an untouchable reptile refuge.\"",
+          "headline": "Parliament cancels a massive desert solar farm to turn the dunes into an inviolable tortoise refuge",
+          "effects": {
+            "environmental_beauty": 45,
+            "compassion": 40,
+            "eco_friendliness": 10,
+            "economic_output": -30,
+            "economy": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, inventive engineer from ShadePanel Agrivoltaics",
+          "quote": "\"Why evict the tortoises when we can give them a luxury patio? Mount the solar panels on tall stilts with wildlife corridors underneath so reptiles nap in cool shade while clean megawatts flow overhead!\"",
+          "headline": "elevated stilt-mounted solar arrays provide cool afternoon shade for desert tortoises while powering @@CAPITAL@@",
+          "effects": {
+            "eco_friendliness": 35,
+            "scientific_advancement": 30,
+            "compassion": 20,
+            "taxation": 20,
+            "economy": -10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, crisp spokesperson for the High-Density Atomic Grid",
+          "quote": "\"Notice how you wouldn't need to pave ten thousand acres of fragile desert if you stopped relying on diffuse sunlight! Leave the tortoises their sand and build one compact nuclear reactor on a two-acre brownfield.\"",
+          "headline": "compact nuclear fission plants spare thousands of acres of tortoise habitat from utility-scale solar sprawl",
+          "enacts_policy": "nuclear_energy_expansion",
+          "effects": {
+            "scientific_advancement": 40,
+            "environmental_beauty": 35,
+            "economic_output": 40,
+            "eco_friendliness": 30,
+            "safety": -20
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_223",
+      "origin": "classic_nationstates",
+      "title": "Phantom Forests on the Ledger",
+      "category": "classic_ns_environment",
+      "tags": ["classic-ns", "carbon-offsets", "fraud", "forestry", "climate"],
+      "summary": "A devastating audit by investigative journalists has blown the lid off @@NAME@@'s booming 'Carbon-Offset Tree Market': millions of @@CURRENCYPLURAL@@ paid by airlines and oil firms to 'save endangered rainforests' actually protected a muddy national swamp that was already illegal to log—and sold the exact same clump of crooked pine trees to seven separate corporations.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, fierce prosecutor from the Anti-Greenwash Directorate",
+          "quote": "\"Voluntary carbon offsets are just medieval indulgences with spreadsheets! Outlaw private offset brokerage nationwide, prosecute the swindlers, and replace pretend saplings with a blunt, unavoidable carbon tax.\"",
+          "headline": "Parliament shuts down fraudulent carbon-offset markets in favor of a blunt, unavoidable emissions tax",
+          "effects": {
+            "eco_friendliness": 40,
+            "corruption": -40,
+            "taxation": 30,
+            "law_enforcement": 20,
+            "economy": -20,
+            "manufacturing": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, gleaming lobbyist for GreenLedger Financial Derivatives",
+          "quote": "\"A few overly creative brokers shouldn't sink an exciting financial sector! Leave voluntary offset markets deregulated—the industry promises a brand-new 'Double-Pinky-Swear Gold Badge' by next quarter!\"",
+          "headline": "booming carbon-offset brokers sell the same swamp three more times under industry self-regulation",
+          "effects": {
+            "economy": 30,
+            "retail": 15,
+            "corruption": 45,
+            "eco_friendliness": -35,
+            "ignorance": 20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, brisk satellite analyst from the State Forestry Registry",
+          "quote": "\"Keep offsets, just count every single trunk from orbit! Establish a heavily funded National Carbon Registry using laser-scanning drones, blockchain tree-tags, and ten-year prison sentences for imaginary saplings.\"",
+          "headline": "laser-scanning state drones verify every carbon-offset sapling in @@NAME@@'s newly audited forests",
+          "effects": {
+            "eco_friendliness": 30,
+            "scientific_advancement": 25,
+            "corruption": -25,
+            "government_size": 30,
+            "taxation": 20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, whistle-blowing marshal of the Youth Conservation Corps",
+          "quote": "\"Stop shuffling paper certificates and put real shovels in real hands! Enact a year of compulsory youth civic service so every eighteen-year-old helps plant and tend genuine native forests across @@NAME@@.\"",
+          "headline": "mandatory youth civic corps march into @@NAME@@'s hills to plant millions of unmistakably real native trees",
+          "enacts_policy": "mandatory_civic_corps",
+          "effects": {
+            "eco_friendliness": 45,
+            "environmental_beauty": 40,
+            "government_size": 35,
+            "patriotism": 20,
+            "civil_rights": -35,
+            "taxation": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_224",
+      "origin": "classic_nationstates",
+      "title": "The Melting Nose of General Bronze",
+      "category": "classic_ns_environment",
+      "tags": ["classic-ns", "acid-rain", "monuments", "smelters", "pollution"],
+      "summary": "Citizens crossing @@CAPITAL@@'s Founders' Plaza stopped dead in their tracks this morning when sulfur-laced drizzle finally dissolved the noble marble nose right off the iconic statue of @@NAME@@'s founder. Historians warn that toxic downwind rainfall from the smelter belt is turning beloved limestone cathedrals of @@FAITH@@ and ornate fountains into lumpy wax puddles.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, distraught curator from the Clean Air & Monuments Commission",
+          "quote": "\"If our rain eats granite, imagine what it's doing to our lungs! Mandate expensive wet-scrubber filters on every smelter and coal smokestack across @@NAME@@ immediately, and fine laggards daily.\"",
+          "headline": "mandatory smokestack scrubbers stop acid rain from dissolving @@NAME@@'s historic statues and cathedrals",
+          "effects": {
+            "eco_friendliness": 45,
+            "environmental_beauty": 35,
+            "culture": 30,
+            "health": 25,
+            "manufacturing": -35,
+            "economy": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, bluff director of the Iron & Sulfur Smelters Federation",
+          "quote": "\"We're not crippling heavy steel output over a marble schnoz! Hand the curators a bucket of cheap industrial epoxy to waterproof the statues and let our foundries keep forging rails and girders.\"",
+          "headline": "heavy smelters roar on while @@CAPITAL@@'s historic marble statues gleam under thick coats of industrial resin",
+          "effects": {
+            "manufacturing": 45,
+            "economic_output": 35,
+            "mining": 20,
+            "eco_friendliness": -45,
+            "environmental_beauty": -40,
+            "culture": -25,
+            "health": -25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, flamboyant sculptor from the Stainless Heritage Collective",
+          "quote": "\"Move the fragile marble relics safely indoors into climate-controlled museums, pay for it with a modest luxury-gallery levy, and erect gleaming acid-proof stainless-steel replicas across every plaza!\"",
+          "headline": "fragile marble statues retreat indoors as gleaming acid-proof steel replicas take over @@CAPITAL@@'s squares",
+          "effects": {
+            "culture": 25,
+            "manufacturing": 15,
+            "taxation": 15,
+            "eco_friendliness": -15,
+            "environmental_beauty": -10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, ambitious futurist from the Post-Industrial Transition Board",
+          "quote": "\"Heavy sulfur smelting belongs in the nineteenth century anyway! Phase out dirty metalworks completely and pour public subsidies into clean software studios, publishing, and heritage tourism.\"",
+          "headline": "@@NAME@@ shutters its sulfur smelter belt to reinvent itself as a sparkling software and heritage hub",
+          "effects": {
+            "eco_friendliness": 50,
+            "information_technology": 35,
+            "environmental_beauty": 35,
+            "culture": 25,
+            "manufacturing": -55,
+            "mining": -30
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_225",
+      "origin": "classic_nationstates",
+      "title": "Too Many Antlers in the Rosebushes",
+      "category": "classic_ns_wildlife",
+      "tags": ["classic-ns", "deer", "wildlife", "sterilization", "suburbs"],
+      "summary": "With natural predators long cleared from the countryside, fearless herds of suburban deer have colonized @@CAPITAL@@'s gardens—munching prize petunias, denting morning commuter bumpers, and staring brazenly through kitchen windows as if demanding toast. Exhausted suburbanites are begging @@LEADER@@ to break the antlered occupation.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, camouflaged captain of the Municipal Sharpshooter Detail",
+          "quote": "\"Polite fencing won't move a six-point buck off your porch! Authorize licensed night-time culling squads and aggressive pest-clearing operations until every park and boulevard is blissfully deer-free.\"",
+          "headline": "sharpshooter culling squads clear overflowing deer herds from @@NAME@@'s besieged suburban flowerbeds",
+          "enacts_policy": "suburban_pest_eradication",
+          "effects": {
+            "safety": 35,
+            "agriculture": 25,
+            "weaponization": 15,
+            "compassion": -45,
+            "environmental_beauty": -30,
+            "eco_friendliness": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, grinning wolf ecologist from WildBalance @@NAME@@",
+          "quote": "\"Deer act like entitled landlords because nobody's chased them in eighty years! Reintroduce native wolves and cougars to the greenbelts and let Mother Nature restore healthy humility to the herd.\"",
+          "headline": "reintroduced wolves quickly curb @@NAME@@'s suburban deer boom while keeping mail carriers briskly on their toes",
+          "enacts_policy": "apex_predator_reintroduction",
+          "effects": {
+            "environmental_beauty": 45,
+            "eco_friendliness": 45,
+            "safety": -35,
+            "compassion": 15,
+            "agriculture": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, soft-spoken veterinarian from the Humane Wildlife League",
+          "quote": "\"Shooting gentle browsers in the rosebushes is barbaric! Fund specialized dart-gun contraceptive teams to humanely sterilize suburban does so the herds shrink peacefully over time.\"",
+          "headline": "tax-funded veterinary dart-gun teams administer humane birth control to @@NAME@@'s pampered suburban deer",
+          "effects": {
+            "compassion": 45,
+            "taxation": 25,
+            "government_size": 25,
+            "safety": -15,
+            "agriculture": -20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, rosy-cheeked butcher from the Civic Venison Kitchen",
+          "quote": "\"Why leave free organic protein trampling the daffodils? Issue seasonal venison-harvest permits to local hunters and donate half the roasts straight to community soup kitchens!\"",
+          "headline": "licensed seasonal venison harvests trim @@NAME@@'s suburban deer surplus while stocking local soup kitchens",
+          "effects": {
+            "agriculture": 25,
+            "welfare": 25,
+            "retail": 15,
+            "compassion": -30,
+            "eco_friendliness": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_226",
+      "origin": "classic_nationstates",
+      "title": "Lettuce on the Fortieth Floor",
+      "category": "classic_ns_agriculture",
+      "tags": ["classic-ns", "vertical-farming", "agriculture", "cities", "technology"],
+      "summary": "Venture-backed architects have unveiled glittering blueprints for forty-story hydroponic 'farmscrapers' right in downtown @@CAPITAL@@, promising year-round pesticide-free spinach, herbs, and strawberries harvested three elevator stops above the subway. Urban foodies are ecstatic, while tractor-driving rural farmers warn that purple-lit LED towers could turn the countryside into an economic wasteland.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, turtleneck-clad founder of SkyKale Hydroponics",
+          "quote": "\"Why truck wilted lettuce five hundred miles when we can grow it beside the deli using ninety percent less water? Shower urban vertical farmscrapers with startup subsidies and rewild surplus rural fields!\"",
+          "headline": "subsidized forty-story LED farmscrapers flood @@CAPITAL@@ with ultra-fresh greens while rural farms struggle",
+          "effects": {
+            "scientific_advancement": 35,
+            "eco_friendliness": 30,
+            "business_subsidization": 30,
+            "health": 20,
+            "agriculture": -30,
+            "income_equality": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, sun-weathered president of the Countryside Farmers Union",
+          "quote": "\"Real food grows in honest dirt under the real sun, not inside a neon vending machine! Tax energy-guzzling indoor hydroponic towers and pour public support into family farms and rural rail freight.\"",
+          "headline": "steep levies on indoor farmscrapers protect @@NAME@@'s traditional countryside farms and rural towns",
+          "effects": {
+            "agriculture": 40,
+            "culture": 20,
+            "income_equality": 20,
+            "scientific_advancement": -20,
+            "economy": -15,
+            "taxation": 15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, brisk strategist from the Atomic-Agri Consortium",
+          "quote": "\"Vertical farms only have one problem: monstrous electric bills for all those grow-lamps! Pair downtown farmscrapers directly with new modular nuclear reactors so winter strawberries cost pennies year-round.\"",
+          "headline": "abundant nuclear baseload powers gleaming vertical farmscrapers producing bargain winter strawberries in @@NAME@@",
+          "enacts_policy": "nuclear_energy_expansion",
+          "effects": {
+            "scientific_advancement": 45,
+            "economic_output": 35,
+            "eco_friendliness": 25,
+            "agriculture": 20,
+            "safety": -15,
+            "environmental_beauty": -10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, compost-dusted organizer from the Rooftop Commons Network",
+          "quote": "\"Skip billionaire glass towers—turn half-empty downtown office roofs into free neighborhood greenhouse co-ops and pollinator beehives where @@DEMONYMPLURAL@@ grow their own tomatoes together!\"",
+          "headline": "citizen-run rooftop greenhouses and community beehives turn @@CAPITAL@@'s skyline into an edible garden",
+          "effects": {
+            "eco_friendliness": 30,
+            "environmental_beauty": 25,
+            "inclusiveness": 25,
+            "welfare": 15,
+            "economy": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_227",
+      "origin": "classic_nationstates",
+      "title": "Chipped Ice in Designer Bottles",
+      "category": "classic_ns_environment",
+      "tags": ["classic-ns", "glaciers", "water", "beverages", "environment"],
+      "summary": "Luxury beverage moguls have sent heated ice-saws and fleet tankers rumbling up @@NAME@@'s retreating alpine glaciers, melting ten-thousand-year-old blue ice into crystal flasks marketed across @@REGION@@ as 'Pleistocene Hydration' at forty @@CURRENCYPLURAL@@ a sip. Glaciologists watching the icefield shrink are incandescent with rage, while hotel sommeliers swear they can taste the woolly mammoth era.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, crampon-wearing director of the Alpine Icefield Observatory",
+          "quote": "\"Melting irreplaceable ancient glaciers so bored socialites can gargle status symbols is peak idiocy! Outlaw commercial glacier harvesting immediately and seal every mountain icefield as protected watershed heritage.\"",
+          "headline": "Parliament outlaws commercial glacier bottling to protect @@NAME@@'s shrinking alpine icefields",
+          "effects": {
+            "eco_friendliness": 45,
+            "environmental_beauty": 45,
+            "scientific_advancement": 15,
+            "beverage_sales": -35,
+            "economy": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, fur-collared CEO of GlacialGold Artisanal Waters",
+          "quote": "\"Those glaciers are melting into the salty ocean anyway—we're just intercepting them with style! Deregulate alpine ice harvesting and let @@NAME@@ become the undisputed champagne capital of luxury bottled water!\"",
+          "headline": "luxury glacier-bottling moguls chip away at @@NAME@@'s ancient peaks to fuel a booming gourmet drink export",
+          "effects": {
+            "beverage_sales": 55,
+            "economy": 30,
+            "retail": 25,
+            "environmental_beauty": -50,
+            "eco_friendliness": -45,
+            "income_equality": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, brisk commissioner of Municipal Waterworks",
+          "quote": "\"Ban glacier-sawing, slap a steep luxury tax on all single-serve bottled water, and use the cash to build gleaming marble public drinking fountains on every corner of @@CAPITAL@@!\"",
+          "headline": "steep bottled-water levies spare @@NAME@@'s glaciers and fund ornate free public drinking fountains nationwide",
+          "effects": {
+            "eco_friendliness": 35,
+            "welfare": 25,
+            "health": 20,
+            "taxation": 20,
+            "beverage_sales": -30
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, winking strategist from the Ministry of Export Branding",
+          "quote": "\"Protect the actual glaciers, quietly bottle ordinary filtered mountain tap water in frosted luxury flasks labeled 'Glacier-Inspired,' and watch gullible VIPs across @@REGION@@ pay forty @@CURRENCYPLURAL@@ anyway!\"",
+          "headline": "state-backed 'glacier-inspired' bottled tap water spares alpine icefields while separating foreign socialites from their cash",
+          "effects": {
+            "beverage_sales": 40,
+            "economy": 25,
+            "environmental_beauty": 20,
+            "corruption": 35,
+            "ignorance": 20,
+            "intelligence": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_228",
+      "origin": "classic_nationstates",
+      "title": "Shaking the China Cabinet for Gas",
+      "category": "classic_ns_energy",
+      "tags": ["classic-ns", "fracking", "earthquakes", "energy", "mining"],
+      "summary": "High-pressure hydraulic fracturing rigs dotting @@NAME@@'s heartland have unleashed a bonanza of dirt-cheap domestic natural gas—alongside lively 4.2-magnitude afternoon tremors that rattle teacups off sideboards and the unsettling novelty of kitchen faucets that occasionally ignite with a blue whoosh. Shaken homeowners are demanding @@LEADER@@ quiet the bedrock.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Stetson-clad baron of DeepShale Energy Holdings",
+          "quote": "\"A little healthy rattling means the economy is humming! Tear up permitting bottlenecks, expand fracking and resource extraction across every shale basin, and keep heating bills gloriously cheap for @@MAJORINDUSTRY@@.\"",
+          "headline": "unrestricted shale fracking slashes fuel costs across @@NAME@@ amid daily teacup-rattling tremors and flaming taps",
+          "enacts_policy": "drill_strip_mine_boom",
+          "effects": {
+            "mining": 55,
+            "economic_output": 45,
+            "manufacturing": 30,
+            "safety": -45,
+            "eco_friendliness": -50,
+            "health": -30,
+            "environmental_beauty": -35
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, rattled spokesperson for the Uncracked Foundations & Green Earth Coalition",
+          "quote": "\"Nobody should need a fire extinguisher to brush their teeth! Outlaw hydraulic fracturing nationwide, impose bold carbon taxes, and reclaim abandoned drill pads as rewilded prairie.\"",
+          "headline": "Parliament outlaws hydraulic fracturing nationwide and rewilds old shale drill pads under new carbon levies",
+          "enacts_policy": "rewilding_conservation",
+          "effects": {
+            "eco_friendliness": 50,
+            "safety": 40,
+            "environmental_beauty": 40,
+            "health": 25,
+            "mining": -45,
+            "economy": -25,
+            "taxation": 20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, brisk actuary from the Geological Liability Board",
+          "quote": "\"Keep the wells producing under hair-trigger seismograph shutoffs, ban toxic injection fluids near aquifers, and make drilling firms automatically pay triple damages for every cracked chimney or spicy faucet.\"",
+          "headline": "strict tremor shutoffs and automatic damage payouts keep shale rigs running more politely in @@NAME@@",
+          "effects": {
+            "safety": 25,
+            "mining": 20,
+            "law_enforcement": 20,
+            "government_size": 25,
+            "economy": -10,
+            "eco_friendliness": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, calm physicist from the Clean Baseload Commission",
+          "quote": "\"Why fracture our own bedrock for fossil gas when fission sits quietly on solid concrete? Phase out fracking wells completely and replace them with modern, rock-steady nuclear power plants.\"",
+          "headline": "rock-steady nuclear fission stations replace tremor-inducing fracking rigs across @@NAME@@'s heartland",
+          "enacts_policy": "nuclear_energy_expansion",
+          "effects": {
+            "scientific_advancement": 45,
+            "eco_friendliness": 35,
+            "economic_output": 30,
+            "safety": 15,
+            "mining": -30,
+            "taxation": 15
+          }
+        }
+      ]
+    }
+  ]
+}

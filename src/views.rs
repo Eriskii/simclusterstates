@@ -1453,6 +1453,7 @@ pub fn render_nation_profile(
 pub fn render_policies_compendium(
     ctx: &PageCtx<'_>,
     all_nations: &[NationRecord],
+    cat_filter: &str,
 ) -> String {
     // Group policies into bidirectional pairs
     let mut pairs: BTreeMap<&str, (Option<&PolicyDef>, Option<&PolicyDef>)> = BTreeMap::new();
@@ -1472,8 +1473,46 @@ pub fn render_policies_compendium(
             .count()
     };
 
+    let cats = [
+        ("", "All"),
+        ("governance", "Governance"),
+        ("economy", "Economy"),
+        ("society", "Society"),
+        ("health", "Health"),
+        ("defense", "Defense"),
+        ("environment", "Environment"),
+        ("simcluster", "Simcluster"),
+    ];
+    let cat_pills: String = cats
+        .iter()
+        .map(|(k, label)| {
+            let active = if *k == cat_filter {
+                "background:var(--ns-green);color:#fff;border-color:var(--ns-green-dark);"
+            } else {
+                ""
+            };
+            let href = if k.is_empty() {
+                "/policies".to_string()
+            } else {
+                format!("/policies?category={k}")
+            };
+            format!(
+                r#"<a href="{href}" class="ns-badge {cls}" style="padding:4px 9px;text-decoration:none;{active}">{label}</a>"#,
+                cls = if *k == "simcluster" { "sim" } else { "classic" }
+            )
+        })
+        .collect::<Vec<_>>()
+        .join(" ");
+
+    let total_pairs = pairs.len();
+    let mut shown_pairs = 0usize;
     let mut rows = String::new();
     for (pair_id, (a_opt, b_opt)) in pairs {
+        let cat = a_opt.map(|p| p.category.as_str()).unwrap_or("governance");
+        if !cat_filter.is_empty() && cat != cat_filter {
+            continue;
+        }
+        shown_pairs += 1;
         let render_side = |p_opt: Option<&PolicyDef>| match p_opt {
             Some(p) => format!(
                 r#"<div style="display:flex;gap:8px;align-items:flex-start;">
@@ -1490,10 +1529,9 @@ pub fn render_policies_compendium(
             ),
             None => String::new(),
         };
-        let cat = a_opt.map(|p| p.category.as_str()).unwrap_or("governance");
         rows.push_str(&format!(
             r#"<tr>
-                 <td style="width:90px;"><span class="ns-badge {bcls}">{cat}</span><br/><span class="ns-num" style="font-size:10px;color:var(--ns-muted);">{pid}</span></td>
+                 <td style="width:96px;"><span class="ns-badge {bcls}">{cat}</span><br/><span class="ns-num" style="font-size:10px;color:var(--ns-muted);">{pid}</span></td>
                  <td>{side_a}</td>
                  <td style="text-align:center;color:var(--ns-muted);font-weight:700;">&harr;</td>
                  <td>{side_b}</td>
@@ -1508,7 +1546,11 @@ pub fn render_policies_compendium(
 
     let body = format!(
         r#"<h1 class="ns-title">National Policies Compendium ({total} Bidirectional Policies)</h1>
-           <p class="ns-subtitle">36 opposing policy pairs spanning classic NationStates laws and Simcluster/ATProto decrees. Enacting one side via an issue decision automatically repeals its opposite pole and persists to your <code>net.simclusterstates.nation</code> PDS record.</p>
+           <p class="ns-subtitle">{total_pairs} opposing policy pairs spanning classic NationStates governance, economy, law, society, health, defense, environment, and Simcluster/ATProto decrees. Enacting one direction automatically repeals its opposite pole and persists to your <code>net.simclusterstates.nation</code> PDS record.</p>
+           <div class="ns-box" style="display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:10px 12px;">
+             <strong style="font-size:12px;margin-right:4px;">Category:</strong> {cat_pills}
+             <span style="margin-left:auto;font-size:12px;color:var(--ns-muted);">Showing <strong>{shown_pairs}</strong> pairs ({shown_pol} policies)</span>
+           </div>
            <table class="ns-table">
              <thead>
                <tr>
@@ -1521,6 +1563,10 @@ pub fn render_policies_compendium(
              <tbody>{rows}</tbody>
            </table>"#,
         total = ctx.data.policies.len(),
+        total_pairs = total_pairs,
+        cat_pills = cat_pills,
+        shown_pairs = shown_pairs,
+        shown_pol = shown_pairs * 2,
         rows = rows,
     );
     layout(ctx, &body)

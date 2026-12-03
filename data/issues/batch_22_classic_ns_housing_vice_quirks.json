@@ -1,0 +1,1930 @@
+{
+  "batch": "22_classic_ns_housing_vice_quirks",
+  "origin": "classic_nationstates",
+  "issues": [
+    {
+      "id": "ns_322",
+      "origin": "classic_nationstates",
+      "title": "Keys, Leases, and Broom Closets",
+      "category": "classic_ns_economy",
+      "tags": ["classic-ns", "housing", "rent", "landlords"],
+      "summary": "Rents in @@CAPITAL@@ have climbed so dizzyingly high that a landlord went viral this morning for listing an unventilated coat cupboard with a hotplate as a 'cozy diagonal studio' for 2,400 @@CURRENCYPLURAL@@ a month. Tenants' unions are marching past Parliament carrying inflatable mattresses, while property developers insist red tape and stingy zoning rules are the sole culprits behind the shelter squeeze.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chair of the @@DEMONYM@@ Tenants' Solidarity League",
+          "quote": "\"A roof overhead shouldn't be auctioned off like rare velvet! Build grand municipal apartment blocks across @@NAME@@, cap monthly rents by statute, and guarantee every resident a sturdy, affordable public flat.\"",
+          "headline": "universal public housing blocks and strict rent ceilings guarantee shelter across @@NAME@@",
+          "enacts_policy": "social_housing_guarantee",
+          "effects": {
+            "welfare": 45,
+            "income_equality": 35,
+            "compassion": 25,
+            "taxation": 25,
+            "government_size": 30,
+            "economy": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, President of the Freehold Landlords Association",
+          "quote": "\"Price controls only guarantee crumbling radiators and ten-year waiting lists! Repeal every rent cap and eviction moratorium so private landlords price apartments at honest market rates and builders rush to pour fresh concrete.\"",
+          "headline": "rent controls and eviction restrictions vanish as @@NAME@@ embraces an unregulated landlord market",
+          "enacts_policy": "unregulated_landlord_market",
+          "effects": {
+            "economy": 35,
+            "retail": 25,
+            "economic_output": 25,
+            "income_equality": -40,
+            "welfare": -30,
+            "compassion": -25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Chief Urban Planner for @@CAPITAL@@",
+          "quote": "\"You don't need state landlords or gilded broom closets—you just need cranes! Abolish suburban height caps and single-family zoning so builders flood @@FULLNAME@@ with forty-story apartment towers until landlords beg tenants with free toasters.\"",
+          "headline": "soaring by-right apartment towers reshape @@CAPITAL@@'s skyline as cranes flood the housing market",
+          "effects": {
+            "economy": 30,
+            "economic_output": 25,
+            "public_transport": 20,
+            "income_equality": 15,
+            "environmental_beauty": -20,
+            "culture": -10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Secretary of Heritage Villages and Railways",
+          "quote": "\"Preserve @@CAPITAL@@'s picturesque tiled rooftops exactly as our grandparents knew them! Instead of cramming towers between historic cottages, run express commuter trains from sleepy countryside towns where land still costs pennies.\"",
+          "headline": "historic neighborhoods stay frozen in amber while commuters board express trains from distant villages",
+          "effects": {
+            "public_transport": 35,
+            "environmental_beauty": 25,
+            "culture": 20,
+            "taxation": 15,
+            "economy": -15,
+            "income_equality": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_323",
+      "origin": "classic_nationstates",
+      "title": "Pedal to the Metal on Motorway One",
+      "category": "classic_ns_economy",
+      "tags": ["classic-ns", "transit", "highways", "speed-limits"],
+      "summary": "After a private sports-car club clocked 290 kilometers an hour past a startled flock of @@ANIMALPLURAL@@ on the @@CAPITAL@@ Ring Road—and mailed the dashboard film to the evening news—Parliament is locked in a furious brawl over road speeds. Trauma surgeons and insurance actuaries are clutching their heads, while domestic carmakers see a dazzling showcase for turbocharged @@DEMONYM@@ engineering.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, President of the @@DEMONYM@@ Grand Touring Federation",
+          "quote": "\"Speed limits are just timid bureaucratic speed bumps for people with dull commutes! Abolish highway caps nationwide, turn our motorways into glorious unlimited autobahns, and watch domestic sports-car sales roar.\"",
+          "headline": "speed limits vanish on @@NAME@@'s motorways, turning morning commutes into high-octane motorsport",
+          "enacts_policy": "unlimited_autobahn_highways",
+          "effects": {
+            "automobile_manufacturing": 45,
+            "civil_rights": 20,
+            "economy": 20,
+            "safety": -45,
+            "lifespan": -20,
+            "eco_friendliness": -25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Director of the National Traffic Safety Inspectorate",
+          "quote": "\"No citizen needs to arrive at the supermarket faster than a brisk bicycle! Blanket every highway and avenue with laser-guided speed cameras enforcing 30 km/h urban caps and automatic bank deductions for every heavy foot.\"",
+          "headline": "laser-guided speed cameras enforce crawl-pace traffic caps with instant bank-account fines across @@NAME@@",
+          "enacts_policy": "strict_automated_speed_traps",
+          "effects": {
+            "safety": 45,
+            "law_enforcement": 30,
+            "lifespan": 20,
+            "authoritarianism": 25,
+            "civil_rights": -30,
+            "automobile_manufacturing": -25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Minister of Railways and Cycling",
+          "quote": "\"Why referee two-ton metal rockets when we can retire private cars from our cities altogether? Ban automobiles inside urban limits and pour every motorway @@CURRENCY@@ into sleek electric trams and bullet trains.\"",
+          "headline": "private cars are banished from city streets as @@DEMONYMPLURAL@@ commute by rail and cargo bike",
+          "enacts_policy": "no_private_cars",
+          "effects": {
+            "public_transport": 50,
+            "eco_friendliness": 40,
+            "safety": 30,
+            "automobile_manufacturing": -45,
+            "civil_rights": -20,
+            "economy": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Chief Highway Toll Strategist",
+          "quote": "\"Keep standard highway limits sensible for ordinary sedans, but wall off a dedicated left-hand 'Velocity Toll Lane' where impatient thrill-seekers pay steep per-kilometer fees to legally test their nerve and fund our potholes.\"",
+          "headline": "high-fee velvet-rope express lanes let wealthy speedsters outrun ordinary traffic while funding road repairs",
+          "effects": {
+            "economy": 20,
+            "automobile_manufacturing": 20,
+            "taxation": -10,
+            "income_equality": -25,
+            "safety": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_324",
+      "origin": "classic_nationstates",
+      "title": "Last Call at the Kettle and Keg",
+      "category": "classic_ns_society",
+      "tags": ["classic-ns", "alcohol", "temperance", "vice"],
+      "summary": "National liquor policy tumbled straight onto the front pages after three parliamentary backbenchers challenged the Speaker to a four-a.m. karaoke duel at @@CAPITAL@@'s favorite tavern. Stern reformers of @@FAITH@@ point to overflowing weekend clinics and bleary Monday factories, whereas brewers and innkeepers swear clinking mugs keep @@NAME@@ merry and its tax tills jingling.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Grand Matron of the Cold Water Temperance League",
+          "quote": "\"Strong drink is the ruin of thrift, virtue, and punctual morning shifts! Padlock every distillery and pub across @@FULLNAME@@, pour the casks into the gutter, and usher in a clear-eyed era of constitutional sobriety.\"",
+          "headline": "taverns and distilleries are padlocked nationwide as strict alcohol prohibition takes hold in @@NAME@@",
+          "enacts_policy": "alcohol_prohibition",
+          "effects": {
+            "health": 25,
+            "religiousness": 30,
+            "law_enforcement": 25,
+            "beverage_sales": -55,
+            "black_market": 50,
+            "crime": 35,
+            "civil_rights": -35
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chairman of the Independent Brewers and Vintners Guild",
+          "quote": "\"Stop treating grown @@DEMONYMPLURAL@@ like naughty boarding-schoolers! Abolish every last sin tax and closing-time bell so craft breweries, corner pubs, and vineyard patios can pour freely twenty-four hours a day.\"",
+          "headline": "sin taxes and closing bells are abolished as round-the-clock taverns and craft breweries boom across @@NAME@@",
+          "enacts_policy": "untaxed_vice_markets",
+          "effects": {
+            "beverage_sales": 50,
+            "civil_rights": 30,
+            "retail": 25,
+            "unforeseen_partying": 35,
+            "health": -25,
+            "safety": -20,
+            "religiousness": -25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Commissioner of Public Health and Excise",
+          "quote": "\"Prohibition only enriches bootleggers, while untaxed gin fills hospital beds. Keep liquor firmly legal, slap a hefty health-care excise duty on high-proof bottles, and funnel every @@CURRENCY@@ straight into clinics and night buses.\"",
+          "headline": "steep spirits excise taxes fund public hospitals and late-night buses while keeping pubs open",
+          "effects": {
+            "public_healthcare": 25,
+            "health": 20,
+            "taxation": 20,
+            "public_transport": 15,
+            "beverage_sales": -20,
+            "black_market": 10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Director of the State Spirits Board",
+          "quote": "\"Private pubkeepers have far too much fun! Nationalize every bottle shop into drab, beige municipal liquor depots open strictly from eleven to four on weekdays—nothing moderates drinking like standing under fluorescent tubes.\"",
+          "headline": "drab state-run liquor depots replace corner bottle shops with austere weekday-only hours",
+          "effects": {
+            "government_size": 30,
+            "health": 15,
+            "safety": 15,
+            "beverage_sales": -25,
+            "retail": -20,
+            "culture": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_325",
+      "origin": "classic_nationstates",
+      "title": "Velvet Curtains on Lantern Street",
+      "category": "classic_ns_society",
+      "tags": ["classic-ns", "sex-work", "morality", "vice"],
+      "summary": "A noisy standoff has paralyzed @@CAPITAL@@'s neon-lit Lantern Street after adult workers marched to Parliament demanding dental coverage, pension books, and proper business permits—colliding halfway up the steps with decency campaigners brandishing brooms and moral pamphlets. With confused constables unsure whether to distribute union cards or handcuffs, @@LEADER@@ must settle the oldest legal gray zone in @@NAME@@.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Organizer for the Amalgamated Intimacy Workers Union",
+          "quote": "\"Bringing adult work out of the shadows protects every worker better than a hundred raids ever could! Fully legalize, health-regulate, and unionize licensed red-light districts with clean clinics, safe panic buttons, and honest tax receipts.\"",
+          "headline": "unionized, health-regulated red-light districts operate openly under full labor protections in @@NAME@@",
+          "enacts_policy": "regulated_red_light_districts",
+          "effects": {
+            "civil_rights": 45,
+            "health": 25,
+            "safety": 20,
+            "economy": 15,
+            "black_market": -30,
+            "religiousness": -40
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chief Moralist of the Crusade for Civic Virtue",
+          "quote": "\"Sanctioning vice turns the capital into a gilded den of iniquity! Establish a formidable Puritan Morality Vice Squad to raid bawdy establishments, outlaw adult venues nationwide, and uphold the chaste standards of @@FAITH@@.\"",
+          "headline": "a newly empowered morality vice squad sweeps Lantern Street and enforces strict public modesty across @@NAME@@",
+          "enacts_policy": "strict_morality_vice_squad",
+          "effects": {
+            "religiousness": 45,
+            "law_enforcement": 35,
+            "authoritarianism": 35,
+            "civil_rights": -50,
+            "black_market": 35,
+            "culture": -25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Director of the Harm-Reduction Legal Aid Clinic",
+          "quote": "\"Skip both corporate brothel chains and Puritan night-raids! Decriminalize individual workers completely, pour police budgets exclusively into smashing human traffickers, and fund discreet clinics and career-transition stipends.\"",
+          "headline": "individual adult workers are decriminalized as police pivot exclusively toward prosecuting traffickers",
+          "effects": {
+            "compassion": 35,
+            "safety": 25,
+            "health": 20,
+            "welfare": 15,
+            "crime": -20,
+            "religiousness": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Libertarian Constitutional Scholar",
+          "quote": "\"Neither vice constables nor municipal licensing inspectors belong anywhere near consenting adults' bedrooms! Repeal solicitation bans and municipal zoning hoops alike, and let private citizens conduct private arrangements in peace.\"",
+          "headline": "parliament repeals vice policing and adult-venue licensing alike in a sweeping bedroom-privacy decree",
+          "effects": {
+            "civil_rights": 40,
+            "government_size": -25,
+            "law_enforcement": -20,
+            "religiousness": -30,
+            "safety": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_326",
+      "origin": "classic_nationstates",
+      "title": "Five Rings and a Joint Mortgage",
+      "category": "classic_ns_society",
+      "tags": ["classic-ns", "marriage", "family", "civil-unions"],
+      "summary": "Clerks at @@CAPITAL@@'s Registry of Vital Records are hyperventilating after a devoted four-person household—complete with matching knit sweaters, a jointly owned bakery, and color-coded chore charts—sued the state for a single four-way marriage certificate. While software engineers panic over reprogramming century-old wedding ledgers, @@FAITH@@ traditionalists and civil-liberties lawyers are demanding @@LEADER@@ define family law once and for all.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Lead Counsel for the Coalition for Plural Families",
+          "quote": "\"Love doesn't obey an arbitrary two-column spreadsheet! Grant full legal equality to same-sex, plural, and multi-partner marriages so consenting @@DEMONYMPLURAL@@ can share mortgages, hospital rooms, and tax filings however they build a home.\"",
+          "headline": "plural and multi-partner marriages receive full legal recognition and equal tax status across @@NAME@@",
+          "enacts_policy": "plural_marriage_recognition",
+          "effects": {
+            "inclusiveness": 50,
+            "civil_rights": 40,
+            "ideological_radicality": 25,
+            "culture": 20,
+            "religiousness": -40
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Arch-Deacon of @@FAITH@@ Family Heritage",
+          "quote": "\"Matrimony is a timeless covenant, not a corporate joint venture! Pass a firm Traditional Marriage Statute limiting civil unions strictly to single-pair traditional households, backed by mandatory counseling and cooling-off periods before divorce.\"",
+          "headline": "a traditional marriage statute restricts civil matrimony to single-pair unions with strict divorce rules",
+          "enacts_policy": "traditional_marriage_statute",
+          "effects": {
+            "religiousness": 45,
+            "patriotism": 15,
+            "inclusiveness": -50,
+            "civil_rights": -40,
+            "ideological_radicality": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Free-Contract Legal Philosopher",
+          "quote": "\"Why on earth is Parliament handing out gold stars for romance at all? Abolish state marriage licenses altogether and let churches bless whomever they please while citizens sign private household contracts covering custody, casseroles, and inheritance.\"",
+          "headline": "the state exits the wedding business entirely as private household contracts replace marriage licenses",
+          "effects": {
+            "civil_rights": 35,
+            "government_size": -30,
+            "inclusiveness": 25,
+            "taxation": -15,
+            "religiousness": -15,
+            "culture": 15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Undersecretary for Domestic Tax Policy",
+          "quote": "\"Leave traditional wedding vows untouched, but establish a practical 'Domestic Co-Habitation Charter' letting any group of partners, roommates, or aging siblings pool dental plans and shared mortgages without sparking a pulpit war.\"",
+          "headline": "neutral domestic co-habitation charters let multi-adult households share mortgages and benefits peacefully",
+          "effects": {
+            "inclusiveness": 25,
+            "compassion": 20,
+            "welfare": 15,
+            "government_size": 15,
+            "ideological_radicality": -10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_327",
+      "origin": "classic_nationstates",
+      "title": "Turbocharged Ankles at the National Games",
+      "category": "classic_ns_culture",
+      "tags": ["classic-ns", "sports", "doping", "athletics"],
+      "summary": "Spectators at @@CAPITAL@@'s National Track Finals gasped in wonder—and ducked for cover—when a javelin thrower cleared the entire stadium roof and skewered a pretzel cart three blocks away, sheepishly admitting to titanium tendon springs and a bull-shark adrenaline drip. Athletic federations across @@REGION@@ are threatening boycotts unless @@LEADER@@ decides whether @@DEMONYM@@ sports stay strictly organic or embrace the bionic frontier.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Promoter for the Unrestricted Bio-Athletics League",
+          "quote": "\"Nobody buys stadium tickets to watch polite jogging! Open the throttle, legalize biotech, nootropic, and cybernetic enhancements in competitive sports, and watch @@NAME@@'s superhuman athletes shatter every world record on live television.\"",
+          "headline": "bio-augmented athletes shatter world records as @@NAME@@ champions open enhanced athletics",
+          "enacts_policy": "enhanced_olympics_allowed",
+          "effects": {
+            "scientific_advancement": 40,
+            "cyberpsychosis_proficiency": 45,
+            "economy": 25,
+            "culture": 20,
+            "health": -30,
+            "safety": -30,
+            "lifespan": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Director of the National Sports Integrity Bureau",
+          "quote": "\"Fair play dies the instant a sprinter swaps calves for hydraulics! Establish a zero-tolerance anti-doping agency with dawn blood tests, lifetime bans, and rules strict enough to disqualify anyone caught with suspect herbal tea.\"",
+          "headline": "surprise dawn blood tests enforce zero-tolerance anti-doping rules across all @@DEMONYM@@ sports",
+          "enacts_policy": "strict_anti_doping_agency",
+          "effects": {
+            "safety": 35,
+            "health": 30,
+            "law_enforcement": 20,
+            "government_size": 20,
+            "scientific_advancement": -20,
+            "cyberpsychosis_proficiency": -35
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Chairman of the @@DEMONYM@@ Broadcasting & Stadium Trust",
+          "quote": "\"Why pick one spectacle when we can sell tickets to both? Maintain a pristine, tested 'Organic Division' for purists alongside a wildly lucrative, helmet-required 'Open Experimental Division' where science and spectacle collide.\"",
+          "headline": "stadiums split into organic and open bio-enhanced leagues, doubling @@NAME@@'s broadcast ratings",
+          "effects": {
+            "economy": 30,
+            "culture": 25,
+            "scientific_advancement": 20,
+            "gambling": 20,
+            "safety": -15,
+            "health": -10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Minister of Community Fitness",
+          "quote": "\"Professional spectator gladiators are a bizarre waste of public money anyway! Cancel elite stadium subsidies and invest instead in municipal swimming pools, bowling leagues, and pleasant neighborhood walking tracks for all @@POPULATION@@ @@DEMONYMPLURAL@@.\"",
+          "headline": "elite stadium subsidies are scrapped in favor of free municipal pools and neighborhood fitness leagues",
+          "effects": {
+            "health": 35,
+            "lifespan": 25,
+            "welfare": 20,
+            "income_equality": 15,
+            "economy": -15,
+            "patriotism": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_328",
+      "origin": "classic_nationstates",
+      "title": "Midnight Sun or Permanent Noon?",
+      "category": "classic_ns_society",
+      "tags": ["classic-ns", "clocks", "daylight-saving", "time"],
+      "summary": "After a spring clock-change blunder caused forty commuter trains in @@CAPITAL@@ to depart an hour before they officially existed, bleary-eyed @@DEMONYMPLURAL@@ began burning wall calendars on the Parliament lawn. Exhausted physicians are begging @@LEADER@@ to abolish seasonal clock tampering forever, whereas beach-resort barons have counter-proposed springing clocks forward a daring two full hours every April.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chief Chronobiologist at @@CAPITAL@@ Medical School",
+          "quote": "\"Human hearts, dairy cows, and railway computers weren't built for twice-yearly temporal whiplash! Abolish Daylight Saving Time permanently and lock @@NAME@@ onto serene, unchanging standard solar time forever.\"",
+          "headline": "clock-changing daylight saving time is abolished forever as @@NAME@@ locks onto permanent standard time",
+          "enacts_policy": "permanent_standard_time",
+          "effects": {
+            "health": 35,
+            "safety": 25,
+            "public_transport": 20,
+            "lifespan": 15,
+            "retail": -15,
+            "unforeseen_partying": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, President of the Golden Twilight Resort Association",
+          "quote": "\"Who wants sunlight wasted at five in the morning while everyone is asleep? Enact bold Double Daylight Saving Time every spring so beer gardens, golf greens, and midnight picnics stay bathed in radiant sunshine past eleven p.m.!\"",
+          "headline": "double daylight saving time stretches @@NAME@@'s summer evenings into surreal sunlit midnight picnics",
+          "enacts_policy": "double_summer_daylight_time",
+          "effects": {
+            "retail": 30,
+            "beverage_sales": 25,
+            "culture": 20,
+            "unforeseen_partying": 45,
+            "health": -30,
+            "safety": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Senior Metrologist and Systems Architect",
+          "quote": "\"Time zones and sundials are equally antiquated! Put all of @@FULLNAME@@ on Universal Coordinated Time with neat ten-hour decimal days—citizens will grumble for three weeks, and our software engineers will weep tears of joy.\"",
+          "headline": "ten-hour decimal days and universal time replace traditional clocks across bewildered @@NAME@@",
+          "effects": {
+            "information_technology": 35,
+            "scientific_advancement": 30,
+            "intelligence": 15,
+            "ideological_radicality": 25,
+            "culture": -25,
+            "patriotism": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Minister of Municipal Self-Rule",
+          "quote": "\"No cabinet minister in @@CAPITAL@@ should dictate when a farmer wakes up! Let every municipality vote on its own clock offset each equinox—if commuters need three pocket watches to cross a county line, that's the glory of local democracy.\"",
+          "headline": "towns vote on custom local clock offsets, forcing commuters to carry multiple pocket watches",
+          "effects": {
+            "political_freedom": 30,
+            "civil_rights": 15,
+            "public_transport": -35,
+            "economy": -25,
+            "ignorance": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_329",
+      "origin": "classic_nationstates",
+      "title": "A Furlong Too Far",
+      "category": "classic_ns_culture",
+      "tags": ["classic-ns", "measurement", "metric", "imperial"],
+      "summary": "Open rebellion has erupted across @@NAME@@'s hardware shops and bakeries after the Bureau of Weights and Measures tried to replace historic @@DEMONYM@@ pints, stones, and barleycorns with sleek metric kilograms and liters. Militant bakers are barricading their ovens with wooden yardsticks, while aerospace engineers warn they will emigrate unless Parliament stops making them calculate rods per hogshead.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Director of the Decimal Progress Commission",
+          "quote": "\"You cannot build modern @@MAJORINDUSTRY@@ out of thumb-widths and royal foot-lengths! Enforce total metrication overnight, confiscate imperial scales from grocers, and catapult @@NAME@@ cleanly into the base-ten century.\"",
+          "headline": "wooden yardsticks are retired by decree as @@NAME@@ enforces strict metric weights and measures",
+          "effects": {
+            "scientific_advancement": 35,
+            "manufacturing": 25,
+            "economy": 20,
+            "intelligence": 20,
+            "patriotism": -25,
+            "culture": -20,
+            "civil_rights": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Grand Steward of the League of Heritage Pints",
+          "quote": "\"Rip up those joyless decimal rulers! Enshrine @@NAME@@'s proud traditional inches, stones, and generously oversized tavern pints in constitutional stone so no foreign bureaucrat ever shrinks a @@DEMONYM@@ loaf of bread.\"",
+          "headline": "traditional pints, furlongs, and barleycorns are enshrined in law as metric rulers face exile",
+          "effects": {
+            "patriotism": 35,
+            "culture": 30,
+            "beverage_sales": 20,
+            "scientific_advancement": -30,
+            "manufacturing": -20,
+            "ignorance": 20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Undersecretary for Pragmatic Commerce",
+          "quote": "\"Embrace glorious bilingual chaos! Mandate metric strictly for laboratories, factories, and exports across @@REGION@@, while letting pubs, tailors, and highway signs keep whichever whimsical units calm the voters.\"",
+          "headline": "scientists calculate in grams while pubs still pour traditional pints under a bilingual measurement truce",
+          "effects": {
+            "economy": 15,
+            "retail": 15,
+            "culture": 15,
+            "scientific_advancement": 15,
+            "ignorance": 10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, President of the Dozenal Enlightenment Society",
+          "quote": "\"Both ten and sixteen are clumsy compromises! Legislate a brand-new base-twelve @@DEMONYM@@ measurement system divisible cleanly by halves, thirds, and quarters—anchored to the exact stride length of a healthy @@ANIMAL@@.\"",
+          "headline": "parliament invents a patriotic base-twelve measurement system calibrated to the stride of an adult @@ANIMAL@@",
+          "effects": {
+            "ideological_radicality": 35,
+            "intelligence": 20,
+            "patriotism": 20,
+            "economy": -30,
+            "manufacturing": -25
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_330",
+      "origin": "classic_nationstates",
+      "title": "The Cave-Aged Cartel War",
+      "category": "classic_ns_industries",
+      "tags": ["classic-ns", "cheese", "cartel", "trade"],
+      "summary": "Rural limestone aging caves across @@NAME@@ have descended into theatrical turf warfare after the mighty @@DEMONYM@@ Fromage Syndicate began blockading independent artisanal creameries, impounding rival cheddar wheels, and dictating exactly how many holes a domestic cheese may legally contain. Shoppers in @@CAPITAL@@ are outraged at soaring dairy prices while neighboring grocers across @@REGION@@ giggle at the curd-fueled blockade.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Lead Prosecutor for the Fair Commerce Board",
+          "quote": "\"Smash the Fromage Syndicate into curds and whey! Enact aggressive antitrust breakups splitting any conglomerate above a fifth of the market, unlock the aging caves for nimble family creameries, and let honest competition flourish.\"",
+          "headline": "aggressive antitrust breakups shatter @@NAME@@'s cheese-aging cartel and revive independent creameries",
+          "enacts_policy": "aggressive_trust_busting",
+          "effects": {
+            "cheese_exports": 30,
+            "income_equality": 25,
+            "economy": 20,
+            "corruption": -25,
+            "business_subsidization": -25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Grand Maturation Master of the Fromage Syndicate",
+          "quote": "\"Stop smearing strict quality control as a cartel! Charter our Syndicate as a state-backed national champion monopoly so @@DEMONYM@@ cave-aged wheels command gilded luxury prices across @@REGION@@ like fine champagne.\"",
+          "headline": "a state-backed cheese monopoly tightens its grip on @@NAME@@'s limestone aging caves to boost luxury exports",
+          "enacts_policy": "national_champion_monopolies",
+          "effects": {
+            "cheese_exports": 45,
+            "economic_output": 25,
+            "business_subsidization": 30,
+            "corruption": 30,
+            "income_equality": -30,
+            "retail": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Spokesperson for the Open Groceries Alliance",
+          "quote": "\"Tear down every customs wall and let cheap foreign brie, gouda, and mozzarella pour into @@CAPITAL@@! If domestic wheel-barons can't beat imported cheese on taste and price, let them churn butter instead.\"",
+          "headline": "zero-tariff dairy imports flood supermarkets and break the domestic cheese cartel's pricing power",
+          "enacts_policy": "free_trade_haven",
+          "effects": {
+            "economy": 30,
+            "retail": 30,
+            "average_income": 15,
+            "cheese_exports": -35,
+            "agriculture": -25
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Minister of Agricultural Stabilization",
+          "quote": "\"Peace in the caves requires a referee with deep pockets! Establish a Strategic National Cheese Reserve inside retired mountain bunkers, buying surplus wheels from warring dairies to steady prices and guarantee emergency fondue readiness.\"",
+          "headline": "mountainside bunkers fill with aged cheddar as @@NAME@@ launches a Strategic National Cheese Reserve",
+          "effects": {
+            "cheese_exports": 25,
+            "agriculture": 25,
+            "government_size": 25,
+            "taxation": 20,
+            "culture": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_331",
+      "origin": "classic_nationstates",
+      "title": "Lead Weights in the Prize Trout",
+      "category": "classic_ns_industries",
+      "tags": ["classic-ns", "trout-fishing", "sports", "fraud"],
+      "summary": "@@NAME@@'s beloved Grand Trout Invitational dissolved into pandemonium yesterday when the three-time defending champion's supposedly record-breaking twelve-kilogram rainbow trout clanked suspiciously on the judges' scale—and spilled four lead sinkers, a fistful of ball bearings, and a brass pocket watch onto the dock. Furious anglers are overturning tackle boxes while riverfront sportsbooks freeze millions of @@CURRENCYPLURAL@@ in disputed wagers.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Commissioner of Inland Waterways and Angling Ethics",
+          "quote": "\"Cheating at trout is practically treason in @@FULLNAME@@! Station airport-grade X-ray fish scanners at every weigh-in dock, deploy underwater referee drones, and hand down stiff felony sentences for aquatic fraud.\"",
+          "headline": "airport-grade X-ray fish scanners and referee drones guard tournament weigh-ins after a rigged trout scandal",
+          "effects": {
+            "trout_fishing": 30,
+            "law_enforcement": 25,
+            "safety": 15,
+            "corruption": -25,
+            "government_size": 20,
+            "taxation": 15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Proprietor of the Riverbend Sportsbook and Tackle Emporium",
+          "quote": "\"Nothing boosts television ratings like high-stakes scandal! Legalize nationwide angling sportsbooks, let private tournament leagues police their own scales, and skim a lush treasury cut from every riverfront wager.\"",
+          "headline": "legalized fishing sportsbooks turn @@NAME@@'s trout tournaments into booming televised betting spectacles",
+          "enacts_policy": "legalized_gambling",
+          "effects": {
+            "gambling": 45,
+            "trout_fishing": 25,
+            "economy": 25,
+            "crime": 15,
+            "corruption": 20,
+            "compassion": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Chief Warden of the Clear Stream Trust",
+          "quote": "\"Cash-prize fishing derbies turn sacred mountain rivers into floating casinos! Outlaw competitive fishing tournaments altogether and restrict @@NAME@@'s waters to tranquil, barbless catch-and-release permits.\"",
+          "headline": "cash-prize fishing tournaments are banned as @@NAME@@ restores quiet catch-and-release river sanctuaries",
+          "effects": {
+            "environmental_beauty": 35,
+            "eco_friendliness": 30,
+            "compassion": 25,
+            "trout_fishing": -35,
+            "gambling": -20,
+            "economy": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Primetime Reality Television Executive",
+          "quote": "\"Lean into the comedy! Keep the serious fly-fishing classic spotless, and launch a hilarious 'Smuggler's Trout' comedy division where contestants try to sneak absurd contraband past X-ray judges for charity and prime ad slots.\"",
+          "headline": "a televised 'Smuggler's Trout' comedy league turns angling fraud into @@NAME@@'s wildest autumn hit",
+          "effects": {
+            "culture": 30,
+            "retail": 20,
+            "trout_fishing": 15,
+            "unforeseen_partying": 20,
+            "ignorance": 15,
+            "law_enforcement": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_332",
+      "origin": "classic_nationstates",
+      "title": "Wicker Wars on the High Seas",
+      "category": "classic_ns_industries",
+      "tags": ["classic-ns", "basket-weaving", "tariffs", "trade"],
+      "summary": "A fiery trade spat has erupted across @@REGION@@ after rival nations accused @@NAME@@ of flooding world ports with eerily indestructible hand-braided willow hampers—and slapped punitive retaliatory duties on @@DEMONYM@@ @@MAJORINDUSTRY@@. Meanwhile, domestic artisans are fuming that cheap factory-stamped synthetic totes are undercutting their heritage reedwork in @@CAPITAL@@'s own department stores.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Master Weaver of the National Reed & Rattan Guild",
+          "quote": "\"Never surrender a single willow twig to foreign bullies! Erect towering protectionist tariffs against imported plastic totes and rival wares while showering @@NAME@@'s incomparable basket weavers with proud export subsidies.\"",
+          "headline": "steep protectionist tariffs shield @@NAME@@'s proud basket weavers in a flaring regional wicker war",
+          "enacts_policy": "protectionist_tariffs",
+          "effects": {
+            "basket_weaving": 50,
+            "manufacturing": 25,
+            "business_subsidization": 30,
+            "patriotism": 20,
+            "economy": -25,
+            "retail": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Director of the Open Harbors Trade Council",
+          "quote": "\"Waging a trade war over picnic hampers is economic slapstick! Scrap every import duty and domestic wicker subsidy, and negotiate a sweeping zero-tariff free-trade treaty across @@REGION@@ before @@MAJORINDUSTRY@@ takes another bruise.\"",
+          "headline": "zero-tariff trade pacts end the regional wicker dispute as cheap imported totes sweep @@CAPITAL@@",
+          "enacts_policy": "free_trade_haven",
+          "effects": {
+            "economy": 40,
+            "economic_output": 30,
+            "retail": 25,
+            "basket_weaving": -40,
+            "business_subsidization": -25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Minister of Fine Craft and Cultural Exports",
+          "quote": "\"Keep borders open, but stop selling our masterworks as mundane laundry bins! Endow a Royal Conservatory of Fine Basket Weaving to rebrand @@DEMONYM@@ hampers as museum-grade collector art exempt from commodity tariffs.\"",
+          "headline": "hand-braided @@DEMONYM@@ baskets rebrand as coveted collector art immune to commodity tariffs",
+          "effects": {
+            "basket_weaving": 35,
+            "culture": 35,
+            "book_publishing": 10,
+            "taxation": 15,
+            "economy": 15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Chief Environmental Customs Strategist",
+          "quote": "\"Play smarter than brute tariffs! Pass a squeaky-clean 'Biodegradable Carrier Border Levy' that conveniently exempts compostable willow baskets while taxing petroleum-based foreign totes out of our harbors.\"",
+          "headline": "a clever biodegradable carrier levy protects local willow baskets while taxing synthetic imports",
+          "effects": {
+            "eco_friendliness": 30,
+            "basket_weaving": 30,
+            "intelligence": 15,
+            "economy": -10,
+            "corruption": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_333",
+      "origin": "classic_nationstates",
+      "title": "The Midnight Mozzarella Brigades",
+      "category": "classic_ns_industries",
+      "tags": ["classic-ns", "pizza-delivery", "scooters", "urban"],
+      "summary": "Light sleepers in @@CAPITAL@@ haven't logged a quiet night in months thanks to rival twenty-four-hour pizza-delivery scooter gangs—decked out in custom checkered leather jackets, neon heated-box spoilers, and blaring marinara horns—who drag-race across avenues defending 'crust turf.' Night-shift nurses praise the piping-hot lifesavers, while sleepless neighborhood associations demand @@LEADER@@ muffle the two-stroke mayhem.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chief Constable of @@CAPITAL@@ Traffic Enforcement",
+          "quote": "\"Delivering pepperoni is not a license to stage grand-prix chases beneath bedroom windows! Impound souped-up mopeds, impose an eleven p.m. curfew on hot-food couriers, and slap heavy noise fines on rowdy pizzerias.\"",
+          "headline": "an eleven p.m. pizza-delivery curfew and moped sweeps restore quiet nights across @@CAPITAL@@",
+          "effects": {
+            "safety": 35,
+            "law_enforcement": 25,
+            "health": 20,
+            "pizza_delivery": -45,
+            "retail": -20,
+            "civil_rights": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Captain of the Red-Checkerboard Couriers Syndicate",
+          "quote": "\"Hungry @@DEMONYMPLURAL@@ work and study at three in the morning too! Legalize express nocturnal courier lanes, waive loading-zone fines for hot-pie scooters, and let @@NAME@@'s legendary twenty-four-hour pizza fleet fly.\"",
+          "headline": "dedicated night courier lanes send @@NAME@@'s twenty-four-hour pizza scooter brigades roaring into glory",
+          "effects": {
+            "pizza_delivery": 50,
+            "retail": 25,
+            "economy": 20,
+            "unforeseen_partying": 25,
+            "safety": -30,
+            "health": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Municipal Quiet-Mobility Planner",
+          "quote": "\"Keep the midnight calzones flowing, just silence the tailpipes! Require all overnight delivery fleets to switch to whisper-quiet electric cargo bikes with speed governors, backed by mandatory graveyard-shift hazard pay.\"",
+          "headline": "whisper-quiet electric cargo bikes replace loud mopeds for @@CAPITAL@@'s unionized midnight pizza crews",
+          "effects": {
+            "eco_friendliness": 30,
+            "safety": 25,
+            "pizza_delivery": 20,
+            "income_equality": 15,
+            "economy": -10,
+            "automobile_manufacturing": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Founder of SliceDrop Autonomous Robotics",
+          "quote": "\"Human scooter gangs are gloriously nineteenth-century! Deregulate urban airspace so autonomous pizza-delivery quadcopters lower piping-hot boxes silently onto apartment balconies—mostly onto the right floor.\"",
+          "headline": "autonomous quadcopters rain piping-hot pizzas onto @@CAPITAL@@ balconies, retiring street scooter gangs",
+          "effects": {
+            "information_technology": 35,
+            "pizza_delivery": 35,
+            "scientific_advancement": 20,
+            "safety": -20,
+            "environmental_beauty": -15,
+            "average_income": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_334",
+      "origin": "classic_nationstates",
+      "title": "Rumble in the Autumn Leaves",
+      "category": "classic_ns_society",
+      "tags": ["classic-ns", "noise", "leaf-blowers", "suburbs"],
+      "summary": "Suburban harmony across @@NAME@@ has shattered into bitter cul-de-sac vendettas over howling gas-powered leaf blowers, whose two-stroke wail slices through seven-a.m. Sundays while shoving dry oak leaves endlessly back and forth across adjoining lawns. Exhausted writers and asthmatic joggers are begging @@LEADER@@ for silence, while landscaping contractors call hand rakes a medieval plot against honest labor.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Founder of Citizens Against Suburban Shrieking",
+          "quote": "\"One noisy blower spews more smog in an hour than a sedan crossing @@REGION@@! Outlaw gas-powered leaf blowers nationwide and mandate whisper-quiet battery units, wooden rakes, or leaving leaves intact to nourish garden soil.\"",
+          "headline": "gas-powered leaf blowers are outlawed nationwide as suburban Sundays fall blissfully quiet",
+          "effects": {
+            "eco_friendliness": 35,
+            "health": 25,
+            "environmental_beauty": 20,
+            "safety": 10,
+            "economy": -15,
+            "civil_rights": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, President of the Commercial Turf & Landscaping Guild",
+          "quote": "\"Leave small-business landscapers alone to earn their @@CURRENCYPLURAL@@! Protect property owners' freedom to run high-output yard machinery whenever lawns need clearing, and penalize meddlesome neighborhood committees.\"",
+          "headline": "parliament shields commercial landscapers' right to run high-powered leaf blowers across suburban avenues",
+          "effects": {
+            "economy": 25,
+            "civil_rights": 20,
+            "retail": 15,
+            "eco_friendliness": -30,
+            "health": -20,
+            "environmental_beauty": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Municipal Acoustic Compliance Officer",
+          "quote": "\"Split the acoustic difference! Permit gas blowers strictly during a tightly patrolled two-hour window on Wednesday afternoons, enforced by decibel-sensing microphones bolted to suburban lampposts.\"",
+          "headline": "lamppost decibel sensors confine leaf-blowing across @@NAME@@ to a thunderous two-hour Wednesday truce",
+          "effects": {
+            "government_size": 25,
+            "law_enforcement": 20,
+            "health": 15,
+            "authoritarianism": 15,
+            "civil_rights": -20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Ecologist with the Wild Meadow Movement",
+          "quote": "\"Manicured golf-course turf is the real absurdity! Scrap leaf-clearing mandates entirely and grant tax rebates to homeowners who replace sterile grass with native wildflowers, clover, and sheltering thickets for wild @@ANIMALPLURAL@@.\"",
+          "headline": "suburban lawns bloom into wildflower meadows as tax rebates reward citizens for ditching rakes and mowers",
+          "enacts_policy": "rewilding_conservation",
+          "effects": {
+            "eco_friendliness": 45,
+            "environmental_beauty": 40,
+            "culture": 15,
+            "retail": -15,
+            "taxation": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_335",
+      "origin": "classic_nationstates",
+      "title": "Good Boy for City Hall",
+      "category": "classic_ns_governance",
+      "tags": ["classic-ns", "dogs", "elections", "quirky"],
+      "summary": "In a stinging rebuke to career politicians, three separate towns in @@NAME@@ have overwhelmingly elected friendly stray dogs as their municipal mayors—led by a three-legged terrier named Barnaby who campaigned purely by wagging his tail outside a sausage stall. Provincial auditors are panicking because Mayor Barnaby cannot legally sign sewage bonds, yet voter turnout and civic cheer have never reached greater heights.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, President of the Association of Human Mayors",
+          "quote": "\"Democracy is not a petting zoo! Amend the Municipal Elections Act immediately to require every elected officeholder to be a literate adult citizen capable of signing a budget without chewing the corner off.\"",
+          "headline": "parliament bans canine candidates from the ballot, ousting beloved stray-dog mayors from city halls",
+          "effects": {
+            "government_size": 15,
+            "law_enforcement": 15,
+            "intelligence": 15,
+            "political_freedom": -25,
+            "culture": -20,
+            "compassion": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Press Secretary for Mayor Barnaby's Re-Election Committee",
+          "quote": "\"The voters have barked, and Parliament must listen! Legally recognize elected stray dogs and ceremonial @@ANIMAL@@ mayors while delegating dull bond paperwork to salaried, non-partisan town clerks.\"",
+          "headline": "elected stray-dog mayors win formal legal status while salaried clerks handle municipal budgets",
+          "effects": {
+            "political_freedom": 30,
+            "culture": 35,
+            "compassion": 25,
+            "corruption": -15,
+            "government_size": 10
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Director of the National Humane Sanctuary Network",
+          "quote": "\"Honor Mayor Barnaby by uplifting every creature in @@FULLNAME@@! Outlaw cages and cruel testing, fund spacious no-kill shelters in every parish, and grant sentient animals legal standing in our courts.\"",
+          "headline": "stray-dog mayoral mania inspires strict national animal-rights laws and spacious municipal sanctuaries",
+          "enacts_policy": "animal_personhood_sanctuaries",
+          "effects": {
+            "compassion": 45,
+            "eco_friendliness": 25,
+            "welfare": 15,
+            "agriculture": -25,
+            "economy": -20,
+            "taxation": 15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Cynical Treasury Watchdog",
+          "quote": "\"Keep the stray dogs in office and fire the human city councils while we're at it! A mayor paid solely in belly rubs and liver biscuits has zero interest in taking kickbacks from highway contractors.\"",
+          "headline": "towns slash local council payrolls after auditors praise stray-dog mayors as incorruptible fiscal stewards",
+          "effects": {
+            "corruption": -35,
+            "government_size": -30,
+            "taxation": -20,
+            "culture": 20,
+            "public_transport": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_336",
+      "origin": "classic_nationstates",
+      "title": "The Hidden Eighteen-Percent Check",
+      "category": "classic_ns_economy",
+      "tags": ["classic-ns", "restaurants", "tipping", "wages"],
+      "summary": "Hungry diners across @@CAPITAL@@ are tossing down their napkins in revolt after trendy bistros began piling 'kitchen vitality fees,' 'tablecloth equity surcharges,' and mandatory twenty-two-percent automatic gratuities onto every check—before swiveling a tablet still begging for an extra tip. Waitstaff warn that scrapping tips without raising base pay will ruin them, whereas restaurateurs insist honest menu numbers scare timid customers away.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Secretary-General of the Hospitality Workers Federation",
+          "quote": "\"End tipping theater and junk fees in one crisp stroke! Outlaw surprise service surcharges, mandate a generous statutory living wage for every server and dishwasher, and roll labor honestly into printed menu prices.\"",
+          "headline": "hidden restaurant fees vanish as @@NAME@@ enacts a generous statutory living wage for hospitality workers",
+          "enacts_policy": "high_living_wage",
+          "effects": {
+            "average_income": 35,
+            "income_equality": 35,
+            "welfare": 20,
+            "compassion": 20,
+            "retail": -20,
+            "economy": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chairman of the Fine Dining & Bistro Owners Council",
+          "quote": "\"If diners dislike a restaurant's check, they can eat across the street! Repeal wage floors and menu-pricing meddling alike so entrepreneurs experiment freely with service charges, commissions, and dynamic peak-hour pricing.\"",
+          "headline": "minimum wages and fee caps are scrapped, leaving @@DEMONYM@@ bistros free to set dynamic dinner checks",
+          "enacts_policy": "abolished_minimum_wage",
+          "effects": {
+            "economy": 30,
+            "retail": 25,
+            "economic_output": 20,
+            "income_equality": -40,
+            "average_income": -25,
+            "compassion": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Director of the Consumer Price Transparency Bureau",
+          "quote": "\"Keep voluntary tipping legal for folks who love rewarding charm, but outlaw hidden check surcharges under harsh fraud fines! The exact sum in @@CURRENCYPLURAL@@ printed beside the soup must be the final price owed.\"",
+          "headline": "strict menu-transparency laws outlaw surprise restaurant surcharges while keeping voluntary tipping intact",
+          "effects": {
+            "retail": 20,
+            "safety": 10,
+            "corruption": -20,
+            "civil_rights": 15,
+            "government_size": 10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Spokesperson for the Tip-Jar Tax Relief Coalition",
+          "quote": "\"Why are bureaucrats skimming a server's hard-earned gratitude? Exempt voluntary cash and card gratuities from income tax altogether so generous diners lift hospitality workers directly without fattening the treasury.\"",
+          "headline": "voluntary hospitality tips become tax-free across @@NAME@@, sparking a frenzy of smiling service",
+          "effects": {
+            "average_income": 25,
+            "retail": 20,
+            "taxation": -25,
+            "culture": 10,
+            "corruption": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_337",
+      "origin": "classic_nationstates",
+      "title": "Scratch-Off Billions and the Taxman",
+      "category": "classic_ns_economy",
+      "tags": ["classic-ns", "lottery", "taxation", "gambling"],
+      "summary": "A cheerful forklift driver in @@CAPITAL@@ just won a staggering 400-million-@@CURRENCY@@ National Jackpot—only to learn on live television that Parliament never resolved whether windfall prizes are taxed as top-bracket income, confiscated for school roofs, or delivered completely untaxed. Ticket queues now snake out of every newsagent while stern reformers denounce lotteries as a sneaky tax on bad arithmetic.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chief Economist for the Fair Tax Coalition",
+          "quote": "\"Nobody earned 400 million @@CURRENCYPLURAL@@ by guessing six bouncy ping-pong balls! Apply a steep progressive wealth and windfall tax to mega-jackpots and billionaires alike, pouring the haul into schools and clinics.\"",
+          "headline": "steep progressive wealth and jackpot taxes channel lottery windfalls straight into public schools and clinics",
+          "enacts_policy": "progressive_wealth_tax",
+          "effects": {
+            "taxation": 35,
+            "income_equality": 35,
+            "public_education": 25,
+            "public_healthcare": 20,
+            "gambling": -20,
+            "economy": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Director of the @@NAME@@ State Lottery Commission",
+          "quote": "\"Taxing prizes kills the magic! Guarantee 100% tax-free jackpots, expand licensed casinos and corner scratch-off kiosks nationwide, and watch voluntary ticket fever flood the treasury without raising a single payroll levy.\"",
+          "headline": "tax-free mega-jackpots and expanded casinos send wagering volume soaring across @@NAME@@",
+          "enacts_policy": "legalized_gambling",
+          "effects": {
+            "gambling": 50,
+            "economy": 25,
+            "retail": 20,
+            "taxation": -20,
+            "income_equality": -25,
+            "ignorance": 20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Chair of the Civic Sobriety & Thrift Alliance",
+          "quote": "\"A respectable republic should not fund its roads by selling mathematically doomed daydreams to working @@DEMONYMPLURAL@@! Abolish the national lottery and outlaw commercial gambling across @@FULLNAME@@.\"",
+          "headline": "the national lottery is scrapped as @@NAME@@ enacts a sweeping ban on commercial gambling",
+          "enacts_policy": "anti_gambling_prohibition",
+          "effects": {
+            "compassion": 25,
+            "income_equality": 20,
+            "safety": 15,
+            "gambling": -55,
+            "black_market": 35,
+            "civil_rights": -25
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Behavioral Finance Advisor to the Treasury",
+          "quote": "\"Harness human hope without fleecing wallets! Replace traditional losing tickets with 'prize-linked savings bonds' where citizens keep every @@CURRENCY@@ of their deposits forever while monthly drawings award interest-funded jackpots.\"",
+          "headline": "prize-linked savings bonds replace scratch-off tickets, turning lottery fever into surging household thrift",
+          "effects": {
+            "average_income": 25,
+            "intelligence": 20,
+            "economy": 20,
+            "income_equality": 15,
+            "gambling": -20
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_338",
+      "origin": "classic_nationstates",
+      "title": "Seventy Dumplings in Eight Minutes",
+      "category": "classic_ns_culture",
+      "tags": ["classic-ns", "food", "sports", "health"],
+      "summary": "Packed bleachers roared in @@CAPITAL@@ last Saturday as the National Competitive Gorging Championships crowned a new folk hero who inhaled sixty-eight pickled-turnip dumplings and three pitchers of gravy in under eight minutes—before saluting the cameras from a waiting stretcher. Physicians and anti-hunger charities are appalled at the televised gluttony, whereas fairground promoters swear speed-eating is glorious @@DEMONYM@@ athletics.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chief Surgeon at the Ministry of Public Health",
+          "quote": "\"Cheering citizens on toward burst stomachs and ambulance sirens is barbaric! Outlaw timed competitive-eating contests across @@NAME@@ before we turn hospital wards into county fair afterparties.\"",
+          "headline": "timed competitive-eating contests are banned nationwide following a wave of fairground stretcher exits",
+          "effects": {
+            "health": 30,
+            "safety": 25,
+            "lifespan": 15,
+            "compassion": 15,
+            "culture": -20,
+            "civil_rights": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Ringmaster of the Major League Mastication Circuit",
+          "quote": "\"Don't spoil honest festival spectacle with lecture-hall scolding! Recognize competitive eating as a sanctioned heritage sport, sell regional television rights across @@REGION@@, and forge a championship belt shaped like a golden fork.\"",
+          "headline": "televised speed-eating leagues boom as @@NAME@@ crowns competitive gorging a recognized national pastime",
+          "effects": {
+            "culture": 30,
+            "retail": 25,
+            "agriculture": 20,
+            "gambling": 15,
+            "health": -30,
+            "lifespan": -15,
+            "ignorance": 15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Director of the National Food Rescue Network",
+          "quote": "\"Let consenting champions inhale dumplings if they must, provided every contest donates ten times the event's caloric weight in fresh groceries to neighborhood food banks and keeps paramedics idling beside the gravy table.\"",
+          "headline": "eating contests continue under rules requiring massive charity grocery donations and ringside paramedics",
+          "effects": {
+            "compassion": 30,
+            "welfare": 20,
+            "safety": 15,
+            "culture": 15,
+            "economy": -10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Avant-Garde Gastronome and Essayist",
+          "quote": "\"Redirect festival grants away from frantic gulping toward an official 'Slowest Gourmet Tasting Marathon,' where white-gloved judges award medals for mindfully savoring a single artisanal olive over four serene hours.\"",
+          "headline": "four-hour slow-tasting marathons replace speed-eating spectacles at @@CAPITAL@@'s culinary festivals",
+          "effects": {
+            "culture": 30,
+            "health": 20,
+            "cheese_exports": 15,
+            "intelligence": 15,
+            "unforeseen_partying": -15,
+            "retail": -10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_339",
+      "origin": "classic_nationstates",
+      "title": "Spikes on the Park Bench",
+      "category": "classic_ns_society",
+      "tags": ["classic-ns", "urbanism", "homelessness", "architecture"],
+      "summary": "A wave of sidewalk fury has swept @@CAPITAL@@ after city contractors quietly bolted jagged brass armrests, steeply tilted concrete ledges, and decorative steel studs onto every public park bench to keep unhoused residents from napping overnight. Elderly commuters grumble they slide straight into the hydrangeas after five minutes, while upscale boutique owners insist pristine, loiter-free plazas are vital for commerce.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Advocate for the Shelter & Dignity Coalition",
+          "quote": "\"Spiked benches don't cure homelessness—they just advertise civic cruelty! Unbolt every hostile stud today, build comfortable shady benches, and guarantee universal public social housing so nobody sleeps in the rain.\"",
+          "headline": "hostile park-bench spikes are torn out as @@NAME@@ invests in universal public housing and welcoming plazas",
+          "enacts_policy": "social_housing_guarantee",
+          "effects": {
+            "compassion": 45,
+            "welfare": 40,
+            "income_equality": 25,
+            "culture": 15,
+            "taxation": 25,
+            "economy": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, President of the Downtown Merchants Security Guild",
+          "quote": "\"Shoppers spend more @@CURRENCYPLURAL@@ when plazas feel crisp and orderly! Keep the defensive architecture, expand anti-loitering street design nationwide, and back it with brisk nightly constable patrols.\"",
+          "headline": "anti-sleep park benches and strict plaza-sweeping patrols clear downtown sidewalks for shoppers",
+          "effects": {
+            "retail": 30,
+            "law_enforcement": 25,
+            "safety": 15,
+            "compassion": -45,
+            "welfare": -25,
+            "civil_rights": -25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Professor of Civic Industrial Design",
+          "quote": "\"Ban cruel spikes as aesthetic vandalism, and commission clever convertible park benches that open into comfortable sunlit seating by day and fold smoothly into weatherproof sleeping micro-shelters after dark.\"",
+          "headline": "ingenious fold-out benches serve commuters by day and transform into weatherproof sleep pods at night",
+          "effects": {
+            "compassion": 30,
+            "scientific_advancement": 20,
+            "culture": 20,
+            "health": 15,
+            "taxation": 15,
+            "retail": -10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Private Urbanism Fellow",
+          "quote": "\"Public commons always invite turf wars! Auction city plazas to competing private neighborhood trusts—some can boast plush garden lounges while high-end shopping arcades enforce strict admission etiquette.\"",
+          "headline": "privatized urban plazas replace municipal parks with a patchwork of velvet lounges and gated arcades",
+          "effects": {
+            "economy": 25,
+            "retail": 25,
+            "government_size": -25,
+            "income_equality": -30,
+            "civil_rights": -20,
+            "compassion": -20
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_340",
+      "origin": "classic_nationstates",
+      "title": "Neon Giants Along the Scenic Pass",
+      "category": "classic_ns_culture",
+      "tags": ["classic-ns", "billboards", "highways", "environment"],
+      "summary": "Travelers driving through @@NAME@@'s celebrated Emerald Pass can scarcely glimpse a single pine tree anymore behind a twelve-kilometer wall of towering illuminated billboards hawking discount mattresses, injury lawyers, and neon energy tonics at eye-searing brightness. Painters and birdwatchers are begging @@LEADER@@ to bulldoze the signs, while rural motel owners warn that billboard bans will starve roadside commerce.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chair of the Scenic Heritage & Dark Skies Society",
+          "quote": "\"Our mountain valleys are not a corporate spam folder! Outlaw roadside commercial billboards nationwide so @@NAME@@'s highways, pine ridges, and starry skies reclaim their unspoiled postcard beauty.\"",
+          "headline": "roadside billboards are demolished nationwide, restoring @@NAME@@'s unspoiled mountain vistas and dark skies",
+          "effects": {
+            "environmental_beauty": 50,
+            "eco_friendliness": 25,
+            "culture": 20,
+            "safety": 15,
+            "retail": -25,
+            "economy": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, CEO of MegaBoard Outdoor Advertising Corp.",
+          "quote": "\"Commercial signs are free speech—and luminous free enterprise! Deregulate highway billboards, authorize towering animated LED screens along every expressway, and watch @@DEMONYM@@ retail sales jump off the charts.\"",
+          "headline": "towering animated LED billboards line @@NAME@@'s highways, dazzling shoppers and blinding stargazers",
+          "effects": {
+            "retail": 40,
+            "economy": 30,
+            "civil_rights": 15,
+            "environmental_beauty": -50,
+            "eco_friendliness": -25,
+            "safety": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Minister of Fine Arts and Public Patronage",
+          "quote": "\"Keep the steel frames, evict the mattress salesmen! Fund generous state arts patronage to turn highway billboards into a rotating open-air gallery showcasing @@DEMONYM@@ painters, poets, and portraitists.\"",
+          "headline": "state arts grants convert highway billboards into a sprawling open-air gallery of @@DEMONYM@@ paintings",
+          "enacts_policy": "national_arts_patronage",
+          "effects": {
+            "culture": 45,
+            "environmental_beauty": 15,
+            "book_publishing": 15,
+            "taxation": 20,
+            "retail": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Director of the Countryside Innkeepers Alliance",
+          "quote": "\"Ban gargantuan flashing billboards, certainly—but erect tidy, standardized wooden signposts at highway exits pointing motorists neatly toward local diners, inns, and @@ANIMAL@@ viewing meadows.\"",
+          "headline": "uniform wooden exit signposts replace garish highway billboards while guiding travelers to local inns",
+          "effects": {
+            "environmental_beauty": 30,
+            "retail": 15,
+            "culture": 15,
+            "safety": 15,
+            "economy": 5
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_341",
+      "origin": "classic_nationstates",
+      "title": "Crash Helmets on Every Handlebars",
+      "category": "classic_ns_healthcare",
+      "tags": ["classic-ns", "cycling", "safety", "helmets"],
+      "summary": "A passionate sidewalk quarrel has divided @@CAPITAL@@'s booming cycling crowd after emergency neurosurgeons urged Parliament to impose steep on-the-spot fines on any bicyclist pedaling without a certified hard-shell helmet. Urban bike advocates counter that mandatory helmet tickets kill casual errands, push timid riders back into sedans, and paradoxically make @@NAME@@'s streets far deadlier.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chief Trauma Neurosurgeon at @@CAPITAL@@ General",
+          "quote": "\"A flattened hairstyle heals by lunchtime; a fractured skull does not! Mandate certified crash helmets and reflective sashes for every cyclist of every age, backed by crisp roadside constable fines.\"",
+          "headline": "mandatory bike-helmet and reflective-vest laws trigger steep roadside fines for bareheaded cyclists",
+          "effects": {
+            "safety": 35,
+            "health": 20,
+            "law_enforcement": 20,
+            "public_transport": -20,
+            "civil_rights": -25,
+            "eco_friendliness": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Director of the Protected Bikeways Coalition",
+          "quote": "\"Stop blaming cyclists' haircuts for reckless bumper fenders! Reject mandatory adult helmet fines and instead build curb-protected cycle avenues and slow city cars so ordinary @@DEMONYMPLURAL@@ can pedal safely to the bakery in sunhats.\"",
+          "headline": "curb-protected cycling boulevards let bareheaded @@DEMONYMPLURAL@@ pedal safely across car-calmed cities",
+          "effects": {
+            "public_transport": 35,
+            "eco_friendliness": 30,
+            "health": 25,
+            "safety": 25,
+            "taxation": 20,
+            "automobile_manufacturing": -25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Spokesperson for the Libertarian Commuters Forum",
+          "quote": "\"Neither sidewalk helmet police nor billion-@@CURRENCY@@ concrete bike lanes are Parliament's business! Require helmets solely for children under fourteen and trust grown adults to gauge their own balance.\"",
+          "headline": "adult cyclists keep full freedom over their headgear while children remain bound by helmet rules",
+          "effects": {
+            "civil_rights": 25,
+            "government_size": -15,
+            "taxation": -10,
+            "safety": -15,
+            "health": -10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, President of the National Motorists League",
+          "quote": "\"If bicyclists insist on wobbling down honest asphalt, treat them like proper vehicles! Require cyclists to pass licensing exams, bolt metal license plates to their fenders, and carry road insurance while expanding wide car boulevards.\"",
+          "headline": "bicyclists face licensing exams and fender plates as @@NAME@@ prioritizes wide automobile boulevards",
+          "enacts_policy": "highway_car_mandate",
+          "effects": {
+            "automobile_manufacturing": 40,
+            "law_enforcement": 20,
+            "economy": 15,
+            "public_transport": -35,
+            "eco_friendliness": -35,
+            "health": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_342",
+      "origin": "classic_nationstates",
+      "title": "Honeybees in the Penthouse Suite",
+      "category": "classic_ns_society",
+      "tags": ["classic-ns", "beekeeping", "urbanism", "agriculture"],
+      "summary": "A fashionable rooftop beekeeping boom has crowned @@CAPITAL@@'s apartment towers with hundreds of painted wooden hives—until an overheated swarm of 30,000 artisanal bees settled straight onto a luxury penthouse terrace during a diplomatic reception, sending three ambassadors dashing for the service stairs. Urban gardeners praise the buzzing pollinators as green heroes, while sneezy tenants demand Parliament swat the hives back to the meadows.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, President of the Sky-High Apiaries Collective",
+          "quote": "\"Fresh skyline honey is the sweetest civic triumph in @@REGION@@! Legalize rooftop beehives on every apartment building, offer tax credits for balcony flowerboxes, and celebrate @@CAPITAL@@'s buzzing agricultural renaissance.\"",
+          "headline": "subsidized rooftop beehives turn @@CAPITAL@@'s skyline into a buzzing artisanal honey empire",
+          "effects": {
+            "agriculture": 35,
+            "eco_friendliness": 25,
+            "retail": 20,
+            "culture": 15,
+            "safety": -20,
+            "health": -10
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chair of the High-Rise Condo & Allergy Board",
+          "quote": "\"Livestock belongs in sunlit pastures, not swarming past seventeenth-floor laundry lines and terrified diplomats! Ban domestic beehives within five kilometers of dense urban residential blocks immediately.\"",
+          "headline": "urban rooftop beehives are evicted from dense residential towers to appease stung tenants and diplomats",
+          "effects": {
+            "safety": 25,
+            "health": 15,
+            "law_enforcement": 15,
+            "agriculture": -25,
+            "eco_friendliness": -20,
+            "civil_rights": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Chief Municipal Apiary Inspector",
+          "quote": "\"No need to swat honest beekeepers—just certify them! Allow rooftop hives strictly under licensed training permits requiring windbreak screens, rooftop water dishes, and a municipal swarm-catcher squad on call.\"",
+          "headline": "licensed rooftop apiaries coexist peacefully with city dwellers under municipal swarm-catcher oversight",
+          "effects": {
+            "agriculture": 20,
+            "safety": 20,
+            "government_size": 15,
+            "eco_friendliness": 15,
+            "taxation": 10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Conservation Entomologist",
+          "quote": "\"Farmed honeybees actually crowd out native pollinators! Cap commercial rooftop hives and redirect green-roof grants into wildflower corridors and solitary native-bee hotels that enrich ecosystems without ever crashing a cocktail party.\"",
+          "headline": "wildflower green roofs and solitary native-bee sanctuaries replace commercial hives atop @@NAME@@'s cities",
+          "enacts_policy": "rewilding_conservation",
+          "effects": {
+            "eco_friendliness": 40,
+            "environmental_beauty": 35,
+            "scientific_advancement": 15,
+            "agriculture": -15,
+            "retail": -10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_343",
+      "origin": "classic_nationstates",
+      "title": "The Billionaire's Limestone Pyramid",
+      "category": "classic_ns_culture",
+      "tags": ["classic-ns", "billionaires", "architecture", "zoning"],
+      "summary": "Eccentric @@MAJORINDUSTRY@@ tycoon Cornelius Vance-Sterling has filed zoning blueprints for a ninety-meter polished limestone pyramid tomb—complete with solar-powered laser sphinxes, theatrical fake traps, and a subterranean bowling alley for the afterlife—right in a picturesque valley outside @@CAPITAL@@. Local stonemasons are cheering the colossal payroll, while zoning clerks and @@FAITH@@ elders debate whether pharaonic megalomania qualifies as a residential shed.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chief Spokesman for Vance-Sterling Eternal Ventures",
+          "quote": "\"Approve the permit by lunchtime! A magnate pouring millions of his own @@CURRENCYPLURAL@@ into local quarrymen, architects, and future tourist selfies is pure economic stimulus wrapped in glorious sandstone grandeur.\"",
+          "headline": "a billionaire's ninety-meter limestone pyramid tomb rises outside @@CAPITAL@@ to thunderous tourist selfies",
+          "effects": {
+            "economy": 30,
+            "mining": 25,
+            "retail": 20,
+            "culture": 20,
+            "income_equality": -30,
+            "environmental_beauty": -25,
+            "religiousness": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chair of the @@DEMONYM@@ Egalitarian Fiscal Union",
+          "quote": "\"If a tycoon has spare change for afterlife bowling alleys, the tax code is plainly asleep at the wheel! Reject this grotesque ego-monument and levy a steep progressive wealth tax on mega-fortunes across @@NAME@@.\"",
+          "headline": "parliament rejects a tycoon's pyramid tomb and slaps mega-fortunes with a steep progressive wealth tax",
+          "enacts_policy": "progressive_wealth_tax",
+          "effects": {
+            "income_equality": 40,
+            "taxation": 35,
+            "welfare": 25,
+            "economy": -25,
+            "business_subsidization": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Minister of Public Recreation and Libraries",
+          "quote": "\"Harness his vanity for the taxpayers! Grant the pyramid permit strictly on condition that its stepped flanks form a free public climbing park, its interior houses a grand municipal library, and the tycoon's crypt gets a tidy closet downstairs.\"",
+          "headline": "a billionaire's limestone pyramid doubles as a public climbing park and municipal library outside @@CAPITAL@@",
+          "effects": {
+            "culture": 30,
+            "public_education": 25,
+            "economy": 15,
+            "book_publishing": 15,
+            "income_equality": 10,
+            "environmental_beauty": -10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Elder Canon of @@FAITH@@",
+          "quote": "\"In mortality, duke and ditch-digger stand equal! Ban ostentatious private mausoleums across @@FULLNAME@@ and require every citizen to rest beneath modest, uniform headstones in tranquil civic cemeteries.\"",
+          "headline": "ostentatious private tombs are outlawed as @@NAME@@ mandates modest uniform resting places for all",
+          "effects": {
+            "religiousness": 35,
+            "income_equality": 20,
+            "environmental_beauty": 20,
+            "civil_rights": -25,
+            "economy": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_344",
+      "origin": "classic_nationstates",
+      "title": "Ghosts in the Closing Paperwork",
+      "category": "classic_ns_law",
+      "tags": ["classic-ns", "real-estate", "ghosts", "consumer-law"],
+      "summary": "@@NAME@@'s Supreme Court is tied in comical knots over a lawsuit filed by a newlywed couple who bought a gothic townhouse in @@CAPITAL@@—only to learn afterward that the whole district believes it is haunted by a Victorian customs clerk who rattles pipes and groans about unpaid tariffs at midnight. Real-estate brokers warn that mandatory 'spectral disclosures' will wreck valuations, while uneasy buyers demand full ghostly honesty.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Director of the Consumer Property Protection Board",
+          "quote": "\"Whether ghosts exist or not, a neighborhood reputation for haunted basements tanks resale prices! Require home sellers to disclose any local poltergeist lore or macabre history right beside roof leaks on every closing contract.\"",
+          "headline": "real-estate contracts in @@NAME@@ must legally disclose neighborhood ghost stories and haunted reputations",
+          "effects": {
+            "civil_rights": 15,
+            "culture": 20,
+            "ignorance": 20,
+            "government_size": 15,
+            "retail": -15,
+            "economy": -10
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, President of the Rationalist Bar Association",
+          "quote": "\"Parliament has no business certifying spooks in statutory law! Enact a crisp 'Material Defects Only' housing code throwing lawsuits over ghosts, curses, or crooked vibes straight out of @@NAME@@'s courtrooms.\"",
+          "headline": "courts dismiss haunted-house lawsuits under a crisp statute recognizing physical property defects only",
+          "effects": {
+            "intelligence": 30,
+            "scientific_advancement": 20,
+            "economy": 20,
+            "ignorance": -30,
+            "culture": -10
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Chairman of the @@DEMONYM@@ Spectral Tourism Board",
+          "quote": "\"A rumored ghost isn't a defect—it's a gold mine! Establish an official 'Certified Haunted Heritage' registry granting spooky townhouses boutique inn permits, lantern-walk subsidies, and booming October bookings across @@REGION@@.\"",
+          "headline": "certified haunted townhouses boom as gothic bed-and-breakfasts under @@NAME@@'s new spectral tourism registry",
+          "effects": {
+            "culture": 35,
+            "retail": 30,
+            "economy": 20,
+            "ignorance": 15,
+            "religiousness": -10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Chief Investigator at the Ministry of Science",
+          "quote": "\"Settle every supernatural dispute with hard instruments! Create a quirky Bureau of Haunting Verification whose physicists inspect supposedly cursed homes for whistling boilers, carbon monoxide, and theatrical raccoons before anyone claims a discount.\"",
+          "headline": "state physicists inspect 'haunted' homes for faulty boilers and mischievous raccoons before closing sales",
+          "effects": {
+            "scientific_advancement": 25,
+            "intelligence": 25,
+            "safety": 20,
+            "government_size": 20,
+            "ignorance": -20
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_345",
+      "origin": "classic_nationstates",
+      "title": "Suds Across the Grand Plaza",
+      "category": "classic_ns_law",
+      "tags": ["classic-ns", "pranks", "fountains", "youth"],
+      "summary": "For the sixth straight Friday night, giggling university pranksters poured industrial dish detergent into @@CAPITAL@@'s marble Independence Fountain, burying three downtown blocks under waist-deep lavender foam that stalled commuter trams and delighted every toddler within five kilometers. Municipal plumbers report the historic brass pumps are coughing suds like a dying washing machine, leaving @@LEADER@@ to decide how firmly to pop the bubble.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chief Commissioner of Municipal Order",
+          "quote": "\"Harmless mischief ends the second marble pumps burn out! Mount round-the-clock facial-recognition cameras on every monument, prosecute fountain-soapers for felony infrastructure sabotage, and make an example of the culprits.\"",
+          "headline": "facial-recognition cameras watch public monuments as fountain-soaping pranks draw harsh felony charges",
+          "enacts_policy": "big_brother_surveillance",
+          "effects": {
+            "law_enforcement": 35,
+            "authoritarianism": 35,
+            "safety": 20,
+            "crime": -20,
+            "civil_rights": -40,
+            "culture": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, President of the @@CAPITAL@@ Polytechnic Student Guild",
+          "quote": "\"Don't ruin cheeky undergraduates' futures over lavender bubbles! Treat fountain pranks as a modest civil citation worked off through Saturday morning park-scrubbing and plumbing repair shifts.\"",
+          "headline": "fountain pranksters scrub plazas on Saturday mornings under lenient community-service rules",
+          "effects": {
+            "compassion": 25,
+            "civil_rights": 20,
+            "culture": 15,
+            "law_enforcement": -15,
+            "crime": 10
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Director of Civic Festivals and Tourism",
+          "quote": "\"Outflank the pranksters by making it official! Retrofit Grand Plaza's fountain with soap-proof titanium pumps and host a sanctioned Annual Great @@NAME@@ Foam Carnival complete with giant rubber @@ANIMALPLURAL@@ and street food.\"",
+          "headline": "an annual city-sponsored Grand Plaza Foam Carnival channels student mischief into jubilant civic spectacle",
+          "effects": {
+            "culture": 35,
+            "unforeseen_partying": 35,
+            "retail": 20,
+            "taxation": 15,
+            "public_transport": -15,
+            "eco_friendliness": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Fiscally Austere Municipal Alderman",
+          "quote": "\"Ornamental fountains are soggy money pits even without detergent! Drain the civic basins and convert them into sturdy low-maintenance rock gardens so taxpayers stop subsidizing municipal bubble baths.\"",
+          "headline": "ornamental city fountains are drained and converted into austere rock gardens to foil pranksters and cut bills",
+          "effects": {
+            "taxation": -15,
+            "government_size": -15,
+            "eco_friendliness": 15,
+            "environmental_beauty": -25,
+            "culture": -25
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_346",
+      "origin": "classic_nationstates",
+      "title": "Bullet Train Through the Eighteenth Green",
+      "category": "classic_ns_economy",
+      "tags": ["classic-ns", "transit", "maglev", "golf"],
+      "summary": "@@NAME@@'s gleaming 500-km/h cross-country maglev rail line has screeched to a halt three kilometers outside @@CAPITAL@@—because its straightest, cheapest track slices squarely across the sacred eighteenth fairway of the exclusive Royal @@ANIMAL@@ Country Club. Wealthy club members have filed forty-two court injunctions to guard their sand traps, while gridlocked commuters threaten to march onto the putting green waving monthly rail passes.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Minister of National Railways and Grids",
+          "quote": "\"Eminent domain at 500 kilometers an hour! Lay publicly owned maglev rails straight through those velvet sand traps, keep the national rail network firmly in public hands, and let working @@DEMONYMPLURAL@@ glide past the clubhouse before breakfast.\"",
+          "headline": "state-owned bullet trains whoosh directly across a seized country-club fairway into @@CAPITAL@@",
+          "enacts_policy": "nationalized_rail_and_grid",
+          "effects": {
+            "public_transport": 50,
+            "income_equality": 30,
+            "eco_friendliness": 25,
+            "government_size": 25,
+            "civil_rights": -20,
+            "economy": 15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chairman of the Private Infrastructure Consortium",
+          "quote": "\"Politicians have no business confiscating private fairways! Auction the maglev corridor to competing private rail operators and let them purchase land—or pay hefty market buyouts to the golfers—without state bulldozers.\"",
+          "headline": "privatized toll-rail consortia bid for land rights to complete @@NAME@@'s high-speed maglev network",
+          "enacts_policy": "privatized_infrastructure",
+          "effects": {
+            "economy": 35,
+            "economic_output": 25,
+            "government_size": -25,
+            "income_equality": -25,
+            "public_transport": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Chief Civil Tunneling Engineer",
+          "quote": "\"Save both the train schedule and the putting green! Bore a soundproofed maglev tunnel directly beneath the eighteenth hole—and pay every extra @@CURRENCY@@ by slapping a luxury leisure tax on private golf club memberships.\"",
+          "headline": "bullet trains zoom beneath an intact golf course via a tunnel funded by luxury country-club dues",
+          "effects": {
+            "public_transport": 35,
+            "scientific_advancement": 20,
+            "environmental_beauty": 15,
+            "income_equality": 20,
+            "taxation": 20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, President of the Royal @@ANIMAL@@ Golf & Leisure Society",
+          "quote": "\"Preserve our championship greenspace and elite tourist magnet! Reroute the noisy maglev thirty kilometers around the outer ridge—commuters can spare four extra minutes to protect historic serenity.\"",
+          "headline": "the national maglev detours thirty kilometers around a prestigious golf course to preserve quiet fairways",
+          "effects": {
+            "environmental_beauty": 20,
+            "corruption": 25,
+            "retail": 15,
+            "public_transport": -30,
+            "income_equality": -25,
+            "taxation": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_347",
+      "origin": "classic_nationstates",
+      "title": "Closed on the Day of Rest",
+      "category": "classic_ns_society",
+      "tags": ["classic-ns", "blue-laws", "retail", "religion"],
+      "summary": "A noisy Sunday standoff has broken out on @@CAPITAL@@'s main shopping boulevard after a giant supermarket chain defied century-old blue laws by sliding open its doors during morning @@FAITH@@ services—drawing both throngs of bargain-hunters and furious pickets. Clerics and weary shop clerks demand quiet Sundays remain inviolate, while busy young families ask when exactly full-time workers are supposed to buy socks and milk.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, High Preceptor of @@FAITH@@ Traditions",
+          "quote": "\"Lock every commercial storefront on the sacred day of rest! Enshrine @@FAITH@@ heritage in civic law so @@DEMONYMPLURAL@@ spend Sundays in worship, quiet parks, and family dinners rather than neon bargain aisles.\"",
+          "headline": "strict Sunday blue laws padlock storefronts nationwide in deference to @@FAITH@@ traditions",
+          "enacts_policy": "state_religion",
+          "effects": {
+            "religiousness": 45,
+            "welfare": 15,
+            "culture": 15,
+            "retail": -40,
+            "economy": -25,
+            "civil_rights": -30,
+            "inclusiveness": -25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chair of the Secular Republic Society",
+          "quote": "\"Religious calendars have zero business dictating when grocers unlock their doors! Enforce strict secularism across commercial law and repeal every Sunday closing rule so shops operate whenever willing workers and shoppers please.\"",
+          "headline": "century-old Sunday blue laws are repealed as strict secularism ushers in seven-day commerce across @@NAME@@",
+          "enacts_policy": "strict_secularism",
+          "effects": {
+            "retail": 40,
+            "economy": 30,
+            "civil_rights": 25,
+            "inclusiveness": 25,
+            "religiousness": -45,
+            "welfare": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, President of the National Retail Clerks Union",
+          "quote": "\"Let stores open on Sundays if shoppers truly want milk, but protect clerks with ironclad double-time holiday pay and an absolute legal right to decline Sunday shifts without losing a single hour.\"",
+          "headline": "stores stay open on Sundays while voluntary clerks collect mandatory double-time holiday pay",
+          "effects": {
+            "average_income": 25,
+            "income_equality": 25,
+            "welfare": 20,
+            "retail": 15,
+            "economy": -10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Spokesperson for the Neighborhood Shopkeepers Guild",
+          "quote": "\"Keep soulless megastores shuttered on Sundays while granting a charming exemption to small family bakeries, independent bookshops, flower stalls, and cozy street-corner cafes!\"",
+          "headline": "corporate megastores close on Sundays while neighborhood bakeries, bookshops, and cafes bustle warmly",
+          "effects": {
+            "culture": 30,
+            "book_publishing": 20,
+            "income_equality": 15,
+            "retail": 10,
+            "economy": -10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_348",
+      "origin": "classic_nationstates",
+      "title": "Bottle Rockets and Singed Eyebrows",
+      "category": "classic_ns_culture",
+      "tags": ["classic-ns", "fireworks", "festivals", "safety"],
+      "summary": "Every Midsummer Eve, rural parishes across @@NAME@@ erupt into wild amateur pyrotechnic festivals where rival villages lash homemade skyrockets to towering bamboo frames and rattle windowpanes ten kilometers away. Innkeepers celebrate the surge of wide-eyed festival tourists, whereas veterinarians are swamped with shivering pets and rural fire chiefs grumble that their hoses scarcely dry out before autumn.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, National Fire Marshal",
+          "quote": "\"Backyard gunpowder competitions are an arson invitation wrapped in crepe paper! Outlaw amateur and private fireworks nationwide, limiting pyrotechnics strictly to licensed municipal barges anchored far over open water.\"",
+          "headline": "amateur fireworks festivals are outlawed as @@NAME@@ restricts pyrotechnics to licensed offshore displays",
+          "effects": {
+            "safety": 40,
+            "health": 20,
+            "eco_friendliness": 25,
+            "compassion": 20,
+            "culture": -30,
+            "civil_rights": -25,
+            "unforeseen_partying": -25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Grand Pyro-Captain of the Midsummer Rocketeers Guild",
+          "quote": "\"Hands off our glorious gunpowder folk art! Protect village fireworks festivals as cherished national heritage, trim red tape on amateur pyrotechnics workshops, and hand out complimentary earmuffs to jumpy pets.\"",
+          "headline": "deregulated amateur fireworks festivals fill @@NAME@@'s summer skies with roaring homemade skyrockets",
+          "effects": {
+            "culture": 35,
+            "civil_rights": 25,
+            "patriotism": 20,
+            "unforeseen_partying": 35,
+            "safety": -45,
+            "health": -25,
+            "eco_friendliness": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Innovation Director at SkyGlow Aerial Systems",
+          "quote": "\"Retire smoky explosions to history books! Subsidize synchronized, whisper-quiet LED drone light shows so every village paints dazzling @@ANIMALPLURAL@@ across the night sky with zero fires, zero smoke, and zero trembling puppies.\"",
+          "headline": "silent synchronized drone swarms replace smoky gunpowder fireworks across @@NAME@@'s festival skies",
+          "effects": {
+            "information_technology": 35,
+            "eco_friendliness": 30,
+            "safety": 30,
+            "compassion": 20,
+            "taxation": 15,
+            "culture": -10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Regional Festival Safety Coordinator",
+          "quote": "\"Preserve the beloved bamboo rocket traditions without roasting the barns! Require amateur crews to pass weekend safety certifications, fire from cleared clay launch pits, and observe a strict ten-p.m. noise cutoff.\"",
+          "headline": "certified amateur pyrotechnicians keep village rocket festivals alive behind firebreaks and ten-p.m. curfews",
+          "effects": {
+            "safety": 20,
+            "culture": 20,
+            "government_size": 15,
+            "retail": 10,
+            "civil_rights": -10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_349",
+      "origin": "classic_nationstates",
+      "title": "Two O'Clock Naptime Across @@NAME@@",
+      "category": "classic_ns_society",
+      "tags": ["classic-ns", "siesta", "labor", "culture"],
+      "summary": "After a sizzling heatwave left half of @@CAPITAL@@ dozing upright over spreadsheets by mid-afternoon, an exuberant alliance of sleep physicians, café owners, and hammock weavers petitioned @@LEADER@@ for a mandatory two-hour national siesta from one to three p.m. every workday. International bankers warn the midday lull will unlink @@NAME@@ from @@REGION@@'s trading floors, while weary office workers are already testing travel pillows.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chair of the National Rest & Leisure Commission",
+          "quote": "\"Humans were never built for nonstop fluorescent drudgery! Legislate a tranquil midday siesta alongside a streamlined four-day workweek so @@POPULATION@@ @@DEMONYMPLURAL@@ live longer, calmer, and richer lives.\"",
+          "headline": "mandatory afternoon siestas and a legislated four-day workweek usher in an unhurried rhythm across @@NAME@@",
+          "enacts_policy": "four_day_workweek",
+          "effects": {
+            "health": 40,
+            "lifespan": 30,
+            "welfare": 35,
+            "culture": 20,
+            "economic_output": -30,
+            "economy": -25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, President of the @@NAME@@ Chamber of High-Speed Commerce",
+          "quote": "\"Napping on the clock is how empires fall behind! Reject state-mandated pillow time, lift archaic overtime limits, and unleash relentless productivity so @@NAME@@'s @@MAJORINDUSTRY@@ outpaces every rival in @@REGION@@.\"",
+          "headline": "siesta proposals are shredded as @@NAME@@ lifts work-hour caps to fuel nonstop industrial output",
+          "enacts_policy": "hustle_overtime_regime",
+          "effects": {
+            "economic_output": 45,
+            "economy": 35,
+            "manufacturing": 25,
+            "health": -35,
+            "lifespan": -25,
+            "welfare": -30
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Minister of Workplace Wellness and Architecture",
+          "quote": "\"Keep afternoon snoozes strictly voluntary, but hand out tax breaks to employers who install quiet nap pods, shaded courtyards, and flexible summer hours when the midday sun scorches the pavement.\"",
+          "headline": "tax-incentivized office nap pods and shaded courtyards let tired @@DEMONYMPLURAL@@ recharge voluntarily",
+          "effects": {
+            "health": 25,
+            "average_income": 15,
+            "business_subsidization": 20,
+            "eco_friendliness": 15,
+            "taxation": 10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Minister of Cultural Heritage",
+          "quote": "\"Close ministries, schools, and banks smoothly between one and three p.m., and shift civic life toward cool twilight evenings—turning @@CAPITAL@@'s plazas, cafes, and theaters into vibrant late-night salons past midnight.\"",
+          "headline": "midday closures shift @@NAME@@'s civic heartbeat into lively, lamp-lit late-night plazas and theaters",
+          "effects": {
+            "culture": 35,
+            "unforeseen_partying": 30,
+            "beverage_sales": 20,
+            "retail": 15,
+            "economy": -15,
+            "government_size": -10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_350",
+      "origin": "classic_nationstates",
+      "title": "Rainbow Trout in the Old Food Court",
+      "category": "classic_ns_industries",
+      "tags": ["classic-ns", "malls", "trout-fishing", "aquaculture"],
+      "summary": "Dozens of cavernous, echoey 1990s shopping malls across @@NAME@@ have discovered a surreal second life after enterprising aquaculturists flooded sunken fountains, defunct escalators, and department-store basements to breed shimmering schools of rainbow trout beneath glass skylights. Mayors cheer the revival of derelict strip-mall blight, though suburban neighbors are startled by fish trucks idling outside the old arcade and anglers demanding rods in the former food court.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Founder of Escalator Aquaculture Ventures",
+          "quote": "\"Why tear down watertight concrete palaces when they make world-class indoor hatcheries? Grant fast-track zoning waivers and farm subsidies to turn every abandoned megamall into a gleaming indoor trout farm and fresh-fish market.\"",
+          "headline": "abandoned shopping malls across @@NAME@@ hum as bustling skylit indoor trout farms and seafood markets",
+          "effects": {
+            "trout_fishing": 50,
+            "agriculture": 30,
+            "economy": 25,
+            "eco_friendliness": 20,
+            "retail": -15,
+            "environmental_beauty": -10
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chair of the Suburban Housing & Redevelopment Trust",
+          "quote": "\"Prime transit-adjacent land should house families, not fish tanks! Demolish derelict shopping malls and replace their crumbling asphalt seas with affordable universal public housing, leafy parks, and neighborhood clinics.\"",
+          "headline": "derelict shopping malls are cleared to make way for sunlit public housing blocks and leafy town squares",
+          "enacts_policy": "social_housing_guarantee",
+          "effects": {
+            "welfare": 40,
+            "income_equality": 30,
+            "environmental_beauty": 25,
+            "taxation": 25,
+            "trout_fishing": -25,
+            "economy": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, President of the @@DEMONYM@@ Retail Nostalgia Society",
+          "quote": "\"Save our skylit temples of weekend leisure! Offer modest rent grants so independent bookstores, vintage arcades, roller rinks, and basket weavers reclaim empty mall corridors for human shoppers instead of trout.\"",
+          "headline": "independent bookstores, roller rinks, and artisans breathe lively retail life back into vintage malls",
+          "effects": {
+            "retail": 35,
+            "culture": 30,
+            "book_publishing": 20,
+            "basket_weaving": 15,
+            "business_subsidization": 20,
+            "trout_fishing": -20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Eccentric Minister of Aquatic Tourism",
+          "quote": "\"Approve the indoor trout farms—and turn the upper-deck balconies into climate-controlled fly-fishing theme parks where tourists cast lines into sunken pretzel kiosks while sipping craft soda from the old cinema bar!\"",
+          "headline": "tourists cast fly-fishing lines from mall escalators into sunken food-court trout lagoons across @@NAME@@",
+          "effects": {
+            "trout_fishing": 35,
+            "culture": 30,
+            "retail": 25,
+            "beverage_sales": 15,
+            "unforeseen_partying": 20,
+            "ignorance": 10
+          }
+        }
+      ]
+    }
+  ]
+}

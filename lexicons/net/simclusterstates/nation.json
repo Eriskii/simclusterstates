@@ -82,7 +82,7 @@
           },
           "policies": {
             "type": "array",
-            "maxLength": 72,
+            "maxLength": 150,
             "description": "Active national policy IDs from the bidirectional sim(cluster)states policy catalog.",
             "items": {
               "type": "string",

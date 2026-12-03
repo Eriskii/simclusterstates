@@ -872,7 +872,16 @@ pub async fn census_stat(
     Html(render_census(&ctx, stat_def, &nations)).into_response()
 }
 
-pub async fn policies_page(State(state): State<Arc<AppState>>, headers: HeaderMap) -> Html<String> {
+#[derive(Deserialize, Default)]
+pub struct PolicyFilterQuery {
+    pub category: Option<String>,
+}
+
+pub async fn policies_page(
+    State(state): State<Arc<AppState>>,
+    headers: HeaderMap,
+    Query(q): Query<PolicyFilterQuery>,
+) -> Html<String> {
     let session = current_session(&state, &headers);
     let has_nation = session
         .as_ref()
@@ -891,7 +900,8 @@ pub async fn policies_page(State(state): State<Arc<AppState>>, headers: HeaderMa
         notice: None,
         error: None,
     };
-    Html(render_policies_compendium(&ctx, &all))
+    let cat = q.category.as_deref().unwrap_or("").trim();
+    Html(render_policies_compendium(&ctx, &all, cat))
 }
 
 pub async fn dimensions_page(

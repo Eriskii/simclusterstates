@@ -1,0 +1,2135 @@
+{
+  "batch": "16_classic_ns_labor_finance_antitrust",
+  "origin": "classic_nationstates",
+  "issues": [
+    {
+      "id": "ns_133",
+      "origin": "classic_nationstates",
+      "title": "Picket Signs or Pink Slips?",
+      "category": "classic_ns_economy",
+      "tags": ["classic-ns", "unions", "labor", "economy"],
+      "summary": "A wave of organizing drives has swept from @@NAME@@'s roaring @@MAJORINDUSTRY@@ plants all the way into the Ministry of Finance's own mailroom, where clerks are threatening to walk out unless lukewarm tea is formally classified as a workplace hazard. Industrial bosses are demanding the right to run union-free shops, while federated labor leaders insist every paycheck in @@FULLNAME@@ needs a collective bargaining shield.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, President of the Amalgamated Confederation of Trades",
+          "quote": "\"An isolated worker negotiating with a conglomerate is a sparrow haggling with a threshing machine! Require every workplace in @@NAME@@ to bargain through a recognized national union, enforce automatic dues checkoffs, and let collective solidarity lift wages from coast to coast.\"",
+          "headline": "mandatory union membership turns every @@DEMONYM@@ shop floor and office cubicle into a dues-paying collective",
+          "enacts_policy": "mandatory_union_shops",
+          "effects": {
+            "income_equality": 45,
+            "average_income": 25,
+            "welfare": 25,
+            "economy": -20,
+            "manufacturing": -15,
+            "business_subsidization": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chair of the Enterprise Flexibility Council",
+          "quote": "\"Compulsory union shops are extortion rackets in denim jackets! Pass ironclad Right-to-Work legislation abolishing closed shops, banning mandatory dues, and letting ambitious @@DEMONYMPLURAL@@ negotiate directly with employers without a shop steward breathing down their collars.\"",
+          "headline": "union-free Right-to-Work laws strip closed-shop contracts across @@NAME@@ as hiring surges and picket lines thin",
+          "enacts_policy": "right_to_work_deregulation",
+          "effects": {
+            "economy": 40,
+            "economic_output": 30,
+            "manufacturing": 25,
+            "income_equality": -45,
+            "average_income": -20,
+            "welfare": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Minister of Industrial Conciliation",
+          "quote": "\"Why pick between endless strikes and Dickensian payrolls? Keep union membership strictly voluntary, but establish sectoral wage-and-safety councils where worker delegates and factory owners hammer out sensible baseline standards over fresh coffee.\"",
+          "headline": "voluntary sectoral bargaining councils bring cautious peace to @@NAME@@'s factories without mandating union cards",
+          "effects": {
+            "income_equality": 20,
+            "economy": 15,
+            "government_size": 20,
+            "safety": 15,
+            "ideological_radicality": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Deputy Director of Civic Discipline",
+          "quote": "\"Independent unions and greedy bosses both put faction above @@FULLNAME@@! Dissolve private syndicates and replace them with a single Patriotic Labor Front chaired by the state, guaranteeing zero strikes and punctual morning calisthenics.\"",
+          "headline": "independent unions are folded into a single state-run Patriotic Labor Front where strikes are reclassified as truancy",
+          "effects": {
+            "authoritarianism": 45,
+            "political_freedom": -40,
+            "civil_rights": -35,
+            "manufacturing": 30,
+            "patriotism": 25,
+            "economic_output": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_134",
+      "origin": "classic_nationstates",
+      "title": "A Fair Day's Pay in @@CAPITAL@@",
+      "category": "classic_ns_economy",
+      "tags": ["classic-ns", "wages", "labor", "economy"],
+      "summary": "An embarrassing Parliamentary Cost-of-Living Commission report leaked this morning showing that an entry-level clerk in @@CAPITAL@@ must work sixty hours a week and sell artisanal cheese on weekends just to afford a drafty bedsit. Furious workers are calling for a generous statutory living wage floor, while business groups counter that scrapping the minimum wage altogether is the fastest way to put teenagers and struggling shops back to work.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Spokesperson for the Dignified Paycheck Movement",
+          "quote": "\"If a business model only survives by paying citizens less than the cost of bread and shelter, that business deserves to close! Enact a generous, inflation-indexed Living Wage Floor guaranteeing every full-time @@DEMONYM@@ a comfortable flat and a week at the seaside.\"",
+          "headline": "a generous statutory living wage boosts paychecks across @@NAME@@ while automating half the nation's cash registers",
+          "enacts_policy": "high_living_wage",
+          "effects": {
+            "average_income": 45,
+            "income_equality": 40,
+            "welfare": 25,
+            "economy": -20,
+            "retail": -25,
+            "business_subsidization": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Senior Fellow at the Clearing-Price Institute",
+          "quote": "\"A minimum wage doesn't make low-skilled work more valuable—it merely makes hiring beginners illegal! Abolish statutory wage floors completely so cafés, workshops, and startups can hire anyone willing to learn at whatever rate two consenting adults agree on.\"",
+          "headline": "Parliament abolishes the minimum wage completely, sparking a hiring boom alongside pay stubs denominated in loose change",
+          "enacts_policy": "abolished_minimum_wage",
+          "effects": {
+            "economy": 35,
+            "economic_output": 30,
+            "retail": 30,
+            "average_income": -35,
+            "income_equality": -45,
+            "compassion": -30
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Chief Economist at the Treasury",
+          "quote": "\"Setting one flat wage for gleaming @@CAPITAL@@ and sleepy riverside hamlets makes no sense. Replace the national rate with regional wage boards indexed to local rent, and hand small corner shops a temporary payroll-tax credit so nobody folds overnight.\"",
+          "headline": "regional wage boards adjust pay floors by postal code as small bakeries cheer targeted payroll credits",
+          "effects": {
+            "average_income": 20,
+            "income_equality": 15,
+            "government_size": 20,
+            "business_subsidization": 20,
+            "taxation": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Minister of Provisioning",
+          "quote": "\"Why inflate wages when we can deflate living costs directly? Freeze the statutory minimum wage where it is, and issue every low-income worker state vouchers for rent, commuter rail, and wholesome municipal soup kitchens.\"",
+          "headline": "subsidized rent and grocery vouchers soften stagnant wages across @@NAME@@ as bureaucrats manage the pantry",
+          "effects": {
+            "welfare": 40,
+            "government_size": 30,
+            "taxation": 25,
+            "public_transport": 15,
+            "average_income": -10,
+            "economy": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_135",
+      "origin": "classic_nationstates",
+      "title": "Clocking Out at Thirty-Two Hours",
+      "category": "classic_ns_economy",
+      "tags": ["classic-ns", "workweek", "labor", "overtime"],
+      "summary": "Public patience with burnout snapped yesterday after a sleep-deprived rail dispatcher nodded off during hour sixty-three of a crunch week, sending three morning commuter trains on an unscheduled scenic tour of @@NAME@@'s cheese-aging caves. Labor reformers are demanding a legislated four-day workweek with mandatory three-day weekends, whereas hard-charging industrialists warn that @@REGION@@'s rivals will eat @@NAME@@'s lunch if office lights dim on Thursday afternoon.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chair of the Three-Day Weekend Coalition",
+          "quote": "\"We were born to live, read novels, and walk our @@ANIMALPLURAL@@—not stare at spreadsheets until our retinas detach! Cap the standard full-time workweek at thirty-two hours across four days with zero pay cuts, and watch happier, sharper @@DEMONYMPLURAL@@ thrive.\"",
+          "headline": "every Friday becomes a national holiday under @@NAME@@'s legislated four-day workweek",
+          "enacts_policy": "four_day_workweek",
+          "effects": {
+            "welfare": 40,
+            "health": 35,
+            "culture": 30,
+            "economic_output": -30,
+            "manufacturing": -25,
+            "economy": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Founder of the Relentless Grind Syndicate",
+          "quote": "\"Sleep is a tax on national greatness! Repeal every dusty labor-hour cap and overtime penalty so driven factories, trading floors, and startups can run glorious eighty-hour sprints and propel @@FULLNAME@@ to the summit of global GDP.\"",
+          "headline": "abolished labor-hour caps unleash eighty-hour hustle sprints across @@NAME@@ alongside record espresso consumption",
+          "enacts_policy": "hustle_overtime_regime",
+          "effects": {
+            "economic_output": 50,
+            "economy": 35,
+            "manufacturing": 30,
+            "beverage_sales": 25,
+            "health": -40,
+            "lifespan": -25,
+            "welfare": -30
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Minister of Transport and Workplace Safety",
+          "quote": "\"Banning overtime hurts eager savers, while unchecked fatigue derails trains. Keep the standard forty-hour week, impose strict safety rest caps on drivers and surgeons, and require triple pay for any boss demanding weekend hours.\"",
+          "headline": "triple-time weekend penalties make @@DEMONYM@@ bosses think twice before sending Friday-evening memos",
+          "effects": {
+            "safety": 35,
+            "health": 20,
+            "average_income": 15,
+            "economy": -10,
+            "government_size": 15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Secretary of Cultural Rhythms",
+          "quote": "\"Northern factory clocks ruined human sanity! Keep five working days, but mandate a two-hour afternoon siesta nationwide, complete with state-subsidized courtyard hammocks and shuttered storefronts from one to three.\"",
+          "headline": "streets across @@CAPITAL@@ fall blissfully silent each afternoon under @@NAME@@'s compulsory two-hour siesta law",
+          "effects": {
+            "culture": 35,
+            "health": 25,
+            "lifespan": 15,
+            "retail": -20,
+            "economic_output": -20,
+            "ideological_radicality": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_136",
+      "origin": "classic_nationstates",
+      "title": "Soak the Rich or Woo Them?",
+      "category": "classic_ns_economy",
+      "tags": ["classic-ns", "taxation", "wealth", "economy"],
+      "summary": "The decennial National Ledger has set @@CAPITAL@@ ablaze after revealing that @@NAME@@'s twelve richest magnates collectively own more square meters of imported Italian marble than the bottom half of @@POPULATION@@ owns of living room floor. With the treasury running thin and capital flight lobbyists lurking in the cloakroom, @@LEADER@@ must choose the foundational philosophy of @@NAME@@'s tax code.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Minister of Redistributive Finance",
+          "quote": "\"No single human needs four châteaux while schools buy chalk on layaway! Enact a Steep Progressive Wealth Tax slapping high marginal income brackets and an annual net-worth levy on billionaires, plowing the windfall into clinics, bridges, and classrooms.\"",
+          "headline": "a steep progressive wealth tax sends luxury realtors weeping into their silk handkerchiefs as @@NAME@@'s treasury overflows",
+          "enacts_policy": "progressive_wealth_tax",
+          "effects": {
+            "taxation": 50,
+            "income_equality": 55,
+            "welfare": 30,
+            "public_education": 25,
+            "economy": -25,
+            "black_market": 20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Managing Partner of Sovereign Capital Advisors",
+          "quote": "\"Taxing success is how nations shrink into irrelevance! Slash personal income taxes to zero, roll out a red carpet for every billionaire and holding company in @@REGION@@, and fund basic services through modest harbor dues and luxury stamp fees.\"",
+          "headline": "@@NAME@@ abolishes personal income tax completely, turning @@CAPITAL@@ into a shimmering magnet for global wealth and brass-plaque shell firms",
+          "enacts_policy": "flat_tax_haven",
+          "effects": {
+            "taxation": -55,
+            "economy": 45,
+            "economic_output": 30,
+            "income_equality": -50,
+            "welfare": -35,
+            "corruption": 25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Chief Georgist Assessor",
+          "quote": "\"Labor and enterprise shouldn't be punished—idle land speculation should! Cut taxes on paychecks and factories while levying a sharp annual Land-Value Tax on unimproved urban lots, golf estates, and hoarded downtown skyscrapers.\"",
+          "headline": "a sweeping land-value tax forces speculators across @@NAME@@ to build apartments or sell their manicured estates",
+          "effects": {
+            "economy": 25,
+            "income_equality": 30,
+            "economic_output": 20,
+            "taxation": 15,
+            "environmental_beauty": -15,
+            "intelligence": 15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Director of National Vanity",
+          "quote": "\"Why audit billionaires when vanity opens wallets faster than tax collectors? Replace top brackets with a Voluntary Patriotic Contribution Registry: the ten largest donors each year get bronze statues on Parliament Avenue and express highway lanes named after them.\"",
+          "headline": "ego-driven tycoons battle furiously to top @@NAME@@'s voluntary taxpayer leaderboard in exchange for marble statues",
+          "effects": {
+            "culture": 25,
+            "patriotism": 20,
+            "corruption": 30,
+            "taxation": -20,
+            "income_equality": -25,
+            "economy": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_137",
+      "origin": "classic_nationstates",
+      "title": "In Gold Bullion We Trust?",
+      "category": "classic_ns_economy",
+      "tags": ["classic-ns", "banking", "currency", "gold-standard"],
+      "summary": "A viral fracas broke out at @@CAPITAL@@'s central market yesterday when a grumpy grocer refused a crisp hundred-@@CURRENCY@@ banknote unless the shopper produced a matching thimble of precious metal. Within hours, hard-money purists were hauling wheelbarrows of brass scales to Parliament while deficit-loving stimulus theorists arrived with a gleaming new high-speed printing press.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, President of the Sound Bullion League",
+          "quote": "\"Paper money unmoored from metal is just legalized counterfeiting by politicians! Anchor every @@CURRENCY@@ strictly to vaulted gold bullion at the Central Bank so inflation dies forever and no minister can spend a coin not honestly mined.\"",
+          "headline": "@@NAME@@ locks the @@CURRENCY@@ to a rigid gold standard as armored wagons rattle through @@CAPITAL@@",
+          "enacts_policy": "gold_standard_currency",
+          "effects": {
+            "mining": 45,
+            "corruption": -35,
+            "government_size": -25,
+            "economy": -20,
+            "economic_output": -25,
+            "welfare": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Dean of Sovereign Monetary Architecture",
+          "quote": "\"Tying a modern economy to shiny yellow rocks dug out of holes is economic alchemy! Unleash aggressive Sovereign Fiat printing to finance gleaming railways, full-employment public works, and bold industrial stimulus whenever demand sputters.\"",
+          "headline": "the Central Bank's printing presses hum around the clock funding grand state projects and brisk grocery inflation",
+          "enacts_policy": "modern_fiat_printing",
+          "effects": {
+            "government_size": 40,
+            "economic_output": 30,
+            "public_transport": 25,
+            "welfare": 25,
+            "economy": -25,
+            "average_income": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Senior Monetary Technocrat",
+          "quote": "\"Both gold bugs and money-printers love extremes that wreck savers. Keep our fiat @@CURRENCY@@ anchored to a dull, rule-bound two-percent inflation target backed by diversified foreign reserves and boring quarterly spreadsheets.\"",
+          "headline": "studied technocratic boredom stabilizes the @@CURRENCY@@ as both gold hoarders and printing enthusiasts yawn",
+          "effects": {
+            "economy": 25,
+            "intelligence": 15,
+            "corruption": -15,
+            "ideological_radicality": -20,
+            "economic_output": 15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Minister of Domestic Commodities",
+          "quote": "\"Gold is useless on a sandwich! Back the @@CURRENCY@@ with a sovereign basket of real @@DEMONYM@@ wealth—aged export cheese, copper ore, and timber—so citizens can literally redeem a treasury note at the warehouse for a wheel of cheddar.\"",
+          "headline": "shoppers marvel as @@NAME@@ backs the @@CURRENCY@@ with cavernous vaults of aged cheddar and refined ore",
+          "effects": {
+            "cheese_exports": 45,
+            "agriculture": 25,
+            "mining": 20,
+            "ideological_radicality": 30,
+            "economy": -15,
+            "culture": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_138",
+      "origin": "classic_nationstates",
+      "title": "Hard Hats in the Boardroom",
+      "category": "classic_ns_economy",
+      "tags": ["classic-ns", "corporate-governance", "labor", "shareholders"],
+      "summary": "Fury erupted across @@NAME@@'s industrial belt after the board of a flagship @@MAJORINDUSTRY@@ corporation voted to shutter its cafeteria and outsource janitorial staff—while holding their retreat at an alpine chalet with heated ski-boot racks. Machinists promptly crashed the annual shareholders' meeting demanding half the mahogany chairs, sparking a constitutional clash over who corporations actually exist to serve.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Architect of the Industrial Democracy Act",
+          "quote": "\"Workers invest their whole lives into a firm, not just an afternoon trade on a ticker! Mandate Worker Codetermination requiring every large corporation in @@NAME@@ to reserve half its board seats for directors elected straight from the shop floor.\"",
+          "headline": "steel-toed boots stride onto mahogany carpets as employees claim half of every major @@DEMONYM@@ corporate board",
+          "enacts_policy": "worker_codetermination",
+          "effects": {
+            "income_equality": 45,
+            "political_freedom": 25,
+            "welfare": 20,
+            "safety": 20,
+            "economy": -20,
+            "business_subsidization": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chair of the Institutional Investors' Roundtable",
+          "quote": "\"Put employees on the board and every firm becomes a subsidized social club afraid to modernize! Codify Pure Shareholder Primacy so directors owe one crystal-clear fiduciary duty: maximizing quarterly returns for the people who risked their capital.\"",
+          "headline": "ironclad shareholder primacy charters unleash ruthless corporate restructuring and record stock dividends across @@NAME@@",
+          "enacts_policy": "shareholder_primacy_charter",
+          "effects": {
+            "economy": 40,
+            "economic_output": 40,
+            "income_equality": -40,
+            "compassion": -30,
+            "welfare": -20,
+            "average_income": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Minister of Commerce and Enterprise",
+          "quote": "\"Let shareholders pick the directors, but give employees a permanent voice before plants close. Establish mandatory non-voting Works Councils inside every large employer with full access to financial books and legal whistleblower shields.\"",
+          "headline": "mandatory employee advisory councils force @@DEMONYM@@ executives to defend budget cuts face-to-face",
+          "effects": {
+            "income_equality": 15,
+            "corruption": -20,
+            "safety": 15,
+            "government_size": 15,
+            "economy": 10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Evangelist for Cooperative Enterprise",
+          "quote": "\"Why split the boardroom between bosses and workers when they can be the exact same people? Slash corporate taxes to zero for firms that convert into 100% worker-owned cooperatives, and fund buyout loans through the Treasury.\"",
+          "headline": "tax-advantaged employee buyouts turn dozens of @@NAME@@'s iconic factories into worker-owned cooperatives",
+          "effects": {
+            "income_equality": 35,
+            "average_income": 20,
+            "business_subsidization": 25,
+            "taxation": -15,
+            "ideological_radicality": 20,
+            "manufacturing": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_139",
+      "origin": "classic_nationstates",
+      "title": "Who Owns the Wires and Rails?",
+      "category": "classic_ns_economy",
+      "tags": ["classic-ns", "utilities", "rail", "privatization"],
+      "summary": "A scorching heatwave sagged overhead train wires and plunged half of @@CAPITAL@@ into candlelit sweat last Tuesday, turning commuter platforms into saunas while private transmission subcontractors and municipal water bureaus traded furious press releases blaming each other's rusted bolts. With lights flickering across @@FULLNAME@@, @@LEADER@@ must decide whether vital infrastructure belongs in public hands or private ledgers.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Minister of Public Works and Railways",
+          "quote": "\"Nobody should harvest monopoly profits off running water, winter heat, or getting to work on time! Nationalize @@NAME@@'s railways, electrical grids, telecom backbones, and waterworks immediately into unified, accountable public utilities.\"",
+          "headline": "@@NAME@@ nationalizes every railway, water main, and power pylon under a sprawling public infrastructure authority",
+          "enacts_policy": "nationalized_rail_and_grid",
+          "effects": {
+            "public_transport": 50,
+            "government_size": 45,
+            "income_equality": 25,
+            "taxation": 25,
+            "economy": -25,
+            "business_subsidization": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Managing Director of InfraCap Tollways",
+          "quote": "\"Politicians defer maintenance until the next election—private owners maintain assets because outages hit their balance sheet! Auction off the railways, power grids, water pipes, and highways to competing private operators funded by honest user tolls.\"",
+          "headline": "private tollways and metered power auctions spark gleaming upgrades alongside surge-priced morning showers in @@NAME@@",
+          "enacts_policy": "privatized_infrastructure",
+          "effects": {
+            "economy": 40,
+            "economic_output": 30,
+            "government_size": -40,
+            "taxation": -25,
+            "income_equality": -35,
+            "public_transport": -25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Chief Infrastructure Regulator",
+          "quote": "\"Keep ownership mixed, but write contracts with real teeth! Award long-term operating concessions to private engineering firms while imposing automatic, bankrupting fines for every minute a train runs late or a substation trips.\"",
+          "headline": "steep outage penalties whip @@NAME@@'s contracted rail and utility operators into punctual obedience",
+          "effects": {
+            "public_transport": 25,
+            "economy": 15,
+            "safety": 20,
+            "government_size": 15,
+            "corruption": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Champion of Decentralized Commons",
+          "quote": "\"Both state ministries and distant conglomerates ignore rural towns! Break the national grid into neighborhood solar micro-grids and village water cooperatives owned directly by the residents who flip the switches.\"",
+          "headline": "neighborhood micro-grids and parish water guilds replace @@NAME@@'s fragile centralized infrastructure",
+          "effects": {
+            "eco_friendliness": 35,
+            "political_freedom": 25,
+            "government_size": -20,
+            "environmental_beauty": 15,
+            "economic_output": -15,
+            "public_transport": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_140",
+      "origin": "classic_nationstates",
+      "title": "Slaying the Corporate Leviathans",
+      "category": "classic_ns_economy",
+      "tags": ["classic-ns", "antitrust", "monopolies", "economy"],
+      "summary": "TitanWorks—an industrial colossus already manufacturing 70% of @@NAME@@'s steel beams, freight locomotives, and weirdly uniform toaster ovens—just announced a cheerful merger with its final domestic competitor. Small-business associations are begging @@LEADER@@ to wield the antitrust axe, yet export ministries argue that only colossal national champions can crush foreign conglomerates across @@REGION@@.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Trust-Buster General",
+          "quote": "\"A monopoly is just a private dictatorship with a nicer logo! Enact aggressive Antitrust Breakups automatically slicing any corporation above twenty percent market share into fiercely competing smaller rivals, starting with TitanWorks before lunch.\"",
+          "headline": "antitrust regulators carve @@NAME@@'s corporate giants into dozens of scrappy, feuding rivals",
+          "enacts_policy": "aggressive_trust_busting",
+          "effects": {
+            "business_subsidization": -40,
+            "income_equality": 35,
+            "corruption": -30,
+            "retail": 25,
+            "economy": 15,
+            "manufacturing": -25,
+            "economic_output": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Minister of Strategic Exports",
+          "quote": "\"Tiny mom-and-pop smelters don't win global trade wars! Approve the merger, pour export credits into state-backed National Champion Mega-Monopolies, and watch @@DEMONYM@@ industrial titans conquer every port in @@REGION@@.\"",
+          "headline": "state-backed mega-monopolies dominate @@NAME@@'s exports while crushing domestic challengers underfoot",
+          "enacts_policy": "national_champion_monopolies",
+          "effects": {
+            "manufacturing": 50,
+            "economic_output": 40,
+            "business_subsidization": 45,
+            "corruption": 35,
+            "income_equality": -35,
+            "retail": -25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Chairman of the Fair Competition Tribunal",
+          "quote": "\"Size alone isn't sinister—price gouging is! Allow large mergers that deliver genuine factory scale, but subject any dominant firm to strict price caps, mandatory patent licensing, and instant felony penalties for predatory undercutting.\"",
+          "headline": "tight price-cap tribunals keep @@NAME@@'s industrial giants on a short bureaucratic leash",
+          "effects": {
+            "government_size": 30,
+            "manufacturing": 15,
+            "corruption": -15,
+            "economy": 10,
+            "civil_rights": -10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Spokesperson for the Independent Challengers' Guild",
+          "quote": "\"Don't smash the giants with lawyers—tax their sheer size! Impose a steeply escalating 'Bigness Surtax' on corporate revenue above one billion @@CURRENCYPLURAL@@ and funnel every coin into zero-interest loans for scrappy startups.\"",
+          "headline": "a steep corporate bigness surtax bankrolls an explosion of nimble startups across @@CAPITAL@@",
+          "effects": {
+            "taxation": 25,
+            "information_technology": 25,
+            "retail": 20,
+            "income_equality": 20,
+            "manufacturing": -15,
+            "economy": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_141",
+      "origin": "classic_nationstates",
+      "title": "Harbor Taxes on Floating Mansions",
+      "category": "classic_ns_economy",
+      "tags": ["classic-ns", "yachts", "wealth-tax", "luxury"],
+      "summary": "@@CAPITAL@@'s historic waterfront has vanished behind a glittering wall of 400-foot billionaire superyachts equipped with helipads, sunken marble jacuzzis, and onboard jazz quartets—blocking local fishing skiffs from reaching the open bay. Anglers and furious taxpayers are demanding a punishing luxury vessel tax, while marina owners warn that offended moguls will simply weigh anchor and take their catering orders elsewhere.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chief Assessor of the Luxury Revenue Board",
+          "quote": "\"Anyone who owns a boat with its own secondary support boat can afford to pave a few highways! Slap an annual fifty-percent hull-length surtax on superyachts, private jets, and gilded estates under a sweeping Progressive Wealth Tax.\"",
+          "headline": "steep superyacht wealth taxes send floating palaces fleeing @@CAPITAL@@'s harbor as school budgets swell",
+          "enacts_policy": "progressive_wealth_tax",
+          "effects": {
+            "taxation": 40,
+            "income_equality": 40,
+            "trout_fishing": 25,
+            "environmental_beauty": 25,
+            "economy": -20,
+            "retail": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, President of the Grand Marina Chamber",
+          "quote": "\"Each of those yachts buys fifty thousand @@CURRENCYPLURAL@@ of local lobster, champagne, and shipyard polish every weekend! Scrap income and luxury levies altogether, turn @@NAME@@ into a premier zero-income tax haven, and build deeper docks for even bigger hulls.\"",
+          "headline": "tax-free superyacht marinas transform @@CAPITAL@@'s bay into an opulent billionaire parking lot",
+          "enacts_policy": "flat_tax_haven",
+          "effects": {
+            "taxation": -40,
+            "economy": 35,
+            "beverage_sales": 30,
+            "retail": 25,
+            "income_equality": -40,
+            "trout_fishing": -30,
+            "eco_friendliness": -25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Harbor Master of @@CAPITAL@@",
+          "quote": "\"Keep the rich tourists paying—just stop letting them bully the trawlers! Auction a fixed number of deep-water luxury berths at astronomical market rates, reserve the inner basin exclusively for working boats, and spend the mooring fees on coastal cleanup.\"",
+          "headline": "sky-high superyacht mooring auctions fund sparkling public piers and unhindered fishing lanes in @@NAME@@",
+          "effects": {
+            "trout_fishing": 25,
+            "eco_friendliness": 20,
+            "economy": 20,
+            "environmental_beauty": 20,
+            "retail": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Admiral of the Coastal Guard",
+          "quote": "\"Floating palaces clogging strategic waterways? Sounds like uncommissioned naval auxiliaries to me! Requisition any pleasure vessel over a hundred feet for mandatory weekend service as public commuter ferries and maritime patrol craft.\"",
+          "headline": "bemused commuters ride to work aboard requisitioned billionaire superyachts complete with hot tubs",
+          "effects": {
+            "public_transport": 30,
+            "authoritarianism": 35,
+            "civil_rights": -30,
+            "economy": -25,
+            "culture": 20,
+            "income_equality": 25
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_142",
+      "origin": "classic_nationstates",
+      "title": "Paid in Exposure and Cold Coffee",
+      "category": "classic_ns_economy",
+      "tags": ["classic-ns", "internships", "wages", "youth"],
+      "summary": "A viral exposé in the @@CAPITAL@@ Gazette has revealed that thousands of starry-eyed university graduates are working fifty-five-hour weeks reorganizing filing cabinets and fetching oat-milk lattes at prestige publishing houses, law firms, and even Parliament itself—paid exclusively in 'invaluable industry exposure.' Working-class students say the system locks out anyone without rich parents, while editors cry that paid juniors will bankrupt the arts.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, President of the Young Workers' Union",
+          "quote": "\"You cannot pay rent to a landlord in 'exposure' and a firm handshake! Outlaw unpaid internships nationwide and mandate that every trainee, apprentice, and coffee-runner receives @@NAME@@'s full statutory Living Wage from day one.\"",
+          "headline": "unpaid internships are outlawed nationwide as prestige firms scramble to pay coffee-fetching graduates a living wage",
+          "enacts_policy": "high_living_wage",
+          "effects": {
+            "income_equality": 35,
+            "average_income": 30,
+            "inclusiveness": 25,
+            "book_publishing": -25,
+            "economy": -15,
+            "culture": -10
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Managing Editor of Crown & Quill Publishing",
+          "quote": "\"An eager nineteen-year-old begging to shadow a master editor isn't being exploited—they're getting a free masterclass! Abolish minimum wage restrictions altogether so ambitious youngsters can freely trade their time for career-making experience.\"",
+          "headline": "abolished wage floors flood @@NAME@@'s studios and offices with unpaid apprentices competing for résumé lines",
+          "enacts_policy": "abolished_minimum_wage",
+          "effects": {
+            "book_publishing": 30,
+            "economy": 25,
+            "culture": 20,
+            "income_equality": -40,
+            "average_income": -30,
+            "inclusiveness": -25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Minister of Higher Education",
+          "quote": "\"Real learning deserves support, not servitude. Allow unpaid internships strictly for accredited university coursework capped at fifteen hours a week—with stiff fines if any firm catches an intern scrubbing the boss's espresso machine.\"",
+          "headline": "strict academic internship rules end sixty-hour coffee-fetching marathons across @@NAME@@'s prestige offices",
+          "effects": {
+            "public_education": 25,
+            "intelligence": 20,
+            "income_equality": 15,
+            "government_size": 15,
+            "book_publishing": -10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Director of the Vocational Guilds",
+          "quote": "\"Keep internships open, but make employers pay for the privilege of free labor! Charge every firm hosting an unpaid intern a hefty 'Mentorship Levy' that flows directly into public trade scholarships for working-class youths.\"",
+          "headline": "a quirky internship mentorship tax turns prestige office vanity into free scholarships for @@DEMONYM@@ trade schools",
+          "effects": {
+            "public_education": 30,
+            "taxation": 20,
+            "income_equality": 20,
+            "manufacturing": 15,
+            "business_subsidization": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_143",
+      "origin": "classic_nationstates",
+      "title": "Buying Back Their Own Shares",
+      "category": "classic_ns_economy",
+      "tags": ["classic-ns", "finance", "buybacks", "corporate-governance"],
+      "summary": "Parliamentary budget hawks are purple with rage after discovering that @@NAME@@'s twenty largest corporations responded to last year's manufacturing tax break not by upgrading a single conveyor belt, but by spending twelve billion @@CURRENCYPLURAL@@ buying back their own shares to inflate executive stock options. Financial commentators insist buybacks simply return surplus cash to savers, while factory towns fume over rusting roofs.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chair of the Parliamentary Labor Caucus",
+          "quote": "\"Stock buybacks used to be called market manipulation—and for good reason! Ban open-market share buybacks outright and seat elected employee directors on every major board so corporate profits go toward raises and factories instead of ticker fireworks.\"",
+          "headline": "Parliament outlaws corporate stock buybacks and hands worker directors veto power over boardroom payouts",
+          "enacts_policy": "worker_codetermination",
+          "effects": {
+            "income_equality": 40,
+            "manufacturing": 25,
+            "average_income": 20,
+            "economy": -25,
+            "business_subsidization": -20,
+            "economic_output": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chief Strategist at Apex Equity Partners",
+          "quote": "\"Forcing companies to waste surplus cash on half-baked factories destroys pension funds! Protect unrestricted stock buybacks under a Pure Shareholder Primacy Charter so capital flows freely back to investors who can fund tomorrow's winners.\"",
+          "headline": "blue-chip stocks soar in @@CAPITAL@@ as shareholder primacy guarantees unrestricted corporate buyback sprees",
+          "enacts_policy": "shareholder_primacy_charter",
+          "effects": {
+            "economy": 40,
+            "economic_output": 30,
+            "information_technology": 20,
+            "income_equality": -40,
+            "manufacturing": -20,
+            "welfare": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Senior Revenue Architect",
+          "quote": "\"Don't ban buybacks—make them match real investment! Slap a ten-percent excise tax on every share repurchased unless the company spends an equal sum on employee bonuses, factory modernization, or scientific research.\"",
+          "headline": "a matched-investment buyback tax nudges @@DEMONYM@@ boardrooms to share windfalls with labs and payrolls",
+          "effects": {
+            "taxation": 20,
+            "scientific_advancement": 25,
+            "manufacturing": 20,
+            "average_income": 15,
+            "economy": -10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_144",
+      "origin": "classic_nationstates",
+      "title": "A Gratuity Screen at the Bakery",
+      "category": "classic_ns_economy",
+      "tags": ["classic-ns", "tipping", "retail", "wages"],
+      "summary": "Shopper fatigue has boiled into open mutiny across @@CAPITAL@@ after self-checkout kiosks, dry cleaners, and even an automated parking barrier began flashing cheerful touchscreens asking for a '25%, 35%, or 50% Gratuity.' Restaurant servers counter that abolishing tips without raising base wages would devastate their rent budgets, while diners plead for a menu price that means what it prints.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, President of the Honest Menu Society",
+          "quote": "\"Asking a customer to subsidize payroll out of awkward eye contact is emotional blackmail! Outlaw tipping and tip-credit loopholes across @@NAME@@ completely, and require every café and parlor to pay our full Living Wage Floor right out of the register.\"",
+          "headline": "tipping jars vanish from @@NAME@@'s counters as waitstaff move onto a guaranteed statutory living wage",
+          "enacts_policy": "high_living_wage",
+          "effects": {
+            "income_equality": 30,
+            "average_income": 25,
+            "culture": 20,
+            "retail": -20,
+            "beverage_sales": -15,
+            "economy": -10
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chair of the Hospitality & Tavern Association",
+          "quote": "\"Great servers earn twice the minimum wage in cash tips—and diners love rewarding genuine charm! Scrap minimum wage mandates altogether, make gratuities 100% tax-free, and let restaurants and patrons settle hospitality freely.\"",
+          "headline": "untaxed tipping booms alongside abolished wage floors as @@DEMONYM@@ waiters deliver dazzlingly theatrical service",
+          "enacts_policy": "abolished_minimum_wage",
+          "effects": {
+            "retail": 30,
+            "beverage_sales": 25,
+            "pizza_delivery": 25,
+            "taxation": -20,
+            "income_equality": -35,
+            "average_income": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Commissioner of Consumer Sanity",
+          "quote": "\"Keep voluntary cash tipping for waitstaff and barbers, but smash the psychological warfare! Ban digital checkout screens from displaying pre-selected tip buttons for counter pickup, self-service kiosks, and retail merchandise.\"",
+          "headline": "Parliament outlaws guilt-trip tip screens at self-checkouts to deafening applause from exhausted @@DEMONYM@@ shoppers",
+          "effects": {
+            "retail": 20,
+            "culture": 20,
+            "government_size": 10,
+            "civil_rights": -10,
+            "beverage_sales": 10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Secretary of the Waiters' & Dishwashers' Guild",
+          "quote": "\"Tips only go to whoever smiles at the table while dishwashers sweat unseen in the kitchen! Replace voluntary tipping with a mandatory fifteen-percent Hospitality Service Fee distributed evenly across every cook, busser, and courier on shift.\"",
+          "headline": "mandatory fifteen-percent kitchen-wide service fees end front-of-house rivalries across @@NAME@@'s restaurants",
+          "effects": {
+            "income_equality": 25,
+            "compassion": 20,
+            "pizza_delivery": 15,
+            "retail": -15,
+            "civil_rights": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_145",
+      "origin": "classic_nationstates",
+      "title": "How Many Janitors Make One CEO?",
+      "category": "classic_ns_economy",
+      "tags": ["classic-ns", "executives", "inequality", "corporate-governance"],
+      "summary": "A leaked compensation dossier has ignited picket lines outside @@CAPITAL@@'s financial towers after revealing that the chief executive of @@NAME@@'s biggest retail chain pocketed 480 times the median cashier's pay—during a year the firm shut six stores and removed chairs from checkout lanes. Furious backbenchers are pushing a strict statutory pay-ratio cap, while headhunters insist capping executive packages will chase top talent straight across @@REGION@@.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Sponsor of the Fair Ratio Statute",
+          "quote": "\"No chief executive works 480 times harder than the people mopping the warehouse floor! Cap executive compensation at twenty times the firm's lowest full-time wage, and confiscate anything above the ceiling at a ninety-five-percent surtax.\"",
+          "headline": "a twenty-to-one CEO pay cap forces @@DEMONYM@@ tycoons to give janitors huge raises just to boost their own bonuses",
+          "effects": {
+            "income_equality": 55,
+            "average_income": 25,
+            "taxation": 25,
+            "economy": -30,
+            "economic_output": -20,
+            "black_market": 15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Managing Director of Crown Executive Search",
+          "quote": "\"Cap executive pay and you'll get bargain-bin leadership running @@NAME@@'s flagship firms into bankruptcy! Enshrine Pure Shareholder Primacy so owners—not envious politicians—decide what a visionary CEO is worth.\"",
+          "headline": "unfettered shareholder boards hand out record golden parachutes as @@CAPITAL@@'s luxury penthouse market booms",
+          "enacts_policy": "shareholder_primacy_charter",
+          "effects": {
+            "economy": 35,
+            "economic_output": 30,
+            "income_equality": -45,
+            "compassion": -25,
+            "corruption": 20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Champion of Shop-Floor Governance",
+          "quote": "\"Bureaucratic caps are clumsy—just put the workers in the room where salaries are voted on! Mandate Worker Codetermination across all major corporations so no chief executive gets a bonus without convincing employee directors they earned it.\"",
+          "headline": "employee board directors slash outrageous executive perks while approving modest raises across @@NAME@@",
+          "enacts_policy": "worker_codetermination",
+          "effects": {
+            "income_equality": 40,
+            "political_freedom": 20,
+            "corruption": -25,
+            "economy": -15,
+            "business_subsidization": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Chair of the Public Procurement Office",
+          "quote": "\"Private firms may pay what they please—just not with taxpayer money! Bar any corporation whose CEO-to-median-worker pay ratio exceeds fifty-to-one from bidding on public construction, defense, or supply contracts.\"",
+          "headline": "public procurement rules nudge @@NAME@@'s contractors to trim corner-office pay or lose lucrative state tenders",
+          "effects": {
+            "income_equality": 20,
+            "corruption": -20,
+            "government_size": 15,
+            "business_subsidization": -15,
+            "economy": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_146",
+      "origin": "classic_nationstates",
+      "title": "Farewell to Crinkled Banknotes?",
+      "category": "classic_ns_economy",
+      "tags": ["classic-ns", "cashless", "banking", "privacy"],
+      "summary": "Pandemonium broke out at @@CAPITAL@@'s grand department store yesterday when a retiree tried to purchase a wool scarf with crisp paper @@CURRENCYPLURAL@@ and was escorted toward an electronic card terminal by a bewildered teenager. With cafés, subways, and even street buskers going card-only, tax inspectors are ecstatic at the prospect of a cashless society—while flea-market vendors and privacy hawks warn of an Orwellian payment grid.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Director of Digital Revenue Modernization",
+          "quote": "\"Paper money is a filthy relic loved only by smugglers, muggers, and tax dodgers! Retire physical @@CURRENCYPLURAL@@ altogether, migrate @@FULLNAME@@ onto an instant state digital payment ledger, and watch street crime and under-the-table tax evasion evaporate.\"",
+          "headline": "paper banknotes vanish into museums as @@NAME@@ adopts a fully traceable cashless payment grid",
+          "effects": {
+            "black_market": -50,
+            "taxation": 35,
+            "crime": -30,
+            "information_technology": 30,
+            "civil_rights": -45,
+            "authoritarianism": 35
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chair of the Constitutional Cash Defense League",
+          "quote": "\"When every coffee and political donation sits on a server, freedom ends with one mouse click! Pass an Ironclad Legal-Tender Act forcing every storefront, transit gate, and tax office in @@NAME@@ to accept anonymous physical cash—and protect financial privacy forever.\"",
+          "headline": "shops across @@NAME@@ dust off heavy brass cash registers after Parliament guarantees citizens' right to pay in anonymous banknotes",
+          "effects": {
+            "civil_rights": 45,
+            "inclusiveness": 20,
+            "retail": -15,
+            "black_market": 20,
+            "information_technology": -15,
+            "authoritarianism": -25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, President of the Payment Networks Council",
+          "quote": "\"Neither cash-haters nor coin-nostalgists should boss merchants around! Let every bakery, taxi, and market stall freely choose whether to take cash, cards, or carrier pigeons—and let shoppers vote with their wallets.\"",
+          "headline": "card-only espresso bars and cash-only noodle stands coexist uneasily along @@CAPITAL@@'s commercial strips",
+          "effects": {
+            "economy": 25,
+            "retail": 25,
+            "information_technology": 20,
+            "inclusiveness": -20,
+            "government_size": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Chief Cryptographer at the National Mint",
+          "quote": "\"Why choose between modern convenience and anonymity? Mint state-backed offline digital cash cards with zero-knowledge privacy tokens, letting @@DEMONYMPLURAL@@ tap to pay instantly even during a power outage without leaving a surveillance trail.\"",
+          "headline": "untraceable offline digital @@CURRENCY@@ cards win international acclaim from @@NAME@@'s cryptographers and street vendors alike",
+          "effects": {
+            "scientific_advancement": 35,
+            "information_technology": 35,
+            "civil_rights": 25,
+            "economy": 15,
+            "taxation": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_147",
+      "origin": "classic_nationstates",
+      "title": "Auditing the Sidewalk Lemonade Cartel",
+      "category": "classic_ns_law",
+      "tags": ["classic-ns", "taxes", "small-business", "regulation"],
+      "summary": "A public-relations nightmare erupted in @@CAPITAL@@ this morning after three stern municipal inspectors raided a pair of nine-year-olds' cardboard lemonade stand, slapping them with a 400-@@CURRENCY@@ fine for lacking a health permit, VAT registration, and commercial zoning variance. While furious parents wave hand-crayon picket signs outside City Hall, the Beverage Wholesalers Guild quietly points out that untaxed sidewalk citrus undercuts licensed storefronts.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Spokesperson for the Front-Lawn Entrepreneurs Alliance",
+          "quote": "\"Shaking down fourth-graders over sugar water is peak bureaucratic madness! Pass a Kid-Enterprise Exemption shielding every youth-run stand under five thousand @@CURRENCYPLURAL@@ from taxes, licenses, and joyless inspectors—and refund those kids with interest.\"",
+          "headline": "Parliament legalizes tax-free children's lemonade stands, prompting suspiciously tall 'nine-year-olds' to sell artisanal espresso on corners",
+          "effects": {
+            "civil_rights": 25,
+            "economy": 20,
+            "beverage_sales": 25,
+            "culture": 20,
+            "taxation": -15,
+            "black_market": 15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chief Sanitation & Labor Inspector",
+          "quote": "\"Bacteria do not check a vendor's age—and neither should child-labor law! Uphold the fine, enforce strict food-safety inspections on every cup sold in @@NAME@@, and send nine-year-olds back to the playground where they belong.\"",
+          "headline": "tactical health inspectors patrol suburban sidewalks as @@NAME@@ enforces strict food permits on neighborhood lemonade stands",
+          "effects": {
+            "safety": 35,
+            "health": 20,
+            "law_enforcement": 25,
+            "government_size": 25,
+            "civil_rights": -25,
+            "culture": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Director of the Zero-Red-Tape Caucus",
+          "quote": "\"Why stop at nine-year-olds? The same absurd permits strangle adult bakers, tailors, and coders! Abolish personal income taxes and small-vendor licensing altogether, turning @@FULLNAME@@ into a frictionless haven for hustle of every age.\"",
+          "headline": "sweeping tax-haven deregulation turns @@NAME@@'s sidewalks into a roaring, permit-free bazaar of snacks and startups",
+          "enacts_policy": "flat_tax_haven",
+          "effects": {
+            "economy": 40,
+            "taxation": -45,
+            "retail": 30,
+            "beverage_sales": 25,
+            "government_size": -35,
+            "safety": -25,
+            "income_equality": -30
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Minister of Practical Civics",
+          "quote": "\"Turn a scandal into a lesson! Legalize children's stands nationwide, but require every young proprietor to file a simplified pastel-colored tax form paying five percent into the school library—teaching double-entry bookkeeping before middle school.\"",
+          "headline": "crayon-colored ledger sheets teach @@DEMONYM@@ fourth-graders the bittersweet realities of depreciation and quarterly filings",
+          "effects": {
+            "public_education": 30,
+            "intelligence": 25,
+            "taxation": 15,
+            "government_size": 15,
+            "civil_rights": -10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_148",
+      "origin": "classic_nationstates",
+      "title": "Cranes Frozen Over the Container Docks",
+      "category": "classic_ns_industries",
+      "tags": ["classic-ns", "unions", "ports", "strike"],
+      "summary": "Four hundred cargo freighters are bobbing angrily outside @@NAME@@'s deepwater harbors after dockworkers parked every towering gantry crane mid-swing and padlocked the customs gates over proposed automated loaders and fourteen-hour turnaround shifts. With imported grain, microchips, and luxury cheese spoiling offshore, factory lines across @@FULLNAME@@ are days from grinding to a silent halt.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, General Secretary of the Longshoremen's Brotherhood",
+          "quote": "\"Not one container moves until port bosses scrap job-killing robots and honor union seniority! Grant the dockers' demands, freeze port automation without union consent, and mandate recognized union shops across @@NAME@@'s entire logistics chain.\"",
+          "headline": "triumphant dockworkers unlock @@NAME@@'s harbors after securing ironclad mandatory union protections and a freeze on robot cranes",
+          "enacts_policy": "mandatory_union_shops",
+          "effects": {
+            "income_equality": 35,
+            "average_income": 25,
+            "welfare": 20,
+            "economy": -30,
+            "manufacturing": -25,
+            "scientific_advancement": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chairman of the Maritime Shippers' Federation",
+          "quote": "\"A tiny clique of gatekeepers is holding @@POPULATION@@ hostage! Break the harbor monopoly with sweeping Right-to-Work deregulation, clear the picket gates with injunctions, and install gleaming 24-hour automated gantry cranes immediately.\"",
+          "headline": "sweeping Right-to-Work decrees and round-the-clock robotic cranes break @@NAME@@'s port strike in a blizzard of shipping containers",
+          "enacts_policy": "right_to_work_deregulation",
+          "effects": {
+            "economy": 45,
+            "economic_output": 35,
+            "manufacturing": 30,
+            "scientific_advancement": 20,
+            "income_equality": -40,
+            "welfare": -25,
+            "compassion": -25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Minister of Emergency Logistics",
+          "quote": "\"Both sides are playing chicken with our dinner tables! Dispatch military engineering crews to unload perishable food and medicine while forcing port owners and union bosses into locked-door binding arbitration until a compromise is inked.\"",
+          "headline": "army crane operators keep @@NAME@@'s supermarkets stocked while exhausted port negotiators hammer out a truce",
+          "effects": {
+            "safety": 25,
+            "authoritarianism": 25,
+            "economy": 15,
+            "political_freedom": -20,
+            "agriculture": 15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Port Cooperative Strategist",
+          "quote": "\"Why do dockers hate automation? Because the profits go exclusively to absentee port landlords! Buy out the private terminal leases and hand the harbors to a worker-managed port syndicate—they'll install the robot cranes themselves and pocket the dividends.\"",
+          "headline": "dockworkers enthusiastically install automated cranes after becoming co-owners of @@NAME@@'s national shipping terminals",
+          "effects": {
+            "income_equality": 30,
+            "scientific_advancement": 20,
+            "economic_output": 20,
+            "government_size": 25,
+            "taxation": 20,
+            "business_subsidization": -20
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_149",
+      "origin": "classic_nationstates",
+      "title": "Scooters, Apps, and Zero Benefits",
+      "category": "classic_ns_economy",
+      "tags": ["classic-ns", "gig-economy", "couriers", "labor"],
+      "summary": "A buzzing swarm of three thousand app-dispatched pizza couriers and parcel riders has encircled Parliament Square on glowing mopeds, honking in unison over a dispatch algorithm that docks their pay for stopping at yellow lights while classifying them as 'independent micro-entrepreneurs' ineligible for sick leave or broken-ankle insurance. Delivery apps warn that making couriers full employees will triple delivery fees before dinner.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Organizer for the Asphalt Riders' Guild",
+          "quote": "\"If a smartphone algorithm assigns your route, sets your price, and fires you for taking a bathroom break, you are an employee—not a startup founder! Reclassify every gig courier in @@NAME@@ as full staff with paid sick leave, injury cover, and overtime pay.\"",
+          "headline": "delivery apps in @@CAPITAL@@ scramble to put scooter couriers on full payrolls with paid sick leave and helmets",
+          "effects": {
+            "income_equality": 30,
+            "welfare": 30,
+            "safety": 25,
+            "pizza_delivery": -25,
+            "information_technology": -20,
+            "economy": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chief Executive of DashSwift Technologies",
+          "quote": "\"Riders adore logging on whenever they feel like earning extra @@CURRENCYPLURAL@@! Cement flexible independent-contractor rules into law, abolish restrictive shift-hour caps nationwide, and let hustlers pull eighty-hour blitzes if they want a fast fortune.\"",
+          "headline": "deregulated gig blitzes send sleep-deprived @@DEMONYM@@ scooter fleets zipping through red lights at record speed",
+          "enacts_policy": "hustle_overtime_regime",
+          "effects": {
+            "pizza_delivery": 40,
+            "information_technology": 30,
+            "economic_output": 30,
+            "safety": -35,
+            "health": -30,
+            "welfare": -25,
+            "income_equality": -30
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Minister of Modern Employment",
+          "quote": "\"Keep flexible hours without leaving hurt riders bankrupt on the curb. Require every delivery platform to contribute a small per-order levy into portable personal benefit accounts covering medical insurance, pensions, and paid rest days across every app.\"",
+          "headline": "portable per-delivery benefit accounts keep @@NAME@@'s pizzas hot while insuring riders across competing apps",
+          "effects": {
+            "welfare": 25,
+            "safety": 20,
+            "pizza_delivery": -10,
+            "economy": 10,
+            "government_size": 15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Civic Open-Source Engineer",
+          "quote": "\"Why hand thirty percent of every calzone to offshore venture capitalists? Launch a municipal open-source delivery cooperative charging restaurants two percent flat—with couriers keeping every penny of the drop fee.\"",
+          "headline": "a sleek municipal delivery app undercuts private gig giants across @@CAPITAL@@ as restaurants cheer",
+          "effects": {
+            "pizza_delivery": 25,
+            "information_technology": 20,
+            "government_size": 25,
+            "income_equality": 25,
+            "retail": 15,
+            "business_subsidization": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_150",
+      "origin": "classic_nationstates",
+      "title": "Taxing the Tireless Tin Workforce",
+      "category": "classic_ns_industries",
+      "tags": ["classic-ns", "automation", "robots", "taxation"],
+      "summary": "@@NAME@@'s largest appliance and automobile factories have installed legions of gleaming six-armed welding robots that work twenty-four hours a day without tea breaks, dental plans, or payroll taxes. Manufacturing output is shattering records, yet the Minister of Pensions just fainted upon realizing that stainless-steel arms do not pay income tax into the social security fund.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Minister of Post-Labor Economics",
+          "quote": "\"If a chrome arm replaces three human welders, it can damn well pay three welders' payroll taxes! Levy a steep Automation Tax on every job-displacing industrial robot and channel the windfall into an unconditional Universal Basic Income for every citizen in @@FULLNAME@@.\"",
+          "headline": "robot payroll levies bankroll a universal basic income as gleaming assembly arms pay @@DEMONYMPLURAL@@ to stay home",
+          "enacts_policy": "universal_basic_income",
+          "effects": {
+            "welfare": 50,
+            "income_equality": 40,
+            "taxation": 35,
+            "manufacturing": -20,
+            "scientific_advancement": -20,
+            "economy": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, President of the Robotics & Precision Alliance",
+          "quote": "\"Taxing machines is like taxing tractors so farmhands can dig with spoons! Reject robot levies, dismantle cushy unemployment handouts into lean workfare, and let displaced workers retrain swiftly for booming high-tech careers.\"",
+          "headline": "tax-free factory robots roar through @@NAME@@ while displaced laborers hustle under austere workfare rules",
+          "enacts_policy": "austere_workfare",
+          "effects": {
+            "manufacturing": 45,
+            "scientific_advancement": 35,
+            "economic_output": 35,
+            "automobile_manufacturing": 25,
+            "welfare": -40,
+            "income_equality": -40,
+            "compassion": -25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Spokesperson for the Shared Leisure League",
+          "quote": "\"Robots were supposed to free humanity from drudgery—not impoverish half of us while overworking the rest! Let factories automate freely, but legislate a Four-Day Workweek at full pay so the productivity bounty gets shared in free Fridays.\"",
+          "headline": "factory automation funds a glorious four-day workweek across @@NAME@@ as citizens trade overtime for long weekends",
+          "enacts_policy": "four_day_workweek",
+          "effects": {
+            "welfare": 35,
+            "health": 30,
+            "culture": 25,
+            "manufacturing": 15,
+            "economic_output": -20,
+            "economy": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Grand Master of the Artisanal Craftsmen's Guild",
+          "quote": "\"Soulless tin contraptions ruin honest workmanship! Ban fully autonomous assembly lines in consumer goods and require every @@DEMONYM@@ toaster, chair, and wicker hamper to bear the proud stamp of human hands.\"",
+          "headline": "autonomous assembly bans ignite a quirky renaissance in hand-bolted appliances and artisanal crafts across @@NAME@@",
+          "effects": {
+            "basket_weaving": 45,
+            "culture": 25,
+            "average_income": 15,
+            "scientific_advancement": -35,
+            "manufacturing": -30,
+            "economic_output": -25
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_151",
+      "origin": "classic_nationstates",
+      "title": "Four Hundred Percent Until Payday",
+      "category": "classic_ns_law",
+      "tags": ["classic-ns", "banking", "loans", "consumer-protection"],
+      "summary": "Neon-flashing 'INSTANT CASH!' storefronts now outnumber bakeries along the working-class boulevards of @@CAPITAL@@, offering five-hundred-@@CURRENCY@@ emergency loans at an eye-watering 450% annualized interest rate. Social workers and outraged @@FAITH@@ clergy testify that a single cracked radiator now traps families in three years of rolling fees, while payday executives insist that shutting them down merely pushes desperate citizens toward alley loan sharks carrying lead pipes.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chair of the Anti-Usury Commission",
+          "quote": "\"Charging desperate families four hundred percent interest isn't finance—it's licensed mugging with air conditioning! Cap consumer loan rates strictly at twenty-four percent nationwide and padlock every predatory payday booth by sundown.\"",
+          "headline": "a strict twenty-four-percent interest cap shutters @@CAPITAL@@'s neon payday booths overnight as loan sharks rub their hands",
+          "effects": {
+            "compassion": 35,
+            "income_equality": 30,
+            "welfare": 20,
+            "black_market": 30,
+            "crime": 15,
+            "economy": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Lobbyist for RapidAdvance Financial",
+          "quote": "\"When your water heater explodes on Tuesday and payday is Friday, an expensive legal loan beats freezing in the dark! Keep credit rates completely unregulated so risk-taking lenders stay open for citizens that snooty marble banks refuse to serve.\"",
+          "headline": "unregulated cash-advance chains flourish across @@NAME@@ as borrowers juggle triple-digit interest fees",
+          "effects": {
+            "economy": 25,
+            "retail": 20,
+            "black_market": -20,
+            "income_equality": -35,
+            "compassion": -35,
+            "average_income": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Postmaster General of @@NAME@@",
+          "quote": "\"Don't just ban the sharks—undercut them into extinction! Equip every neighborhood post office to issue fast, low-interest public micro-loans and basic savings accounts right beside the stamp window.\"",
+          "headline": "neighborhood post offices across @@NAME@@ crush predatory payday shops with fair emergency micro-loans",
+          "effects": {
+            "welfare": 30,
+            "income_equality": 30,
+            "government_size": 30,
+            "black_market": -25,
+            "taxation": 15,
+            "economy": 10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Director of Financial Literacy",
+          "quote": "\"Let short-term lenders operate, but strip away the fine-print traps! Ban automatic loan rollovers, mandate giant red-letter total-repayment warnings on the front door, and fund free credit-union counseling in every district.\"",
+          "headline": "giant red repayment disclaimers and rollover bans tame @@NAME@@'s wild payday lending strip",
+          "effects": {
+            "intelligence": 20,
+            "compassion": 15,
+            "income_equality": 15,
+            "safety": 15,
+            "economy": -10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_152",
+      "origin": "classic_nationstates",
+      "title": "Foreign Buyers Eye the Crown Jewels",
+      "category": "classic_ns_economy",
+      "tags": ["classic-ns", "takeovers", "trade", "national-champions"],
+      "summary": "Alarm bells are clanging across @@CAPITAL@@'s stock exchange after a cash-flush sovereign conglomerate from a rival power in @@REGION@@ launched a hostile takeover bid for @@NAME@@'s iconic @@MAJORINDUSTRY@@ flagship, offering shareholders a mouthwatering forty-five-percent cash premium. Patriotic ministers warn the buyers will strip the patents and close domestic mills, while pension funds beg @@LEADER@@ not to scare off global capital.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Minister of Industrial Sovereignty",
+          "quote": "\"Sell our finest factories to foreign rivals and we become their branch-office vassal! Veto the takeover immediately, ring-fence strategic industries with golden state shares, and merge domestic leaders into towering National Champion Mega-Monopolies.\"",
+          "headline": "Parliament vetoes a hostile foreign buyout and forges state-backed mega-monopolies to guard @@NAME@@'s flagship industries",
+          "enacts_policy": "national_champion_monopolies",
+          "effects": {
+            "manufacturing": 40,
+            "patriotism": 35,
+            "business_subsidization": 35,
+            "corruption": 25,
+            "economy": -20,
+            "income_equality": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chairman of the Global Investment Forum",
+          "quote": "\"Capital has no passport—and panicking over accents turns rich nations into stagnant museums! Approve the sale unconditionally, demolish foreign-ownership barriers under borderless Free Trade, and let @@DEMONYM@@ investors reinvest the windfall into tomorrow's breakthroughs.\"",
+          "headline": "borderless free-trade rules bless a blockbuster foreign takeover as global capital floods @@CAPITAL@@'s exchange",
+          "enacts_policy": "free_trade_haven",
+          "effects": {
+            "economy": 45,
+            "economic_output": 30,
+            "information_technology": 20,
+            "patriotism": -30,
+            "manufacturing": -25,
+            "arms_manufacturing": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Leader of the Fortress Industry Caucus",
+          "quote": "\"Foreign buyouts only work because rival states subsidize their own exports! Block foreign majority ownership in critical sectors and erect steep Protectionist Tariffs so domestic manufacturers never get undercut in their own home market.\"",
+          "headline": "steep protectionist tariffs and foreign-ownership bans shield @@NAME@@'s factories while hiking import prices",
+          "enacts_policy": "protectionist_tariffs",
+          "effects": {
+            "manufacturing": 35,
+            "patriotism": 30,
+            "economy": -25,
+            "retail": -20,
+            "foreign_aid": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Spokesperson for the Patriot-Worker Consortium",
+          "quote": "\"Want to keep the firm @@DEMONYM@@ without creating a bloated state monopoly? Match the foreign bid with a low-interest Treasury loan so the company's own engineers, machinists, and local credit unions buy the flagship outright.\"",
+          "headline": "workers and local credit unions outbid a foreign conglomerate to keep @@NAME@@'s iconic industry in domestic hands",
+          "effects": {
+            "income_equality": 30,
+            "patriotism": 25,
+            "manufacturing": 20,
+            "taxation": 15,
+            "business_subsidization": 20,
+            "economy": -10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_153",
+      "origin": "classic_nationstates",
+      "title": "Downgraded to Triple-B Minus!",
+      "category": "classic_ns_economy",
+      "tags": ["classic-ns", "bonds", "debt", "central-bank"],
+      "summary": "Bond traders in @@CAPITAL@@ are breathing furiously into brown paper bags after a prestigious international rating agency abruptly downgraded @@NAME@@'s sovereign debt to 'Triple-B Minus (Outlook: Sweating)'—one afternoon after Parliament approved three unfunded suspension bridges and a subsidy for commemorative mugs. Borrowing costs have spiked overnight, leaving @@LEADER@@ staring down an angry wall of red ticker tape.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chief Evangelist of Sovereign Fiat",
+          "quote": "\"A nation that prints its own @@CURRENCY@@ can never run out of @@CURRENCYPLURAL@@! Tell those pinstriped rating cartels to pound sand, instruct the Central Bank to print sovereign fiat directly for our bridges and payrolls, and grow right out of the panic.\"",
+          "headline": "@@NAME@@ shrugs off foreign credit downgrades by firing up the sovereign printing presses at full throttle",
+          "enacts_policy": "modern_fiat_printing",
+          "effects": {
+            "government_size": 35,
+            "economic_output": 25,
+            "public_transport": 25,
+            "economy": -35,
+            "average_income": -20,
+            "ideological_radicality": 20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chairman of the Fiscal Austerity Commission",
+          "quote": "\"The bond market just handed us an overdue invoice for reckless spending! Cancel the vanity bridges, freeze civil-service salaries, trim welfare budgets, and pass a constitutional balanced-budget lock until our Triple-A badge shines again.\"",
+          "headline": "sweeping austerity slashes @@CAPITAL@@'s spending to soothe bondholders as civil servants bring their own staplers",
+          "effects": {
+            "economy": 35,
+            "government_size": -40,
+            "taxation": -20,
+            "welfare": -35,
+            "public_education": -20,
+            "public_healthcare": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Senior Treasury Actuary",
+          "quote": "\"We don't have a bridge problem—we have a revenue problem! Keep vital public works alive, close corporate loophole deductions, and enact an emergency millionaire surcharge until the deficit flips cleanly back into surplus.\"",
+          "headline": "emergency top-bracket surcharges calm jittery bond markets while preserving @@NAME@@'s public infrastructure",
+          "effects": {
+            "taxation": 35,
+            "income_equality": 25,
+            "economy": 15,
+            "public_transport": 15,
+            "business_subsidization": -20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Minister of Patriotic Information",
+          "quote": "\"A foreign agency dares insult @@FULLNAME@@'s creditworthiness? Indict their local analysts for economic defamation, ban foreign ratings inside our exchanges, and launch a National Credit Bureau that awards @@NAME@@ a glorious Quadruple-A Plus!\"",
+          "headline": "a newly minted state agency awards @@NAME@@ a triumphant 'Quadruple-A Plus' rating as foreign investors quietly bolt",
+          "effects": {
+            "authoritarianism": 40,
+            "patriotism": 25,
+            "corruption": 35,
+            "ignorance": 25,
+            "economy": -40,
+            "civil_rights": -25
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_154",
+      "origin": "classic_nationstates",
+      "title": "Hands Off Grandpa's Manor!",
+      "category": "classic_ns_economy",
+      "tags": ["classic-ns", "inheritance", "wealth-tax", "agriculture"],
+      "summary": "A rare coalition of monocled dukes and mud-booted dairy farmers rolled into @@CAPITAL@@ this morning in a thunderous parade of gleaming vintage limousines and sputtering green tractors after word leaked that the Treasury is drafting a steep inheritance tax. Banner-waving heirs roar that taxing a lifetime's hard work at the graveyard gate is double-dipping, while egalitarians warn @@NAME@@ is drifting back toward hereditary feudalism.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Spokesperson for the Equal Starting Line Movement",
+          "quote": "\"Nobody earns the privilege of being born to a billionaire! Enact a steep Progressive Wealth and Inheritance Tax reclaiming sixty percent of dynastic mega-estates to fund universal adulthood grants and debt-free universities for every eighteen-year-old @@DEMONYM@@.\"",
+          "headline": "steep inheritance taxes break up @@NAME@@'s ancient landed dynasties to fund universal grants for young adults",
+          "enacts_policy": "progressive_wealth_tax",
+          "effects": {
+            "income_equality": 50,
+            "taxation": 40,
+            "public_education": 30,
+            "welfare": 25,
+            "agriculture": -20,
+            "economy": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chair of the Family Legacy Defense League",
+          "quote": "\"Taxing a grieving family to bury Grandma is sheer ghoulishness! Abolish inheritance and estate taxes permanently so farms, family bakeries, and hard-won savings pass intact across generations without a Treasury vulture circling the funeral parlor.\"",
+          "headline": "abolished estate taxes spark champagne toasts in country manors and cheers across @@NAME@@'s family farms",
+          "effects": {
+            "agriculture": 30,
+            "economy": 25,
+            "taxation": -30,
+            "income_equality": -45,
+            "compassion": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Minister of Rural Affairs and Revenue",
+          "quote": "\"Don't confuse a dairy farmer with an absentee shipping baron! Exempt working family farms, small workshops, and modest homes completely, while levying a sharp dynastic tax on passive fortunes above ten million @@CURRENCYPLURAL@@.\"",
+          "headline": "targeted dynastic estate levies spare family dairy farms while trimming @@NAME@@'s mega-billionaire trusts",
+          "effects": {
+            "income_equality": 30,
+            "agriculture": 20,
+            "taxation": 20,
+            "cheese_exports": 15,
+            "government_size": 15,
+            "economy": -10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Curator-General of National Heritage",
+          "quote": "\"Cash is boring—think of the treasures locked in ancestral attics! Keep a hefty estate levy, but allow heirs to settle their tax bill in kind by donating rare paintings, historic libraries, and sprawling hunting forests directly to the public.\"",
+          "headline": "tax-dodging aristocrats turn @@NAME@@ into a wonderland of public art galleries and pristine national forests",
+          "effects": {
+            "culture": 40,
+            "environmental_beauty": 35,
+            "book_publishing": 15,
+            "income_equality": 15,
+            "taxation": -10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_155",
+      "origin": "classic_nationstates",
+      "title": "Who Sets the Interest Rate?",
+      "category": "classic_ns_economy",
+      "tags": ["classic-ns", "central-bank", "inflation", "monetary-policy"],
+      "summary": "With a general election looming and groceries climbing five percent a year, the famously stoic Governor of @@NAME@@'s Central Bank just hiked benchmark interest rates by two full points—sending home mortgage payments soaring and Cabinet ministers slamming doors across @@CAPITAL@@. Furious parliamentarians are demanding @@LEADER@@ sack the Governor by teatime, while economists shudder at the thought of politicians seizing the rate dial.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Leader of the Parliamentary Growth Caucus",
+          "quote": "\"Unelected technocrats shouldn't strangle homebuyers to satisfy textbook charts! Put the Central Bank squarely under Parliament's authority, slash rates immediately, and deploy Sovereign Fiat stimulus to guarantee cheap mortgages and booming payrolls.\"",
+          "headline": "Parliament seizes control of the Central Bank, slashing interest rates as housing booms and grocery prices sprint",
+          "enacts_policy": "modern_fiat_printing",
+          "effects": {
+            "economic_output": 30,
+            "government_size": 30,
+            "political_freedom": 15,
+            "economy": -30,
+            "corruption": 25,
+            "average_income": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chairman of the Bullion Orthodoxy Society",
+          "quote": "\"Neither politicians nor central bankers can resist fiddling with paper money! Abolish discretionary rate committees completely by anchoring every @@CURRENCY@@ to a rigid Hard-Asset Gold Standard that nobody in @@CAPITAL@@ can debase.\"",
+          "headline": "gold-standard rules strip central bankers of rate-setting powers as @@NAME@@'s vaults groan with gleaming bars",
+          "enacts_policy": "gold_standard_currency",
+          "effects": {
+            "mining": 35,
+            "corruption": -35,
+            "government_size": -30,
+            "economy": -20,
+            "economic_output": -20,
+            "welfare": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Outgoing Central Bank Governor",
+          "quote": "\"Letting elected ministers print election-year candy is how nations end up wheeling banknotes in carts to buy a loaf of bread! Enshrine ironclad constitutional independence for the Central Bank and let our painful rate hikes crush inflation cleanly.\"",
+          "headline": "a fiercely independent Central Bank holds firm on high interest rates, cooling both inflation and home sales across @@NAME@@",
+          "effects": {
+            "economy": 35,
+            "intelligence": 20,
+            "corruption": -25,
+            "economic_output": -15,
+            "retail": -15,
+            "average_income": 15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Advocate for Open Monetary Governance",
+          "quote": "\"Keep the Central Bank independent, but rip off the velvet curtains! Pass Radical Sunshine Disclosure requiring every rate-committee meeting, banker phone call, and economic model to be livestreamed to @@POPULATION@@ in real time.\"",
+          "headline": "livestreamed Central Bank debates become surprise cult television in @@CAPITAL@@ as radical sunshine laws expose every vote",
+          "enacts_policy": "radical_sunshine_disclosure",
+          "effects": {
+            "corruption": -35,
+            "political_freedom": 25,
+            "intelligence": 20,
+            "culture": 15,
+            "economy": -10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_156",
+      "origin": "classic_nationstates",
+      "title": "Lines Around the Marble Vaults",
+      "category": "classic_ns_economy",
+      "tags": ["classic-ns", "banking", "bank-run", "finance"],
+      "summary": "Total bedlam engulfed @@CAPITAL@@'s financial district this morning after a shock-jock radio host announced with breathless horror that Meridian Savings Bank holds only eight percent of customer deposits as physical cash in its vault—which is literally how fractional-reserve banking has functioned for three centuries. Nonetheless, forty thousand @@DEMONYMPLURAL@@ are currently queuing around the block with wheelbarrows demanding their @@CURRENCYPLURAL@@ before lunch.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, President of the Full-Reserve Bullionists",
+          "quote": "\"The radio host accidentally stumbled onto the truth: lending out money you promised to keep safe is institutionalized fraud! Mandate 100%-reserve vaults backed by a strict Gold Standard so every single deposited @@CURRENCY@@ sits untouched in gleaming bullion.\"",
+          "headline": "hundred-percent gold-backed bank vaults end bank runs forever in @@NAME@@ while making home mortgages scarce as unicorns",
+          "enacts_policy": "gold_standard_currency",
+          "effects": {
+            "safety": 35,
+            "corruption": -30,
+            "mining": 30,
+            "economy": -35,
+            "economic_output": -35,
+            "retail": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chairman of the Deposit Stability Board",
+          "quote": "\"Calm the crowd before panic torpedoes perfectly solvent banks! Launch a permanent state Deposit Insurance Guarantee protecting every ordinary saver's account up to half a million @@CURRENCYPLURAL@@, backed by overnight liquidity from the Central Bank.\"",
+          "headline": "state deposit insurance sends wheelbarrow-pushing savers happily home as @@NAME@@'s banking panic fizzles",
+          "effects": {
+            "economy": 35,
+            "safety": 30,
+            "government_size": 20,
+            "business_subsidization": 20,
+            "taxation": 15,
+            "black_market": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Purist of Market Discipline",
+          "quote": "\"Deposit insurance just teaches bankers to gamble recklessly because taxpayers cover the losses! Let Meridian sink or swim on its own balance sheet—a sharp lesson in reading bank prospectuses will cure financial gullibility overnight.\"",
+          "headline": "two mid-sized @@DEMONYM@@ banks collapse cleanly without bailouts, triggering furious mattress-stuffing across @@NAME@@",
+          "effects": {
+            "government_size": -25,
+            "business_subsidization": -35,
+            "intelligence": 15,
+            "economy": -30,
+            "average_income": -25,
+            "crime": 20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Minister of State Savings",
+          "quote": "\"Private banks clearly can't be trusted with citizens' rent money! Declare an immediate three-day bank holiday, seize every wobbling retail lender, and fold checking accounts into a rock-solid public National Savings Bank.\"",
+          "headline": "a three-day bank holiday ends with @@NAME@@'s neighborhood branches painted in gleaming state-bank colors",
+          "effects": {
+            "government_size": 45,
+            "authoritarianism": 30,
+            "safety": 25,
+            "economy": -25,
+            "civil_rights": -20,
+            "income_equality": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_157",
+      "origin": "classic_nationstates",
+      "title": "Groceries Owned by the Shoppers",
+      "category": "classic_ns_economy",
+      "tags": ["classic-ns", "groceries", "cooperatives", "antitrust"],
+      "summary": "Suspicion has turned to fury in @@NAME@@'s checkout aisles after the four colossal supermarket chains controlling eighty-eight percent of national food retail simultaneously hiked the price of bread, cheddar, and fresh trout by twenty-two percent on the exact same Tuesday morning. Grassroots neighborhood food cooperatives are begging Parliament for start-up subsidies to break the pantry cartel.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Commissioner of Antitrust Enforcement",
+          "quote": "\"Four grocers dividing up @@POPULATION@@'s dinner table is textbook cartel behavior! Unleash Aggressive Antitrust Breakups forcing every supermarket titan above twenty percent market share to spin off its regional chains into fiercely battling independent stores.\"",
+          "headline": "aggressive antitrust breakups shatter @@NAME@@'s grocery cartel as newly independent supermarkets wage a fierce coupon war",
+          "enacts_policy": "aggressive_trust_busting",
+          "effects": {
+            "retail": 35,
+            "average_income": 25,
+            "income_equality": 25,
+            "business_subsidization": -30,
+            "agriculture": 20,
+            "economy": 15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chair of the Cooperative Pantry Federation",
+          "quote": "\"Why pay distant shareholders a markup on carrots? Pour low-interest startup grants and prime municipal leases into member-owned cooperative supermarkets and regional farmers' markets—where shoppers vote on prices and pocket annual rebates.\"",
+          "headline": "state-backed shopper cooperatives bloom across @@NAME@@'s neighborhoods, selling crisp local produce at near-wholesale prices",
+          "effects": {
+            "agriculture": 35,
+            "income_equality": 25,
+            "health": 20,
+            "business_subsidization": 25,
+            "taxation": 20,
+            "retail": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Spokesperson for the Retail Logistics Board",
+          "quote": "\"Food prices jumped because fertilizer and diesel spiked—not because of sinister mustache-twirling grocers! Keep government out of the produce aisle, let lean warehouse chains chase economies of scale, and refuse taxpayer handouts to boutique co-ops.\"",
+          "headline": "unregulated supermarket megachains tighten logistics across @@NAME@@ while neighborhood grocers struggle to compete",
+          "effects": {
+            "economy": 25,
+            "economic_output": 20,
+            "retail": 20,
+            "income_equality": -25,
+            "agriculture": -15,
+            "government_size": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Minister of Public Nutrition",
+          "quote": "\"Staple food is a civic necessity, not a luxury trade! Open a nationwide network of no-frills People's Pantries selling state-contracted flour, milk, eggs, and vegetables at cost directly from @@DEMONYM@@ farms.\"",
+          "headline": "no-frills state People's Pantries slash household grocery bills while infuriating private supermarket executives",
+          "effects": {
+            "welfare": 35,
+            "health": 25,
+            "government_size": 35,
+            "taxation": 25,
+            "retail": -35,
+            "economy": -20
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_158",
+      "origin": "classic_nationstates",
+      "title": "Padlocks on the Heartland Mills",
+      "category": "classic_ns_industries",
+      "tags": ["classic-ns", "offshoring", "manufacturing", "trade"],
+      "summary": "Shockwaves hit @@NAME@@'s industrial heartland yesterday when IronClad Appliances—winner of twelve national craftsmanship medals—announced it is padlocking three profitable provincial mills, putting six thousand machinists on the street to relocate across the border in @@REGION@@ where wages are a fifth as high and factory safety rules are printed on cocktail napkins. Furious mill towns are demanding @@LEADER@@ make leaving painful.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Leader of the Heartland Protection Coalition",
+          "quote": "\"Built with @@DEMONYM@@ roads, schools, and subsidies—then abandoned for pennies! Slap a crippling forty-percent offshoring exit penalty on deserting factories and raise towering Protectionist Tariffs on every appliance shipped back across our border.\"",
+          "headline": "punitive offshoring penalties and steep tariff walls halt factory flight in @@NAME@@ while raising the price of washing machines",
+          "enacts_policy": "protectionist_tariffs",
+          "effects": {
+            "manufacturing": 45,
+            "patriotism": 30,
+            "average_income": 20,
+            "economy": -25,
+            "retail": -25,
+            "foreign_aid": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chair of the Borderless Commerce Institute",
+          "quote": "\"Trying to trap factories behind walls turns vibrant economies into rusty museums! Uphold Zero-Tariff Free Trade so @@DEMONYM@@ households enjoy affordable imports while retraining laid-off workers for high-value software, medicine, and engineering.\"",
+          "headline": "zero-tariff free trade brings bargain imports to @@NAME@@'s showrooms as quiet heartland mills turn into craft breweries",
+          "enacts_policy": "free_trade_haven",
+          "effects": {
+            "economy": 40,
+            "retail": 30,
+            "information_technology": 25,
+            "manufacturing": -40,
+            "average_income": -15,
+            "patriotism": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Minister of Industrial Transition",
+          "quote": "\"If executives won't run a profitable plant here, let the people who actually know how to wire the presses keep it! Claw back every past public grant from offshoring firms and give laid-off workers first statutory right to buy the factory with Treasury backing.\"",
+          "headline": "clawback laws empower laid-off @@DEMONYM@@ machinists to buy out abandoned mills before the bolts even cool",
+          "effects": {
+            "manufacturing": 25,
+            "income_equality": 30,
+            "business_subsidization": -20,
+            "welfare": 15,
+            "economy": -10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Secretary of Industrial Competitiveness",
+          "quote": "\"Factories only flee because domestic labor regulations tie their hands! Scrap overtime limits and shift caps under an Unrestricted 80-Hour Workweek so @@NAME@@'s mills can out-hustle any rival factory in @@REGION@@ without a single tariff.\"",
+          "headline": "deregulated eighty-hour factory shifts keep @@NAME@@'s mills humming around the clock as workers chug thermos coffee",
+          "enacts_policy": "hustle_overtime_regime",
+          "effects": {
+            "manufacturing": 40,
+            "economic_output": 35,
+            "economy": 25,
+            "health": -35,
+            "welfare": -30,
+            "lifespan": -20
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_159",
+      "origin": "classic_nationstates",
+      "title": "Glass Towers Filled With Ghosts",
+      "category": "classic_ns_economy",
+      "tags": ["classic-ns", "real-estate", "housing", "commercial"],
+      "summary": "Half of downtown @@CAPITAL@@'s gleaming glass office towers stand eerily empty after remote work emptied entire floors of cubicles—yet institutional landlords refuse to cut rents lest their bank collateral valuations collapse on paper. Meanwhile, young families three blocks away are bidding absurd sums for windowless basement studios, leaving @@LEADER@@ staring at the nation's most surreal skyline.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Minister of Urban Shelter",
+          "quote": "\"Hoarding empty skyscrapers in the middle of a housing crunch is civic vandalism! Hit vacant commercial floors with a punitive empty-space tax, buy up distressed towers at auction, and convert them into bright, rent-capped Universal Public Housing.\"",
+          "headline": "empty glass office towers across @@CAPITAL@@ transform into bustling, rent-capped social housing blocks",
+          "enacts_policy": "social_housing_guarantee",
+          "effects": {
+            "welfare": 45,
+            "income_equality": 40,
+            "government_size": 30,
+            "taxation": 25,
+            "economy": -20,
+            "business_subsidization": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, President of the Metropolitan Property Developers",
+          "quote": "\"Conversion costs are crushing because outdated zoning and rent controls strangle every blueprint! Repeal rent ceilings, waive residential-conversion red tape, and unleash an Unregulated Landlord Market so private builders turn empty cubicles into lofts overnight.\"",
+          "headline": "deregulated skyline conversions turn deserted offices into pricey glass lofts under @@NAME@@'s laissez-faire landlord market",
+          "enacts_policy": "unregulated_landlord_market",
+          "effects": {
+            "economy": 40,
+            "retail": 30,
+            "economic_output": 25,
+            "income_equality": -40,
+            "welfare": -30,
+            "compassion": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Chair of the Downtown Deli & Transit Alliance",
+          "quote": "\"Empty offices aren't just hurting landlords—they're starving sandwich shops, dry cleaners, and commuter trains! Offer juicy payroll tax credits to employers who bring staff back into downtown desks at least four days a week.\"",
+          "headline": "subsidized return-to-office mandates refill @@CAPITAL@@'s commuter trains and sandwich shops amid muted cubicle groans",
+          "effects": {
+            "retail": 30,
+            "public_transport": 25,
+            "business_subsidization": 30,
+            "beverage_sales": 20,
+            "welfare": -20,
+            "eco_friendliness": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Director of Adaptive Urban Experiments",
+          "quote": "\"Converting deep office floorplates into bedrooms is tricky—so use them for things that don't need windows! Subsidize turning vacant skyscrapers into hydroponic indoor farms, rehearsal halls, makerspaces, and community art galleries.\"",
+          "headline": "lettuce farms and loud brass bands flourish forty stories above @@CAPITAL@@ inside repurposed office towers",
+          "effects": {
+            "culture": 35,
+            "agriculture": 25,
+            "eco_friendliness": 20,
+            "government_size": 20,
+            "economy": -10,
+            "taxation": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_160",
+      "origin": "classic_nationstates",
+      "title": "Box Up Your Desk by Five",
+      "category": "classic_ns_law",
+      "tags": ["classic-ns", "severance", "layoffs", "unions"],
+      "summary": "Public disgust swept @@NAME@@ yesterday after MegaLogix—a logistics and software titan that posted record quarterly earnings on Monday—fired four thousand workers via a cheery 7:02 a.m. automated email on Tuesday, deactivating their security badges before anyone could even retrieve their favorite desk plants. Stunned employees are demanding ironclad statutory severance laws, while startup founders warn that expensive firings will freeze hiring cold.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, General Counsel of the Trades Federation",
+          "quote": "\"Workers aren't disposable paper cups you toss out after a record quarter! Require ninety-day layoff notices, six months of mandatory statutory severance pay, and compulsory union bargaining over every redundancy across @@NAME@@.\"",
+          "headline": "ironclad six-month severance rules and mandatory union shops put an abrupt end to surprise morning layoff emails in @@NAME@@",
+          "enacts_policy": "mandatory_union_shops",
+          "effects": {
+            "welfare": 35,
+            "income_equality": 35,
+            "compassion": 25,
+            "economy": -25,
+            "information_technology": -20,
+            "economic_output": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chair of the Venture Founders' League",
+          "quote": "\"Make it ruinous to let someone go and cautious bosses simply stop hiring young unknowns! Protect frictionless at-will employment under Right-to-Work deregulation so dynamic firms pivot quickly and displaced staff land new jobs by Friday.\"",
+          "headline": "at-will Right-to-Work laws keep @@NAME@@'s job market briskly hiring—and even brisker at handing out cardboard boxes",
+          "enacts_policy": "right_to_work_deregulation",
+          "effects": {
+            "economy": 40,
+            "information_technology": 30,
+            "economic_output": 25,
+            "welfare": -35,
+            "compassion": -30,
+            "income_equality": -30
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Architect of Flexicurity Reform",
+          "quote": "\"Protect the worker, not the stagnant job title! Let companies restructure swiftly without tribunal nightmares, but fund a generous portable unemployment safety net and rapid retraining stipends through a modest employer payroll levy.\"",
+          "headline": "generous portable unemployment stipends cushion rapid layoffs without freezing hiring across @@NAME@@",
+          "effects": {
+            "welfare": 30,
+            "economy": 20,
+            "taxation": 20,
+            "public_education": 15,
+            "business_subsidization": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Deputy Tax Prosecutor",
+          "quote": "\"Struggling firms sometimes truly have to downsize—booming ones just want a shinier stock chart! Exempt genuinely unprofitable businesses from severance mandates, but hit profitable firms conducting mass layoffs with a ferocious triple 'Pink-Slip Surtax.'\"",
+          "headline": "a punitive profitable-layoff surtax stops booming @@DEMONYM@@ conglomerates from firing staff just to goose quarterly charts",
+          "effects": {
+            "income_equality": 25,
+            "taxation": 20,
+            "compassion": 20,
+            "business_subsidization": -20,
+            "economy": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_161",
+      "origin": "classic_nationstates",
+      "title": "Postcards From Palm-Tree Shell Street",
+      "category": "classic_ns_economy",
+      "tags": ["classic-ns", "tax-havens", "diplomacy", "transparency"],
+      "summary": "A noisy diplomatic row has flared between @@NAME@@ and a sun-drenched coral microstate in @@REGION@@—home to fourteen thousand cheerful islanders, six hundred coconut palms, and 310,000 shell corporations registered inside a single stucco shack. After @@CAPITAL@@ blacklisted the island's banks, the tiny republic threatened to freeze @@DEMONYM@@ merchant shipping registrations unless @@LEADER@@ apologizes by sunset.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Director of Financial Transparency",
+          "quote": "\"Tax dodgers wither in bright daylight! Hold the line, pass Radical Open-Government Sunshine laws publishing a searchable public registry of every ultimate beneficial owner behind every @@DEMONYM@@ company and trust, and share it with every treaty partner.\"",
+          "headline": "radical sunshine registries expose hundreds of prominent @@DEMONYM@@ moguls hiding fortunes behind coral-island mailboxes",
+          "enacts_policy": "radical_sunshine_disclosure",
+          "effects": {
+            "corruption": -45,
+            "taxation": 25,
+            "income_equality": 25,
+            "political_freedom": 20,
+            "economy": -15,
+            "civil_rights": -10
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Partner at Offshore Structuring LLP",
+          "quote": "\"Why pick fights with sunny islands when we can steal their whole business model? Slash @@NAME@@'s personal income taxes to zero, declare @@FULLNAME@@ a premier Zero-Income Tax Haven, and watch those 310,000 shell accounts sail straight into @@CAPITAL@@'s banks!\"",
+          "headline": "@@NAME@@ undercuts rival coral-island tax havens by slashing personal income taxes to zero and welcoming global shell capital",
+          "enacts_policy": "flat_tax_haven",
+          "effects": {
+            "taxation": -50,
+            "economy": 45,
+            "corruption": 35,
+            "income_equality": -45,
+            "welfare": -30,
+            "foreign_aid": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Minister of Foreign Affairs",
+          "quote": "\"Unilateral bluster only hurts our own freighters. Rally neighboring treasuries across @@REGION@@ into a coordinated global-minimum corporate tax pact, offering the tiny island generous maritime aid if it shutters its sham mailboxes.\"",
+          "headline": "a regional minimum-tax treaty peacefully retires coral-island shell shacks while funding Caribbean-style ports",
+          "effects": {
+            "taxation": 25,
+            "foreign_aid": 25,
+            "corruption": -20,
+            "pacifism": 20,
+            "economy": 10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Rear Admiral of Customs Enforcement",
+          "quote": "\"Three hundred thousand paper pirates mocking @@FULLNAME@@? Dispatch two frigates to conduct 'courteous maritime revenue inspections' just outside the island's reef until their finance minister hands over the banking ledgers with both hands!\"",
+          "headline": "@@DEMONYM@@ frigates idling off a sunny tax-haven reef persuade palm-tree bankers to surrender secret ledgers overnight",
+          "effects": {
+            "weaponization": 30,
+            "patriotism": 25,
+            "taxation": 30,
+            "pacifism": -45,
+            "authoritarianism": 25,
+            "foreign_aid": -25
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_162",
+      "origin": "classic_nationstates",
+      "title": "Paychecks Printed in Company Coupons",
+      "category": "classic_ns_economy",
+      "tags": ["classic-ns", "company-towns", "scrip", "utilities"],
+      "summary": "Outrage is brewing in @@NAME@@'s remote northern mining valleys after Apex Resources began paying drillers and mechanics in glossy proprietary 'ApexBucks' redeemable solely at the company supermarket, company clinic, and company-owned dormitories. Management boasts that employees enjoy a fifteen-percent 'loyalty discount' so long as they never buy bread, electricity, or a bus ticket outside the valley fence.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Minister of Public Infrastructure",
+          "quote": "\"A corporation that owns the power lines, the railway out of town, and the grocery checkout isn't an employer—it's a feudal lord! Outlaw private scrip, and nationalize the rail spurs, power grids, and municipal utilities so remote towns belong to the public.\"",
+          "headline": "Parliament outlaws company scrip and nationalizes remote rail spurs and power grids to free @@NAME@@'s mining towns",
+          "enacts_policy": "nationalized_rail_and_grid",
+          "effects": {
+            "public_transport": 35,
+            "income_equality": 35,
+            "civil_rights": 25,
+            "government_size": 35,
+            "mining": -20,
+            "economy": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chief Visionary of Charter Estates",
+          "quote": "\"Remote mines wouldn't exist at all if private enterprise hadn't built the roads, power plants, and bakeries from bare rock! Legalize voluntary company scrip and expand Privatized Infrastructure so nimble corporate towns run cleaner than any ministry.\"",
+          "headline": "gleaming privatized company towns and corporate scrip vouchers expand across @@NAME@@'s resource frontiers",
+          "enacts_policy": "privatized_infrastructure",
+          "effects": {
+            "mining": 45,
+            "economic_output": 35,
+            "economy": 30,
+            "government_size": -30,
+            "civil_rights": -30,
+            "income_equality": -40
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Senior Labor Solicitor",
+          "quote": "\"Don't seize their railways—just enforce the currency of the realm! Pass a strict Anti-Truck Act requiring one hundred percent of wages to be paid in genuine legal-tender @@CURRENCYPLURAL@@ spendable anywhere from @@CAPITAL@@ to the corner pub.\"",
+          "headline": "strict legal-tender wage laws consign colorful 'ApexBucks' coupons to the dustbin across @@NAME@@'s mining valleys",
+          "effects": {
+            "civil_rights": 30,
+            "average_income": 25,
+            "retail": 20,
+            "income_equality": 25,
+            "mining": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Deputy Minister of Commerce",
+          "quote": "\"Workers shouldn't be trapped by coupons, yet genuine employee store discounts are nice. Require full statutory wages in @@CURRENCYPLURAL@@, while allowing optional company loyalty tokens strictly as voluntary bonuses redeemable for cash on demand.\"",
+          "headline": "optional company store bonuses survive alongside guaranteed cash paychecks in @@NAME@@'s resource towns",
+          "effects": {
+            "retail": 15,
+            "mining": 15,
+            "average_income": 15,
+            "economy": 15,
+            "income_equality": -10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_163",
+      "origin": "classic_nationstates",
+      "title": "The Incredible Shrinking Cereal Box",
+      "category": "classic_ns_industries",
+      "tags": ["classic-ns", "shrinkflation", "retail", "antitrust"],
+      "summary": "Kitchen-table detectives across @@NAME@@ have gone viral with postal scales after discovering that family-sized crisp bags now consist of forty-five percent artisanal nitrogen, beloved chocolate bars quietly shed three squares overnight, and toilet-paper rolls feature cardboard cores wide enough to house a stray @@ANIMAL@@—all at the exact same shelf price. Furious shoppers are demanding @@LEADER@@ halt the stealthy downsizing.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Head of the Antitrust Directorate",
+          "quote": "\"Food giants only dare shrink every box simultaneously because three conglomerates own every brand in the pantry! Wield Aggressive Antitrust Breakups to shatter packaged-food monopolies above twenty percent share so genuine rivals compete on full boxes again.\"",
+          "headline": "antitrust breakups splinter @@NAME@@'s snack conglomerates as newly independent rivals brag about fuller cereal boxes",
+          "enacts_policy": "aggressive_trust_busting",
+          "effects": {
+            "retail": 30,
+            "average_income": 20,
+            "income_equality": 20,
+            "business_subsidization": -25,
+            "manufacturing": -15,
+            "economy": 15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Commissioner of Weights and Embarrassment",
+          "quote": "\"Shame works faster than lawsuits! Establish a Shrinkflation Inspectorate forcing any manufacturer that cuts net weight without lowering prices to slap a fluorescent orange 'WARNING: THIS PACKAGE SHRANK!' banner across the front label for six months.\"",
+          "headline": "fluorescent 'WE SHRANK THIS!' warning stickers cover half of @@NAME@@'s supermarket aisles to shoppers' fierce delight",
+          "effects": {
+            "intelligence": 20,
+            "government_size": 25,
+            "culture": 20,
+            "retail": -15,
+            "manufacturing": -15,
+            "corruption": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Spokesperson for the Packaged Goods Association",
+          "quote": "\"The gram weight is printed right on the box—nobody is forcing adults to buy airy crisps! Stay out of supermarket packaging, let brands manage rising cocoa and grain costs freely, and trust @@DEMONYM@@ shoppers to compare unit prices themselves.\"",
+          "headline": "snack bags grow lighter and airier across @@NAME@@ as Parliament refuses to police pantry geometry",
+          "effects": {
+            "economy": 20,
+            "manufacturing": 20,
+            "government_size": -15,
+            "retail": 15,
+            "average_income": -15,
+            "compassion": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Chief Metrologist of the Bureau of Standards",
+          "quote": "\"Ban deceptive 387-gram nonsense altogether! Decree that every loaf of bread, cereal box, chocolate slab, and jar of jam sold in @@FULLNAME@@ must conform to crisp, state-standardized metric multiples—250 grams, 500 grams, or one proud kilogram.\"",
+          "headline": "strict state metric box laws turn @@NAME@@'s grocery shelves into an eerily symmetrical triumph of round numbers",
+          "effects": {
+            "government_size": 30,
+            "authoritarianism": 20,
+            "intelligence": 15,
+            "manufacturing": -20,
+            "retail": -15,
+            "civil_rights": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_164",
+      "origin": "classic_nationstates",
+      "title": "The Midnight Deregulation Bonanza",
+      "category": "classic_ns_law",
+      "tags": ["classic-ns", "deregulation", "privatization", "governance"],
+      "summary": "At 11:58 p.m. on the final night before Parliamentary recess, a caffeinated pro-business caucus wheeled a 1,400-page omnibus bill onto the chamber floor repealing six hundred labor, utility, banking, and zoning statutes in a single stroke. Boosters are popping champagne over the 'Chainsaw Jubilee,' while bleary-eyed inspectors warn the 'Gilded Guillotine' will leave @@NAME@@'s bridges, power lines, and workers entirely unprotected by dawn.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Architect of the Chainsaw Jubilee",
+          "quote": "\"Six hundred dust-caked rules written by timid bureaucrats are choking @@NAME@@'s destiny! Sign the omnibus bill at midnight, auction off lumbering tollways and power grids to Privatized Infrastructure operators, and unleash an unprecedented boom.\"",
+          "headline": "a midnight deregulation blitz slashes six hundred statutes and auctions @@NAME@@'s highways and grids to private operators",
+          "enacts_policy": "privatized_infrastructure",
+          "effects": {
+            "economy": 50,
+            "economic_output": 45,
+            "government_size": -55,
+            "safety": -40,
+            "eco_friendliness": -35,
+            "income_equality": -35,
+            "corruption": 25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chair of the Public Stewardship Coalition",
+          "quote": "\"Sneaking a corporate fire sale past sleeping citizens at midnight is an insult to democracy! Shred the omnibus bill on live television and lock @@NAME@@'s railways, electrical grids, and labor protections permanently under Nationalized Utilities & Rail.\"",
+          "headline": "@@LEADER@@ shreds a midnight deregulation bill on camera and locks @@NAME@@'s rails and power grids under permanent public ownership",
+          "enacts_policy": "nationalized_rail_and_grid",
+          "effects": {
+            "public_transport": 40,
+            "safety": 35,
+            "government_size": 40,
+            "income_equality": 25,
+            "economy": -30,
+            "economic_output": -25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Chair of the Procedural Reform Committee",
+          "quote": "\"We really do have barnacle-covered laws from 1894—we just shouldn't torch them in the dark! Veto the midnight stunt and enact a Daylight Sunset Law requiring every regulatory statute to expire every ten years unless Parliament publicly re-approves it.\"",
+          "headline": "a sensible ten-year sunset audit prunes archaic rules in broad daylight while thwarting midnight omnibus stunts",
+          "effects": {
+            "political_freedom": 25,
+            "economy": 20,
+            "corruption": -25,
+            "government_size": -15,
+            "intelligence": 20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Minister of Builders and Permits",
+          "quote": "\"Keep workplace safety, clean water, and bank audits firmly locked in place—just take the chainsaw exclusively to permitting delays! Fast-track approvals for new factories, power lines, and apartments while sparing every consumer shield.\"",
+          "headline": "surgical permitting reform unleashes a construction boom across @@NAME@@ while leaving worker and consumer shields intact",
+          "effects": {
+            "economy": 30,
+            "manufacturing": 25,
+            "economic_output": 25,
+            "environmental_beauty": -15,
+            "government_size": -15,
+            "safety": 10
+          }
+        }
+      ]
+    }
+  ]
+}

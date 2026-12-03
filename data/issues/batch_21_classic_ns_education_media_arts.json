@@ -1,0 +1,1951 @@
+{
+  "batch": "21_classic_ns_education_media_arts",
+  "origin": "classic_nationstates",
+  "issues": [
+    {
+      "id": "ns_293",
+      "origin": "classic_nationstates",
+      "title": "Ivory Towers for Every Wallet?",
+      "category": "classic_ns_education_culture",
+      "tags": ["classic-ns", "education", "universities", "tuition"],
+      "summary": "Tuition fees at @@NAME@@'s flagship universities have climbed so high that undergraduates are auctioning naming rights to their term papers and pitching protest tents across the dean's croquet lawn in @@CAPITAL@@. Meanwhile, corporate academy chains are lobbying Parliament to shutter state campuses and issue tradable education vouchers, leaving @@LEADER@@ to decide whether higher learning is a universal birthright or a luxury consumer product.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Minister of Higher Learning",
+          "quote": "\"Knowledge shouldn't require a thirty-year mortgage! Abolish tuition across every public university, polytechnic, and graduate seminar in @@NAME@@—taxpayers can foot the bill so every bright @@DEMONYM@@ studies astrophysics or medieval poetry completely debt-free!\"",
+          "headline": "higher education is completely tuition-free across @@NAME@@'s booming public universities",
+          "enacts_policy": "free_public_universities",
+          "effects": {
+            "public_education": 50,
+            "intelligence": 30,
+            "income_equality": 25,
+            "taxation": 25,
+            "government_size": 20,
+            "economy": -10
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chief Executive of Apex Diploma Holdings",
+          "quote": "\"State campuses are bloated bureaucracies churning out unemployable philosophers! Replace public school districts and colleges with competing for-profit voucher academies—watch graduation rates jump when deans have to answer to paying customers!\"",
+          "headline": "for-profit voucher academies replace public colleges as education becomes a cutthroat marketplace in @@NAME@@",
+          "enacts_policy": "voucher_private_schools",
+          "effects": {
+            "public_education": -45,
+            "economy": 30,
+            "business_subsidization": 25,
+            "income_equality": -35,
+            "taxation": -20,
+            "government_size": -25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Master Chair of the National Crafts & Guilds Council",
+          "quote": "\"Half our graduates can quote dead poets but couldn't wire a toaster if their thesis depended on it! Redirect state university subsidies into paid apprenticeships, welding academies, and @@MAJORINDUSTRY@@ trade colleges that keep @@FULLNAME@@ humming.\"",
+          "headline": "trade apprenticeships and @@MAJORINDUSTRY@@ polytechnics eclipse humanities degrees across @@NAME@@",
+          "effects": {
+            "manufacturing": 35,
+            "economic_output": 25,
+            "average_income": 20,
+            "public_education": 15,
+            "culture": -20,
+            "intelligence": -10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Dean of Meritocratic Admissions",
+          "quote": "\"Universal free tuition just crowds lecture halls with nap-takers! Make public universities completely free—but strictly for the top ten percent who survive a ruthless seven-hour entrance exam. Everyone else pays full sticker price!\"",
+          "headline": "free university tuition is reserved exclusively for @@NAME@@'s highest-scoring exam prodigies",
+          "effects": {
+            "intelligence": 35,
+            "scientific_advancement": 25,
+            "income_equality": -25,
+            "public_education": 10,
+            "compassion": -20,
+            "ignorance": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_294",
+      "origin": "classic_nationstates",
+      "title": "The Syllabus of Uncomfortable Questions",
+      "category": "classic_ns_education_culture",
+      "tags": ["classic-ns", "education", "curriculum", "academic-freedom"],
+      "summary": "An uproar has swept @@CAPITAL@@ after a tenured sociologist at @@NAME@@ National University debuted a wildly popular seminar titled 'Ten Things @@FULLNAME@@ Got Embarrassingly Wrong.' Furious veterans' lodges are demanding the professor's chalkboard be confiscated, while faculty senates warn that politicians meddling with reading lists is the quickest shortcut to turning lecture halls into propaganda ministries.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chair of the Patriotic Heritage Board",
+          "quote": "\"Taxpayers shouldn't bankroll lectures trashing their own homeland! Enforce a mandatory Patriotic Curriculum across every school and college—celebrate @@NAME@@'s glorious triumphs, open classes with solemn loyalty pledges, and expel seditious syllabi!\"",
+          "headline": "schools and universities teach a mandatory patriotic state curriculum across @@NAME@@",
+          "enacts_policy": "mandatory_civic_propaganda",
+          "effects": {
+            "patriotism": 50,
+            "authoritarianism": 35,
+            "civil_rights": -35,
+            "ignorance": 30,
+            "intelligence": -25,
+            "culture": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, President of the Faculty Free Inquiry Guild",
+          "quote": "\"A nation too fragile for an impolite footnote won't survive the century! Enact an ironclad Academic Freedom Charter granting teachers and scholars absolute protection to debate radical, unpopular, or gloriously heretical ideas!\"",
+          "headline": "an unrestricted academic freedom charter shields controversial seminars and teachers throughout @@NAME@@",
+          "enacts_policy": "academic_freedom_charter",
+          "effects": {
+            "intelligence": 40,
+            "civil_rights": 35,
+            "scientific_advancement": 25,
+            "ideological_radicality": 25,
+            "patriotism": -25,
+            "authoritarianism": -25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Spokesperson for the Neighborhood School Boards Alliance",
+          "quote": "\"Neither @@CAPITAL@@ bureaucrats nor smug ivory-tower deans should dictate what children read! Hand total curriculum authority back to elected local school boards so every town in @@REGION@@ teaches its own values.\"",
+          "headline": "elected local school boards feud over wildly divergent town-by-town curriculums in @@NAME@@",
+          "effects": {
+            "political_freedom": 25,
+            "government_size": -20,
+            "public_education": -15,
+            "ignorance": 15,
+            "inclusiveness": -10,
+            "civil_rights": 10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Minister of Pure Technocracy",
+          "quote": "\"You can't start a culture war over quadratic equations! Strip politics, history, and opinionated humanities out of state-funded syllabi and fill every period with calculus, chemistry, and @@MAJORINDUSTRY@@ engineering.\"",
+          "headline": "public classrooms drop contentious humanities in favor of relentless calculus and @@MAJORINDUSTRY@@ drills",
+          "effects": {
+            "scientific_advancement": 35,
+            "intelligence": 25,
+            "economic_output": 20,
+            "culture": -40,
+            "book_publishing": -25,
+            "compassion": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_295",
+      "origin": "classic_nationstates",
+      "title": "Static on the State Airwaves",
+      "category": "classic_ns_education_culture",
+      "tags": ["classic-ns", "media", "broadcasting", "television"],
+      "summary": "The @@DEMONYM@@ Public Broadcasting Service is pleading with Parliament for an emergency bailout after spending forty million @@CURRENCYPLURAL@@ on an eleven-part documentary about lichens in @@REGION@@ watched by fourteen citizens and one drowsy @@ANIMAL@@. Commercial television moguls smell blood on the airwaves, promising sparkling quiz shows and wall-to-wall laundry commercials if the state finally hangs up its microphones.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Director-General of @@NAME@@ Public Radio & TV",
+          "quote": "\"Quality journalism and chamber music aren't supposed to chase cheap ratings! Levy a household receiver license fee to generously bankroll ad-free public broadcasting—news, symphonies, and earnest documentaries for all @@POPULATION@@ citizens!\"",
+          "headline": "a license-fee-funded public broadcaster fills @@NAME@@'s airwaves with ad-free news and earnest documentaries",
+          "enacts_policy": "state_public_broadcaster",
+          "effects": {
+            "culture": 45,
+            "intelligence": 25,
+            "taxation": 20,
+            "government_size": 20,
+            "public_education": 15,
+            "retail": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chairman of MegaBlast Commercial Networks",
+          "quote": "\"Nobody should be taxed to watch moss dry in high definition! Auction every state radio tower and TV studio to private commercial networks—let rival sponsors, loud game shows, and ratings battles rule the airwaves!\"",
+          "headline": "public TV and radio are auctioned off to fiercely competing commercial networks across @@NAME@@",
+          "enacts_policy": "commercial_media_free_for_all",
+          "effects": {
+            "retail": 35,
+            "economy": 25,
+            "taxation": -15,
+            "government_size": -20,
+            "culture": -30,
+            "ignorance": 25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Chief Communications Advisor to @@LEADER@@",
+          "quote": "\"Keep the broadcast towers in state hands, scrap those dreary nature specials, and institute a stern Media Censorship Board ensuring every evening bulletin celebrates @@LEADER@@'s tireless leadership!\"",
+          "headline": "state-censored television channels broadcast cheerful nightly tributes to @@LEADER@@ across @@NAME@@",
+          "enacts_policy": "state_media_censorship",
+          "effects": {
+            "authoritarianism": 45,
+            "patriotism": 35,
+            "civil_rights": -40,
+            "political_freedom": -35,
+            "ignorance": 25,
+            "government_size": 20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Founder of Listener-Funded Public Airwaves",
+          "quote": "\"Wean the broadcaster off Treasury cash without handing it to soap-powder tycoons! Transfer the stations to citizen-owned nonprofits funded strictly by voluntary donations and relentlessly polite quarterly tote-bag pledge drives.\"",
+          "headline": "citizen-owned nonprofit radio thrives in @@NAME@@ on endless tote-bag pledge drives",
+          "effects": {
+            "culture": 20,
+            "civil_rights": 15,
+            "taxation": -10,
+            "government_size": -15,
+            "retail": 10,
+            "compassion": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_296",
+      "origin": "classic_nationstates",
+      "title": "Who Pays the Starving Painter?",
+      "category": "classic_ns_education_culture",
+      "tags": ["classic-ns", "arts", "culture", "subsidies"],
+      "summary": "The Ministry of Culture's annual ledger has triggered a national shouting match after auditors revealed taxpayers funded a six-hour interpretive dance about municipal drainage, an orchestra played entirely on bicycle pumps, and forty unread chapbooks. Penny-pinching lawmakers are sharpening their red pencils while beret-wearing demonstrators stage a fiercely silent mime blockade outside Parliament in @@CAPITAL@@.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Minister of Fine Arts and Museology",
+          "quote": "\"Civilizations are remembered for their masterpieces, not their balanced spreadsheets! Double down on generous state arts patronage—subsidize free museums, orchestras, poets, and gloriously weird galleries across every province!\"",
+          "headline": "generous state patronage bankrolls free museums, poets, and avant-garde galleries across @@NAME@@",
+          "enacts_policy": "national_arts_patronage",
+          "effects": {
+            "culture": 55,
+            "inclusiveness": 20,
+            "book_publishing": 20,
+            "taxation": 20,
+            "government_size": 20,
+            "economy": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, President of the Taxpayers' Thrift League",
+          "quote": "\"Not one more @@CURRENCY@@ for bicycle-pump sonatas! Eliminate all public arts subsidies immediately—if painters, playwrights, and mimes can't survive on ticket sales and private buyers, they can learn to bake bread!\"",
+          "headline": "all public arts subsidies are abolished as @@NAME@@'s artists sink or swim on ticket sales",
+          "enacts_policy": "market_only_culture",
+          "effects": {
+            "taxation": -25,
+            "economy": 20,
+            "government_size": -20,
+            "culture": -45,
+            "book_publishing": -25,
+            "average_income": 10
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Director of Corporate Philanthropy",
+          "quote": "\"Let private enterprise wear the Medici cape! Cut direct state grants, but hand corporations generous tax breaks for slapping their gleaming logos across museum wings, symphony programs, and marble plinths in @@CAPITAL@@.\"",
+          "headline": "corporate logos adorn @@CAPITAL@@'s museums and concert halls under lucrative arts tax breaks",
+          "effects": {
+            "business_subsidization": 30,
+            "economy": 20,
+            "culture": 15,
+            "retail": 20,
+            "taxation": -15,
+            "corruption": 15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Secretary of Democratic Aesthetics",
+          "quote": "\"Keep the cultural budget, but fire the snooty ivory-tower juries! Put every single arts grant to a nationwide citizen referendum—if @@DEMONYMPLURAL@@ want giant bronze @@ANIMALPLURAL@@ and catchy musicals, give the voters what they pay for!\"",
+          "headline": "nationwide citizen ballots decide every public arts grant in @@NAME@@, triggering a boom in giant bronze @@ANIMALPLURAL@@",
+          "effects": {
+            "political_freedom": 20,
+            "patriotism": 20,
+            "culture": 15,
+            "ignorance": 15,
+            "government_size": 10,
+            "ideological_radicality": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_297",
+      "origin": "classic_nationstates",
+      "title": "Pulpits in the Hall of Parliament",
+      "category": "classic_ns_education_culture",
+      "tags": ["classic-ns", "religion", "secularism", "governance"],
+      "summary": "A fiery constitutional clash has erupted in @@CAPITAL@@ after the High Prelate of @@FAITH@@ demanded permanent voting seats for clerics inside the Cabinet alongside mandatory morning doctrinal recitations in every public school and courthouse. Militant secularists promptly counter-marched brandishing brass compasses, insisting that @@FULLNAME@@'s statutes must answer to earthly reason rather than the heavens.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, High Prelate of @@FAITH@@",
+          "quote": "\"A nation without spiritual anchors drifts straight into ruin! Proclaim @@FAITH@@ our official state religion, seat senior clerics beside @@LEADER@@ in Cabinet, and begin every school morning with solemn doctrinal instruction!\"",
+          "headline": "@@FAITH@@ is enshrined as @@NAME@@'s official state religion with clerics advising the Cabinet directly",
+          "enacts_policy": "state_religion",
+          "effects": {
+            "religiousness": 60,
+            "patriotism": 25,
+            "authoritarianism": 25,
+            "civil_rights": -35,
+            "inclusiveness": -40,
+            "scientific_advancement": -25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chair of the Secular Republic League",
+          "quote": "\"Faith belongs in hearts and chapels, never in tax codes or lawbooks! Enact strict secularism across all public institutions, ban religious displays in state halls, and end every clerical stipend and tax exemption!\"",
+          "headline": "strict secularism erects an airtight wall separating church and state throughout @@NAME@@",
+          "enacts_policy": "strict_secularism",
+          "effects": {
+            "religiousness": -55,
+            "scientific_advancement": 25,
+            "taxation": 15,
+            "intelligence": 20,
+            "civil_rights": 15,
+            "ideological_radicality": 20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Minister of Pluralist Harmony",
+          "quote": "\"Refuse to crown a single creed, but embrace everybody warmly! Establish an Interfaith Civic Council granting equal ceremonial recognition and modest community-charity matching grants to @@FAITH@@, minority temples, and humanist lodges alike.\"",
+          "headline": "an interfaith civic council grants equal ceremonial standing to @@FAITH@@ and minority creeds across @@NAME@@",
+          "effects": {
+            "inclusiveness": 40,
+            "compassion": 25,
+            "civil_rights": 20,
+            "religiousness": 10,
+            "government_size": 15,
+            "patriotism": 10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Director of State Ceremonies",
+          "quote": "\"If clerics want political power, put them on the civil-service payroll! Name @@LEADER@@ Supreme Temporal Guardian of @@FAITH@@—that way every Sunday sermon conveniently endorses Parliament's latest infrastructure bill!\"",
+          "headline": "@@LEADER@@ becomes Supreme Guardian of @@FAITH@@ as clergy join the civil-service payroll",
+          "effects": {
+            "authoritarianism": 40,
+            "government_size": 30,
+            "religiousness": 25,
+            "corruption": 25,
+            "political_freedom": -35,
+            "civil_rights": -25
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_298",
+      "origin": "classic_nationstates",
+      "title": "Ink-Stained Hands on the Printing Press",
+      "category": "classic_ns_education_culture",
+      "tags": ["classic-ns", "press", "censorship", "journalism"],
+      "summary": "Investigative reporters at the @@CAPITAL@@ Gazette have just published a blistering twelve-part exposé detailing embarrassing diplomatic blunders, suspiciously opulent ministerial banquets, and a classified defense memo accidentally left on a commuter tram. While citizens queue at newsstands chuckling over the leaked transcripts, fuming cabinet secretaries warn that unchecked journalism is making @@NAME@@ a laughingstock across @@REGION@@.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Editor-in-Chief of the @@CAPITAL@@ Gazette",
+          "quote": "\"An embarrassed cabinet is the healthiest sign of a free republic! Pass an ironclad Free Press Shield barring licensing, newsroom raids, or prior restraint—and let journalists hold every minister's feet to the fire!\"",
+          "headline": "an absolute free press shield protects investigative reporters and satirists from state interference in @@NAME@@",
+          "enacts_policy": "free_press_shield",
+          "effects": {
+            "civil_rights": 45,
+            "political_freedom": 40,
+            "corruption": -35,
+            "book_publishing": 25,
+            "authoritarianism": -30,
+            "patriotism": -10
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Minister of Information Hygiene",
+          "quote": "\"This isn't journalism, it's sabotage in newsprint! Establish an official State Censorship Board requiring every newspaper, pamphlet, and broadcast script to earn our red stamp of approval before a single press rolls!\"",
+          "headline": "a stern state censorship board scrubs every newspaper and broadcast script in @@NAME@@ before release",
+          "enacts_policy": "state_media_censorship",
+          "effects": {
+            "authoritarianism": 50,
+            "civil_rights": -50,
+            "political_freedom": -45,
+            "corruption": 30,
+            "ignorance": 30,
+            "book_publishing": -35
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Director of National Counterintelligence",
+          "quote": "\"Let papers mock ministers' ties all day long, but lock down national security! Enact an ironclad Official Secrets Act throwing any reporter or civil servant who leaks classified memos into prison with zero public-interest defense.\"",
+          "headline": "an ironclad official secrets act imposes steep prison terms for leaking classified memos in @@NAME@@",
+          "enacts_policy": "state_secrets_act",
+          "effects": {
+            "law_enforcement": 30,
+            "safety": 20,
+            "authoritarianism": 30,
+            "civil_rights": -30,
+            "corruption": 20,
+            "political_freedom": -20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Founder of the Open-Ledger Watchdog",
+          "quote": "\"Beat the tabloids to every scoop by abolishing cabinet secrecy altogether! Pass radical open-government sunshine laws livestreaming every ministry meeting and contract online with total immunity for whistleblowers!\"",
+          "headline": "radical sunshine disclosure laws put every cabinet ledger and deliberation live online in @@NAME@@",
+          "enacts_policy": "radical_sunshine_disclosure",
+          "effects": {
+            "corruption": -45,
+            "political_freedom": 35,
+            "civil_rights": 30,
+            "government_size": -15,
+            "safety": -15,
+            "intelligence": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_299",
+      "origin": "classic_nationstates",
+      "title": "Shush! Who Needs Quiet Shelves?",
+      "category": "classic_ns_education_culture",
+      "tags": ["classic-ns", "libraries", "books", "community"],
+      "summary": "Cash-strapped municipal treasurers across @@NAME@@ are eyeing historic public libraries for demolition, grumbling that half the patrons in @@CAPITAL@@'s Central Branch only visit for the free heating, chess tables, and Wi-Fi. Outraged librarians have barricaded the reference stacks with rolling book carts, reminding Parliament that libraries are the last indoor rooms in @@FULLNAME@@ where citizens aren't charged five @@CURRENCYPLURAL@@ just to sit down.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chief Librarian of @@CAPITAL@@",
+          "quote": "\"Don't shrink our libraries—turn them into roaring twenty-four-hour community hubs! Fund tool-lending workshops, seed banks, warm soup bars, tutoring nooks, and massive print archives open freely to every @@DEMONYM@@!\"",
+          "headline": "bustling twenty-four-hour public libraries double as community workshops and warm hubs across @@NAME@@",
+          "effects": {
+            "public_education": 35,
+            "welfare": 30,
+            "compassion": 30,
+            "culture": 25,
+            "taxation": 20,
+            "government_size": 20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Director of Municipal Austerity",
+          "quote": "\"Why are taxpayers maintaining heated reading palaces when everyone owns a phone? Defund the dusty branches, auction the prime downtown lots to cafés and retailers, and let citizens buy their own paperbacks!\"",
+          "headline": "shuttered public libraries are auctioned to boutique cafés as @@NAME@@ slashes civic book budgets",
+          "effects": {
+            "taxation": -25,
+            "retail": 25,
+            "economy": 15,
+            "public_education": -35,
+            "ignorance": 25,
+            "income_equality": -25,
+            "book_publishing": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Renegade Archivist of the Free Knowledge Collective",
+          "quote": "\"Save on brick-and-mortar rent by scanning every textbook, novel, and dusty monograph onto an uncensored national torrent archive—legalize digital piracy and hand the entire sum of human knowledge to every laptop in @@NAME@@!\"",
+          "headline": "@@NAME@@ legalizes digital piracy to replace brick-and-mortar libraries with an open national book server",
+          "enacts_policy": "piracy_legalized",
+          "effects": {
+            "information_technology": 30,
+            "intelligence": 35,
+            "public_education": 25,
+            "book_publishing": -40,
+            "black_market": 25,
+            "civil_rights": 20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, President of the Old-Fashioned Quietude League",
+          "quote": "\"Fund the libraries generously, yes—but restore terrifying cathedral silence! Ban chatter, snacks, chess matches, and ringing gadgets, and empower reference librarians to eject noisy loafers with ceremonial brass whistles.\"",
+          "headline": "whistle-wielding librarians enforce strict cathedral silence inside @@NAME@@'s newly restored reading rooms",
+          "effects": {
+            "book_publishing": 25,
+            "intelligence": 20,
+            "culture": 15,
+            "law_enforcement": 10,
+            "inclusiveness": -20,
+            "compassion": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_300",
+      "origin": "classic_nationstates",
+      "title": "Chalkboards at the Kitchen Table",
+      "category": "classic_ns_education_culture",
+      "tags": ["classic-ns", "education", "homeschooling", "families"],
+      "summary": "Thousands of @@DEMONYM@@ parents have pulled their children out of public classrooms to teach them at home—some offering rigorous Latin and astronomy lessons, while one notorious commune in rural @@REGION@@ reportedly replaced geometry with three daily hours of interpretive @@ANIMAL@@ husbandry and prophecy. Education inspectors are demanding surprise home visits while fiercely independent families threaten to bolt their front gates.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, President of the National Teachers' Federation",
+          "quote": "\"A child's future shouldn't depend on whether their parents passed ninth-grade biology! Outlaw homeschooling except for certified medical emergencies and bring every youngster back into accredited public classrooms!\"",
+          "headline": "homeschooling is outlawed across @@NAME@@ as attendance officers escort children back to public schools",
+          "effects": {
+            "public_education": 35,
+            "government_size": 25,
+            "authoritarianism": 25,
+            "civil_rights": -30,
+            "ignorance": -20,
+            "inclusiveness": 15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Spokesperson for the Sovereign Family Alliance",
+          "quote": "\"Children belong to their families, not the Ministry of Education! Enshrine an absolute parental right to homeschool with zero state inspections, zero mandatory syllabi, and zero nosy clipboard bureaucrats!\"",
+          "headline": "unregulated kitchen-table schooling flourishes across @@NAME@@ under an airtight parental autonomy law",
+          "effects": {
+            "civil_rights": 35,
+            "religiousness": 25,
+            "government_size": -20,
+            "ignorance": 25,
+            "public_education": -20,
+            "ideological_radicality": 20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Inspector-General of Academic Standards",
+          "quote": "\"Teach at the kitchen table or in a treehouse for all I care, so long as the kids actually learn! Permit homeschooling freely, but require annual literacy, math, and science check-ins at municipal exam centers.\"",
+          "headline": "homeschooled students in @@NAME@@ face annual municipal literacy and math check-ins",
+          "effects": {
+            "public_education": 20,
+            "intelligence": 25,
+            "government_size": 15,
+            "safety": 15,
+            "civil_rights": -10,
+            "ignorance": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Founder of Micro-School Ventures",
+          "quote": "\"Why punish parents for doing the state's job better? Replace rigid school districts with generous private tuition vouchers so families can pool their @@CURRENCYPLURAL@@ to hire tutors and launch boutique neighborhood academies!\"",
+          "headline": "taxpayer-funded school vouchers fuel a boom in private micro-academies and home tutoring pods across @@NAME@@",
+          "enacts_policy": "voucher_private_schools",
+          "effects": {
+            "public_education": -35,
+            "economy": 20,
+            "retail": 15,
+            "income_equality": -25,
+            "civil_rights": 20,
+            "business_subsidization": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_301",
+      "origin": "classic_nationstates",
+      "title": "Bubbles, Pencils, and Number-Two Panic",
+      "category": "classic_ns_education_culture",
+      "tags": ["classic-ns", "education", "testing", "schools"],
+      "summary": "Every April, @@NAME@@ grinds to a jittery halt for the Grand National Aptitude Battery: ambulances idle outside gymnasiums for fainting twelve-year-olds, cram academies advertise forty-hour weekend bootcamps, and teachers confess they spend nine months drilling multiple-choice guessing tricks instead of real subjects. Critics warn the exams are turning @@DEMONYM@@ youth into frazzled scantron automatons, while defenders insist they are the only honest yardstick standing.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Commissioner of Quantitative Merit",
+          "quote": "\"If you can't grade it with a number-two pencil, it's just hand-waving! Double down on standardized exams and tie school funding, teacher bonuses, and university admissions strictly to blind national test scores!\"",
+          "headline": "high-stakes national bubble-sheet exams dictate every school budget and career path in @@NAME@@",
+          "effects": {
+            "intelligence": 25,
+            "economic_output": 20,
+            "government_size": 15,
+            "health": -25,
+            "culture": -30,
+            "compassion": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chair of the Holistic Pedagogy Movement",
+          "quote": "\"Stop ranking children like prime cuts of beef! Abolish high-stakes standardized testing nationwide and evaluate students through creative portfolios, group projects, and thoughtful narrative reports from their teachers!\"",
+          "headline": "standardized exams are abolished across @@NAME@@ in favor of creative student portfolios and narrative evaluations",
+          "effects": {
+            "culture": 30,
+            "health": 25,
+            "compassion": 25,
+            "public_education": 15,
+            "intelligence": -15,
+            "ignorance": 15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, President of the Private Tutoring & Cram Guild",
+          "quote": "\"Make state testing purely optional and deregulate private certification boards! Ambitious families can enroll their kids in elite weekend prep academies and rack up as many gleaming exam badges as their @@CURRENCYPLURAL@@ can buy.\"",
+          "headline": "deregulated weekend cram academies boom as private exam badges divide @@NAME@@'s classrooms",
+          "effects": {
+            "retail": 25,
+            "economy": 20,
+            "income_equality": -35,
+            "business_subsidization": 10,
+            "intelligence": 10,
+            "health": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Chief Psychometrician at the Ministry of Science",
+          "quote": "\"Keep the data, kill the panic! Replace individual high-stakes exams with low-stress, uncoachable random sampling tests across districts—zero effect on any child's diploma, pure calibrated insight for improving weak schools.\"",
+          "headline": "no-stakes diagnostic sampling replaces dreaded annual cram exams across @@NAME@@'s schools",
+          "effects": {
+            "scientific_advancement": 25,
+            "public_education": 20,
+            "intelligence": 20,
+            "health": 15,
+            "government_size": 10,
+            "epistemic_calibration": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_302",
+      "origin": "classic_nationstates",
+      "title": "Mortgaged Mortarboards and Debt Revolts",
+      "category": "classic_ns_education_culture",
+      "tags": ["classic-ns", "education", "debt", "economy"],
+      "summary": "A whole generation of @@DEMONYM@@ graduates is buried beneath compounding university loans so steep that thirty-year-old dentists and astrophysicists still share bunk beds across @@CAPITAL@@. Protesters waving shredded promissory notes are demanding an immediate nationwide Student-Debt Jubilee, while plumbers, frugal savers, and graduates who scrimped to repay every @@CURRENCY@@ furiously ask who is reimbursing them.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Leader of the Debt-Free Generation Front",
+          "quote": "\"Wipe the slate clean tonight! Cancel every single @@CURRENCY@@ of student loan debt across @@NAME@@ and make all public universities permanently tuition-free so young @@DEMONYMPLURAL@@ can build lives instead of feeding bank ledgers!\"",
+          "headline": "a sweeping student-debt jubilee wipes out university loans and inaugurates free public higher education in @@NAME@@",
+          "enacts_policy": "free_public_universities",
+          "effects": {
+            "income_equality": 40,
+            "public_education": 35,
+            "welfare": 25,
+            "taxation": 30,
+            "economy": -20,
+            "average_income": 20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, President of the @@CAPITAL@@ Bankers' Clearinghouse",
+          "quote": "\"A signed loan is a sacred promise, not a suggestion! Reject every bailout, enforce strict wage garnishment on deadbeat borrowers, and teach teenagers not to borrow fifty thousand @@CURRENCYPLURAL@@ for a degree in interpretive basketry!\"",
+          "headline": "banks tighten wage garnishments on delinquent graduates after @@NAME@@ rejects student-debt relief",
+          "effects": {
+            "economy": 25,
+            "taxation": -15,
+            "law_enforcement": 15,
+            "income_equality": -35,
+            "compassion": -35,
+            "welfare": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Minister of Pragmatic Finance",
+          "quote": "\"Don't hand out blank checks—trade relief for public service! Forgive student loans in full for any graduate who spends five years teaching, nursing, or repairing bridges in underserved towns across @@REGION@@.\"",
+          "headline": "graduates flock to rural clinics and schools across @@REGION@@ to earn @@NAME@@'s service-based debt forgiveness",
+          "effects": {
+            "public_education": 25,
+            "public_healthcare": 25,
+            "compassion": 20,
+            "government_size": 20,
+            "taxation": 15,
+            "welfare": 15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Chair of the Bankruptcy Reform Caucus",
+          "quote": "\"Keep taxpayers off the hook, but restore graduates' full legal right to discharge predatory college loans in bankruptcy court—and make universities reimburse half the loss whenever their overpriced diplomas fail to pay off!\"",
+          "headline": "graduates gain bankruptcy relief from student loans while universities share the risk of worthless diplomas",
+          "effects": {
+            "civil_rights": 20,
+            "income_equality": 20,
+            "average_income": 15,
+            "public_education": -15,
+            "economy": -10,
+            "corruption": -20
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_303",
+      "origin": "classic_nationstates",
+      "title": "Finders, Keepers, and Marble Noses",
+      "category": "classic_ns_education_culture",
+      "tags": ["classic-ns", "museums", "heritage", "diplomacy"],
+      "summary": "A diplomatic tempest has parked itself on the grand marble steps of the @@NAME@@ National Museum after three neighboring states in @@REGION@@ demanded the return of priceless bronze deities, royal tapestries, and a suspiciously hefty carved stone @@ANIMAL@@ carted home during @@NAME@@'s swaggering nineteenth-century expeditions. Museum curators are clutching their velvet ropes in panic, warning that half the Antiquities Wing will shrink to empty plinths and apologetic plaques.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Director of the Restorative Heritage Coalition",
+          "quote": "\"Pack the wooden crates and ship every contested treasure home at @@NAME@@'s expense! True cultural prestige doesn't depend on hoarding somebody else's stolen temple roofs behind alarmed glass in @@CAPITAL@@!\"",
+          "headline": "@@NAME@@'s national museum repatriates contested antiquities to cheering neighbors across @@REGION@@",
+          "effects": {
+            "foreign_aid": 35,
+            "compassion": 35,
+            "inclusiveness": 25,
+            "pacifism": 20,
+            "patriotism": -30,
+            "culture": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chief Curator of the Imperial Gallery",
+          "quote": "\"Not a single marble toe leaves @@CAPITAL@@! Those relics would have crumbled into goat-pasture gravel without our climate-controlled vaults—keep every masterpiece on permanent display as proof of @@FULLNAME@@'s scholarly stewardship!\"",
+          "headline": "@@NAME@@ refuses all repatriation claims, keeping contested marble treasures locked inside @@CAPITAL@@'s vaults",
+          "effects": {
+            "patriotism": 40,
+            "culture": 30,
+            "foreign_aid": -30,
+            "pacifism": -20,
+            "inclusiveness": -25,
+            "compassion": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Head of Laser Archiving & Cultural Diplomacy",
+          "quote": "\"Return the original artifacts with grand diplomatic fanfare, while installing museum-grade laser-scanned replicas in @@CAPITAL@@ paired with refreshingly honest placards explaining exactly how they wound up here!\"",
+          "headline": "@@CAPITAL@@'s museum returns looted originals while displaying laser-scanned replicas and candid history plaques",
+          "effects": {
+            "scientific_advancement": 20,
+            "culture": 20,
+            "foreign_aid": 25,
+            "intelligence": 15,
+            "compassion": 20,
+            "taxation": 10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Undersecretary of Cultural Leases",
+          "quote": "\"Settle the row with smart diplomacy: recognize joint ownership, pay a generous annual exhibition fee in @@CURRENCYPLURAL@@, and rotate the statues on shared five-year tours between @@CAPITAL@@ and their ancestral homelands.\"",
+          "headline": "jointly owned ancient statues rotate on diplomatic exhibition tours between @@NAME@@ and @@REGION@@",
+          "effects": {
+            "culture": 25,
+            "foreign_aid": 20,
+            "economy": -10,
+            "inclusiveness": 20,
+            "government_size": 15,
+            "pacifism": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_304",
+      "origin": "classic_nationstates",
+      "title": "The Rusting Polygon of Civic Plaza",
+      "category": "classic_ns_education_culture",
+      "tags": ["classic-ns", "arts", "sculpture", "cities"],
+      "summary": "Commuters emerging from @@CAPITAL@@'s Central Station were ambushed this morning by 'Lament of the Inverted Spoon,' a forty-foot jagged monolith of rusted rebar and humming neon tubes commissioned with three million @@CURRENCYPLURAL@@ of public money. While art critics swoon over its 'searing interrogation of post-industrial dread,' furious citizens insist it resembles a collapsed scaffolding crane and are marching toward the plaza with angle grinders.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chair of the @@CAPITAL@@ Avant-Garde Biennale",
+          "quote": "\"Art is meant to jolt sleepwalking commuters out of beige complacency! Protect 'Lament of the Inverted Spoon,' expand generous state arts patronage, and commission ten even bolder sculptures for every town square in @@NAME@@!\"",
+          "headline": "state arts patronage floods @@NAME@@'s plazas with towering, divisive avant-garde sculptures",
+          "enacts_policy": "national_arts_patronage",
+          "effects": {
+            "culture": 40,
+            "ideological_radicality": 30,
+            "civil_rights": 15,
+            "taxation": 15,
+            "environmental_beauty": -20,
+            "patriotism": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Founder of the Common-Sense Taxpayers' Union",
+          "quote": "\"Haul that tetanus hazard to the scrapyard before lunch and cancel every single public art subsidy! If eccentric collectors crave giant rusted spoons, they can install them in their own backyards without billing @@POPULATION@@ taxpayers!\"",
+          "headline": "controversial civic monoliths are scrapped as @@NAME@@ ends all taxpayer subsidies for public art",
+          "enacts_policy": "market_only_culture",
+          "effects": {
+            "taxation": -20,
+            "environmental_beauty": 15,
+            "economy": 15,
+            "culture": -40,
+            "government_size": -15,
+            "safety": 15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, President of the Classical Symmetry Guild",
+          "quote": "\"Melt down the neon monstrosity and enact strict classical standards for all public monuments: dignified marble busts of @@LEADER@@, noble bronze @@ANIMALPLURAL@@, and soothing symmetrical fountains only!\"",
+          "headline": "classical aesthetic rules banish modern sculptures from @@NAME@@ in favor of marble statues and fountains",
+          "effects": {
+            "patriotism": 35,
+            "environmental_beauty": 30,
+            "authoritarianism": 20,
+            "culture": 15,
+            "civil_rights": -20,
+            "ideological_radicality": -25
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Municipal Parks Coordinator",
+          "quote": "\"Leave the rebar monolith standing, set out free buckets of bright enamel paint every Sunday, and let neighborhood kids and pranksters repaint it into @@CAPITAL@@'s favorite evolving civic eyesore!\"",
+          "headline": "commuters and schoolchildren gleefully repaint @@CAPITAL@@'s infamous rebar monolith every weekend",
+          "effects": {
+            "inclusiveness": 30,
+            "culture": 25,
+            "compassion": 15,
+            "environmental_beauty": -10,
+            "safety": -10,
+            "unforeseen_partying": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_305",
+      "origin": "classic_nationstates",
+      "title": "Curtain Call for Stage Heresy",
+      "category": "classic_ns_education_culture",
+      "tags": ["classic-ns", "theater", "religion", "free-speech"],
+      "summary": "Ticket scalpers are earning small fortunes outside @@CAPITAL@@'s Royal Playhouse, where a gleefully irreverent musical comedy depicts the ancient prophets of @@FAITH@@ running a real-estate pyramid scheme alongside a tap-dancing @@ANIMAL@@. Thousands of outraged believers have ringed the theater chanting hymns and demanding arrests, while civil libertarians warn that dropping the curtain will turn @@NAME@@ into a humorless theocracy.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Spokesperson for the Sacred Virtue Crusade",
+          "quote": "\"Mocking @@FAITH@@ on a velvet stage is not art, it's moral arson! Shut down the play tonight, prosecute the playwright for blasphemy, and establish a Puritan Morality Vice Squad to cleanse @@NAME@@'s theaters!\"",
+          "headline": "a stern morality vice squad shuts down blasphemous plays and vets stage scripts across @@NAME@@",
+          "enacts_policy": "strict_morality_vice_squad",
+          "effects": {
+            "religiousness": 45,
+            "authoritarianism": 40,
+            "civil_rights": -50,
+            "culture": -40,
+            "law_enforcement": 25,
+            "inclusiveness": -30
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Director of the Dramatists' Free Expression League",
+          "quote": "\"If a creed can't survive a cheeky tap-dance routine, it needs sturdier theology! Station constables outside to keep patrons safe and pass an airtight Free Press Shield protecting satire and theater from mob vetoes!\"",
+          "headline": "irreverent musical satire plays to packed houses under @@NAME@@'s absolute free-expression shield",
+          "enacts_policy": "free_press_shield",
+          "effects": {
+            "civil_rights": 45,
+            "culture": 35,
+            "political_freedom": 25,
+            "religiousness": -35,
+            "law_enforcement": 10,
+            "ideological_radicality": 20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Minister of Public Order and Delicate Sensibilities",
+          "quote": "\"Let the cast finish their sold-out run without jail cells, but strip the theater of any municipal subsidy and require giant adults-only content disclaimers across every playbill in @@CAPITAL@@.\"",
+          "headline": "blasphemous stage comedies remain legal in @@NAME@@ behind strict adults-only posters and zero state funding",
+          "effects": {
+            "safety": 15,
+            "religiousness": 10,
+            "culture": -10,
+            "civil_rights": -10,
+            "government_size": 10,
+            "retail": 10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Firebrand Chair of the Anti-Clerical Satire Club",
+          "quote": "\"Not only keep the curtain up—abolish every legal privilege enjoyed by clerical lobbyists, enact strict secularism across @@FULLNAME@@, and declare irreverent comedy a treasured national pastime!\"",
+          "headline": "strict secularism sweeps away clerical privileges in @@NAME@@ as irreverent stage satire thrives",
+          "enacts_policy": "strict_secularism",
+          "effects": {
+            "religiousness": -50,
+            "ideological_radicality": 35,
+            "culture": 25,
+            "inclusiveness": -15,
+            "civil_rights": 15,
+            "safety": -20
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_306",
+      "origin": "classic_nationstates",
+      "title": "Passing the Plate to Tax Auditors",
+      "category": "classic_ns_education_culture",
+      "tags": ["classic-ns", "religion", "taxation", "audits"],
+      "summary": "Treasury inspectors in @@CAPITAL@@ nearly spilled their tea after discovering that the gleaming Crystal Dome of Abundant Blessings—registered as a humble parish of @@FAITH@@—operates three luxury shopping arcades, a private jet hangar, and an upscale steakhouse entirely tax-free. Secular economists estimate @@NAME@@ forfeits billions of @@CURRENCYPLURAL@@ yearly to ecclesiastical shelters, while parish clergy warn that taxing churches will shutter vital neighborhood soup kitchens.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Commissioner of Revenue Equality",
+          "quote": "\"Render unto the Treasury what belongs to the Treasury! Enact strict secularism revoking blanket religious tax exemptions nationwide—cathedrals and megachurches can pay property and income taxes like every other landlord!\"",
+          "headline": "strict secular tax reforms strip megachurches and temples of tax-exempt status across @@NAME@@",
+          "enacts_policy": "strict_secularism",
+          "effects": {
+            "taxation": 30,
+            "religiousness": -45,
+            "income_equality": 25,
+            "economy": 15,
+            "welfare": -15,
+            "government_size": 15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Pastor-Chairman of the Crystal Dome Assembly",
+          "quote": "\"Those jets carry spiritual inspiration across @@REGION@@! Officially recognize @@FAITH@@ as @@NAME@@'s guiding state religion and forbid secular accountants from ever poking their clipboards inside a house of worship!\"",
+          "headline": "megachurch empires expand tax-free as @@FAITH@@ gains official state-religion protection in @@NAME@@",
+          "enacts_policy": "state_religion",
+          "effects": {
+            "religiousness": 45,
+            "corruption": 30,
+            "taxation": -20,
+            "income_equality": -30,
+            "retail": 15,
+            "civil_rights": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Chief Forensic Accountant of the Charity Commission",
+          "quote": "\"Separate the sacred from the strip mall! Tax megachurch boutiques, jets, and steakhouses at full commercial corporate rates, while preserving rock-solid tax exemptions for genuine sanctuaries, homeless shelters, and soup kitchens.\"",
+          "headline": "tax auditors hit megachurch side businesses while protecting genuine parish soup kitchens in @@NAME@@",
+          "effects": {
+            "corruption": -30,
+            "taxation": 15,
+            "compassion": 20,
+            "welfare": 15,
+            "government_size": 15,
+            "income_equality": 15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Fellow at the Libertarian Fiscal Institute",
+          "quote": "\"Don't punish churches for dodging a bloated tax code—extend the exact same tax-exempt privilege to secular charities, bowling leagues, and neighborhood co-ops so every community club keeps its own @@CURRENCYPLURAL@@!\"",
+          "headline": "secular clubs, bowling leagues, and churches alike enjoy sweeping tax exemptions across @@NAME@@",
+          "effects": {
+            "taxation": -35,
+            "civil_rights": 25,
+            "culture": 20,
+            "government_size": -25,
+            "economy": 15,
+            "corruption": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_307",
+      "origin": "classic_nationstates",
+      "title": "Zoning Permits for the Star-Chariot Commune",
+      "category": "classic_ns_education_culture",
+      "tags": ["classic-ns", "religion", "cults", "civil-rights"],
+      "summary": "Rural constables in @@REGION@@ are scratching their helmets over the Radiant Order of the Seventh Turnip, a charismatic sect that purchased four hundred acres, erected a gleaming tin-foil observatory, and persuaded two thousand followers to sign over their life savings ahead of an imminent celestial pickup. Frantic relatives are begging @@LEADER@@ to raid the compound, while civil-liberties attorneys note that yesterday's weird cult is tomorrow's tax-deductible cathedral.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Commander of the Anti-Cult Safety Directorate",
+          "quote": "\"Don't wait until they launch a homemade rocket! Require strict state licensing for every new religious sect, ban high-control communes, freeze suspicious group asset transfers, and send inspectors behind every tin-foil fence!\"",
+          "headline": "strict state cult-licensing boards police new religious sects and communes throughout @@NAME@@",
+          "effects": {
+            "safety": 35,
+            "law_enforcement": 30,
+            "authoritarianism": 35,
+            "civil_rights": -45,
+            "religiousness": -20,
+            "government_size": 25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Counsel for the Absolute Freedom of Conscience League",
+          "quote": "\"Grown @@DEMONYMPLURAL@@ have a sacred right to wear silver tunics, cultivate ceremonial turnips, and wait for space chariots! Keep the police off private property unless somebody is actually detained against their will.\"",
+          "headline": "eccentric spiritual communes and tin-foil observatories flourish unchecked across rural @@NAME@@",
+          "effects": {
+            "civil_rights": 40,
+            "religiousness": 25,
+            "ideological_radicality": 30,
+            "safety": -25,
+            "ignorance": 20,
+            "crime": 15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Minister of Child Welfare and Civic Mediation",
+          "quote": "\"Leave weird theology alone, but enforce ordinary law with zero loopholes: verify children attend school, audit financial fraud, inspect fire exits, and park a friendly, voluntary exit-counseling van right outside their driveway.\"",
+          "headline": "ordinary labor, schooling, and fraud inspections keep @@NAME@@'s eccentric communes in check without banning beliefs",
+          "effects": {
+            "safety": 25,
+            "compassion": 30,
+            "law_enforcement": 15,
+            "public_education": 15,
+            "civil_rights": 10,
+            "government_size": 15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Director of Eccentric Rural Tourism",
+          "quote": "\"Grant the commune full zoning permits on one hilarious condition: they open a weekend roadside gift shop selling gleaming tin-foil hats and artisanal turnip cider to busloads of delighted day-trippers from @@CAPITAL@@!\"",
+          "headline": "tin-foil hats and turnip cider turn rural cult compounds into booming weekend tourist traps in @@NAME@@",
+          "effects": {
+            "retail": 30,
+            "economy": 20,
+            "culture": 15,
+            "agriculture": 15,
+            "safety": -15,
+            "ignorance": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_308",
+      "origin": "classic_nationstates",
+      "title": "Lost in Diplomatic Translation",
+      "category": "classic_ns_education_culture",
+      "tags": ["classic-ns", "education", "languages", "culture"],
+      "summary": "A trade delegation from @@NAME@@ returned blushing furiously from a regional summit after a mangled banquet toast accidentally offered to trade @@CAPITAL@@'s main harbor for twelve crates of pickled radishes. Education reformers warn that @@DEMONYMPLURAL@@ lag embarrassingly behind their multilingual neighbors in @@REGION@@, while traditionalists insist @@NAME@@'s proud native tongue is plenty good enough for anyone worth bargaining with.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Minister of International Baccalaureate Affairs",
+          "quote": "\"Speaking one language in a connected world is like hopping on one foot! Make fluency in two foreign languages mandatory for high-school graduation and fund immersion kindergartens and student exchanges across @@REGION@@!\"",
+          "headline": "mandatory trilingual schooling turns @@NAME@@'s students into fluent international diplomats",
+          "effects": {
+            "intelligence": 35,
+            "public_education": 30,
+            "inclusiveness": 30,
+            "economy": 20,
+            "taxation": 15,
+            "patriotism": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, President of the National Linguistic Purity Academy",
+          "quote": "\"Foreign idioms corrode the soul of @@FULLNAME@@! Keep schools dedicated to our glorious mother tongue under a proud patriotic curriculum, ban foreign loanwords on street signs, and let rivals learn to speak @@DEMONYM@@!\"",
+          "headline": "patriotic schooling and anti-loanword laws defend @@NAME@@'s native tongue against foreign phrases",
+          "enacts_policy": "mandatory_civic_propaganda",
+          "effects": {
+            "patriotism": 45,
+            "ignorance": 25,
+            "inclusiveness": -35,
+            "economy": -20,
+            "authoritarianism": 20,
+            "book_publishing": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Chief Technologist at Babel-Ear Laboratories",
+          "quote": "\"Why torture teenagers with irregular verbs for six years when silicon does it in milliseconds? Subsidize universal real-time translation earpieces for every citizen and pour classroom hours into robotics and @@MAJORINDUSTRY@@!\"",
+          "headline": "state-subsidized translation earpieces replace foreign-language classes across @@NAME@@",
+          "effects": {
+            "information_technology": 40,
+            "scientific_advancement": 25,
+            "economy": 20,
+            "culture": -25,
+            "intelligence": -10,
+            "business_subsidization": 15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Chair of the Voluntary Polyglot Guild",
+          "quote": "\"Curiosity beats coercion every time! Fund free elective language clubs, evening adult classes, and subtitled foreign cinema festivals without turning grammar exams into a graduation guillotine.\"",
+          "headline": "free community language clubs and subtitled cinema festivals foster voluntary multilingualism in @@NAME@@",
+          "effects": {
+            "public_education": 20,
+            "culture": 25,
+            "inclusiveness": 20,
+            "civil_rights": 15,
+            "taxation": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_309",
+      "origin": "classic_nationstates",
+      "title": "The Great Backpacks Bonfire",
+      "category": "classic_ns_education_culture",
+      "tags": ["classic-ns", "education", "homework", "families"],
+      "summary": "A mutiny has swept @@NAME@@'s dining tables after pediatricians revealed the typical nine-year-old hauls a satchel heavier than an adult @@ANIMAL@@ and stays awake until midnight gluing papier-mâché volcanoes while weeping parents relearn fractions. Bleary-eyed families are marching on Parliament demanding a total ban on homework, while stern headmasters warn that unstructured evenings will spawn a generation of illiterate layabouts.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chair of the Childhood Liberation League",
+          "quote": "\"Outlaw mandatory homework for every primary and middle-school pupil! Once the afternoon bell rings, children belong on playgrounds, at music lessons, and around family dinner tables—not chained to worksheets at ten o'clock!\"",
+          "headline": "mandatory homework is outlawed nationwide, emptying backpacks and filling playgrounds across @@NAME@@",
+          "effects": {
+            "health": 35,
+            "compassion": 35,
+            "culture": 20,
+            "public_education": 15,
+            "intelligence": -15,
+            "economic_output": -10
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Headmaster of Ironclad Preparatory Academy",
+          "quote": "\"Ban homework?! Ridiculous—double it! Nightly arithmetic marathons and rigorous weekend essays forge the steel discipline @@NAME@@ needs to outpace every coddled competitor in @@REGION@@!\"",
+          "headline": "doubled nightly homework loads fuel grueling study marathons and rising caffeine sales among @@NAME@@'s youth",
+          "effects": {
+            "intelligence": 30,
+            "economic_output": 20,
+            "health": -35,
+            "compassion": -30,
+            "culture": -20,
+            "authoritarianism": 15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Minister of Extended Schooling",
+          "quote": "\"Abolish take-home chores, but add ninety funded minutes of supervised study hall, free tutors, and quiet libraries to the school day—so every child finishes work evenly whether their parents hold doctorates or work double shifts.\"",
+          "headline": "supervised afternoon study halls replace take-home worksheets across @@NAME@@'s public schools",
+          "effects": {
+            "income_equality": 35,
+            "public_education": 35,
+            "welfare": 20,
+            "taxation": 20,
+            "government_size": 20,
+            "health": 10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Spokesperson for the Decentralized Schools Caucus",
+          "quote": "\"Keep Parliament's clumsy fingers off fourth-grade worksheets! Let individual teachers and neighborhood principals assign as much—or as little—homework as their students actually need.\"",
+          "headline": "local teachers retain full control over nightly homework loads after lawmakers stay out of worksheet wars in @@NAME@@",
+          "effects": {
+            "government_size": -15,
+            "civil_rights": 15,
+            "political_freedom": 10,
+            "nothing_ever_happens_index": 25,
+            "public_education": -10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_310",
+      "origin": "classic_nationstates",
+      "title": "Zoom Lenses in the Ministerial Hedges",
+      "category": "classic_ns_education_culture",
+      "tags": ["classic-ns", "media", "tabloids", "privacy"],
+      "summary": "Gossip sheets in @@CAPITAL@@ have shattered sales records after paparazzi camouflaged inside ornamental boxwoods photographed the Deputy Finance Minister sneaking out of a karaoke tavern wearing sequined swim flippers at three in the morning. Humiliated cabinet officials and pop singers are demanding ferocious anti-paparazzi bans, while grinning tabloid barons insist voters have a sacred right to inspect their rulers' late-night footwear.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Deputy Finance Minister (wearing dark sunglasses)",
+          "quote": "\"This isn't news, it's state-destabilizing voyeurism! Empower a strict State Censorship Board to fine, raid, and shutter any tabloid printing unauthorized photographs or embarrassing gossip about public leaders!\"",
+          "headline": "state censors raid gossip tabloids across @@CAPITAL@@ to shield cabinet officials from unflattering photos",
+          "enacts_policy": "state_media_censorship",
+          "effects": {
+            "authoritarianism": 45,
+            "civil_rights": -45,
+            "political_freedom": -40,
+            "corruption": 30,
+            "book_publishing": -20,
+            "law_enforcement": 20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Editor of The Daily Whisper",
+          "quote": "\"Hands off our telephoto lenses! Enact an absolute Free Press Shield protecting reporters, photographers, and satirists in every public street—if ministers hate seeing sequined flippers on page one, they can stick to sensible loafers!\"",
+          "headline": "unfettered tabloids and paparazzi stalk @@CAPITAL@@'s nightlife under @@NAME@@'s absolute press shield",
+          "enacts_policy": "free_press_shield",
+          "effects": {
+            "civil_rights": 40,
+            "political_freedom": 30,
+            "retail": 20,
+            "corruption": -20,
+            "culture": -15,
+            "safety": -10
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Civil Privacy Jurist",
+          "quote": "\"Draw a crisp legal boundary between journalism and stalking: outlaw peeking through bedroom windows, chasing cars, or photographing politicians' children, while leaving legitimate public-interest reporting completely untouched.\"",
+          "headline": "strict anti-stalking rules curb invasive paparazzi in @@NAME@@ while leaving public-interest journalism intact",
+          "effects": {
+            "civil_rights": 30,
+            "safety": 25,
+            "compassion": 20,
+            "law_enforcement": 15,
+            "political_freedom": 10,
+            "retail": -10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Director of Fiscal Irony",
+          "quote": "\"Let the gossip rags print every blurry karaoke photo they please—just slap a fifty-percent 'Scandal Windfall Tax' on celebrity tabloid profits and funnel every @@CURRENCY@@ straight into dry investigative policy reporting!\"",
+          "headline": "steep celebrity-gossip taxes bankroll serious investigative desks across @@NAME@@",
+          "effects": {
+            "taxation": 20,
+            "intelligence": 20,
+            "culture": 15,
+            "retail": -15,
+            "government_size": 15,
+            "corruption": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_311",
+      "origin": "classic_nationstates",
+      "title": "Spray Cans Along the Overpass",
+      "category": "classic_ns_education_culture",
+      "tags": ["classic-ns", "arts", "graffiti", "cities"],
+      "summary": "Between midnight and dawn, a masked collective calling itself the Neon Vandals transformed forty concrete highway pillars in @@CAPITAL@@ into dazzling surrealist murals of winged @@ANIMALPLURAL@@ and geometric mazes. Half the city is snapping tourist photos and hailing a grassroots renaissance, while shopkeepers and transit engineers fume that aerosol anarchy is turning @@NAME@@'s neat concrete into a lawless eyesore.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Founder of the Free Walls Urban Collective",
+          "quote": "\"Concrete was begging for color! Designate legal graffiti and street-art zones across every highway overpass, alley, and municipal wall—hand out free primer paint and turn @@CAPITAL@@ into the world's boldest open-air gallery!\"",
+          "headline": "legalized street-graffiti zones transform @@NAME@@'s gray overpasses into sprawling open-air galleries",
+          "effects": {
+            "culture": 45,
+            "inclusiveness": 25,
+            "civil_rights": 25,
+            "environmental_beauty": 15,
+            "law_enforcement": -15,
+            "retail": 10
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chief Constable of the Clean Streets Division",
+          "quote": "\"Art with a spray can on someone else's wall is still vandalism! Launch a zero-tolerance graffiti crackdown with heavy fines in @@CURRENCYPLURAL@@, mandatory paint-scrubbing squads, and strict ID registries for every aerosol nozzle sold!\"",
+          "headline": "anti-graffiti squads and spray-paint ID checks scrub every mural off @@NAME@@'s concrete",
+          "effects": {
+            "law_enforcement": 35,
+            "safety": 20,
+            "crime": -25,
+            "authoritarianism": 20,
+            "culture": -35,
+            "civil_rights": -25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Municipal Arts Commissioner",
+          "quote": "\"Keep unauthorized tags off private storefronts, but put the best street painters on the public payroll! Expand state arts patronage to commission breathtaking official murals along train stations, bridges, and civic plazas.\"",
+          "headline": "state-commissioned street muralists brighten @@NAME@@'s bridges and transit hubs under public arts grants",
+          "enacts_policy": "national_arts_patronage",
+          "effects": {
+            "culture": 35,
+            "environmental_beauty": 30,
+            "government_size": 15,
+            "taxation": 15,
+            "crime": -15,
+            "average_income": 10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, President of the Outdoor Advertising Syndicate",
+          "quote": "\"Why hand priceless downtown visibility to unpaid aerosol anarchists? Lease every highway pillar and subway corridor to commercial billboard networks and let soda jingles pay for @@NAME@@'s road maintenance!\"",
+          "headline": "towering commercial billboards replace street murals along @@NAME@@'s highways to fund road repairs",
+          "effects": {
+            "economy": 25,
+            "retail": 30,
+            "taxation": -15,
+            "environmental_beauty": -35,
+            "culture": -25,
+            "business_subsidization": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_312",
+      "origin": "classic_nationstates",
+      "title": "Stop the Presses in Small-Town @@NAME@@",
+      "category": "classic_ns_education_culture",
+      "tags": ["classic-ns", "media", "newspapers", "journalism"],
+      "summary": "Dozens of century-old regional newspapers across @@NAME@@ are shuttering their linotypes as classified ad revenue dries up, leaving county councils, zoning committees, and school treasurers entirely unwatched. Civic watchdogs warn that backroom graft explodes the week the last local reporter packs up their desk, while fiscal hawks insist Parliament has no duty to subsidize ink-stained dinosaurs.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, President of the Community Journalists' Guild",
+          "quote": "\"Local reporting is civic plumbing, not a luxury! Fold independent county papers and rural radio desks into a generously funded public media network guarded by an ironclad editorial trust!\"",
+          "headline": "taxpayer-funded public media grants rescue independent county newspapers and rural desks across @@NAME@@",
+          "enacts_policy": "state_public_broadcaster",
+          "effects": {
+            "political_freedom": 30,
+            "corruption": -35,
+            "book_publishing": 30,
+            "taxation": 20,
+            "government_size": 20,
+            "intelligence": 15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chief Executive of ClickStream Media Group",
+          "quote": "\"Nobody cried for buggy-whip makers! Refuse every newspaper bailout and embrace purely commercial media—let national ad chains, viral talk networks, and automated local-news feeds serve audiences who actually click!\"",
+          "headline": "historic small-town newspapers fold across @@NAME@@ as purely commercial click-driven networks take over",
+          "enacts_policy": "commercial_media_free_for_all",
+          "effects": {
+            "economy": 20,
+            "information_technology": 20,
+            "taxation": -15,
+            "corruption": 25,
+            "book_publishing": -35,
+            "ignorance": 25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Chair of the Civic News Voucher Coalition",
+          "quote": "\"Don't let ministers choose which reporters survive! Mail every adult @@DEMONYM@@ a yearly fifty-@@CURRENCY@@ 'Local News Voucher' they can direct to whichever neighborhood paper, newsletter, or watchdog blog they trust most!\"",
+          "headline": "citizen news vouchers spark a grassroots revival of neighborhood papers and investigative blogs across @@NAME@@",
+          "effects": {
+            "political_freedom": 35,
+            "civil_rights": 25,
+            "book_publishing": 25,
+            "corruption": -25,
+            "taxation": 15,
+            "culture": 15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Minister of Municipal Efficiency",
+          "quote": "\"Replace failing county broadsheets with a crisp, official government bulletin portal publishing town-council minutes, bridge repairs, and tax deadlines straight from City Hall—no snarky op-ed columnists required!\"",
+          "headline": "official city-hall bulletin portals replace defunct local newspapers across @@NAME@@'s counties",
+          "effects": {
+            "government_size": 20,
+            "authoritarianism": 20,
+            "information_technology": 15,
+            "political_freedom": -20,
+            "corruption": 15,
+            "book_publishing": -20
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_313",
+      "origin": "classic_nationstates",
+      "title": "Wrecking Ball at the Velvet Palace",
+      "category": "classic_ns_education_culture",
+      "tags": ["classic-ns", "arts", "architecture", "housing"],
+      "summary": "Bulldozers are idling outside the Grand Velvet Palace, a 140-year-old gilt-trimmed vaudeville theater in downtown @@CAPITAL@@ whose leaking chandelier has kept seats empty for years and whose owner just sold the corner lot to a skyscraper developer. Preservationists have chained themselves to the brass ticket booth clutching faded playbills, while housing activists note that two hundred families could live where one crumbling balcony gathers cobwebs.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, President of the Architectural Preservation Society",
+          "quote": "\"Tear down our heritage and @@CAPITAL@@ becomes a soulless glass box! Empower local preservation boards with sweeping historic-character vetoes to block any demolition threatening classic theaters, facades, or treasured neighborhood landmarks!\"",
+          "headline": "sweeping historic-character vetoes freeze demolitions and guard vintage theaters across @@NAME@@",
+          "enacts_policy": "historic_character_veto",
+          "effects": {
+            "culture": 35,
+            "environmental_beauty": 25,
+            "patriotism": 15,
+            "economy": -25,
+            "income_equality": -20,
+            "government_size": 20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Spokesperson for the Build-Now Urbanist Front",
+          "quote": "\"Cities are homes for living @@DEMONYMPLURAL@@, not museums trapped in amber! Swing the wrecking ball, abolish discretionary preservation vetoes, and legalize forty-story apartment towers by right across every transit corridor!\"",
+          "headline": "by-right forty-story upzoning clears crumbling theaters to build abundant urban housing across @@NAME@@",
+          "enacts_policy": "yimby_abundance_upzoning",
+          "effects": {
+            "economy": 35,
+            "income_equality": 25,
+            "average_income": 20,
+            "culture": -30,
+            "environmental_beauty": -20,
+            "group_house_density": 30
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Minister of Cultural Landmarks",
+          "quote": "\"Save the chandeliers AND put them to work! Buy the Velvet Palace into public ownership under generous state arts patronage, patch the roof, and run affordable neighborhood theater, film nights, and youth recitals year-round!\"",
+          "headline": "publicly restored historic theaters host affordable concerts and community plays across @@NAME@@",
+          "enacts_policy": "national_arts_patronage",
+          "effects": {
+            "culture": 45,
+            "compassion": 20,
+            "taxation": 20,
+            "government_size": 20,
+            "inclusiveness": 20,
+            "economy": -10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Chief Municipal Urban Architect",
+          "quote": "\"Why choose between art and apartments? Require the developer to restore and reopen the historic velvet auditorium on the ground floors while building forty sunlit stories of new housing straight above its roof!\"",
+          "headline": "high-rise apartments soar above restored historic theater lobbies in @@CAPITAL@@'s bold architectural compromise",
+          "effects": {
+            "culture": 25,
+            "economy": 25,
+            "environmental_beauty": 15,
+            "income_equality": 15,
+            "scientific_advancement": 10,
+            "government_size": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_314",
+      "origin": "classic_nationstates",
+      "title": "Scales, Sonatas, and Squeaky Recorders",
+      "category": "classic_ns_education_culture",
+      "tags": ["classic-ns", "education", "music", "arts"],
+      "summary": "A coalition of symphony conductors, watercolorists, and deeply invested plastic-recorder manufacturers has petitioned Parliament to mandate two full daily hours of music and conservatory arts in every school across @@NAME@@. Economists fret that swapping coding labs and shop class for cello etudes will slow @@MAJORINDUSTRY@@ output, while neuroscientists swear Mozart builds sharper mathematicians.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Maestro of the @@CAPITAL@@ Philharmonic",
+          "quote": "\"Put a violin, trumpet, or charcoal stick in every child's hand from kindergarten to graduation! Mandatory daily conservatory hours will lift @@NAME@@ into a golden age of harmony, focus, and artistic grace!\"",
+          "headline": "mandatory daily music and arts conservatory hours turn @@NAME@@'s schools into bustling symphonies",
+          "effects": {
+            "culture": 50,
+            "public_education": 25,
+            "intelligence": 20,
+            "compassion": 15,
+            "taxation": 20,
+            "economic_output": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Minister of Industrial Competitiveness",
+          "quote": "\"Squeaky recorders don't balance trade deficits! Drop mandatory arts and music periods from core schooling and devote every funded classroom minute to engineering, coding, and marketable @@MAJORINDUSTRY@@ skills.\"",
+          "headline": "schools across @@NAME@@ scrap mandatory music and art classes in favor of intensive technical drills",
+          "effects": {
+            "economic_output": 30,
+            "manufacturing": 25,
+            "information_technology": 20,
+            "culture": -45,
+            "compassion": -20,
+            "taxation": -10
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Director of Public Youth Conservatories",
+          "quote": "\"Keep core classroom arts balanced, but open free neighborhood after-school conservatories and instrument lending libraries so any kid—rich or poor—can master the cello or oil painting without forcing tone-deaf classmates to suffer!\"",
+          "headline": "free neighborhood conservatories and instrument lending libraries nurture young artists across @@NAME@@",
+          "effects": {
+            "culture": 30,
+            "income_equality": 25,
+            "public_education": 20,
+            "compassion": 20,
+            "taxation": 15,
+            "inclusiveness": 20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, President of the National Folk Heritage Guild",
+          "quote": "\"Mandate daily music and craft hours—but limit the curriculum strictly to traditional @@DEMONYM@@ folk ballads, ceremonial marching drums, and artisanal basket-weaving so our ancestral songs never go silent!\"",
+          "headline": "compulsory school folk-music and craft hours revive ancestral @@DEMONYM@@ ballads and basket weaving",
+          "effects": {
+            "patriotism": 35,
+            "culture": 25,
+            "basket_weaving": 25,
+            "inclusiveness": -20,
+            "ideological_radicality": -15,
+            "scientific_advancement": -10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_315",
+      "origin": "classic_nationstates",
+      "title": "Who Wrote Chapter Four?",
+      "category": "classic_ns_education_culture",
+      "tags": ["classic-ns", "education", "history", "textbooks"],
+      "summary": "A chair nearly went flying across the National Textbook Commission after historians submitted a revised eighth-grade history volume acknowledging that @@NAME@@'s beloved Founder-General actually lost the Battle of Muddy Creek and owed half of @@CAPITAL@@ unpaid poker debts. Patriotic clubs accuse the authors of poisoning young minds with cynical revisionism, while scholars retort that sanitized fairy tales belong in nurseries, not history exams.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chief Archivist of the Historical Association",
+          "quote": "\"Print the unvarnished, peer-reviewed history—gambling IOUs and all! Enact an Academic Freedom Charter guaranteeing that independent historians, never red-faced cabinet ministers, write @@NAME@@'s textbooks!\"",
+          "headline": "candid, peer-reviewed history textbooks flourish under @@NAME@@'s academic freedom charter",
+          "enacts_policy": "academic_freedom_charter",
+          "effects": {
+            "intelligence": 40,
+            "public_education": 30,
+            "civil_rights": 30,
+            "ignorance": -35,
+            "patriotism": -25,
+            "authoritarianism": -25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chair of the Glorious Annals Committee",
+          "quote": "\"Shred those defeatist manuscripts! Enforce a Mandatory Patriotic Curriculum ensuring every textbook celebrates @@FULLNAME@@'s unbroken heroism so young @@DEMONYMPLURAL@@ graduate proud to salute our banners!\"",
+          "headline": "sanitized patriotic textbooks erase embarrassing defeats from @@NAME@@'s school history shelves",
+          "enacts_policy": "mandatory_civic_propaganda",
+          "effects": {
+            "patriotism": 50,
+            "ignorance": 40,
+            "authoritarianism": 35,
+            "intelligence": -30,
+            "civil_rights": -30,
+            "book_publishing": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Chair of the Evidence-Based Pedagogy Panel",
+          "quote": "\"Print both accounts side by side alongside original letters from Muddy Creek, and grade students on how sharply they weigh conflicting historical sources instead of memorizing anyone's official myth!\"",
+          "headline": "students across @@NAME@@ debate primary-source archives and competing historical accounts in class",
+          "effects": {
+            "intelligence": 35,
+            "public_education": 25,
+            "inclusiveness": 20,
+            "book_publishing": 20,
+            "epistemic_calibration": 25,
+            "taxation": 10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Spokesperson for the Free-Market Publishing Association",
+          "quote": "\"Get Parliament out of the textbook business altogether! Abolish state-mandated editions, let private publishers print whatever history sells best, and let individual schools shop the open bookstore shelves!\"",
+          "headline": "deregulated textbook publishers compete wildly with radically different versions of @@NAME@@'s past",
+          "effects": {
+            "book_publishing": 35,
+            "economy": 15,
+            "government_size": -20,
+            "ignorance": 20,
+            "ideological_radicality": 20,
+            "public_education": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_316",
+      "origin": "classic_nationstates",
+      "title": "Loops, Slants, and Fountain-Pen Fury",
+      "category": "classic_ns_education_culture",
+      "tags": ["classic-ns", "education", "handwriting", "technology"],
+      "summary": "Outraged grandparents have buried Parliament's mailroom under immaculately slanting ink letters after the Education Board proposed dropping cursive handwriting from primary schools in favor of touch-typing and introductory coding. Calligraphers warn that within a decade no @@DEMONYM@@ under twenty will be able to decipher @@FULLNAME@@'s original Constitution—or sign a holiday card without printing in jagged block capitals.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Director of Digital Literacy",
+          "quote": "\"Quill pens had a lovely run, but the twenty-first century runs on keyboards! Drop mandatory cursive drills nationwide and invest those hours in rapid touch-typing, coding fluency, and digital data literacy!\"",
+          "headline": "primary schools across @@NAME@@ drop cursive handwriting in favor of touch-typing and coding",
+          "effects": {
+            "information_technology": 40,
+            "economic_output": 20,
+            "scientific_advancement": 20,
+            "culture": -25,
+            "book_publishing": -15,
+            "patriotism": -10
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Grandmaster of the @@DEMONYM@@ Penmanship Society",
+          "quote": "\"Handwriting wires the brain and links us to our ancestors! Keep cursive strictly compulsory, issue every first-grader a proper fountain pen, and require neatly looped handwritten essays on national final exams!\"",
+          "headline": "fountain-pen drills and compulsory cursive essays defend classical penmanship in @@NAME@@'s schools",
+          "effects": {
+            "culture": 35,
+            "book_publishing": 20,
+            "patriotism": 20,
+            "public_education": 15,
+            "information_technology": -25,
+            "economic_output": -10
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Pragmatic Curriculum Coordinator",
+          "quote": "\"Stop treating penmanship like a holy war! Make brisk block handwriting and touch-typing core skills, offer cursive calligraphy as a cheerful art elective, and publish a crisp readable transcript of the Constitution online.\"",
+          "headline": "@@NAME@@'s classrooms pair core touch-typing with optional calligraphy electives and digitized archives",
+          "effects": {
+            "public_education": 25,
+            "information_technology": 20,
+            "intelligence": 15,
+            "culture": 10,
+            "government_size": -10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_317",
+      "origin": "classic_nationstates",
+      "title": "Lifetime Chairs in the Faculty Lounge",
+      "category": "classic_ns_education_culture",
+      "tags": ["classic-ns", "education", "universities", "tenure"],
+      "summary": "Furious undergraduates and university trustees have formed an unlikely alliance after a campus newspaper revealed a tenured professor in @@CAPITAL@@ hasn't revised his lecture notes since 1987 and spends office hours snoring beneath a marble bust. Efficiency hawks want Parliament to abolish lifetime academic tenure altogether, while alarmed scholars warn that without job security, the first researcher who angers a billionaire donor or @@LEADER@@ will be sacked by teatime.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, President of the University Scholars' Senate",
+          "quote": "\"A handful of eccentric nappers is a bargain price for fearless inquiry! Shield lifetime academic tenure inside an airtight Academic Freedom Charter so scientists and philosophers never have to flatter politicians to keep their labs!\"",
+          "headline": "lifetime academic tenure is constitutionally shielded under @@NAME@@'s academic freedom charter",
+          "enacts_policy": "academic_freedom_charter",
+          "effects": {
+            "intelligence": 30,
+            "scientific_advancement": 25,
+            "civil_rights": 30,
+            "political_freedom": 20,
+            "economic_output": -15,
+            "government_size": 10
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chair of the Higher-Education Efficiency Board",
+          "quote": "\"Nobody else in @@NAME@@ gets a guaranteed lifetime paycheck for recycling forty-year-old slides! Abolish academic tenure across all public universities and switch faculty to renewable three-year performance contracts!\"",
+          "headline": "academic tenure is abolished across @@NAME@@ as professors hustle to survive three-year performance reviews",
+          "effects": {
+            "economic_output": 25,
+            "business_subsidization": 15,
+            "government_size": -20,
+            "intelligence": -20,
+            "civil_rights": -25,
+            "income_equality": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Organizer for the Adjuncts' Solidarity Federation",
+          "quote": "\"The real scandal isn't tenured veterans—it's universities paying poverty-wage adjuncts to teach eighty percent of courses! Convert adjunct lecturers into salaried, tenure-track faculty with strong union protections!\"",
+          "headline": "poverty-wage adjunct positions are converted into secure salaried professorships across @@NAME@@",
+          "effects": {
+            "income_equality": 35,
+            "public_education": 30,
+            "average_income": 20,
+            "taxation": 20,
+            "economy": -15,
+            "welfare": 15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Dean of Independent Peer Audits",
+          "quote": "\"Keep ironclad bans on firing scholars for unpopular views, but institute strict five-year blind peer reviews of actual teaching and research—protect brilliant iconoclasts while nudging chronic sleepers into polite retirement.\"",
+          "headline": "five-year blind peer audits keep tenured scholars sharp without inviting political firings in @@NAME@@",
+          "effects": {
+            "public_education": 30,
+            "intelligence": 25,
+            "scientific_advancement": 25,
+            "corruption": -20,
+            "government_size": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_318",
+      "origin": "classic_nationstates",
+      "title": "Tater Tots vs. Steamed Kale",
+      "category": "classic_ns_education_culture",
+      "tags": ["classic-ns", "education", "food", "health"],
+      "summary": "Cafeteria riots—and a brisk black market in smuggled cheese puffs behind the gymnasium bleachers—have erupted across @@NAME@@ after the Ministry of Health swapped school pizza slices and crispy fries for unsalted steamed kale and tepid lentils. Pediatricians celebrate falling childhood cholesterol, while exasperated parents report hungry kids coming home trading algebra answers for contraband brownies.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chief Nutritionist of the Green Plate Crusade",
+          "quote": "\"Hold the nutritional line and go all the way! Ban meat, deep fryers, and greasy junk food not only in school lunchrooms but nationwide—compulsory vegetarianism will forge a lean, compassionate, eco-friendly @@NAME@@!\"",
+          "headline": "compulsory vegetarianism clears meat from school cafeterias and dinner tables across @@NAME@@",
+          "enacts_policy": "mandatory_vegetarianism",
+          "effects": {
+            "health": 40,
+            "eco_friendliness": 40,
+            "lifespan": 20,
+            "agriculture": -25,
+            "civil_rights": -25,
+            "black_market": 25,
+            "pizza_delivery": -30
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Lobbyist for the @@DEMONYM@@ Ranchers & Pizzerias Syndicate",
+          "quote": "\"Growing youngsters need hearty protein and joy, not soggy twigs! Roll out generous carnivore subsidies, restore cheesy pizza Fridays, and stock every school grill and steakhouse across @@FULLNAME@@ with sizzling domestic beef!\"",
+          "headline": "state carnivore subsidies pack @@NAME@@'s school lunch trays with sizzling burgers and extra-cheese pizza",
+          "enacts_policy": "carnivore_subsidies",
+          "effects": {
+            "agriculture": 35,
+            "pizza_delivery": 35,
+            "cheese_exports": 25,
+            "business_subsidization": 20,
+            "health": -35,
+            "eco_friendliness": -30,
+            "lifespan": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Head Chef of the Culinary School Lunch Guild",
+          "quote": "\"Kids don't hate healthy food—they hate joyless boiled cafeteria mush! Hire trained school cooks to serve delicious, freshly seasoned farm-to-tray hot lunches completely free for every pupil in @@NAME@@!\"",
+          "headline": "trained cafeteria chefs serve free, farm-fresh hot meals across @@NAME@@'s public schools",
+          "effects": {
+            "health": 35,
+            "public_education": 20,
+            "income_equality": 30,
+            "agriculture": 20,
+            "compassion": 25,
+            "taxation": 25
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Founder of SnackWave Vending Solutions",
+          "quote": "\"Get the state out of lunch-packing altogether! Close government cafeterias, let families pack their own brown bags, and allow commercial snack kiosks and fast-food stalls to compete openly inside school hallways.\"",
+          "headline": "commercial snack kiosks and fast-food counters replace state cafeterias across @@NAME@@'s schools",
+          "effects": {
+            "retail": 30,
+            "economy": 20,
+            "taxation": -15,
+            "government_size": -20,
+            "health": -25,
+            "income_equality": -30
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_319",
+      "origin": "classic_nationstates",
+      "title": "Rhyme, Rhythm, and Royal Embarrassment",
+      "category": "classic_ns_education_culture",
+      "tags": ["classic-ns", "arts", "literature", "scandal"],
+      "summary": "Polite salons in @@CAPITAL@@ are clutching their teacups after @@NAME@@'s newly installed National Poet Laureate turned the solemn Opening of Parliament ode into a blistering, foul-mouthed twelve-minute slam poem roasting @@LEADER@@'s haircut, lampooning tax collectors, and praising clandestine tavern affairs. Incensed senators want the laurel wreath stripped by sundown, while teenagers who never touched a verse anthology have catapulted the laureate's chapbook to number one nationwide.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chair of the Literary Lions Society",
+          "quote": "\"A fearless poet who makes pompous lawmakers squirm is worth twice the stipend! Keep the laureate on the podium and enshrine an absolute Free Press Shield so barbed verse never bows to bruised egos!\"",
+          "headline": "irreverent slam poetry rules the bestseller lists as @@NAME@@ protects its scandal-ridden Poet Laureate",
+          "enacts_policy": "free_press_shield",
+          "effects": {
+            "culture": 45,
+            "book_publishing": 35,
+            "civil_rights": 35,
+            "political_freedom": 20,
+            "patriotism": -15,
+            "authoritarianism": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Grand Marshal of National Decorum",
+          "quote": "\"That wasn't literature, it was public vandalism in iambic pentameter! Revoke the laurel wreath, demand a televised apology, and mandate that every official ceremonial poem be pre-approved for dignified patriotic reverence.\"",
+          "headline": "@@NAME@@'s fiery Poet Laureate is stripped of office as censors pre-screen official ceremonial verse",
+          "effects": {
+            "patriotism": 40,
+            "authoritarianism": 35,
+            "civil_rights": -40,
+            "culture": -30,
+            "book_publishing": -20,
+            "law_enforcement": 15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Chief Auditor of the Taxpayers' League",
+          "quote": "\"Why on earth is Parliament paying a salaried court rhymer in the first place?! Abolish the Poet Laureate post and terminate all public arts subsidies—if poets want applause, they can pass a hat in a coffeehouse!\"",
+          "headline": "the Poet Laureate post is abolished alongside all public arts subsidies across @@NAME@@",
+          "enacts_policy": "market_only_culture",
+          "effects": {
+            "taxation": -15,
+            "government_size": -20,
+            "economy": 10,
+            "culture": -35,
+            "book_publishing": -20,
+            "ideological_radicality": -10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Minister of Festive Literature",
+          "quote": "\"Lean into the spectacle! Turn the Poet Laureate title into an annual televised open-mic slam tournament in @@CAPITAL@@'s main square—let @@POPULATION@@ citizens cheer, boo, and crown the sharpest tongue in @@NAME@@!\"",
+          "headline": "boisterous televised slam-poetry tournaments crown @@NAME@@'s annual Poet Laureate before roaring crowds",
+          "effects": {
+            "culture": 40,
+            "book_publishing": 25,
+            "beverage_sales": 20,
+            "inclusiveness": 20,
+            "unforeseen_partying": 25,
+            "patriotism": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_320",
+      "origin": "classic_nationstates",
+      "title": "Bidding Wars on the Invisible Airwaves",
+      "category": "classic_ns_education_culture",
+      "tags": ["classic-ns", "media", "radio", "telecommunications"],
+      "summary": "Telecom billionaires, basement pirate-radio tinkerers, and rural storm-warning dispatchers are elbowing each other inside Parliament's hearing room over a freshly cleared stretch of prime national radio spectrum. Treasury accountants are salivating over billions in @@CURRENCYPLURAL@@ from a cutthroat auction, while community stations warn that corporate titans will drown out every independent voice between @@CAPITAL@@ and the coast.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chief Auctioneer of the Telecom Ministry",
+          "quote": "\"Drop the gavel and collect the billions! Auction the entire radio band to competing commercial media and wireless networks—let private capital blanket @@NAME@@ in blazing mobile speeds and booming commercial radio!\"",
+          "headline": "cutthroat spectrum auctions hand @@NAME@@'s prime radio frequencies to deep-pocketed commercial media giants",
+          "enacts_policy": "commercial_media_free_for_all",
+          "effects": {
+            "economy": 35,
+            "information_technology": 35,
+            "taxation": -15,
+            "retail": 20,
+            "culture": -25,
+            "income_equality": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chair of the Open Spectrum Antitrust Board",
+          "quote": "\"Auction the frequencies, yes—but smash the media cartels! Cap any single corporation at twenty percent of national spectrum or market share, breaking up bloated conglomerates so nimble upstarts and local stations can compete!\"",
+          "headline": "aggressive trust-busting caps corporate spectrum ownership and breaks up media monopolies in @@NAME@@",
+          "enacts_policy": "aggressive_trust_busting",
+          "effects": {
+            "economy": 20,
+            "information_technology": 25,
+            "business_subsidization": -20,
+            "corruption": -25,
+            "political_freedom": 20,
+            "culture": 15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Director of National Cultural Airwaves",
+          "quote": "\"The invisible sky belongs to the public, not telecom tycoons! Reserve the entire band for a generously funded public broadcaster airing ad-free regional news, storm alerts, adult education, and midnight jazz!\"",
+          "headline": "newly cleared radio frequencies are dedicated to ad-free public broadcasting and emergency alerts in @@NAME@@",
+          "enacts_policy": "state_public_broadcaster",
+          "effects": {
+            "culture": 35,
+            "safety": 25,
+            "public_education": 20,
+            "government_size": 20,
+            "economy": -20,
+            "information_technology": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Spokesperson for the Pirate & Mesh-Radio Collective",
+          "quote": "\"Declare the whole band an unlicensed, toll-free electromagnetic commons! Let amateur radio clubs, neighborhood pirate DJs, and DIY community mesh networks broadcast freely without begging @@CAPITAL@@ for permission!\"",
+          "headline": "unlicensed community mesh networks and eccentric pirate-radio stations jam @@NAME@@'s free airwaves",
+          "effects": {
+            "civil_rights": 35,
+            "information_technology": 30,
+            "ideological_radicality": 25,
+            "government_size": -20,
+            "safety": -15,
+            "black_market": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_321",
+      "origin": "classic_nationstates",
+      "title": "High C's on the Taxpayer's Tab",
+      "category": "classic_ns_education_culture",
+      "tags": ["classic-ns", "arts", "opera", "taxation"],
+      "summary": "A fiery treasury audit has revealed that every red-velvet seat inside the @@CAPITAL@@ State Opera House—typically occupied by fur-draped diplomats, shipping heirs, and one very drowsy duke—is quietly subsidized to the tune of four hundred @@CURRENCYPLURAL@@ per performance by ordinary factory hands and baristas. Opera devotees warn that ending subsidies will silence @@NAME@@'s centuries-old bel canto tradition forever, while fuming taxpayers ask why bowling alleys and rock clubs never get a dime.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, General Director of the @@CAPITAL@@ State Opera",
+          "quote": "\"Grand opera is the jeweled crown of @@FULLNAME@@'s heritage! Preserve generous state arts patronage so the orchestra never dims—and require half the orchestra seats be reserved at five @@CURRENCYPLURAL@@ apiece for workers and students!\"",
+          "headline": "generous state arts patronage keeps @@CAPITAL@@'s opera thriving with five-@@CURRENCY@@ seats for working citizens",
+          "enacts_policy": "national_arts_patronage",
+          "effects": {
+            "culture": 50,
+            "inclusiveness": 25,
+            "income_equality": 15,
+            "taxation": 20,
+            "government_size": 20,
+            "economy": -10
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, President of the Working Taxpayers' Coalition",
+          "quote": "\"Turn off the velvet gravy train! Eliminate all public subsidies for opera houses and high-society galleries—if diamond-draped aristocrats adore four-hour Italian tragedies, they can pay the full unsubsidized ticket price!\"",
+          "headline": "opera subsidies vanish as @@NAME@@ adopts a strict market-only policy for cultural venues",
+          "enacts_policy": "market_only_culture",
+          "effects": {
+            "taxation": -20,
+            "income_equality": 20,
+            "economy": 15,
+            "government_size": -15,
+            "culture": -45,
+            "average_income": 10
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Minister of Equal-Opportunity Entertainment",
+          "quote": "\"Don't single out opera—democratize the entire arts budget! Issue every adult @@DEMONYM@@ an annual 150-@@CURRENCY@@ Culture Pass redeemable equally at opera houses, punk clubs, indie cinemas, comedy bars, or local bookshops!\"",
+          "headline": "universal culture passes let @@NAME@@'s citizens spend public arts funds on opera, punk gigs, or paperbacks alike",
+          "effects": {
+            "culture": 40,
+            "inclusiveness": 35,
+            "retail": 20,
+            "book_publishing": 20,
+            "taxation": 20,
+            "compassion": 20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Treasurer of the Velvet Surcharge Plan",
+          "quote": "\"Keep the maestro on stage without touching working-class wallets! Fund the State Opera exclusively through a steep luxury surcharge on champagne, tailored tuxedos, and private balcony boxes—let the dukes foot the soprano's bill!\"",
+          "headline": "luxury taxes on champagne and private boxes fund @@CAPITAL@@'s State Opera without burdening ordinary taxpayers",
+          "effects": {
+            "culture": 30,
+            "income_equality": 25,
+            "taxation": 10,
+            "beverage_sales": -15,
+            "retail": -10,
+            "compassion": 15
+          }
+        }
+      ]
+    }
+  ]
+}

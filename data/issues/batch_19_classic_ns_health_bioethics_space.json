@@ -1,0 +1,2297 @@
+{
+  "batch": "19_classic_ns_health_bioethics_space",
+  "origin": "classic_nationstates",
+  "issues": [
+    {
+      "id": "ns_229",
+      "origin": "classic_nationstates",
+      "title": "Roll Up Your Sleeve, Citizen!",
+      "category": "classic_ns_healthcare",
+      "tags": [
+        "classic-ns",
+        "health",
+        "vaccines",
+        "public-health"
+      ],
+      "summary": "A noisy outbreak of 'Galloping @@CAPITAL@@ Sniffles'—marked by violent neon-green sneezes and uncontrollable hiccups—has emptied half the classrooms in @@NAME@@. Epidemiologists are wheeling refrigerated syringe carts up to Parliament's front doors while defiant liberty activists wave braided garlic necklaces outside, leaving @@LEADER@@ to decide whether herd immunity is a civic duty or a personal gamble.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chief Epidemiologist of @@NAME@@",
+          "quote": "\"Viruses don't care about your bumper stickers! Make immunization strictly compulsory for school enrollment, commuter trains, and office buildings—one tiny pinch now beats filling every gymnasium in @@CAPITAL@@ with coughing cots.\"",
+          "headline": "compulsory vaccination passes become required for schoolrooms, subways, and municipal offices across @@NAME@@",
+          "enacts_policy": "compulsory_vaccination",
+          "effects": {
+            "health": 45,
+            "lifespan": 30,
+            "safety": 25,
+            "civil_rights": -25,
+            "government_size": 20,
+            "scientific_advancement": 15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chair of the Bodily Liberty League",
+          "quote": "\"Nobody puts a state-stamped needle into a free @@DEMONYM@@ arm without permission! Enshrine an ironclad medical opt-out right barring vaccine mandates anywhere in @@FULLNAME@@—if someone prefers ginger tea and stubborn optimism, that's their funeral!\"",
+          "headline": "unrestricted medical opt-out laws ban all vaccine mandates while garlic-necklace vendors report record profits",
+          "enacts_policy": "medical_freedom_opt_out",
+          "effects": {
+            "civil_rights": 35,
+            "health": -40,
+            "lifespan": -25,
+            "ignorance": 25,
+            "safety": -20,
+            "government_size": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Deputy Minister of Public Persuasion",
+          "quote": "\"Skip the handcuffs and open the checkbook! Keep shots completely voluntary, but hand every newly vaccinated citizen fifty shiny @@CURRENCYPLURAL@@ and a free doughnut—half the protestors will queue up twice wearing fake mustaches.\"",
+          "headline": "citizens form joyful, suspiciously moustachioed queues to collect cash rebates and doughnuts at @@NAME@@'s voluntary vaccine clinics",
+          "effects": {
+            "health": 30,
+            "lifespan": 15,
+            "civil_rights": 15,
+            "taxation": 15,
+            "retail": 15,
+            "compassion": 15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Quarantine Enforcement Commissioner",
+          "quote": "\"Why wait for skeptics to wander into a clinic? Deploy rapid-response immunization brigades on tandem bicycles armed with pneumatic jet-injectors—herd immunity across @@POPULATION@@ citizens by Friday afternoon, guaranteed!\"",
+          "headline": "bicycle-mounted immunization brigades chase dodging skeptics through the boulevards of @@CAPITAL@@",
+          "enacts_policy": "compulsory_vaccination",
+          "effects": {
+            "health": 50,
+            "lifespan": 30,
+            "authoritarianism": 45,
+            "civil_rights": -45,
+            "law_enforcement": 30,
+            "safety": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_230",
+      "origin": "classic_nationstates",
+      "title": "Checking Out on Your Own Terms",
+      "category": "classic_ns_bioethics",
+      "tags": [
+        "classic-ns",
+        "bioethics",
+        "euthanasia",
+        "healthcare"
+      ],
+      "summary": "A sharp-tongued ninety-three-year-old retired lighthouse keeper has captured the heart of @@NAME@@ by petitioning the Supreme Court for a calm, physician-assisted farewell rather than enduring months wired to shrieking intensive-care monitors. While dignified-dying advocates rally outside the courthouse, clerics of @@FAITH@@ and medical traditionalists insist no doctor should ever trade a stethoscope for a final exit slip.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Spokesperson for the Dignified Exit Coalition",
+          "quote": "\"Forcing suffering adults to linger in agony isn't compassion—it's bureaucratic cruelty! Legalize voluntary physician-assisted euthanasia with clear consent safeguards so @@DEMONYMPLURAL@@ can choose their final chapter in peace.\"",
+          "headline": "voluntary physician-assisted euthanasia is legalized across @@NAME@@ for consenting adults",
+          "enacts_policy": "legalized_euthanasia",
+          "effects": {
+            "civil_rights": 35,
+            "compassion": 25,
+            "religiousness": -30,
+            "lifespan": -15,
+            "public_healthcare": 10,
+            "ideological_radicality": 15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Senior Prelate of @@FAITH@@",
+          "quote": "\"Every heartbeat is sacred, not a subscription you cancel when it gets inconvenient! Outlaw assisted dying as a grave felony and legally compel hospitals to preserve biological life with every machine at their disposal!\"",
+          "headline": "strict life-preservation statutes outlaw euthanasia and order @@NAME@@'s hospitals to keep every heartbeat ticking indefinitely",
+          "enacts_policy": "mandatory_life_preservation",
+          "effects": {
+            "religiousness": 35,
+            "lifespan": 25,
+            "civil_rights": -25,
+            "authoritarianism": 20,
+            "public_healthcare": -15,
+            "taxation": 15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Chief of Palliative Medicine",
+          "quote": "\"People beg for an exit mostly because our end-of-life wards look like concrete broom closets! Keep euthanasia illegal, but pour funding into sunlit hospice gardens, generous pain relief, and round-the-clock comfort nurses.\"",
+          "headline": "lavish state-funded hospice sanctuaries and pain-management teams replace grim hospital rooms across @@NAME@@",
+          "effects": {
+            "compassion": 40,
+            "health": 20,
+            "public_healthcare": 25,
+            "taxation": 20,
+            "welfare": 20,
+            "lifespan": 10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Chief Pension Actuary",
+          "quote": "\"Let's be fiscally adult about this! Legalize assisted dying with zero red tape, and hand bereaved relatives a handsome inheritance-tax discount whenever a retiree voluntarily spares the national pension fund another decade of payouts.\"",
+          "headline": "treasury officials offer estate-tax rebates to families choosing prompt euthanasia over pricey retirement care",
+          "enacts_policy": "legalized_euthanasia",
+          "effects": {
+            "economy": 30,
+            "taxation": -20,
+            "compassion": -45,
+            "lifespan": -35,
+            "religiousness": -30,
+            "paperclip_optimization": 25
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_231",
+      "origin": "classic_nationstates",
+      "title": "Clearing the Air Over @@CAPITAL@@",
+      "category": "classic_ns_healthcare",
+      "tags": [
+        "classic-ns",
+        "smoking",
+        "public-health",
+        "civil-rights"
+      ],
+      "summary": "A dense, lavender-and-tar fog of cigars, hand-rolled cigarettes, and pineapple-scented vape plumes hangs permanently over @@CAPITAL@@'s bustling cafe strip. Wheezing pedestrians and pediatricians are demanding Parliament scrub the skyline clean, while brooding playwrights and tavern owners protest that outlawing indoor haze will turn @@NAME@@ into a sterile dental waiting room.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Surgeon General of @@FULLNAME@@",
+          "quote": "\"Secondhand smoke is slow-motion assault with an ashtray! Enact a total smoke-free ban outlawing tobacco and vaping on all streets, parks, restaurant patios, and multi-unit apartment balconies from coast to coast!\"",
+          "headline": "a total smoke-free ban clears tobacco and vape clouds from every street, patio, and balcony in @@NAME@@",
+          "enacts_policy": "smoke_free_nation",
+          "effects": {
+            "health": 40,
+            "lifespan": 35,
+            "environmental_beauty": 20,
+            "civil_rights": -25,
+            "recreational_drug_use": -30,
+            "retail": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, President of the Bohemian Cafes & Tobacconists' Guild",
+          "quote": "\"Not a single great @@DEMONYM@@ symphony or manifesto was composed while chewing celery! Protect licensed indoor smoking lounges in cafes, jazz bars, and parliamentary backrooms so grown adults can enjoy a dignified puff in peace!\"",
+          "headline": "hazy indoor smoking lounges flourish as a legally protected cultural fixture across @@NAME@@",
+          "enacts_policy": "smokers_lounge_rights",
+          "effects": {
+            "civil_rights": 25,
+            "culture": 20,
+            "recreational_drug_use": 30,
+            "retail": 20,
+            "health": -35,
+            "lifespan": -30
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Commissioner of Excise Revenue",
+          "quote": "\"Never outlaw a habit you can ruthlessly monetize! Keep smoking legal in vented glass booths, but hike tobacco taxes so astronomically that every pack funds half a municipal clinic—and watch black-market cigar boats get interesting!\"",
+          "headline": "sky-high cigarette levies pad @@NAME@@'s treasury while commuters huddle inside coin-operated sidewalk smoke booths",
+          "effects": {
+            "taxation": 25,
+            "health": 20,
+            "lifespan": 15,
+            "black_market": 30,
+            "crime": 15,
+            "public_healthcare": 15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Minister of Civic Hygiene",
+          "quote": "\"Ban smoking completely AND deploy street-level 'Fresh Air Wardens' authorized to extinguish unauthorized cigars with brass seltzer bottles on sight—let's make @@CAPITAL@@ smell exclusively of pine needles and civic virtue!\"",
+          "headline": "seltzer-wielding Fresh Air Wardens douse contraband cigarettes across @@CAPITAL@@ under @@NAME@@'s zero-smoke decree",
+          "enacts_policy": "smoke_free_nation",
+          "effects": {
+            "health": 45,
+            "lifespan": 35,
+            "authoritarianism": 30,
+            "law_enforcement": 25,
+            "civil_rights": -40,
+            "recreational_drug_use": -35
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_232",
+      "origin": "classic_nationstates",
+      "title": "Stargazers Versus Pothole Patchers",
+      "category": "classic_ns_science_space",
+      "tags": [
+        "classic-ns",
+        "space",
+        "science",
+        "budget"
+      ],
+      "summary": "The @@DEMONYM@@ Aeronautics Directorate has rolled out glittering scale models for an orbital shipyard, a permanent lunar greenhouse, and a fleet of gleaming deep-space probes—all requiring a dizzying slice of @@NAME@@'s annual budget. Outside Parliament, however, a convoy of dusty rural mayors has dumped wheelbarrows of crumbled bridge concrete onto the lawn to remind @@LEADER@@ that gravity still rules at home.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Grand Director of Cosmonautics",
+          "quote": "\"Great nations don't stare at potholes—they build starships! Pour treasury billions into a colossal state space program, erect orbital shipyards, and carve @@FULLNAME@@'s proud crest across the cosmos!\"",
+          "headline": "a monumental state space program claims a commanding slice of @@NAME@@'s treasury to build orbital shipyards",
+          "enacts_policy": "state_space_armada",
+          "effects": {
+            "scientific_advancement": 55,
+            "patriotism": 35,
+            "manufacturing": 30,
+            "taxation": 30,
+            "welfare": -25,
+            "government_size": 25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chair of the Provincial Mayors' Caucus",
+          "quote": "\"Not one more @@CURRENCY@@ for space billionaires' fireworks while farm roads swallow tractors whole! Ground the rockets, shutter the space agency, and pour every coin into terrestrial clinics, bridges, and schools!\"",
+          "headline": "space exploration is scrapped nationwide as @@NAME@@ redirects rocket funds into rural roads and clinics",
+          "enacts_policy": "earth_first_austerity",
+          "effects": {
+            "scientific_advancement": -45,
+            "welfare": 35,
+            "public_transport": 30,
+            "public_healthcare": 20,
+            "agriculture": 20,
+            "patriotism": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Aerospace Venture Syndicator",
+          "quote": "\"Why burn tax money on boosters when ambitious tycoons will do it for orbital billboard rights? Slash the public agency to a lean traffic tower and auction our launchpads to competing private rocket startups!\"",
+          "headline": "private rocket tycoons rent @@NAME@@'s state launchpads, plastering orbital boosters with giant soda advertisements",
+          "effects": {
+            "economy": 30,
+            "scientific_advancement": 25,
+            "business_subsidization": 20,
+            "taxation": -20,
+            "government_size": -20,
+            "culture": -10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Minister of Multilateral Science",
+          "quote": "\"Skip the flag-planting ego trips and split the tab! Partner with neighboring academies across @@REGION@@ to fund cheap, uncrewed robotic telescopes and weather satellites that actually help farmers down here.\"",
+          "headline": "modest robotic satellites launched jointly with @@REGION@@ partners spare @@NAME@@'s budget from manned space extravaganzas",
+          "effects": {
+            "scientific_advancement": 25,
+            "foreign_aid": 15,
+            "agriculture": 15,
+            "eco_friendliness": 15,
+            "patriotism": -10,
+            "epistemic_calibration": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_233",
+      "origin": "classic_nationstates",
+      "title": "Chrome Limbs and Custom Chromosomes",
+      "category": "classic_ns_bioethics",
+      "tags": [
+        "classic-ns",
+        "bioethics",
+        "biotech",
+        "transhumanism"
+      ],
+      "summary": "Back-alley wetware boutiques in @@CAPITAL@@ have been caught grafting infrared-vision corneas, subdermal compasses, and experimental gene edits onto thrill-seeking @@DEMONYMPLURAL@@—including one courier who now sprints faster than a municipal tram. Alarmed ethicists are warning Parliament that @@NAME@@ is one weekend clinic away from fracturing into rival biological species.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Founder of the Post-Human Syndicate",
+          "quote": "\"Evolution is a sloppy first draft—let citizens ship patches! Legalize human cloning, germline genetic edits, and unrestricted cybernetic augmentation so @@DEMONYMPLURAL@@ can upgrade their bodies as freely as their bicycles!\"",
+          "headline": "unrestricted human cloning and cybernetic augmentation parlors open brazenly along @@CAPITAL@@'s main avenues",
+          "enacts_policy": "eugenics_and_cloning",
+          "effects": {
+            "scientific_advancement": 45,
+            "cyberpsychosis_proficiency": 50,
+            "civil_rights": 20,
+            "religiousness": -40,
+            "income_equality": -30,
+            "safety": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chair of the National Bioethics Commission",
+          "quote": "\"Human nature is not a hobbyist circuit board! Enact a permanent bioethics moratorium outlawing germline tinkering, human cloning, and unauthorized wetware implants before rich oligarchs turn themselves into chrome demigods!\"",
+          "headline": "a strict bioethics moratorium shutters @@NAME@@'s augmentation clinics and outlaws all human genetic tinkering",
+          "enacts_policy": "bioethics_moratorium",
+          "effects": {
+            "religiousness": 25,
+            "safety": 30,
+            "income_equality": 20,
+            "scientific_advancement": -35,
+            "cyberpsychosis_proficiency": -45,
+            "black_market": 25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Chief Clinical Geneticist",
+          "quote": "\"Draw a crisp medical line: fund regulated gene therapies and advanced bionic prosthetics strictly to cure disease and restore lost limbs, while keeping glowing neon eyeballs and vanity cloning off the menu.\"",
+          "headline": "strict medical boards approve therapeutic gene cures and bionic prosthetics while banning recreational chrome upgrades",
+          "effects": {
+            "health": 35,
+            "lifespan": 25,
+            "scientific_advancement": 20,
+            "compassion": 25,
+            "government_size": 15,
+            "safety": 15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, General of Special Research",
+          "quote": "\"Ordinary taxpayers shouldn't be soldering titanium claws onto themselves—that's the military's job! Keep civilian mods restricted while granting our defense labs carte blanche to clone and augment elite state operatives!\"",
+          "headline": "civilian bio-mods are banned while @@NAME@@'s secret defense labs unveil suspiciously tall, infrared-eyed soldiers",
+          "enacts_policy": "eugenics_and_cloning",
+          "effects": {
+            "weaponization": 45,
+            "scientific_advancement": 30,
+            "authoritarianism": 35,
+            "pacifism": -35,
+            "civil_rights": -25,
+            "torment_nexus_output": 30
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_234",
+      "origin": "classic_nationstates",
+      "title": "Bedpans, Waitlists, and Platinum Wards",
+      "category": "classic_ns_healthcare",
+      "tags": [
+        "classic-ns",
+        "healthcare",
+        "economy",
+        "welfare"
+      ],
+      "summary": "Public fury has boiled over outside @@NAME@@'s flagship hospital after an awkward half-private, half-public patchwork left an ordinary plumber waiting eleven months for knee surgery while the penthouse ward hosted velvet-robed executives enjoying artisanal smoothies and same-day scans. Both hospital unions and private clinic chains insist the muddled compromise has failed and @@LEADER@@ must choose a clear system.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Minister of Universal Care",
+          "quote": "\"Health isn't a luxury handbag! Nationalize every hospital, clinic, and triage network into one universal state healthcare system—free at the point of care for all @@POPULATION@@ citizens, funded fairly from the treasury!\"",
+          "headline": "universal state healthcare takes over every hospital in @@NAME@@, abolishing medical bills and velvet VIP suites alike",
+          "enacts_policy": "universal_healthcare",
+          "effects": {
+            "public_healthcare": 55,
+            "health": 35,
+            "income_equality": 30,
+            "compassion": 25,
+            "taxation": 35,
+            "government_size": 30,
+            "economy": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chair of the Private Hospital Consortium",
+          "quote": "\"Waitlists happen whenever bureaucrats run clinics! Privatize the entire medical sector so rival hospital chains compete on rapid scheduling, subscription wellness tiers, and razor-sharp customer service!\"",
+          "headline": "privatized hospital chains replace state wards across @@NAME@@ with tiered loyalty cards and dynamic ER surge pricing",
+          "enacts_policy": "private_healthcare_market",
+          "effects": {
+            "public_healthcare": -55,
+            "economy": 35,
+            "taxation": -30,
+            "government_size": -25,
+            "income_equality": -40,
+            "health": -20,
+            "compassion": -25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, National Insurance Regulator",
+          "quote": "\"Keep private doctors competing for efficiency, but pass strict universal price caps and guarantee a rock-solid public insurer that covers every catastrophic bill—nobody goes bankrupt over a burst appendix!\"",
+          "headline": "strict medical price caps and a universal catastrophic-care backstop rein in @@NAME@@'s chaotic hospital billing",
+          "effects": {
+            "public_healthcare": 25,
+            "health": 20,
+            "economy": 10,
+            "income_equality": 15,
+            "government_size": 15,
+            "compassion": 15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Radical Clinic Reformer",
+          "quote": "\"Put every primary clinic and emergency ward under free public ownership, AND slap a steep luxury surcharge on private velvet-robe suites so billionaires literally pay for everyone else's bandages!\"",
+          "headline": "luxury executive hospital suites are heavily taxed to finance free universal clinics across @@NAME@@",
+          "enacts_policy": "universal_healthcare",
+          "effects": {
+            "public_healthcare": 45,
+            "health": 30,
+            "income_equality": 25,
+            "taxation": 20,
+            "average_income": -10,
+            "compassion": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_235",
+      "origin": "classic_nationstates",
+      "title": "Fast-Track Lanes for Spare Kidneys",
+      "category": "classic_ns_bioethics",
+      "tags": [
+        "classic-ns",
+        "organs",
+        "bioethics",
+        "healthcare"
+      ],
+      "summary": "Transplant registries in @@NAME@@ are backed up for years while thousands of viable organs vanish into cemeteries every month. In a desperate bid to boost sign-ups, the Ministry of Transport has floated granting card-carrying organ donors exclusive highway carpool lanes and front-of-line airport privileges—prompting hardliners to ask why the state is bribing citizens instead of simply taking what it needs.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Director of National Transplant Logistics",
+          "quote": "\"Dead citizens have remarkably little use for a prime liver! Scrap the highway gimmicks and decree that every expired citizen's salvageable organs revert immediately to the Ministry of Health—waitlists erased by autumn!\"",
+          "headline": "compulsory organ harvesting reverts all deceased citizens' spare parts straight to @@NAME@@'s Ministry of Health",
+          "enacts_policy": "compulsory_organ_harvesting",
+          "effects": {
+            "health": 45,
+            "lifespan": 35,
+            "civil_rights": -45,
+            "authoritarianism": 40,
+            "religiousness": -30,
+            "compassion": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Champion of the Bodily Autonomy Guild",
+          "quote": "\"Neither coerced harvesting nor cheesy traffic-lane bribes belong near a person's flesh! Enact a constitutional Bodily Autonomy Charter guaranteeing every @@DEMONYM@@ inviolable sovereignty over their organs, living or dead.\"",
+          "headline": "an inviolable Bodily Autonomy Charter forbids both compulsory harvesting and traffic-lane donor bribes in @@NAME@@",
+          "enacts_policy": "bodily_autonomy_charter",
+          "effects": {
+            "civil_rights": 45,
+            "authoritarianism": -25,
+            "religiousness": 15,
+            "health": -20,
+            "lifespan": -15,
+            "compassion": 15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Deputy Minister of Transport and Transplants",
+          "quote": "\"Nothing motivates @@DEMONYMPLURAL@@ like beating rush-hour gridlock! Roll out 'Donor Express' highway lanes, priority theater seating, and free municipal parking for voluntary donors—keeping consent pure while saving thousands of lives!\"",
+          "headline": "voluntary organ donors zip past gridlocked commuters in @@CAPITAL@@'s glittering new Donor Express highway lanes",
+          "effects": {
+            "health": 30,
+            "lifespan": 20,
+            "public_transport": -10,
+            "automobile_manufacturing": 15,
+            "civil_rights": 10,
+            "compassion": 20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Free-Market Bio-Broker",
+          "quote": "\"Stop pretending kidneys grow on karma! Legalize an open, audited organ exchange where consenting adults can sell a spare kidney or bequeath post-mortem tissues to their heirs for top @@CURRENCY@@ market value!\"",
+          "headline": "an open marketplace for voluntary kidneys booms in @@CAPITAL@@, pricing organs by blood type and vintage",
+          "enacts_policy": "private_healthcare_market",
+          "effects": {
+            "economy": 30,
+            "health": 20,
+            "income_equality": -40,
+            "compassion": -35,
+            "black_market": -25,
+            "average_income": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_236",
+      "origin": "classic_nationstates",
+      "title": "Lock the Doors, Cancel the Parade",
+      "category": "classic_ns_healthcare",
+      "tags": [
+        "classic-ns",
+        "pandemic",
+        "lockdown",
+        "public-health"
+      ],
+      "summary": "A fast-moving respiratory plague dubbed 'The Velvet Cough' has arrived at @@CAPITAL@@'s shipping docks, filling hospital corridors at alarming speed just days before @@NAME@@'s beloved autumn festival. White-faced virologists are begging @@LEADER@@ to seal every front door immediately, while furious tavern keepers warn that shutting the economy will kill more livelihoods than the virus.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Emergency Quarantine Marshal",
+          "quote": "\"Shut everything tight for six weeks! Enforce strict stay-at-home curfews, biometric movement-tracking passes, and drone-dropped grocery crates until the Velvet Cough has nobody left to sneeze on!\"",
+          "headline": "strict curfew lockdowns and biometric movement passes empty @@CAPITAL@@'s boulevards to crush the Velvet Cough",
+          "enacts_policy": "big_brother_surveillance",
+          "effects": {
+            "health": 45,
+            "safety": 35,
+            "authoritarianism": 45,
+            "civil_rights": -45,
+            "economy": -40,
+            "retail": -35
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, President of the Tavern and Trade Federation",
+          "quote": "\"A nation locked in its cellar isn't living—it's bankrupt! Keep every restaurant, factory, and stadium wide open, ban emergency health decrees, and trust hardy @@DEMONYM@@ immune systems to weather the storm!\"",
+          "headline": "taverns and stadiums stay packed through the Velvet Cough after @@NAME@@ outlaws emergency pandemic lockdowns",
+          "enacts_policy": "medical_freedom_opt_out",
+          "effects": {
+            "economy": 25,
+            "civil_rights": 30,
+            "retail": 20,
+            "health": -50,
+            "lifespan": -35,
+            "safety": -30
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Practical Public Health Director",
+          "quote": "\"Use scalpels, not sledgehammers! Keep shops open with hospital-grade air filtration, flood every mailbox with free rapid tests, and pay sick workers full wages so nobody drags a fever onto the commuter tram.\"",
+          "headline": "free doorstep rapid tests, upgraded air scrubbers, and paid sick leave blunt @@NAME@@'s Velvet Cough without total lockdowns",
+          "effects": {
+            "health": 30,
+            "welfare": 25,
+            "public_healthcare": 20,
+            "taxation": 25,
+            "compassion": 25,
+            "economy": -10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Minister of National Morale",
+          "quote": "\"Close the dusty offices and dull schools immediately—but keep the grand Annual @@ANIMAL@@ Parade and nightclubs roaring! Panic lowers immunity, and nothing fights contagion like brass bands and patriotic optimism!\"",
+          "headline": "offices shutter while packed brass-band parades march defiantly through @@CAPITAL@@'s contagion mist",
+          "effects": {
+            "culture": 20,
+            "unforeseen_partying": 35,
+            "health": -35,
+            "ignorance": 30,
+            "economy": -25,
+            "patriotism": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_237",
+      "origin": "classic_nationstates",
+      "title": "Superbugs in the Chicken Coop",
+      "category": "classic_ns_healthcare",
+      "tags": [
+        "classic-ns",
+        "agriculture",
+        "antibiotics",
+        "public-health"
+      ],
+      "summary": "Microbiologists in @@CAPITAL@@ have issued a chilling report tracing an incurable, drug-resistant pneumonia straight back to mega-poultry barns dosing millions of chickens with last-resort human antibiotics simply to plump drumsticks ten percent faster. Hospital chiefs demand an immediate agricultural crackdown, while poultry barons warn that grocery bills across @@NAME@@ will skyrocket by Sunday.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chief Infectious Disease Specialist",
+          "quote": "\"Are we really trading away modern surgery for cheaper fried wings?! Ban all routine livestock antibiotics immediately, mandate spacious clean-coop farming, and inspect every poultry barn without warning!\"",
+          "headline": "routine farm antibiotics are outlawed across @@NAME@@, sending poultry prices up and superbug alerts plunging",
+          "effects": {
+            "health": 40,
+            "lifespan": 25,
+            "eco_friendliness": 25,
+            "agriculture": -25,
+            "average_income": -15,
+            "government_size": 15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chairman of @@NAME@@'s Poultry Conglomerate",
+          "quote": "\"Lab coats always panic over a few spicy microbes! Protect deregulated agribusiness so working families can afford sizzling drumsticks—hospital germs are the hospitals' problem, not the farmer's!\"",
+          "headline": "deregulated poultry mega-barns keep drumsticks dirt cheap while @@NAME@@'s clinics battle impervious superbugs",
+          "enacts_policy": "factory_farming_deregulation",
+          "effects": {
+            "agriculture": 40,
+            "economy": 20,
+            "health": -45,
+            "lifespan": -30,
+            "eco_friendliness": -25,
+            "safety": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Director of Antimicrobial Innovation",
+          "quote": "\"Tax every antibiotic-fed drumstick and funnel the proceeds straight into a crash national prize fund for next-generation bacteriophage therapies and brand-new antibiotics—let science outrun the germs!\"",
+          "headline": "a 'superbug levy' on factory poultry bankrolls @@NAME@@'s frantic race to invent next-generation antibiotics",
+          "effects": {
+            "scientific_advancement": 40,
+            "health": 20,
+            "taxation": 15,
+            "agriculture": -10,
+            "business_subsidization": 15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Firebrand Vegan Legislator",
+          "quote": "\"Factory barns are giant petri dishes wrapped in feathers! Solve superbugs forever by outlawing meat consumption nationwide and subsidizing crispy chickpea cutlets for all @@POPULATION@@ citizens!\"",
+          "headline": "poultry superbug panic triggers compulsory vegetarianism across @@NAME@@, replacing roast chicken with spiced tofu",
+          "enacts_policy": "mandatory_vegetarianism",
+          "effects": {
+            "eco_friendliness": 45,
+            "health": 30,
+            "agriculture": -35,
+            "civil_rights": -30,
+            "ideological_radicality": 35,
+            "black_market": 30
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_238",
+      "origin": "classic_nationstates",
+      "title": "Quartz Crystals in Ward Four",
+      "category": "classic_ns_healthcare",
+      "tags": [
+        "classic-ns",
+        "alternative-medicine",
+        "health",
+        "science"
+      ],
+      "summary": "A wave of fragrant wellness fervor has swept @@CAPITAL@@, prompting fifty thousand petitioners to demand that public hospitals install taxpayer-funded 'Vibrational Healing Wings' stocked with humming amethyst obelisks, lunar-charged tap water, and certified aura-combers. Incensed physicians threaten to walk off the surgical floor if homeopathic dilutions share a budget with real anesthesia.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Grand Harmonic Alignment Coach",
+          "quote": "\"Western scalpels only treat meat—@@DEMONYMPLURAL@@ have chakras too! Fund gleaming crystal-healing and homeopathic wards inside every public hospital so citizens can mend their vibes alongside their femurs!\"",
+          "headline": "humming amethyst pyramids and homeopathic mist booths occupy newly funded wings inside @@NAME@@'s public hospitals",
+          "effects": {
+            "ignorance": 40,
+            "health": -30,
+            "scientific_advancement": -25,
+            "culture": 20,
+            "retail": 20,
+            "taxation": 15,
+            "copium_reserves": 25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, President of the Royal College of Physicians",
+          "quote": "\"Taxpayers shouldn't bankroll magical rocks! Bar unverified mysticism from every licensed clinic, strip spiritual healers of medical tax breaks, and prosecute anyone telling cancer patients to swap chemo for quartz!\"",
+          "headline": "strict evidence-based medical laws banish crystal healers from @@NAME@@'s clinics and strip wellness gurus of tax breaks",
+          "enacts_policy": "strict_secularism",
+          "effects": {
+            "health": 35,
+            "scientific_advancement": 30,
+            "intelligence": 20,
+            "ignorance": -25,
+            "religiousness": -20,
+            "civil_rights": -10
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Pragmatic Hospital Matron",
+          "quote": "\"A soothing cup of chamomile and a quiet lamp never hurt a nervous patient—just keep it away from the defibrillator! Permit privately funded 'Comfort & Relaxation Lounges' down the hall, plastered with giant disclaimers reading NOT ACTUAL MEDICINE.\"",
+          "headline": "privately funded aromatherapy lounges open near @@NAME@@'s hospitals under giant neon 'NOT ACTUAL MEDICINE' warning signs",
+          "effects": {
+            "compassion": 20,
+            "health": 10,
+            "retail": 15,
+            "civil_rights": 15,
+            "epistemic_calibration": 15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Deputy Minister of Commerce",
+          "quote": "\"If @@DEMONYMPLURAL@@ want to buy fifty-@@CURRENCY@@ jars of 'moon-blessed spring water,' let the free market sing—just slap a roaring forty-percent 'Gullibility Excise' on every crystal wand and spend the windfall on real MRI scanners!\"",
+          "headline": "a steep luxury excise on healing crystals and aura gongs funds shiny new MRI machines across @@NAME@@",
+          "effects": {
+            "public_healthcare": 25,
+            "taxation": 15,
+            "retail": 15,
+            "health": 15,
+            "ignorance": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_239",
+      "origin": "classic_nationstates",
+      "title": "Give a Pint for the Homeland",
+      "category": "classic_ns_healthcare",
+      "tags": [
+        "classic-ns",
+        "health",
+        "blood-donation",
+        "civil-rights"
+      ],
+      "summary": "National blood banks across @@NAME@@ have dropped to a hair-raising thirty-six-hour supply after a rash of reckless moped stunts collided with an epidemic of needle-shy citizens turning up solely for the free orange juice and shortbread cookies. Trauma surgeons warn elective operations will halt by Monday unless @@FULLNAME@@ gets thousands of fresh pints flowing fast.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Patriotic Health Commissar",
+          "quote": "\"Asking politely clearly failed! Enact a compulsory annual blood-draft requiring every healthy adult citizen to donate two pints a year—slackers lose their library cards until their veins do their civic duty!\"",
+          "headline": "mandatory annual blood-donation drafts summon every healthy adult in @@NAME@@ to neighborhood needle tents",
+          "effects": {
+            "health": 40,
+            "safety": 25,
+            "authoritarianism": 40,
+            "civil_rights": -40,
+            "patriotism": 20,
+            "government_size": 20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chair of the Civil Autonomy Society",
+          "quote": "\"The state doesn't own a single corpuscle inside our citizens! Enshrine an ironclad Bodily Autonomy Charter barring compulsory extraction and win voluntary donors with heartfelt civic campaigns and better biscuits.\"",
+          "headline": "voluntary blood drives backed by a Bodily Autonomy Charter woo shy @@DEMONYMPLURAL@@ with artisanal shortbread",
+          "enacts_policy": "bodily_autonomy_charter",
+          "effects": {
+            "civil_rights": 40,
+            "compassion": 20,
+            "health": -15,
+            "authoritarianism": -20,
+            "safety": -10
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, CEO of RedGold Plasma Centers",
+          "quote": "\"Ditch the guilt trips and pay cash! Legalize commercial blood-and-plasma centers paying crisp @@CURRENCYPLURAL@@ per pint—every broke university student in @@CAPITAL@@ will have our freezers overflowing by Tuesday!\"",
+          "headline": "cash-paying plasma centers eliminate @@NAME@@'s blood shortage while turning college dormitories mysteriously pale",
+          "effects": {
+            "health": 25,
+            "economy": 20,
+            "average_income": 15,
+            "income_equality": -25,
+            "compassion": -15,
+            "safety": -10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Chief of Synthetic Hematology",
+          "quote": "\"Human veins are hopelessly unreliable supply chains! Pour emergency research grants into vat-brewed, universal-type artificial blood so @@NAME@@'s operating rooms never beg for a donor again!\"",
+          "headline": "state-funded laboratories race to brew vats of universal synthetic blood for @@NAME@@'s operating rooms",
+          "effects": {
+            "scientific_advancement": 45,
+            "health": 20,
+            "taxation": 20,
+            "manufacturing": 15,
+            "lifespan": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_240",
+      "origin": "classic_nationstates",
+      "title": "Write Off That Nose Job",
+      "category": "classic_ns_healthcare",
+      "tags": [
+        "classic-ns",
+        "cosmetic-surgery",
+        "taxation",
+        "culture"
+      ],
+      "summary": "Sleek lobbyists from @@CAPITAL@@'s gleaming Boulevard of Nips and Tucks have tabled a brazen amendment letting @@DEMONYMPLURAL@@ deduct facelifts, chin implants, and forehead smoothing from their annual income taxes as 'professional confidence investments.' While cosmetic clinics argue sharper cheekbones boost national morale and export negotiations, outraged tax auditors are nearly chewing through their calculators.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, President of the Aesthetic Surgeons Guild",
+          "quote": "\"Radiant citizens close better deals! Approve generous tax write-offs for cosmetic procedures—soon @@FULLNAME@@ will boast the most photogenic workforce and booming boutique clinic industry in @@REGION@@!\"",
+          "headline": "tax-deductible facelifts spark a cosmetic-surgery boom across @@CAPITAL@@, leaving citizens startlingly symmetrical",
+          "effects": {
+            "retail": 30,
+            "economy": 15,
+            "taxation": -20,
+            "income_equality": -25,
+            "culture": -15,
+            "health": -10
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Minister of Progressive Revenue",
+          "quote": "\"Deduct a vanity nose job while rural midwives share one stethoscope?! Flip the bill upside down—slap a steep 'Vanity Luxury Tax' on purely elective cosmetic surgery and pour every @@CURRENCY@@ into public clinics!\"",
+          "headline": "a steep Vanity Luxury Tax on elective cosmetic tweaks bankrolls rural clinics across @@NAME@@",
+          "enacts_policy": "progressive_wealth_tax",
+          "effects": {
+            "taxation": 25,
+            "income_equality": 30,
+            "public_healthcare": 25,
+            "retail": -20,
+            "compassion": 15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Chief of Reconstructive Medicine",
+          "quote": "\"Write common sense into the tax code: allow full deductions and state coverage for reconstructive surgery after burns, accidents, or congenital conditions, while making purely cosmetic vanity work pay full fare.\"",
+          "headline": "reconstructive trauma surgery earns full tax relief in @@NAME@@ while vanity touch-ups remain full price",
+          "effects": {
+            "compassion": 30,
+            "health": 20,
+            "public_healthcare": 15,
+            "income_equality": 10,
+            "government_size": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_241",
+      "origin": "classic_nationstates",
+      "title": "Overhauling the Asylum on the Hill",
+      "category": "classic_ns_healthcare",
+      "tags": [
+        "classic-ns",
+        "mental-health",
+        "healthcare",
+        "welfare"
+      ],
+      "summary": "A blistering front-page exposé on @@NAME@@'s century-old hilltop psychiatric hospitals—describing dripping ceilings, jammed intake desks, and patients prescribed little more than lukewarm porridge and stern shushing—has stunned @@POPULATION@@ readers. With families demanding humane care and mayors complaining about untreated crises in downtown squares, Parliament must redesign mental healthcare from the ground up.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Director of Community Psychiatry",
+          "quote": "\"Tear down those grim Victorian fortresses! Build free, sunlit neighborhood counseling clinics, mobile crisis-care teams, and supportive housing inside a truly universal public healthcare network!\"",
+          "headline": "sunlit community therapy centers and universal mental-health care replace @@NAME@@'s crumbling hilltop asylums",
+          "enacts_policy": "universal_healthcare",
+          "effects": {
+            "compassion": 45,
+            "health": 35,
+            "public_healthcare": 35,
+            "welfare": 30,
+            "taxation": 30,
+            "crime": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Commissioner of Urban Order",
+          "quote": "\"Closing wards without beds just moves breakdowns onto park benches! Renovate secure inpatient psychiatric institutions and empower magistrates to order mandatory treatment whenever someone poses a danger on the street.\"",
+          "headline": "expanded inpatient psychiatric hospitals and court-mandated admissions clear crisis calls from @@CAPITAL@@'s plazas",
+          "effects": {
+            "safety": 35,
+            "law_enforcement": 25,
+            "authoritarianism": 30,
+            "civil_rights": -30,
+            "health": 15,
+            "government_size": 25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Founder of SereneMind Subscription Clinics",
+          "quote": "\"Government bureaucrats can't soothe a single soul! Close the money-pit state asylums and open the market to competing private wellness retreats, corporate therapy plans, and pay-per-minute counseling hotlines!\"",
+          "headline": "privatized therapy apps and boutique wellness retreats replace @@NAME@@'s shuttered public psychiatric hospitals",
+          "enacts_policy": "private_healthcare_market",
+          "effects": {
+            "economy": 25,
+            "public_healthcare": -40,
+            "taxation": -20,
+            "income_equality": -30,
+            "compassion": -25,
+            "health": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Minister of Civic Serenity",
+          "quote": "\"Half our citizens aren't broken—they're just trapped in noisy cubicles staring at spreadsheets! Alongside modest ward repairs, mandate green neighborhood parks, workplace anti-burnout caps, and quiet-hour trams.\"",
+          "headline": "new green sanctuaries and workplace burnout caps ease clinic queues across @@NAME@@",
+          "effects": {
+            "health": 25,
+            "environmental_beauty": 25,
+            "compassion": 20,
+            "economic_output": -15,
+            "welfare": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_242",
+      "origin": "classic_nationstates",
+      "title": "A Nation Running on Espresso Fumes",
+      "category": "classic_ns_healthcare",
+      "tags": [
+        "classic-ns",
+        "sleep",
+        "public-health",
+        "economy"
+      ],
+      "summary": "A startling report from @@NAME@@'s Institute of Chronobiology reveals that the average @@DEMONYM@@ gets barely four and a half hours of sleep a night—resulting in bus drivers nodding off at roundabouts, clerks filing grocery receipts into Parliament's archives, and coffee shops rationing quadruple espresso shots before 7 a.m. Sleep doctors warn @@FULLNAME@@ is one yawn away from nationwide collapse.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chief Chronobiologist",
+          "quote": "\"Stop torturing everyone's circadian rhythm! Abolish clock-jumping daylight saving time forever, dim glaring midnight billboards, and let citizens actually wake up with the sun like mammals!\"",
+          "headline": "daylight saving clock-changes are abolished forever in @@NAME@@ as sleep doctors cheer across every time zone",
+          "enacts_policy": "permanent_standard_time",
+          "effects": {
+            "health": 35,
+            "safety": 25,
+            "lifespan": 20,
+            "intelligence": 15,
+            "beverage_sales": -15,
+            "retail": -10
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chairman of the 24-Hour Commerce Council",
+          "quote": "\"Sleep is just unbilled GDP! Jump clocks forward TWO full hours under Double Summer Daylight Time, keep espresso bars humming around the clock, and let ambitious @@DEMONYMPLURAL@@ party and produce past midnight!\"",
+          "headline": "double daylight saving time stretches @@NAME@@'s summer twilight past midnight while espresso sales shatter records",
+          "enacts_policy": "double_summer_daylight_time",
+          "effects": {
+            "beverage_sales": 40,
+            "economy": 25,
+            "unforeseen_partying": 35,
+            "health": -35,
+            "safety": -25,
+            "lifespan": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Minister of Domestic Discipline",
+          "quote": "\"Adults clearly can't tuck themselves in! Mandate a nightly 10:30 p.m. municipal blackout cutting off residential broadband, television broadcasts, and pub taps until sunrise—problem solved by Thursday!\"",
+          "headline": "a nightly 10:30 p.m. broadband and tavern blackout sends grumbling @@DEMONYMPLURAL@@ tumbling into bed early",
+          "effects": {
+            "health": 40,
+            "authoritarianism": 40,
+            "civil_rights": -40,
+            "information_technology": -25,
+            "safety": 20,
+            "culture": -20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Minister of Labor Vitality",
+          "quote": "\"Citizens aren't lazy—they're overworked! Legislate a mandatory thirty-two-hour four-day workweek and require large offices to install cozy afternoon nap rooms so nobody hallucinates talking @@ANIMALPLURAL@@ at their desk.\"",
+          "headline": "a four-day workweek and mandatory office nap rooms turn bleary @@DEMONYM@@ commuters into rested marvels",
+          "enacts_policy": "four_day_workweek",
+          "effects": {
+            "health": 35,
+            "welfare": 35,
+            "compassion": 20,
+            "economic_output": -25,
+            "average_income": -10,
+            "safety": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_243",
+      "origin": "classic_nationstates",
+      "title": "Mushrooms in the Therapist's Chair",
+      "category": "classic_ns_healthcare",
+      "tags": [
+        "classic-ns",
+        "psychedelics",
+        "mental-health",
+        "drugs"
+      ],
+      "summary": "Psychiatrists at @@CAPITAL@@ University have unveiled jaw-dropping clinical trials showing that guided psilocybin and MDMA sessions rapidly relieve severe trauma and stubborn depression—sometimes after just two afternoons under soft jazz and warm blankets. While patients hail a medical miracle, anti-narcotics hawks are appalled at the thought of municipal hospitals licensing psychedelic mushrooms.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Lead Clinical Psychopharmacologist",
+          "quote": "\"Follow the peer-reviewed data, not 1970s panic posters! Approve tightly supervised psychedelic-assisted therapy clinics with trained doctors and medical-grade dosing so suffering citizens finally get relief.\"",
+          "headline": "licensed psychedelic therapy clinics open across @@NAME@@ under strict psychiatric supervision",
+          "effects": {
+            "health": 35,
+            "scientific_advancement": 30,
+            "compassion": 25,
+            "recreational_drug_use": 15,
+            "religiousness": -10,
+            "public_healthcare": 15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Spokesperson for the Open Mind Society",
+          "quote": "\"Why make healthy adults beg a psychiatrist for a transcendent Tuesday?! Legalize psychedelics, cannabis, and recreational mind-expanders nationwide—tax the boutique apothecaries and watch art and music explode!\"",
+          "headline": "recreational psychedelics and intoxicants are fully legalized across @@NAME@@, sparking a dazzling kaleidoscope arts boom",
+          "enacts_policy": "recreational_drug_legalization",
+          "effects": {
+            "recreational_drug_use": 50,
+            "civil_rights": 35,
+            "culture": 30,
+            "safety": -20,
+            "law_enforcement": -15,
+            "religiousness": -25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Chief Narcotics Prosecutor",
+          "quote": "\"Put a white coat on a hallucinogen and it's still a gateway to anarchy! Terminate the university trials immediately, torch the mushroom greenhouses, and wage zero-tolerance prohibition against every intoxicant!\"",
+          "headline": "narcotics squads raid @@CAPITAL@@'s university mushroom labs under @@NAME@@'s sweeping zero-tolerance drug crackdown",
+          "enacts_policy": "zero_tolerance_drug_war",
+          "effects": {
+            "recreational_drug_use": -45,
+            "law_enforcement": 35,
+            "authoritarianism": 30,
+            "scientific_advancement": -25,
+            "civil_rights": -30,
+            "black_market": 30
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Minister of Alpine Tourism",
+          "quote": "\"Keep street sales banned in @@CAPITAL@@, but license plush, high-taxed 'Guided Mushroom Wellness Retreats' up in our scenic mountain valleys—foreign tourists will empty their wallets to chat with pine trees!\"",
+          "headline": "licensed alpine psychedelic wellness retreats lure waves of blissed-out foreign tourists to @@NAME@@'s valleys",
+          "effects": {
+            "economy": 25,
+            "retail": 20,
+            "recreational_drug_use": 25,
+            "environmental_beauty": 10,
+            "taxation": 10,
+            "culture": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_244",
+      "origin": "classic_nationstates",
+      "title": "What's Lurking in the Tap Water?",
+      "category": "classic_ns_healthcare",
+      "tags": [
+        "classic-ns",
+        "fluoride",
+        "public-health",
+        "utilities"
+      ],
+      "summary": "Municipal town halls across @@NAME@@ have dissolved into uproar over the Water Board's plan to add trace fluoride to every kitchen faucet. Dentists wave reassuring charts showing dramatic drops in childhood cavities, while red-faced pamphleteers clutch aluminum colanders and insist the state is covertly dulling @@DEMONYM@@ pineal glands to suppress dissent.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, President of the National Dental Guild",
+          "quote": "\"This is the cheapest public-health triumph in history! Fluoridate every municipal water main immediately—for pennies per citizen, we'll save millions of molars and cut emergency dental bills in half!\"",
+          "headline": "nationwide tap-water fluoridation slashes tooth decay across @@NAME@@ while prompting a boom in tinfoil-hat sales",
+          "effects": {
+            "health": 35,
+            "public_healthcare": 20,
+            "scientific_advancement": 15,
+            "civil_rights": -15,
+            "government_size": 10,
+            "ignorance": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Founder of the Pure-Well Liberty Alliance",
+          "quote": "\"Nobody asked the Water Board to play unsolicited pharmacist! Ban all medicinal additives from public pipes and protect citizens' absolute right to opt out of mass public-health dosing!\"",
+          "headline": "municipal water additives are banned under @@NAME@@'s medical opt-out charter, delighting dentists' drill suppliers",
+          "enacts_policy": "medical_freedom_opt_out",
+          "effects": {
+            "civil_rights": 30,
+            "health": -25,
+            "ignorance": 25,
+            "government_size": -15,
+            "retail": 15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Privatized Utilities Broker",
+          "quote": "\"Why force one tap flavor on @@POPULATION@@ individuals? Auction municipal waterworks to competing private utility firms offering 'Pure Alpine,' 'Cavity-Shield Fluoridated,' and 'Artisanal Sparkling' household pipes!\"",
+          "headline": "privatized water companies compete across @@CAPITAL@@ with subscription pipes for fluoridated, herbal, and sparkling tap water",
+          "enacts_policy": "privatized_infrastructure",
+          "effects": {
+            "economy": 25,
+            "retail": 25,
+            "beverage_sales": 20,
+            "income_equality": -30,
+            "government_size": -25,
+            "public_healthcare": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Director of School Health",
+          "quote": "\"Leave the water pipes crystal plain so the conspiracy clubs calm down, and instead send bright yellow dental vans to every public school offering free cleanings, brushes, and voluntary fluoride varnish!\"",
+          "headline": "bright yellow mobile dental vans roll through @@NAME@@'s schoolyards while municipal taps stay strictly plain",
+          "effects": {
+            "health": 25,
+            "public_education": 15,
+            "compassion": 20,
+            "taxation": 15,
+            "civil_rights": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_245",
+      "origin": "classic_nationstates",
+      "title": "Counting Every Calorie on the Menu",
+      "category": "classic_ns_healthcare",
+      "tags": [
+        "classic-ns",
+        "nutrition",
+        "public-health",
+        "food"
+      ],
+      "summary": "Alarmed by expanding waistlines and triple-glazed street pastries across @@CAPITAL@@, the Ministry of Nutrition has proposed forcing every bistro, bakery, and midnight pizza parlor to print glaring red calorie counts—alongside the exact number of stair-flights needed to burn off each bite—right next to every price. Outraged restaurateurs warn that turning dinner menus into math worksheets will ruin romance in @@NAME@@ forever.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, National Nutrition Czar",
+          "quote": "\"Sunshine is the best disinfectant—and giant red numbers are the best diet! Mandate bold calorie counts, sugar-skull icons, and stair-climb warnings on every menu and takeout box across @@FULLNAME@@!\"",
+          "headline": "glaring calorie counts and grim stair-climbing tallies adorn every restaurant menu and pizza box in @@NAME@@",
+          "effects": {
+            "health": 30,
+            "lifespan": 15,
+            "government_size": 15,
+            "pizza_delivery": -20,
+            "retail": -15,
+            "civil_rights": -10
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Grand Maitre of the Chefs' and Bakers' Guild",
+          "quote": "\"Dining out is a celebration, not a medical interrogation! Shred the calorie-shaming bill immediately and let @@DEMONYMPLURAL@@ savor buttered croissants and loaded cheese pies without a bureaucrat breathing down their forks!\"",
+          "headline": "restaurateurs celebrate the defeat of menu calorie rules by unveiling decadent new triple-cheese desserts across @@CAPITAL@@",
+          "effects": {
+            "culture": 20,
+            "pizza_delivery": 25,
+            "cheese_exports": 15,
+            "civil_rights": 15,
+            "health": -25,
+            "lifespan": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Health Systems Economist",
+          "quote": "\"Skip the preachy footnotes and price the calories honestly! Slap a tiered excise tax on sugary sodas and trans-fat snacks, then pour every @@CURRENCY@@ straight into half-price municipal fruit and vegetable stalls.\"",
+          "headline": "steep snack and soda levies subsidize dirt-cheap fresh produce markets across @@NAME@@",
+          "effects": {
+            "health": 35,
+            "agriculture": 25,
+            "taxation": 20,
+            "beverage_sales": -25,
+            "welfare": 15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Minister of Physical Vigor",
+          "quote": "\"Keep menus pure and appetizing—simply pass a law requiring any restaurant serving dishes over twelve hundred calories to install mandatory stationary bicycles in the foyer so diners must pedal off their pudding before exiting!\"",
+          "headline": "stuffed diners pedal frantically on foyer exercise bikes to unlock the exit doors of @@CAPITAL@@'s bistros",
+          "effects": {
+            "health": 25,
+            "safety": 10,
+            "authoritarianism": 20,
+            "retail": -20,
+            "culture": -15,
+            "civil_rights": -20
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_246",
+      "origin": "classic_nationstates",
+      "title": "Help Wanted: Ten Thousand Nurses",
+      "category": "classic_ns_healthcare",
+      "tags": [
+        "classic-ns",
+        "nursing",
+        "healthcare",
+        "labor"
+      ],
+      "summary": "Bleary-eyed nurses across @@NAME@@ are pulling punishing sixteen-hour double shifts on wards held together by cold coffee and sheer grit. Hospital matrons warn Parliament that unless @@FULLNAME@@ recruits ten thousand fresh caregivers before winter flu season strikes, emergency rooms in @@CAPITAL@@ will have to start handing incoming patients a thermometer, a roll of gauze, and an instruction pamphlet.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, President of the National Nurses' Union",
+          "quote": "\"You don't have a shortage of nurses—you have a shortage of respect and tuition support! Boost nursing pay sharply, make public universities and nursing colleges completely tuition-free, and enforce safe patient ratios!\"",
+          "headline": "tuition-free nursing schools and hefty hospital raises draw thousands of eager recruits into @@NAME@@'s wards",
+          "enacts_policy": "free_public_universities",
+          "effects": {
+            "public_healthcare": 40,
+            "public_education": 35,
+            "health": 35,
+            "compassion": 20,
+            "taxation": 35,
+            "average_income": 15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Minister of Global Talent and Migration",
+          "quote": "\"Why wait four years to graduate new classes when skilled nurses across @@REGION@@ are ready tomorrow? Throw open @@NAME@@'s borders with instant work permits and fast-tracked medical credential recognition!\"",
+          "headline": "open-border visa fast tracks bring waves of experienced foreign nurses into @@NAME@@'s understaffed clinics",
+          "enacts_policy": "open_borders",
+          "effects": {
+            "health": 30,
+            "inclusiveness": 35,
+            "economy": 25,
+            "public_healthcare": 20,
+            "patriotism": -20,
+            "average_income": -10
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Architect of National Service",
+          "quote": "\"Every generation owes its elders a helping hand! Establish a compulsory Youth Civic Service Corps drafting all eighteen-year-olds for one year of hospital orderly duty, elder care, and clinic support!\"",
+          "headline": "drafted eighteen-year-olds fluff pillows and wheel trays across @@NAME@@'s wards under compulsory youth civic service",
+          "enacts_policy": "mandatory_civic_corps",
+          "effects": {
+            "public_healthcare": 25,
+            "health": 20,
+            "government_size": 30,
+            "authoritarianism": 25,
+            "civil_rights": -30,
+            "patriotism": 20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Chief Executive of MedBot Automation",
+          "quote": "\"Humans get tired, unionize, and need lunch breaks! Solve the staffing crunch permanently by rolling out wheeled nursing robots, bedside symptom touchscreens, and pneumatic pill-dispensing chutes!\"",
+          "headline": "beeping wheeled nursing robots dispense pills and awkwardly pat foreheads across @@NAME@@'s automated wards",
+          "effects": {
+            "information_technology": 35,
+            "manufacturing": 25,
+            "scientific_advancement": 20,
+            "compassion": -30,
+            "health": 10,
+            "economy": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_247",
+      "origin": "classic_nationstates",
+      "title": "Prescriptions Over the Corner Counter",
+      "category": "classic_ns_healthcare",
+      "tags": [
+        "classic-ns",
+        "pharmaceuticals",
+        "healthcare",
+        "deregulation"
+      ],
+      "summary": "Fed up with burning half a paycheck and three hours in a waiting room merely to renew routine asthma inhalers, blood-pressure tablets, and rash ointments, a populist consumers' front is urging Parliament to abolish prescription gatekeeping altogether. Corner drugstores are thrilled by the prospect of stocking prescription aisles like cereal shelves, while frantic doctors foresee emergency wards overflowing with amateur self-diagnosers.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chair of the Deregulated Apothecary Movement",
+          "quote": "\"Adults can buy chainsaws and fireworks without a doctor's permission slip! Move almost all non-narcotic medications straight to open pharmacy shelves and let informed @@DEMONYMPLURAL@@ manage their own medicine cabinets!\"",
+          "headline": "sweeping pharmacy deregulation lets @@DEMONYMPLURAL@@ pluck antibiotics and inhalers straight off corner drugstore shelves",
+          "effects": {
+            "civil_rights": 30,
+            "retail": 30,
+            "economy": 20,
+            "health": -25,
+            "safety": -25,
+            "government_size": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, President of the National Medical Licensing Board",
+          "quote": "\"One enthusiastic citizen mixing blood thinners with migraine pills is all it takes to fill the morgue! Keep tight prescription controls firmly locked down—medicine belongs in trained hands, not bargain bins!\"",
+          "headline": "strict prescription barriers remain locked down in @@NAME@@, forcing citizens to queue at clinics for basic ointment refills",
+          "effects": {
+            "safety": 30,
+            "health": 20,
+            "government_size": 15,
+            "civil_rights": -15,
+            "average_income": -15,
+            "black_market": 15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Dean of Clinical Pharmacy",
+          "quote": "\"You're overlooking the experts already standing behind the counter! Empower licensed neighborhood pharmacists to prescribe and renew routine chronic medications on the spot—cutting clinic waitlists without letting amateurs play chemist.\"",
+          "headline": "neighborhood pharmacists gain authority to prescribe routine renewals across @@NAME@@, slashing clinic queues overnight",
+          "effects": {
+            "health": 30,
+            "public_healthcare": 25,
+            "economy": 15,
+            "retail": 15,
+            "safety": 10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Radical Open-Medicine Activist",
+          "quote": "\"Prescription slips aren't the real scam—drug monopolies are! Keep doctors writing prescriptions, but abolish intellectual property monopolies nationwide so local generic labs can copy every miracle drug for pennies!\"",
+          "headline": "abolished patent laws unleash dirt-cheap pirated generic medicines across @@NAME@@'s apothecaries",
+          "enacts_policy": "piracy_legalized",
+          "effects": {
+            "health": 35,
+            "income_equality": 25,
+            "black_market": 25,
+            "economy": -20,
+            "scientific_advancement": -20,
+            "public_healthcare": 25
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_248",
+      "origin": "classic_nationstates",
+      "title": "Forever Young at Five Million Apiece",
+      "category": "classic_ns_bioethics",
+      "tags": [
+        "classic-ns",
+        "longevity",
+        "bioethics",
+        "inequality"
+      ],
+      "summary": "A gleaming biotech spire in @@CAPITAL@@ has stunned the scientific world by unveiling 'Aeterna-9,' a shimmering gold capsule that reliably turns back biological aging by thirty full years. There is just one tiny wrinkle: a single treatment costs five million @@CURRENCYPLURAL@@, and every septuagenarian tycoon in @@NAME@@ has already reserved a decade's supply while ordinary workers watch their knees creak in fury.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Minister of Egalitarian Medicine",
+          "quote": "\"Immortality for billionaires and graves for plumbers is how revolutions start! Seize the formula under emergency public domain and roll out universal, taxpayer-funded rejuvenation through @@NAME@@'s public clinics!\"",
+          "headline": "seized anti-aging patents bring free state-funded longevity pills to every citizen of @@NAME@@",
+          "enacts_policy": "universal_healthcare",
+          "effects": {
+            "lifespan": 60,
+            "health": 40,
+            "income_equality": 35,
+            "public_healthcare": 35,
+            "taxation": 40,
+            "economy": -25,
+            "business_subsidization": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chairman of Aeterna BioHoldings",
+          "quote": "\"Confiscate our patent and nobody will ever fund another cure again! Enshrine ironclad corporate intellectual property protection—wealthy early buyers finance the factories, and within twenty years prices will drop for everyone!\"",
+          "headline": "eternal patent protection turns @@CAPITAL@@'s moguls into glowing twenty-somethings while ordinary workers age on schedule",
+          "enacts_policy": "draconian_copyright",
+          "effects": {
+            "economy": 35,
+            "scientific_advancement": 35,
+            "lifespan": 20,
+            "income_equality": -55,
+            "compassion": -30,
+            "ideological_radicality": 25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Senior Bioethicist and Pension Philosopher",
+          "quote": "\"Do you have any idea what happens when immortal landlords and eternal senators never retire?! Outlaw human cellular anti-aging modification completely under a strict bioethics moratorium—mortality keeps society fresh!\"",
+          "headline": "a strict bioethics moratorium outlaws anti-aging pills across @@NAME@@ to keep eternal oligarchs from hoarding parliament",
+          "enacts_policy": "bioethics_moratorium",
+          "effects": {
+            "income_equality": 25,
+            "religiousness": 25,
+            "scientific_advancement": -40,
+            "lifespan": -20,
+            "black_market": 35,
+            "civil_rights": -20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Chief Revenue Strategist",
+          "quote": "\"Let the moguls swallow all the youth pills they want—just hit every bottle with a whopping progressive wealth-and-longevity surtax and pass a constitutional cap barring anyone past age one hundred from holding office!\"",
+          "headline": "steep wealth taxes on billionaire youth capsules flood @@NAME@@'s treasury while centenarians are barred from cabinet",
+          "enacts_policy": "progressive_wealth_tax",
+          "effects": {
+            "taxation": 35,
+            "lifespan": 30,
+            "income_equality": 20,
+            "political_freedom": 15,
+            "welfare": 25,
+            "economy": -10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_249",
+      "origin": "classic_nationstates",
+      "title": "Boutique Babies in Emerald and Violet",
+      "category": "classic_ns_bioethics",
+      "tags": [
+        "classic-ns",
+        "genetics",
+        "bioethics",
+        "family"
+      ],
+      "summary": "Upscale fertility boutiques along @@CAPITAL@@'s fashion district have begun handing expectant couples glossy color-swatch booklets to select their future infant's eye hue, curly hair, and athletic build before implantation. Religious leaders of @@FAITH@@ and egalitarian watchdogs decry a gilded slide into boutique eugenics, while beaming clients insist picking violet irises is no more sinister than buying piano lessons.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Founder of Bespoke Embryo Studios",
+          "quote": "\"Every parent wants the finest start for their child! Legalize unrestricted genetic screening, germline editing, and trait customization—why leave height, health, and violet eyes to the sloppy casino of chance?\"",
+          "headline": "boutique designer-baby studios boom in @@CAPITAL@@, filling kindergartens with suspiciously tall, violet-eyed prodigies",
+          "enacts_policy": "eugenics_and_cloning",
+          "effects": {
+            "scientific_advancement": 40,
+            "intelligence": 25,
+            "health": 20,
+            "income_equality": -45,
+            "religiousness": -35,
+            "inclusiveness": -30
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chair of the National Bioethics Tribunal",
+          "quote": "\"Children are human beings, not custom-upholstered armchairs! Raid every designer-embryo showroom and enforce an airtight bioethics moratorium banning human genetic tinkering from conception onward!\"",
+          "headline": "bioethics inspectors shutter @@NAME@@'s cosmetic fertility boutiques and outlaw all human germline modification",
+          "enacts_policy": "bioethics_moratorium",
+          "effects": {
+            "inclusiveness": 30,
+            "religiousness": 30,
+            "income_equality": 25,
+            "scientific_advancement": -35,
+            "civil_rights": -15,
+            "black_market": 20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Chief Pediatric Geneticist",
+          "quote": "\"Ban the absurd eye-color swatch catalogs outright, but keep public clinics open for ethical genetic screening aimed strictly at sparing newborns from devastating fatal hereditary illnesses.\"",
+          "headline": "embryo screening in @@NAME@@ is restricted to preventing severe hereditary disease while cosmetic trait menus are banned",
+          "effects": {
+            "health": 35,
+            "lifespan": 25,
+            "compassion": 25,
+            "scientific_advancement": 15,
+            "safety": 20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Deputy Minister of Demography",
+          "quote": "\"Private vanity edits breed class snobbery—so make enhancement universal and patriotic! Ban private catalogs, and instead provide one free, state-approved newborn edit conferring pollen immunity and uncanny fondness for @@NAME@@'s national anthem!\"",
+          "headline": "state-sponsored genetic edits spare @@NAME@@'s newborns from hay fever while instilling an eerie love of marching bands",
+          "enacts_policy": "eugenics_and_cloning",
+          "effects": {
+            "health": 30,
+            "patriotism": 40,
+            "authoritarianism": 35,
+            "civil_rights": -35,
+            "scientific_advancement": 25,
+            "religiousness": -30
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_250",
+      "origin": "classic_nationstates",
+      "title": "Scalpels on the High Seas",
+      "category": "classic_ns_bioethics",
+      "tags": [
+        "classic-ns",
+        "stem-cells",
+        "bioethics",
+        "black-market"
+      ],
+      "summary": "A flotilla of sleek white 'Rejuvenation Yachts' anchored precisely twelve nautical miles off @@NAME@@'s coastline has been whisking desperate patients and restless elites into international waters for unlicensed stem-cell infusions and exotic cartilage grafts. While a handful of arthritic citizens returned jogging marathons, coast guards also fished back two tourists who inexplicably sprouted tiny bone spurs behind their ears.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Rear Admiral of the Coast Guard",
+          "quote": "\"Floating quack barges mock every law in @@FULLNAME@@! Dispatch patrol cutters to intercept every medical ferry, revoke the licenses of offshore rogue surgeons, and enforce a strict bioethics moratorium at sea and on land!\"",
+          "headline": "coast guard cutters blockade rogue stem-cell yachts off @@NAME@@'s shore under a strict bioethics crackdown",
+          "enacts_policy": "bioethics_moratorium",
+          "effects": {
+            "safety": 35,
+            "law_enforcement": 30,
+            "black_market": -30,
+            "scientific_advancement": -25,
+            "civil_rights": -20,
+            "health": 10
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Founder of the Right-to-Try Alliance",
+          "quote": "\"People only sail into choppy waves because our regulators move slower than glaciers! Legalize experimental stem-cell clinics and bold bio-augmentation right onshore under informed-consent waivers so patients stay dry!\"",
+          "headline": "deregulated onshore stem-cell clinics replace offshore medical yachts across @@NAME@@ under sweeping Right-to-Try waivers",
+          "enacts_policy": "eugenics_and_cloning",
+          "effects": {
+            "scientific_advancement": 40,
+            "civil_rights": 30,
+            "economy": 25,
+            "safety": -35,
+            "health": -15,
+            "black_market": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Director of Accelerated Clinical Trials",
+          "quote": "\"Don't just arrest people or throw safety overboard—build a fast-track onshore 'Compassionate Innovation Registry' where reputable scientists run audited early-stage stem-cell trials with mandatory transparent outcomes!\"",
+          "headline": "fast-track audited stem-cell trials draw top researchers onshore in @@NAME@@, starving rogue yachts of passengers",
+          "effects": {
+            "scientific_advancement": 30,
+            "health": 25,
+            "safety": 20,
+            "compassion": 20,
+            "government_size": 15,
+            "epistemic_calibration": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_251",
+      "origin": "classic_nationstates",
+      "title": "Who Sues a Six-Armed Robot Surgeon?",
+      "category": "classic_ns_bioethics",
+      "tags": [
+        "classic-ns",
+        "robotics",
+        "healthcare",
+        "law"
+      ],
+      "summary": "An autonomous six-armed surgical gantry nicknamed 'Dr. Clamps' had just completed ten thousand spotless appendectomies in @@CAPITAL@@ when an overnight firmware update caused it to tie a bewildered accountant's gall-bladder duct into a mathematically flawless sailor's knot. Though the patient survived, @@NAME@@'s courthouses are jammed with lawyers arguing over whether to sue the hospital, the software firm, or the six-armed machine itself.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, President of the Trial Lawyers' Association",
+          "quote": "\"If a steel spider knots your innards, somebody pays! Hold medical robotics manufacturers strictly liable for triple damages on every firmware blunder and demand years of rigorous formal verification before any scalpel boots up!\"",
+          "headline": "strict manufacturer liability rules force @@NAME@@'s surgical robots through exhaustive safety audits",
+          "effects": {
+            "safety": 40,
+            "formal_verification_rigor": 25,
+            "civil_rights": 15,
+            "information_technology": -25,
+            "business_subsidization": -15,
+            "scientific_advancement": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, CEO of OmniScalpel Robotics",
+          "quote": "\"Ten thousand flawless cuts and ONE artistic bow tie—human surgeons drop sponges twice a week! Shield automated surgical systems from predatory lawsuits or watch @@NAME@@ fall decades behind in automated medicine!\"",
+          "headline": "liability shields spark a boom in six-armed robotic surgery across @@NAME@@ despite occasional bizarre suture styles",
+          "effects": {
+            "information_technology": 35,
+            "scientific_advancement": 35,
+            "manufacturing": 25,
+            "economy": 20,
+            "safety": -20,
+            "compassion": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Senior Chief of Traditional Surgery",
+          "quote": "\"A machine can't feel sweat on its brow or respect human flesh! Ban fully autonomous surgical robots immediately—every scalpel in @@FULLNAME@@ must remain guided directly by a warm, licensed human hand!\"",
+          "headline": "fully autonomous operating robots are outlawed across @@NAME@@ in favor of traditional human-guided scalpels",
+          "effects": {
+            "safety": 20,
+            "compassion": 15,
+            "scientific_advancement": -30,
+            "information_technology": -25,
+            "public_healthcare": -15,
+            "cautionary_tale_compliance": 20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, National Insurance Ombudsman",
+          "quote": "\"Stop enriching courtroom sharks while hospitals stall! Create a rapid no-fault Robotic Malpractice Compensation Fund financed by a tiny fee on every automated procedure—victims get instant payouts and engineers keep iterating.\"",
+          "headline": "a no-fault surgical robotics compensation pool settles firmware mishaps swiftly without slowing @@NAME@@'s clinics",
+          "effects": {
+            "health": 25,
+            "scientific_advancement": 20,
+            "compassion": 20,
+            "government_size": 15,
+            "economy": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_252",
+      "origin": "classic_nationstates",
+      "title": "Frozen Grandpas and Eternal Trust Funds",
+      "category": "classic_ns_bioethics",
+      "tags": [
+        "classic-ns",
+        "cryonics",
+        "bioethics",
+        "economy"
+      ],
+      "summary": "Warehouses humming with liquid-nitrogen cylinders have sprung up on the outskirts of @@CAPITAL@@ as eccentric tycoons opt to be flash-frozen upon clinical death—and lock their vast fortunes inside 'Revival Dynasty Trusts' payable exclusively to their future thawed selves. Furious heirs are left empty-handed while baffled tax inspectors glare at frosty steel vats wondering whether an ice cube counts as a taxpayer.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, President of the Cryonic Continuity Institute",
+          "quote": "\"Clinical death is merely a stubborn engineering bug! Recognize frozen citizens as 'temporarily paused persons' with intact property rights and tax-deferred revival trusts so pioneers can wake up with their nest eggs intact!\"",
+          "headline": "cryogenically frozen tycoons retain full legal property rights and compounding revival trusts across @@NAME@@",
+          "effects": {
+            "scientific_advancement": 30,
+            "civil_rights": 20,
+            "economy": 15,
+            "income_equality": -40,
+            "taxation": -20,
+            "religiousness": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Commissioner of Estate Taxation",
+          "quote": "\"Dead is dead, no matter how much liquid nitrogen you pour on your hair! Declare frozen clients legally deceased, tax their hoarding trusts under steep progressive levies, and distribute the remaining estates to living heirs!\"",
+          "headline": "frozen tycoons are declared legally deceased as @@NAME@@'s tax collectors thaw out their giant estate trusts",
+          "enacts_policy": "progressive_wealth_tax",
+          "effects": {
+            "taxation": 30,
+            "income_equality": 35,
+            "welfare": 20,
+            "scientific_advancement": -15,
+            "civil_rights": -10
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Director of Consumer Fraud Enforcement",
+          "quote": "\"Not one frozen grandpa has ever defrosted intact—it's a glorified deep-freeze scam bilking terrified elders! Outlaw commercial human cryonics warehouses as predatory fraud and return the deposits to grieving families!\"",
+          "headline": "consumer protection officers shutter @@NAME@@'s commercial cryonics warehouses as unlicensed sci-fi fraud",
+          "effects": {
+            "safety": 20,
+            "compassion": 15,
+            "religiousness": 20,
+            "scientific_advancement": -30,
+            "civil_rights": -25,
+            "copium_reserves": -20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Minister of Long-Term Science",
+          "quote": "\"Let the tycoons chill in their cylinders, on one delightfully ironclad condition: half the annual interest on every revival trust goes straight to public medical research until scientists actually crack safe thawing!\"",
+          "headline": "compounding interest from frozen tycoons' trusts bankrolls a booming biomedical research wave across @@NAME@@",
+          "effects": {
+            "scientific_advancement": 45,
+            "health": 25,
+            "lifespan": 20,
+            "taxation": 15,
+            "income_equality": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_253",
+      "origin": "classic_nationstates",
+      "title": "Every Double Helix in One Vault",
+      "category": "classic_ns_bioethics",
+      "tags": [
+        "classic-ns",
+        "dna",
+        "privacy",
+        "science"
+      ],
+      "summary": "After recreational cheek-swab ancestry kits became @@NAME@@'s hottest holiday gift—exposing three hundred secret half-siblings and one hilariously awkward cousinship in Parliament—police detectives, epidemiologists, and insurance actuaries all arrived at @@LEADER@@'s desk demanding to merge every citizen's genetic blueprint into one colossal National DNA Ancestry Archive.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Director of Forensic Security",
+          "quote": "\"Imagine solving every burglary and cold case before lunch! Mandate universal birth-to-grave DNA cataloging inside a central state vault—honest @@DEMONYMPLURAL@@ get personalized disease alerts, and crooks have nowhere left to hide!\"",
+          "headline": "universal DNA cataloging places every citizen's double helix inside @@NAME@@'s central forensic surveillance vault",
+          "enacts_policy": "big_brother_surveillance",
+          "effects": {
+            "law_enforcement": 45,
+            "crime": -40,
+            "safety": 30,
+            "authoritarianism": 45,
+            "civil_rights": -50,
+            "health": 15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chief Counsel of the Genetic Privacy Shield",
+          "quote": "\"Your chromosomes aren't a public library card! Outlaw mandatory state DNA banks, ban insurers from peeking at genetic risks, and require airtight judicial warrants before police touch a single cheek swab!\"",
+          "headline": "strict constitutional privacy shields seal @@DEMONYM@@ genomes from insurers, police sweeps, and state vaults",
+          "enacts_policy": "constitutional_privacy",
+          "effects": {
+            "civil_rights": 45,
+            "authoritarianism": -30,
+            "law_enforcement": -20,
+            "crime": 15,
+            "scientific_advancement": -10
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Head of the National Genomic Biobank",
+          "quote": "\"Build a strictly voluntary, cryptographically anonymized medical biobank that hands donors free health insights while legally padlocking police and insurance companies outside the front gate!\"",
+          "headline": "an anonymized, strictly voluntary medical biobank accelerates rare-disease discoveries across @@NAME@@",
+          "effects": {
+            "scientific_advancement": 35,
+            "health": 30,
+            "lifespan": 15,
+            "civil_rights": 15,
+            "government_size": 10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Sovereign Wetware Property Advocate",
+          "quote": "\"Make citizens the legal copyright holders of their own DNA! Enact a Bodily Autonomy Charter letting @@DEMONYMPLURAL@@ either keep their sequence completely private or license their exotic genes to pharma labs for tidy quarterly royalties!\"",
+          "headline": "citizens earn quarterly royalties licensing their sovereign DNA sequences to research labs under @@NAME@@'s Bodily Autonomy Charter",
+          "enacts_policy": "bodily_autonomy_charter",
+          "effects": {
+            "civil_rights": 35,
+            "average_income": 20,
+            "economy": 20,
+            "scientific_advancement": 20,
+            "government_size": -10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_254",
+      "origin": "classic_nationstates",
+      "title": "Planting the Flag on Lunar Dirt",
+      "category": "classic_ns_science_space",
+      "tags": [
+        "classic-ns",
+        "space",
+        "moon",
+        "diplomacy"
+      ],
+      "summary": "Wild celebrations across @@CAPITAL@@ turned into an urgent diplomatic migraine minutes after @@NAME@@'s first lunar landing crew planted a gold-tasseled banner in the Sea of Serenity—and briskly declared the entire northern hemisphere of the Moon an indivisible overseas province of @@FULLNAME@@. Furious ambassadors from across @@REGION@@ are hammering on the Foreign Ministry's door demanding to know if @@LEADER@@ truly intends to annex the night sky.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Grand Marshal of Lunar Expansion",
+          "quote": "\"Finders keepers at escape velocity! Ratify the northern lunar annexation immediately, bankroll an orbital armada to guard our helium-3 craters, and start issuing patriotic lunar homestead deeds in @@CURRENCYPLURAL@@!\"",
+          "headline": "@@NAME@@ formally annexes the Moon's northern hemisphere and begins selling dusty crater deeds in @@CAPITAL@@",
+          "enacts_policy": "state_space_armada",
+          "effects": {
+            "patriotism": 50,
+            "scientific_advancement": 40,
+            "weaponization": 30,
+            "pacifism": -35,
+            "taxation": 30,
+            "foreign_aid": -25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chief Space-Law Diplomat",
+          "quote": "\"Do we really want trench warfare in spacesuits?! Disavow the territorial claim at once and invite every nation in @@REGION@@ to co-sign a peaceful Lunar Commons Treaty keeping the Moon demilitarized and open to shared science.\"",
+          "headline": "@@NAME@@ renounces territorial lunar claims to champion a peaceful international Lunar Commons Treaty",
+          "effects": {
+            "pacifism": 35,
+            "foreign_aid": 25,
+            "scientific_advancement": 20,
+            "inclusiveness": 20,
+            "patriotism": -25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Chairman of the Celestial Mining Guild",
+          "quote": "\"Governments shouldn't own craters—prospectors should! Declare the Moon a zero-tariff free-trade frontier where private @@DEMONYM@@ mining outfits keep whatever rare ice and platinum they can haul back to Earth!\"",
+          "headline": "private @@DEMONYM@@ mining syndicates swarm lunar craters under @@NAME@@'s zero-tariff celestial frontier charter",
+          "enacts_policy": "free_trade_haven",
+          "effects": {
+            "mining": 45,
+            "economy": 35,
+            "scientific_advancement": 25,
+            "eco_friendliness": -20,
+            "income_equality": -25,
+            "business_subsidization": 15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Earth-First Treasury Auditor",
+          "quote": "\"Look at the invoice on that gray gravel! Bring the astronauts home on the next transfer window, mothball the lunar program, and invest our precious @@CURRENCYPLURAL@@ in actual green soil back on Earth!\"",
+          "headline": "@@NAME@@ recalls its lunar crew and shutters its Moon program to pour funds back into terrestrial budgets",
+          "enacts_policy": "earth_first_austerity",
+          "effects": {
+            "scientific_advancement": -40,
+            "patriotism": -25,
+            "welfare": 30,
+            "taxation": -20,
+            "agriculture": 20,
+            "environmental_beauty": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_255",
+      "origin": "classic_nationstates",
+      "title": "Paying Tolls Through Orbital Shrapnel",
+      "category": "classic_ns_science_space",
+      "tags": [
+        "classic-ns",
+        "space",
+        "satellites",
+        "environment"
+      ],
+      "summary": "Low orbit above @@NAME@@ has deteriorated into a screaming demolition derby of defunct weather satellites, stray solar panels, and one famously dropped astronaut torque wrench zipping around Earth at eight kilometers a second. After a golf-ball-sized titanium bolt punched clean through a gleaming @@DEMONYM@@ telecom relay, aerospace authorities warn that without drastic action, a cascading junk cloud could seal humanity indoors for centuries.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Orbital Traffic Comptroller",
+          "quote": "\"Treat space like a busy harbor, not a dumpster! Charge hefty orbital congestion tolls and mandatory de-orbit bonds on every rocket launch, using the funds to deploy a state fleet of magnetic space-garbage tugs!\"",
+          "headline": "orbital congestion tolls finance a gleaming state fleet of magnetic space-garbage tugs above @@NAME@@",
+          "enacts_policy": "state_space_armada",
+          "effects": {
+            "scientific_advancement": 35,
+            "safety": 35,
+            "eco_friendliness": 25,
+            "government_size": 25,
+            "taxation": 20,
+            "information_technology": -10
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chairman of the Commercial Satellite Alliance",
+          "quote": "\"Slap bureaucrats' tolls on the stratosphere and rival nations will seize global broadband overnight! Keep orbit tax-free and let private launch firms coordinate collision avoidance through voluntary industry pacts!\"",
+          "headline": "untaxed satellite launches boom across @@NAME@@ while astronomers dodge dazzling clouds of hypersonic scrap metal",
+          "effects": {
+            "information_technology": 35,
+            "economy": 30,
+            "business_subsidization": 15,
+            "safety": -35,
+            "environmental_beauty": -20,
+            "scientific_advancement": -10
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Chief of Mountain Laser Optics",
+          "quote": "\"Why haul junk down politely when we can vaporize it from mountaintops?! Construct colossal pulsed laser batteries across @@NAME@@'s peaks to nudge—or enthusiastically incinerate—any dead satellite drifting overhead!\"",
+          "headline": "colossal mountaintop laser cannons zap drifting orbital debris from @@NAME@@'s night sky to the nervous awe of neighbors",
+          "effects": {
+            "weaponization": 40,
+            "scientific_advancement": 35,
+            "safety": 20,
+            "pacifism": -30,
+            "torment_nexus_output": 25,
+            "taxation": 15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Earth-First Conservationist",
+          "quote": "\"Every rocket punches soot through the ozone just to beam louder advertisements! Impose an immediate moratorium on non-essential domestic launches and redirect aerospace subsidies into terrestrial fiber-optic cables!\"",
+          "headline": "domestic rocket launches are grounded nationwide as @@NAME@@ trades crowded orbits for underground fiber lines",
+          "enacts_policy": "earth_first_austerity",
+          "effects": {
+            "eco_friendliness": 35,
+            "environmental_beauty": 25,
+            "scientific_advancement": -35,
+            "information_technology": 15,
+            "manufacturing": -20
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_256",
+      "origin": "classic_nationstates",
+      "title": "Scratch-Offs to Deflect the Asteroid",
+      "category": "classic_ns_science_space",
+      "tags": [
+        "classic-ns",
+        "space",
+        "asteroid",
+        "gambling"
+      ],
+      "summary": "Astronomers at @@CAPITAL@@'s observatory have spotted a stadium-sized lump of nickel-iron—cheerfully cataloged as *2029-UhOh*—bearing an uncomfortably spicy three-percent chance of flattening @@REGION@@ within twelve years. With the treasury stretched thin, the Planetary Defense Board has cooked up an unconventional funding plan: bankrolling a kinetic interceptor rocket via a glittering nationwide scratch-off lottery.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Commissioner of the Save-the-World Sweepstakes",
+          "quote": "\"Tax hikes are depressing—jackpots are thrilling! Launch televised 'Deflect-a-Rock' scratch-off tickets across @@NAME@@ to fund the rocket, with a mega-payout if we nudge it safely and naming rights to the crater if we miss!\"",
+          "headline": "citizens snap up televised 'Deflect-a-Rock' scratch-off tickets to crowdfund @@NAME@@'s planetary defense rocket",
+          "enacts_policy": "legalized_gambling",
+          "effects": {
+            "gambling": 50,
+            "scientific_advancement": 25,
+            "safety": 20,
+            "taxation": -15,
+            "culture": 15,
+            "income_equality": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chief Planetary Astrophysicist",
+          "quote": "\"Please do NOT hinge the survival of @@POPULATION@@ citizens on scratch-off cards! Pass a solemn emergency space appropriation immediately and launch three redundant deflection probes with zero gimmicks!\"",
+          "headline": "emergency space-defense funding dispatches three redundant interceptor probes from @@NAME@@ toward asteroid 2029-UhOh",
+          "enacts_policy": "state_space_armada",
+          "effects": {
+            "safety": 45,
+            "scientific_advancement": 45,
+            "taxation": 30,
+            "government_size": 20,
+            "p_doom": -25,
+            "cautionary_tale_compliance": 25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Deep-Space Commodities Speculator",
+          "quote": "\"Shove it away?! That flying rock contains two trillion @@CURRENCYPLURAL@@ of pure platinum and cobalt! Fund a daring robotic capture mission to steer *2029-UhOh* gently into lunar orbit and strip-mine ourselves into paradise!\"",
+          "headline": "daring robotic tugs attempt to park a platinum-rich asteroid gently above @@NAME@@'s nervous skyline",
+          "effects": {
+            "mining": 45,
+            "economy": 35,
+            "scientific_advancement": 35,
+            "safety": -30,
+            "p_doom": 25,
+            "average_income": 20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Stoic Fiscal Realist",
+          "quote": "\"Three percent means ninety-seven percent NOTHING HAPPENS! Stop panicking over every speck of gravel in a telescope—cancel the space scare budget and save our @@CURRENCYPLURAL@@ for earthbound problems!\"",
+          "headline": "@@NAME@@ shrugs off a three-percent asteroid impact warning, betting the farm on stoic optimism",
+          "enacts_policy": "earth_first_austerity",
+          "effects": {
+            "nothing_ever_happens_index": 45,
+            "taxation": -20,
+            "safety": -35,
+            "scientific_advancement": -30,
+            "copium_reserves": 30,
+            "welfare": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_257",
+      "origin": "classic_nationstates",
+      "title": "One-Way Tickets to the Red Dust",
+      "category": "classic_ns_science_space",
+      "tags": [
+        "classic-ns",
+        "mars",
+        "space",
+        "colonization"
+      ],
+      "summary": "An audacious aerospace syndicate in @@CAPITAL@@ has been flooded with four hundred thousand applications for its 'Red Horizon' venture—offering starry-eyed @@DEMONYMPLURAL@@ a one-way, no-return-fuel launch to dig a permanent subterranean village on Mars, subsidized by round-the-clock reality-television sponsorships. Horrified ethicists call it a televised death march in red dirt, while applicants insist dying on Mars beats another winter commute.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Interplanetary Pioneer Director",
+          "quote": "\"History remembers the bold, not the bureaucrats clutching clipboards! Match the syndicate's funding with sovereign boosters, upgrade their life support, and claim Mars Crater One as a proud outpost of @@FULLNAME@@!\"",
+          "headline": "state-backed pioneers blast off on one-way rockets to plant @@NAME@@'s flag in subterranean Martian craters",
+          "enacts_policy": "state_space_armada",
+          "effects": {
+            "scientific_advancement": 50,
+            "patriotism": 40,
+            "manufacturing": 25,
+            "taxation": 30,
+            "safety": -20,
+            "culture": 20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chair of the Human Safety Directorate",
+          "quote": "\"Selling ratings-driven suffocation tickets is a grotesque stunt! Ground the entire one-way Mars recruitment circus until engineers build certified two-way return vehicles that actually bring citizens home alive!\"",
+          "headline": "safety regulators ground @@CAPITAL@@'s one-way Mars reality-TV venture until proven round-trip rockets exist",
+          "effects": {
+            "safety": 40,
+            "compassion": 25,
+            "scientific_advancement": -25,
+            "civil_rights": -20,
+            "government_size": 15,
+            "cautionary_tale_compliance": 25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Libertarian Explorer Advocate",
+          "quote": "\"Don't risk a single taxpayer @@CURRENCY@@—and don't block the launchpad either! If grown adults sign a forty-page waiver to farm Martian potatoes in front of television cameras, hand them a shovel and wave bon voyage!\"",
+          "headline": "privately funded @@DEMONYM@@ colonists sign ironclad waivers and blast off for a televised one-way life on Mars",
+          "effects": {
+            "civil_rights": 35,
+            "culture": 25,
+            "economy": 20,
+            "safety": -25,
+            "government_size": -15,
+            "ideological_radicality": 20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Minister of Unconventional Corrections",
+          "quote": "\"Why launch innocent dreamers into deadly cosmic radiation when our maximum-security prisons are bursting?! Offer hardened convicts full commutations if they volunteer to construct @@NAME@@'s first Martian penal colony!\"",
+          "headline": "voluntary convict astronauts trade prison cells in @@NAME@@ for red-dust homesteading on Mars",
+          "effects": {
+            "crime": -25,
+            "authoritarianism": 30,
+            "compassion": -35,
+            "scientific_advancement": 20,
+            "law_enforcement": 20,
+            "ideological_radicality": 35
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_258",
+      "origin": "classic_nationstates",
+      "title": "Will the Collider Swallow @@CAPITAL@@?",
+      "category": "classic_ns_science_space",
+      "tags": [
+        "classic-ns",
+        "physics",
+        "science",
+        "panic"
+      ],
+      "summary": "Days before the triumphant inaugural beam of @@NAME@@'s fifty-kilometer underground Super-Hadron Ring, feverish pamphlets circulating across @@CAPITAL@@ have convinced tens of thousands of jittery citizens that smashing protons at record energies will spawn a ravenous microscopic black hole and slurp @@FULLNAME@@ out of existence before supper. Protesters have chained themselves to the cooling towers while physicists tear their hair out.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Lead Experimental Particle Physicist",
+          "quote": "\"Cosmic rays slam into our upper atmosphere ten times harder every second and we're still here! Defend unrestricted academic freedom, ignore the panic pamphlets, and crank those superconducting magnets straight to maximum luminosity!\"",
+          "headline": "academic freedom triumphs as @@NAME@@'s Super-Hadron Ring fires at full power without swallowing @@CAPITAL@@",
+          "enacts_policy": "academic_freedom_charter",
+          "effects": {
+            "scientific_advancement": 55,
+            "intelligence": 35,
+            "ignorance": -25,
+            "public_education": 20,
+            "safety": -10,
+            "epistemic_calibration": 25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chair of the Precautionary Citizens' Front",
+          "quote": "\"Have physicists never watched a single sci-fi warning film?! Fill that fifty-kilometer doom ring with poured concrete and require every future experiment to pass a strict Cautionary Tale Compliance audit first!\"",
+          "headline": "@@NAME@@ fills its brand-new particle collider with concrete to soothe black-hole panics",
+          "enacts_policy": "cautionary_tale_compliance_act",
+          "effects": {
+            "cautionary_tale_compliance": 45,
+            "safety": 25,
+            "ignorance": 35,
+            "scientific_advancement": -55,
+            "intelligence": -25,
+            "economy": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Minister of Public Science Outreach",
+          "quote": "\"Postpone first beam by four weeks, open the gleaming underground cavern for free family tours, publish plain-language peer reviews, and throw a lively 'End of the World Block Party' right above the main detector!\"",
+          "headline": "cheering families picnic above @@CAPITAL@@'s particle collider during an open-house festival celebrating safe ignition",
+          "effects": {
+            "scientific_advancement": 30,
+            "intelligence": 25,
+            "culture": 20,
+            "ignorance": -20,
+            "unforeseen_partying": 20,
+            "inclusiveness": 15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Director of Narrative Stability",
+          "quote": "\"Run the collider at full power—just establish a State Censorship Board to quietly pull hysterical black-hole rumors off newsstands before panicked commuters crash @@CAPITAL@@'s housing market!\"",
+          "headline": "state censors scrub doomsday collider rumors from @@NAME@@'s presses while underground magnets hum smoothly",
+          "enacts_policy": "state_media_censorship",
+          "effects": {
+            "scientific_advancement": 35,
+            "authoritarianism": 40,
+            "civil_rights": -40,
+            "economy": 15,
+            "safety": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_259",
+      "origin": "classic_nationstates",
+      "title": "Somebody Pinged Us From Orion",
+      "category": "classic_ns_science_space",
+      "tags": [
+        "classic-ns",
+        "space",
+        "seti",
+        "science"
+      ],
+      "summary": "Deep-space radio dishes tucked inside @@NAME@@'s quietest mountain valley have locked onto an unmistakably artificial narrowband signal—repeating prime numbers and geometric ratios from a star system forty light-years away. While ecstatic astronomers in @@CAPITAL@@ are already drafting a poetic greeting, pale-faced defense analysts are frantically waving their arms and whispering *for heaven's sake, turn the lights off and pretend nobody's home!*",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chief Radio Astronomer",
+          "quote": "\"This is the grandest moment in sentient history! Beam a roaring high-powered reply straight back to Orion packed with @@NAME@@'s finest symphonies, mathematical theorems, and an enthusiastic star map to @@CAPITAL@@!\"",
+          "headline": "@@NAME@@ blasts symphonies, math proofs, and a cheerfully detailed star map straight toward an alien signal in Orion",
+          "enacts_policy": "state_space_armada",
+          "effects": {
+            "scientific_advancement": 55,
+            "culture": 35,
+            "inclusiveness": 30,
+            "safety": -25,
+            "p_doom": 30,
+            "patriotism": 20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Marshal of Cosmic Silence",
+          "quote": "\"Never shout your home address into a dark forest! Classify the signal top-secret, cut every high-powered civilian radio transmitter nationwide, and wait quietly while upgrading our planetary radar!\"",
+          "headline": "strict Dark-Forest radio silence grips @@NAME@@'s observatories after astronomers intercept an alien prime-number ping",
+          "effects": {
+            "safety": 35,
+            "weaponization": 25,
+            "authoritarianism": 25,
+            "civil_rights": -20,
+            "scientific_advancement": -15,
+            "cautionary_tale_compliance": 30
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Minister of Interstellar Commerce",
+          "quote": "\"Aliens advanced enough to transmit primes are clearly prime export customers! Reply immediately with a translated trade catalog showcasing @@NAME@@'s finest @@MAJORINDUSTRY@@ output and unbeatable bulk pricing in @@CURRENCYPLURAL@@!\"",
+          "headline": "@@NAME@@ answers humanity's first alien radio message with a glossy promotional brochure for domestic @@MAJORINDUSTRY@@ exports",
+          "effects": {
+            "economy": 30,
+            "retail": 25,
+            "manufacturing": 20,
+            "culture": -15,
+            "scientific_advancement": 20,
+            "ideological_radicality": 15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Arch-Custodian of @@FAITH@@",
+          "quote": "\"First contact is a sacred theological milestone, not an engineering doodle! Entrust our official interstellar reply to the clerics of @@FAITH@@ so the visitors know @@FULLNAME@@ stands on righteous moral foundations!\"",
+          "headline": "clerics of @@FAITH@@ transmit sacred hymns across forty light-years as @@NAME@@'s official greeting to Orion",
+          "enacts_policy": "state_religion",
+          "effects": {
+            "religiousness": 50,
+            "culture": 20,
+            "patriotism": 20,
+            "scientific_advancement": -20,
+            "civil_rights": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_260",
+      "origin": "classic_nationstates",
+      "title": "Lab @@ANIMALPLURAL@@ on the Picket Line",
+      "category": "classic_ns_bioethics",
+      "tags": [
+        "classic-ns",
+        "bioethics",
+        "animal-rights",
+        "science"
+      ],
+      "summary": "Hundreds of compassionate activists dressed in oversized plush @@ANIMAL@@ costumes have blockaded @@NAME@@'s premier pharmaceutical campus after leaked photographs showed rows of bright-eyed @@ANIMALPLURAL@@ awaiting experimental oncology injections. While animal-rights advocates demand an immediate end to all creature testing, desperate cancer researchers warn that shutting laboratory vivariums will stall life-saving medicines for a generation.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Director of Biomedical Research",
+          "quote": "\"Nobody enjoys running vivariums, but human children come first! Protect tightly audited animal testing for critical medical breakthroughs while mandating cozy cages, enrichment toys, and strict veterinary pain relief.\"",
+          "headline": "regulated animal trials continue inside @@NAME@@'s medical labs under strict veterinary comfort standards",
+          "effects": {
+            "health": 35,
+            "lifespan": 30,
+            "scientific_advancement": 30,
+            "compassion": -25,
+            "eco_friendliness": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Leader of the Sentient Wildlife Defense Front",
+          "quote": "\"Torturing @@ANIMALPLURAL@@ in glass boxes is a moral stain on @@FULLNAME@@! Outlaw all animal testing, zoos, and vivariums immediately under an airtight Animal Rights Charter—let scientists find humane paths!\"",
+          "headline": "all animal testing and vivariums are outlawed across @@NAME@@ as liberated lab @@ANIMALPLURAL@@ retire to sunny sanctuaries",
+          "enacts_policy": "animal_personhood_sanctuaries",
+          "effects": {
+            "compassion": 50,
+            "eco_friendliness": 30,
+            "environmental_beauty": 20,
+            "scientific_advancement": -35,
+            "health": -25,
+            "lifespan": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Pioneer of Organ-on-a-Chip Computing",
+          "quote": "\"Why test human cures on confused @@ANIMALPLURAL@@ when micro-engineered tissue chips and supercomputer cell simulations work better anyway? Pour massive grants into virtual organ trials and phase out animal labs cleanly over five years!\"",
+          "headline": "state grants accelerate synthetic organ-on-a-chip laboratories, phasing out animal trials across @@NAME@@",
+          "effects": {
+            "scientific_advancement": 40,
+            "information_technology": 30,
+            "compassion": 30,
+            "health": 20,
+            "taxation": 25
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Radical Consent-Trial Entrepreneur",
+          "quote": "\"Animals can't sign consent forms, but enterprising citizens sure can! Ban animal testing and replace it with generously paid, voluntary early-stage human challenge trials—paying fearless @@DEMONYMPLURAL@@ top @@CURRENCYPLURAL@@ to test fresh compounds!\"",
+          "headline": "animal labs shut down across @@NAME@@ as well-paid human volunteers queue for experimental pharmaceutical trials",
+          "effects": {
+            "scientific_advancement": 30,
+            "average_income": 20,
+            "compassion": 15,
+            "safety": -35,
+            "income_equality": -25,
+            "health": -10
+          }
+        }
+      ]
+    }
+  ]
+}

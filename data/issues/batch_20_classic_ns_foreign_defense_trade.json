@@ -1,0 +1,2146 @@
+{
+  "batch": "20_classic_ns_foreign_defense_trade",
+  "origin": "classic_nationstates",
+  "issues": [
+    {
+      "id": "ns_261",
+      "origin": "classic_nationstates",
+      "title": "Should @@NAME@@ Police the Globe?",
+      "category": "classic_ns_foreign_defense",
+      "tags": ["classic-ns", "foreign-policy", "interventionism", "isolationism"],
+      "summary": "Two hot-tempered republics halfway across @@REGION@@ have begun lobbing artillery shells over a disputed turnip tariff, snarling merchant shipping and inspiring cable-news generals in @@CAPITAL@@ to cover studio maps in dramatic red arrows. Foreign ambassadors are clamoring to know whether @@FULLNAME@@ will sail forth as the stern referee of @@REGION@@—or bolt its diplomatic shutters and mind its own business.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Admiral of the Expeditionary Fleet",
+          "quote": "\"History belongs to nations with carrier battle groups! Dispatch strike fleets, establish permanent forward bases, and enforce order across @@REGION@@—when @@NAME@@ blows the whistle, petty despots drop their turnips and salute!\"",
+          "headline": "an assertive interventionist doctrine sees @@NAME@@'s expeditionary forces policing disputes across @@REGION@@",
+          "enacts_policy": "interventionist_world_police",
+          "effects": {
+            "weaponization": 45,
+            "pacifism": -50,
+            "arms_manufacturing": 40,
+            "patriotism": 30,
+            "government_size": 25,
+            "taxation": 20,
+            "foreign_aid": -10
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chair of the Mind-Our-Own-Yard Caucus",
+          "quote": "\"Not one @@DEMONYM@@ boot or @@CURRENCY@@ for somebody else's vegetable war! Recall every ambassador, tear up our entangling treaties, and adopt strict diplomatic isolationism—let the rest of @@REGION@@ sort out its own mess!\"",
+          "headline": "@@NAME@@ shutters overseas embassies and adopts strict diplomatic isolationism",
+          "enacts_policy": "hermit_isolationism",
+          "effects": {
+            "foreign_aid": -50,
+            "pacifism": 30,
+            "inclusiveness": -30,
+            "economy": -15,
+            "patriotism": 20,
+            "taxation": -15,
+            "nothing_ever_happens_index": 25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Chief Envoy of Humanitarian Mediation",
+          "quote": "\"Skip both gunboats and bunker walls! Dispatch unarmed peace negotiators, mobile surgical tents, and enough diplomatic tea to keep both sides talking until they forget why they hated each other's turnips.\"",
+          "headline": "unarmed @@DEMONYM@@ mediators and field hospitals broker delicate truces across @@REGION@@",
+          "effects": {
+            "foreign_aid": 40,
+            "pacifism": 35,
+            "compassion": 35,
+            "inclusiveness": 20,
+            "weaponization": -15,
+            "taxation": 10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Director of Strategic Export Opportunities",
+          "quote": "\"Declare solemn neutrality at noon and sign export invoices at quarter past! Our factories can ship matching helmets, boots, and canned rations to both belligerents—why pick a side when both checks clear?\"",
+          "headline": "neutral @@DEMONYM@@ arms brokers quietly outfit both sides of foreign conflicts at hefty markups",
+          "effects": {
+            "arms_manufacturing": 45,
+            "economy": 30,
+            "economic_output": 25,
+            "compassion": -35,
+            "corruption": 25,
+            "pacifism": -20
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_262",
+      "origin": "classic_nationstates",
+      "title": "The Glowing Red Button Debate",
+      "category": "classic_ns_foreign_defense",
+      "tags": ["classic-ns", "nuclear-weapons", "defense", "deterrence"],
+      "summary": "Seismographs in @@CAPITAL@@ rattled off their spools this morning after a belligerent rival in @@REGION@@ detonated an underground atomic test beneath a desolate atoll. Within an hour, blinking defense physicists slipped a crimson binder stamped 'Project Radiant @@ANIMAL@@' onto @@LEADER@@'s desk, while thousands of alarmed citizens formed a candlelight chain around Parliament.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Minister of Strategic Deterrence",
+          "quote": "\"Polite speeches never stopped an armored division, but thermonuclear submarines certainly do! Build a sovereign nuclear deterrent arsenal immediately—nothing keeps swaggering neighbors courteous like mutually assured obliteration!\"",
+          "headline": "@@NAME@@ unveils a sovereign thermonuclear submarine deterrent to keep rivals polite",
+          "enacts_policy": "nuclear_deterrent_arsenal",
+          "effects": {
+            "weaponization": 60,
+            "pacifism": -55,
+            "arms_manufacturing": 45,
+            "scientific_advancement": 30,
+            "patriotism": 25,
+            "taxation": 25,
+            "p_doom": 35
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Leader of the Constitutional Disarmament Coalition",
+          "quote": "\"Answer madness with sanity! Amend the constitution to proclaim @@FULLNAME@@ a permanent Nuclear-Free Zone—ban atomic warheads from our soil, our airspace, and our harbors forever, and dare @@REGION@@ to follow our lead!\"",
+          "headline": "@@NAME@@ enshrines a permanent Constitutional Nuclear-Free Zone barring atomic arms from its soil and seas",
+          "enacts_policy": "nuclear_free_zone",
+          "effects": {
+            "pacifism": 55,
+            "weaponization": -50,
+            "eco_friendliness": 30,
+            "compassion": 25,
+            "arms_manufacturing": -25,
+            "p_doom": -25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Senior Strategist of Creative Ambiguity",
+          "quote": "\"Why spend billions on actual plutonium when psychology is practically free? Build zero warheads, solemnly refuse to confirm or deny anything, and accidentally leave blueprints of hollow fiberglass missile silos near foreign spies!\"",
+          "headline": "rival powers sweat over @@NAME@@'s ominously vague, entirely fiberglass 'missile silos'",
+          "effects": {
+            "intelligence": 25,
+            "safety": 15,
+            "taxation": -15,
+            "pacifism": 15,
+            "vagueposting_frontier": 35,
+            "epistemic_calibration": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Chief Civil Defense Architect",
+          "quote": "\"Skip offensive warheads entirely and pour the budget into orbital-grade interceptor lasers and spacious subterranean bunker-condos beneath @@CAPITAL@@—complete with hydroponic cafeterias and vintage board games!\"",
+          "headline": "spacious subterranean bunker-condos and interceptor lasers ring @@CAPITAL@@ against atomic threats",
+          "effects": {
+            "safety": 35,
+            "scientific_advancement": 30,
+            "manufacturing": 25,
+            "taxation": 25,
+            "government_size": 20,
+            "weaponization": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_263",
+      "origin": "classic_nationstates",
+      "title": "Empty Barracks and Rusting Bayonets",
+      "category": "classic_ns_foreign_defense",
+      "tags": ["classic-ns", "conscription", "military", "pacifism"],
+      "summary": "Military enlistment in @@NAME@@ has sunk to a comical all-time low, with last month's entire boot-camp intake consisting of three volunteers, a confused tourist, and an alarmingly disciplined @@ANIMAL@@. With border forts currently guarded by surplus mannequins, Cabinet ministers are fiercely split over whether to draft every able-bodied youth or lock the armory doors forever.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Sergeant-Major of the Reserve Command",
+          "quote": "\"Soft mattresses and brunch cafes have ruined the youth! Enact universal mandatory conscription—two years of dawn marches, trench digging, and artillery drills will fill the barracks and teach every citizen proper posture!\"",
+          "headline": "mandatory military conscription puts every young citizen of @@NAME@@ through dawn drills and artillery camp",
+          "enacts_policy": "military_conscription",
+          "effects": {
+            "weaponization": 50,
+            "pacifism": -45,
+            "patriotism": 35,
+            "civil_rights": -30,
+            "authoritarianism": 30,
+            "safety": 20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chair of the Abolish the Barracks League",
+          "quote": "\"The citizens have spoken with their feet—nobody wants to polish rifles! Abolish the standing army altogether, turn the garrisons into community colleges, and let aggressive politeness and treaties keep @@NAME@@ safe!\"",
+          "headline": "@@NAME@@ abolishes its standing military and converts old army barracks into sunlit parks and studios",
+          "enacts_policy": "pacifist_demilitarization",
+          "effects": {
+            "pacifism": 60,
+            "weaponization": -55,
+            "arms_manufacturing": -45,
+            "taxation": -25,
+            "culture": 20,
+            "safety": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Director of the National Youth Corps",
+          "quote": "\"Trade bayonets for wheelbarrows! Institute a compulsory one-year unarmed Youth Civic Service Corps where eighteen-year-olds build floodwalls, staff clinics, and learn emergency rescue instead of marching in circles.\"",
+          "headline": "compulsory unarmed youth civic service replaces boot camp with floodwall building and clinic duty",
+          "enacts_policy": "mandatory_civic_corps",
+          "effects": {
+            "government_size": 30,
+            "compassion": 30,
+            "civil_rights": -20,
+            "public_healthcare": 20,
+            "eco_friendliness": 20,
+            "patriotism": 20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Secretary of All-Volunteer Recruitment",
+          "quote": "\"Conscripting reluctant citizens is involuntary servitude and makes terrible soldiers! Outlaw mandatory service of any kind, keep a lean volunteer force, and triple military pay in @@CURRENCYPLURAL@@ plus free tuition!\"",
+          "headline": "@@NAME@@ bans compulsory service and attracts top recruits with hefty volunteer salaries",
+          "enacts_policy": "total_individual_autonomy",
+          "effects": {
+            "civil_rights": 35,
+            "average_income": 20,
+            "taxation": 15,
+            "weaponization": 15,
+            "public_education": 15,
+            "authoritarianism": -20
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_264",
+      "origin": "classic_nationstates",
+      "title": "Tear Down the Passport Booths?",
+      "category": "classic_ns_foreign_defense",
+      "tags": ["classic-ns", "immigration", "borders", "freedom-of-movement"],
+      "summary": "Leaders across @@REGION@@ have drafted an ambitious Continental Free-Movement Compact proposing to bulldoze border checkpoints and abolish work visas between member states. Labor-hungry bosses in @@MAJORINDUSTRY@@ are already printing welcome banners, while anxious border mayors fret that ferry queues and municipal clinics cannot handle another wave of arrivals.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Minister of Global Mobility",
+          "quote": "\"Lines on a map shouldn't block human ambition! Sign the compact and open @@NAME@@'s borders completely—anyone willing to work, build, and open a decent dumpling shop should walk right in without a scrap of visa red tape!\"",
+          "headline": "@@NAME@@ dismantles visa checkpoints and welcomes newcomers freely under completely open borders",
+          "enacts_policy": "open_borders",
+          "effects": {
+            "inclusiveness": 50,
+            "economy": 35,
+            "economic_output": 30,
+            "culture": 30,
+            "patriotism": -25,
+            "welfare": -15,
+            "civil_rights": 25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Commissioner of Frontier Integrity",
+          "quote": "\"A nation without locked doors is just a very large bus shelter! Reject the compact, erect biometric fortress borders, enforce strict annual entry caps, and inspect every suitcase and passport crossing into @@FULLNAME@@!\"",
+          "headline": "biometric fortress borders and strict entry quotas seal @@NAME@@'s frontiers against unchecked arrivals",
+          "enacts_policy": "fortress_immigration",
+          "effects": {
+            "patriotism": 40,
+            "law_enforcement": 35,
+            "inclusiveness": -45,
+            "safety": 20,
+            "economy": -20,
+            "authoritarianism": 25,
+            "black_market": 15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Chief Immigration Statistician",
+          "quote": "\"Skip both extremes and judge applicants on an impartial points rubric! Award fast-track visas to doctors, engineers, skilled bakers, and anyone willing to settle outside overcrowded @@CAPITAL@@.\"",
+          "headline": "a merit-based immigration points system steers skilled newcomers toward @@NAME@@'s smaller towns",
+          "effects": {
+            "intelligence": 25,
+            "economy": 25,
+            "scientific_advancement": 20,
+            "government_size": 15,
+            "inclusiveness": 10,
+            "compassion": -10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Deputy Treasurer of Creative Revenue",
+          "quote": "\"Keep the gates welcoming, just install a velvet rope! Auction gleaming 'Golden Residency Passes' for a hefty stack of @@CURRENCYPLURAL@@ and use the windfall to double @@NAME@@'s hospital and rail budgets!\"",
+          "headline": "wealthy foreign buyers snap up gilded residency passes to fund @@NAME@@'s public coffers",
+          "effects": {
+            "economy": 30,
+            "taxation": -20,
+            "income_equality": -35,
+            "corruption": 25,
+            "inclusiveness": -15,
+            "retail": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_265",
+      "origin": "classic_nationstates",
+      "title": "Tariff Walls or Free-Trade Shores?",
+      "category": "classic_ns_foreign_defense",
+      "tags": ["classic-ns", "trade", "tariffs", "manufacturing"],
+      "summary": "Container freighters overflowing with suspiciously cheap foreign steel, sneakers, and whistling kettles have queued ten-deep outside @@NAME@@'s harbors. Bargain-hunting shoppers are cheering over half-price toasters while furious domestic union stewards march down @@CAPITAL@@'s main avenue demanding sky-high customs duties to shield local factories.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Ambassador of Unfettered Commerce",
+          "quote": "\"Tariffs are just a sneaky tax on your own citizens' grocery carts! Bulldoze the customs houses, drop every import duty to zero, and let borderless free trade deliver prosperity and cheap toasters to every @@DEMONYM@@ home!\"",
+          "headline": "@@NAME@@ abolishes customs tariffs altogether, turning its ports into a booming free-trade haven",
+          "enacts_policy": "free_trade_haven",
+          "effects": {
+            "economy": 45,
+            "retail": 40,
+            "average_income": 25,
+            "manufacturing": -35,
+            "agriculture": -20,
+            "government_size": -20,
+            "economic_output": 30
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, President of the Artisans and Smelters Guild",
+          "quote": "\"If we let cut-rate foreign barges flatten our workshops, @@NAME@@ won't be able to forge a paperclip in a crisis! Throw up an eighty-percent Protectionist Tariff Wall and buy proud, domestically hammered @@DEMONYM@@ goods!\"",
+          "headline": "steep protectionist tariff walls shield @@NAME@@'s domestic factories while sending retail prices soaring",
+          "enacts_policy": "protectionist_tariffs",
+          "effects": {
+            "manufacturing": 50,
+            "patriotism": 30,
+            "economy": -25,
+            "retail": -30,
+            "average_income": -20,
+            "black_market": 30,
+            "agriculture": 20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Minister of Fair Commerce",
+          "quote": "\"Link customs rates to conscience! Offer zero tariffs exclusively to trading partners who guarantee fair wages and clean rivers, while slapping punitive green duties on sweatshop smog-factories!\"",
+          "headline": "ethical trade treaties tie @@NAME@@'s tariff rates directly to partners' labor and green standards",
+          "effects": {
+            "eco_friendliness": 30,
+            "compassion": 25,
+            "income_equality": 15,
+            "government_size": 20,
+            "economy": -10,
+            "manufacturing": 10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Port Authority Free-Zone Director",
+          "quote": "\"Why pick one rule for the whole country? Turn our eastern peninsula into a glittering duty-free merchant freeport while keeping solid customs shields protecting inland mills and farms!\"",
+          "headline": "a glittering duty-free coastal enclave booms alongside @@NAME@@'s tariff-shielded inland workshops",
+          "effects": {
+            "economy": 25,
+            "retail": 25,
+            "black_market": 25,
+            "corruption": 15,
+            "manufacturing": 15,
+            "income_equality": -20
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_266",
+      "origin": "classic_nationstates",
+      "title": "Supersonic Jets for Shady Autocrats",
+      "category": "classic_ns_foreign_defense",
+      "tags": ["classic-ns", "arms-exports", "diplomacy", "human-rights"],
+      "summary": "A famously eccentric dictator across @@REGION@@—known for outlawing public frowning and commissioning solid-gold bathtubs—has offered to buy forty of @@NAME@@'s sleekest supersonic fighter jets in crisp, upfront cash. Aerospace factories warn ten thousand jobs hang on the contract, while outraged human-rights marchers are picketing the runway gates in @@CAPITAL@@.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chair of the Aerospace Export Consortium",
+          "quote": "\"If we turn down his billions in @@CURRENCYPLURAL@@, our rivals across @@REGION@@ will happily deliver forty jets by Tuesday! Sign the invoice, keep our assembly lines humming, and let diplomats fret about his bathtubs.\"",
+          "headline": "@@NAME@@ cashes in by exporting supersonic fighter jets to notorious autocrats across @@REGION@@",
+          "effects": {
+            "arms_manufacturing": 55,
+            "economy": 35,
+            "economic_output": 30,
+            "compassion": -45,
+            "pacifism": -35,
+            "corruption": 20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Minister of Ethical Foreign Policy",
+          "quote": "\"Blood money corrodes every coin in the treasury! Cancel the deal today, pass an airtight ban on exporting weapons to tyrants, and begin winding down @@NAME@@'s arms-peddling military complex!\"",
+          "headline": "@@NAME@@ cancels lucrative fighter-jet exports to despots under strict ethical disarmament rules",
+          "enacts_policy": "pacifist_demilitarization",
+          "effects": {
+            "compassion": 45,
+            "pacifism": 45,
+            "civil_rights": 20,
+            "arms_manufacturing": -50,
+            "economy": -25,
+            "weaponization": -30
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Chief Avionics Cryptographer",
+          "quote": "\"Take his cash at triple sticker price—and quietly wire every cockpit with a remote override switch plus targeting software that stubbornly refuses to lock onto anything except cumulus clouds!\"",
+          "headline": "secret factory kill-switches turn @@NAME@@'s exported fighter jets into pricey cloud-watching toys",
+          "effects": {
+            "arms_manufacturing": 25,
+            "information_technology": 30,
+            "intelligence": 25,
+            "economy": 20,
+            "corruption": 15,
+            "pacifism": 10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Deputy Minister of Ceremonial Exports",
+          "quote": "\"Deliver forty supersonic jets stripped of every missile rail, painted dazzling flamingo pink, and fitted with sparkling confetti cannons strictly for his birthday airshows!\"",
+          "headline": "unarmed flamingo-pink supersonic jets fitted with confetti cannons boost @@NAME@@'s export ledger",
+          "effects": {
+            "manufacturing": 25,
+            "economy": 15,
+            "culture": 20,
+            "pacifism": 15,
+            "arms_manufacturing": -10,
+            "unforeseen_partying": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_267",
+      "origin": "classic_nationstates",
+      "title": "Soldiers of Fortune Go Public",
+      "category": "classic_ns_foreign_defense",
+      "tags": ["classic-ns", "mercenaries", "defense", "privatization"],
+      "summary": "A glossy private military corporation headquartered in @@CAPITAL@@—complete with a smiling cartoon @@ANIMAL@@ mascot and upbeat quarterly earnings calls—has hired away half of @@NAME@@'s veteran commandos to guard foreign diamond mines and 'advise' overseas coups. Critics decry unaccountable corporate mercenaries, while stockbrokers applaud their 'nimble tactical synergies.'",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Defense Privatization Strategist",
+          "quote": "\"Why risk official uniforms when corporate contractors handle messy interventions cheaper and faster? Hire them to project @@NAME@@'s influence across @@REGION@@ with seamless plausible deniability!\"",
+          "headline": "stock-listed mercenary firms carry out overseas interventions on @@NAME@@'s behalf",
+          "enacts_policy": "interventionist_world_police",
+          "effects": {
+            "arms_manufacturing": 40,
+            "economy": 25,
+            "weaponization": 35,
+            "corruption": 40,
+            "pacifism": -40,
+            "compassion": -35,
+            "government_size": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Attorney General for Constitutional Order",
+          "quote": "\"Lethal force is not a franchise opportunity! Outlaw private mercenary companies as felony war-profiteering, seize their helipads, and ensure only sworn troops accountable to Parliament ever carry rifles!\"",
+          "headline": "private mercenary corporations are outlawed across @@NAME@@ under tough anti-profiteering statutes",
+          "effects": {
+            "law_enforcement": 30,
+            "pacifism": 30,
+            "corruption": -30,
+            "safety": 20,
+            "economy": -15,
+            "arms_manufacturing": -25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Commander of the Regular Armed Forces",
+          "quote": "\"Veterans only joined these corporate cowboys because our own ranks are stretched thin! Nationalize their gear, re-enlist their officers, and enforce mandatory military conscription so @@NAME@@ never relies on hired guns again!\"",
+          "headline": "@@NAME@@ nationalizes private mercenary fleets and expands mandatory military conscription",
+          "enacts_policy": "military_conscription",
+          "effects": {
+            "weaponization": 45,
+            "government_size": 30,
+            "patriotism": 30,
+            "civil_rights": -25,
+            "pacifism": -35,
+            "business_subsidization": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Inspector of Commercial Licensing",
+          "quote": "\"Regulate mercenaries exactly like municipal plumbers: mandatory liability bonds, surprise helmet-safety audits, public client ledgers, and a bruising forty-percent windfall tax paid straight to @@CAPITAL@@!\"",
+          "headline": "private military contractors grumble under strict helmet inspections, public ledgers, and windfall taxes",
+          "effects": {
+            "taxation": 25,
+            "government_size": 25,
+            "corruption": -15,
+            "economy": 10,
+            "law_enforcement": 15,
+            "weaponization": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_268",
+      "origin": "classic_nationstates",
+      "title": "What's That Blimp Doing Overhead?",
+      "category": "classic_ns_foreign_defense",
+      "tags": ["classic-ns", "espionage", "airspace", "diplomacy"],
+      "summary": "Commuters across @@NAME@@ spilled their morning coffee while craning their necks at a house-sized, gleaming white dirigible drifting serenely over military bases and @@MAJORINDUSTRY@@ plants, dangling a solar-powered rack of suspicious telephoto lenses. A neighboring embassy maintains it is merely 'an overly enthusiastic weather balloon' blown off course across @@REGION@@.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Air Defense Intercept Commander",
+          "quote": "\"Weather balloons don't pack directional antennas aimed at @@LEADER@@'s rose garden! Scramble supersonic interceptors immediately and turn that floating spy-rig into expensive stratospheric confetti with a million-@@CURRENCY@@ missile!\"",
+          "headline": "@@DEMONYM@@ fighter jets blast a snooping foreign spy balloon into pricey stratospheric confetti",
+          "effects": {
+            "patriotism": 35,
+            "weaponization": 30,
+            "safety": 20,
+            "pacifism": -25,
+            "arms_manufacturing": 20,
+            "taxation": 10
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Director of Signals Intelligence",
+          "quote": "\"Don't shred the treasure! Jam its radio uplink, snag it gently with a sky-hook helicopter, reverse-engineer every circuit, and launch a permanent dome of our own surveillance blimps watching both borders and boulevards!\"",
+          "headline": "@@NAME@@ captures foreign spy blimps and launches an all-seeing surveillance fleet of its own",
+          "enacts_policy": "big_brother_surveillance",
+          "effects": {
+            "authoritarianism": 40,
+            "civil_rights": -40,
+            "intelligence": 30,
+            "scientific_advancement": 25,
+            "safety": 25,
+            "law_enforcement": 30
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Chief Meteorological Skeptic",
+          "quote": "\"Keep radar domes tarped, chuckle politely, and let the silly helium bag float harmlessly out to sea! Starting a diplomatic crisis over a slow-moving party balloon just hands tabloid hawks free ratings.\"",
+          "headline": "@@NAME@@ shrugs off drifting foreign spy balloons as harmless hot air",
+          "effects": {
+            "pacifism": 25,
+            "patriotism": -20,
+            "nothing_ever_happens_index": 35,
+            "decoupling_index": 20,
+            "safety": -10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Minister of Satirical Defense",
+          "quote": "\"Give their photo analysts an unforgettable afternoon! Have rooftops across @@CAPITAL@@ painted with colossal cheeky caricatures of their premier and project live @@DEMONYM@@ sports scores directly onto the balloon's hull!\"",
+          "headline": "gigantic cheeky rooftop murals across @@CAPITAL@@ photobomb passing foreign spy balloons",
+          "effects": {
+            "culture": 35,
+            "patriotism": 25,
+            "civil_rights": 15,
+            "pacifism": 10,
+            "unforeseen_partying": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_269",
+      "origin": "classic_nationstates",
+      "title": "The Embassy Walls Have Ears",
+      "category": "classic_ns_foreign_defense",
+      "tags": ["classic-ns", "espionage", "embassies", "secrecy"],
+      "summary": "Routine pipe repairs inside @@NAME@@'s gleaming new embassy in a rival capital uncovered three hundred miniature microphones hidden inside the chandeliers, coat hooks, and even the ambassador's ceremonial porcelain @@ANIMAL@@. Awkwardly, counterintelligence aides in @@CAPITAL@@ nervously whisper that our own carpenters installed nearly identical 'acoustic studs' inside foreign embassies here.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chief of Counterintelligence",
+          "quote": "\"Never spoil a good bug when you can feed it juicy nonsense! Keep quiet, whisper hilariously bogus troop deployments into the porcelain @@ANIMAL@@, and lock every diplomatic file behind an ironclad Official Secrets Act!\"",
+          "headline": "@@NAME@@ feeds bogus secrets into foreign embassy bugs behind a strict Official Secrets Act",
+          "enacts_policy": "state_secrets_act",
+          "effects": {
+            "authoritarianism": 35,
+            "civil_rights": -30,
+            "intelligence": 30,
+            "safety": 20,
+            "corruption": 20,
+            "vagueposting_frontier": 20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Champion of Radical Open Statecraft",
+          "quote": "\"Put every spy on Earth out of work by lunchtime! Hold a press conference displaying the bugs, pass a Radical Sunshine Act, and livestream every single @@DEMONYM@@ cabinet memo and embassy meeting online!\"",
+          "headline": "@@NAME@@ ruins foreign espionage careers by livestreaming all government memos under radical sunshine laws",
+          "enacts_policy": "radical_sunshine_disclosure",
+          "effects": {
+            "corruption": -45,
+            "political_freedom": 40,
+            "civil_rights": 35,
+            "authoritarianism": -35,
+            "safety": -15,
+            "epistemic_calibration": 25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Indignant Foreign Secretary",
+          "quote": "\"Expel half their 'cultural attachés' before sundown, invoice their treasury for our demolished drywall, and mount all three hundred confiscated microphones in a mocking glass trophy case at @@CAPITAL@@'s central museum!\"",
+          "headline": "expelled foreign spies leave behind a wildly popular museum exhibit of confiscated bugs in @@CAPITAL@@",
+          "effects": {
+            "patriotism": 30,
+            "culture": 20,
+            "safety": 15,
+            "foreign_aid": -15,
+            "inclusiveness": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Acoustic Warfare Technician",
+          "quote": "\"Leave every single microphone plugged in and pipe twenty-four hours of excruciating amateur bagpipe practice, sizzling bacon, and dreadful Vogon-grade poetry straight into their listening bunkers!\"",
+          "headline": "rival listening posts surrender after enduring nonstop amateur bagpipe broadcasts from @@NAME@@'s embassy",
+          "effects": {
+            "culture": 15,
+            "pacifism": 20,
+            "intelligence": 15,
+            "safety": 15,
+            "torment_nexus_output": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_270",
+      "origin": "classic_nationstates",
+      "title": "The Battle for Guano Rock",
+      "category": "classic_ns_foreign_defense",
+      "tags": ["classic-ns", "territorial-dispute", "navy", "geopolitics"],
+      "summary": "Nationalist tempers have boiled over across @@REGION@@ regarding a barren, wave-lashed granite islet barely wider than a bowling alley—inhabited exclusively by four hundred furious seabirds—perched awkwardly between @@NAME@@ and a prickly maritime neighbor. Nobody remembered Guano Rock existed until a survey boat hinted at undersea rare earths and prime trout-fishing waters nearby.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Admiral of Maritime Sovereignty",
+          "quote": "\"Give away one bird-splattered boulder today and they'll claim @@CAPITAL@@'s pier tomorrow! Land marines at dawn, pour a concrete helipad, hoist @@NAME@@'s banner, and park a frigate offshore permanently!\"",
+          "headline": "@@DEMONYM@@ marines fortify barren Guano Rock with a helipad and permanent frigate patrol",
+          "enacts_policy": "interventionist_world_police",
+          "effects": {
+            "patriotism": 45,
+            "weaponization": 35,
+            "pacifism": -40,
+            "mining": 25,
+            "environmental_beauty": -25,
+            "taxation": 15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Isolationist Treasury Auditor",
+          "quote": "\"Let the neighbors spend millions scrubbing seagull droppings off a wet pebble! Withdraw our claim, bring the patrol boats home, and stop picking expensive territorial fights across @@REGION@@!\"",
+          "headline": "@@NAME@@ walks away from disputed Guano Rock, saving millions in naval fuel and bird-scrubbing gear",
+          "enacts_policy": "hermit_isolationism",
+          "effects": {
+            "pacifism": 35,
+            "taxation": -20,
+            "patriotism": -35,
+            "weaponization": -20,
+            "environmental_beauty": 15,
+            "nothing_ever_happens_index": 20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Maritime Ecology Mediator",
+          "quote": "\"Hand the whole row to an impartial World Court panel and propose designating Guano Rock a joint demilitarized seabird sanctuary—off-limits to warships, drill rigs, and noisy flag-planters alike!\"",
+          "headline": "disputed Guano Rock becomes a demilitarized joint seabird sanctuary under international mediation",
+          "effects": {
+            "eco_friendliness": 40,
+            "environmental_beauty": 35,
+            "pacifism": 30,
+            "inclusiveness": 20,
+            "mining": -20,
+            "trout_fishing": 15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Offshore Resort Developer",
+          "quote": "\"Paint a dotted line down the middle of the rock, build a glittering duty-free lighthouse-casino straddling the maritime border, and split the roulette revenue fifty-fifty with our neighbors!\"",
+          "headline": "a glittering duty-free casino lighthouse turns disputed Guano Rock into a joint gambling boomtown",
+          "effects": {
+            "gambling": 50,
+            "economy": 30,
+            "retail": 20,
+            "environmental_beauty": -30,
+            "pacifism": 15,
+            "corruption": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_271",
+      "origin": "classic_nationstates",
+      "title": "Swashbucklers on the Shipping Lanes",
+      "category": "classic_ns_foreign_defense",
+      "tags": ["classic-ns", "piracy", "navy", "trade"],
+      "summary": "Audacious maritime pirates zipping about in twin-engine skiffs have begun boarding cargo ships carrying @@NAME@@'s prized @@MAJORINDUSTRY@@ exports through a congested regional strait, demanding hefty ransoms in crisp @@CURRENCYPLURAL@@ plus occasional wheels of aged cheese. Marine insurance rates have quadrupled overnight, leaving port captains in @@CAPITAL@@ apoplectic.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Commander of the Anti-Piracy Task Force",
+          "quote": "\"Show these speedboat bandits what real naval firepower looks like! Send guided-missile destroyers and marine boarding squads to sweep the strait and garrison the pirate coves indefinitely!\"",
+          "headline": "@@DEMONYM@@ naval destroyers and marine squads hunt maritime pirates across contested shipping lanes",
+          "enacts_policy": "interventionist_world_police",
+          "effects": {
+            "weaponization": 40,
+            "safety": 30,
+            "economy": 25,
+            "pacifism": -35,
+            "arms_manufacturing": 25,
+            "taxation": 20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Director of Coastal Development Aid",
+          "quote": "\"Nobody hijacks container ships when honest fishing pays the rent! Fund coastal port clinics, cold-storage fisheries, and coast-guard training in the struggling neighbor so piracy withers at the root.\"",
+          "headline": "@@DEMONYM@@ foreign-aid fisheries and port jobs peacefully dry up piracy along regional sea lanes",
+          "effects": {
+            "foreign_aid": 45,
+            "compassion": 35,
+            "pacifism": 30,
+            "trout_fishing": 20,
+            "taxation": 15,
+            "crime": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Captain of the Merchant Mariners' Guild",
+          "quote": "\"Quit telling freighter crews to toss polite life preservers at raiders! Legalize deck-mounted autocannons, acoustic dazzlers, and boiling seawater hoses on every @@DEMONYM@@ cargo ship so captains guard their own holds!\"",
+          "headline": "heavily armed @@DEMONYM@@ merchant ships fend off sea raiders with deck cannons and hot-water jets",
+          "effects": {
+            "weaponization": 35,
+            "arms_manufacturing": 25,
+            "economy": 20,
+            "government_size": -15,
+            "safety": 15,
+            "pacifism": -20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Pragmatic Maritime Insurer",
+          "quote": "\"A naval war costs ten billion; a discreet 'express transit fee' negotiated through offshore brokers costs peanuts! Standardize ransom write-offs so our cheese and widgets arrive right on schedule!\"",
+          "headline": "shipping firms quietly budget standardized 'pirate transit tolls' to keep @@NAME@@'s freight punctual",
+          "effects": {
+            "black_market": 40,
+            "crime": 30,
+            "corruption": 30,
+            "economy": 15,
+            "cheese_exports": 15,
+            "law_enforcement": -25
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_272",
+      "origin": "classic_nationstates",
+      "title": "Wooden Boats on Stormy Waters",
+      "category": "classic_ns_foreign_defense",
+      "tags": ["classic-ns", "refugees", "asylum", "immigration"],
+      "summary": "Civil strife across @@REGION@@ has sent dozens of overcrowded wooden skiffs drifting into @@NAME@@'s choppy territorial waters, packed with exhausted families clutching soggy suitcases. Coast guard cutters are radioing @@CAPITAL@@ for urgent orders while coastal parishes prepare hot soup and hardline commentators insist every vessel be turned back at the twelve-mile marker.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Captain of the Maritime Rescue Service",
+          "quote": "\"No human being drowns on @@NAME@@'s watch! Scramble every cutter and ferry to bring every family ashore safely, grant immediate work permits, and throw open our borders to all fleeing tyranny!\"",
+          "headline": "@@NAME@@'s rescue fleets bring every refugee boat ashore under generous open-border sanctuary",
+          "enacts_policy": "open_borders",
+          "effects": {
+            "compassion": 55,
+            "inclusiveness": 50,
+            "civil_rights": 25,
+            "welfare": -20,
+            "taxation": 20,
+            "patriotism": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Admiral of Coastal Deterrence",
+          "quote": "\"Open invitations only enrich ruthless boat smugglers! Intercept vessels at the maritime line, supply dry blankets and fuel, tow them safely back to their port of departure, and seal our coast with fortress patrols!\"",
+          "headline": "naval patrol cordons turn refugee vessels back at @@NAME@@'s fortified maritime frontier",
+          "enacts_policy": "fortress_immigration",
+          "effects": {
+            "law_enforcement": 35,
+            "patriotism": 30,
+            "compassion": -50,
+            "inclusiveness": -45,
+            "authoritarianism": 25,
+            "welfare": 15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Regional Asylum Coordinator",
+          "quote": "\"Rescue every soul at sea without hesitation, shelter arrivals in dignified coastal processing towns, and rally neighboring democracies across @@REGION@@ to share resettlement quotas and funding fairly!\"",
+          "headline": "coordinated regional resettlement quotas share sanctuary duties after @@NAME@@ rescues distressed boats",
+          "effects": {
+            "compassion": 35,
+            "inclusiveness": 30,
+            "foreign_aid": 20,
+            "government_size": 20,
+            "safety": 15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Civic Sponsorship Philanthropist",
+          "quote": "\"Bypass lumbering ministries altogether! Grant tax credits to neighborhood cooperatives, faith groups, and civilian boaters who rescue and privately sponsor refugee families into local jobs and apartments!\"",
+          "headline": "volunteer coastal guilds and neighborhood sponsors welcome refugee families directly into @@NAME@@",
+          "effects": {
+            "compassion": 40,
+            "inclusiveness": 30,
+            "government_size": -15,
+            "economy": 15,
+            "religiousness": 15,
+            "taxation": -10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_273",
+      "origin": "classic_nationstates",
+      "title": "Forgive Us Our Sovereign Debts",
+      "category": "classic_ns_foreign_defense",
+      "tags": ["classic-ns", "sovereign-debt", "foreign-aid", "finance"],
+      "summary": "Half a dozen cash-strapped nations across @@REGION@@ have sent a somber joint delegation to @@CAPITAL@@ pleading for @@NAME@@ to cancel billions of @@CURRENCYPLURAL@@ in decades-old development loans, warning that compounding interest is starving their hospitals and wheat fields. Domestic pension funds and stern treasury bondholders are already rattling their briefcases in protest.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Spokesperson for Global Debt Jubilee",
+          "quote": "\"Squeezing interest out of clinics and primary schools shames @@FULLNAME@@! Wipe the ledgers clean with unconditional debt forgiveness—the diplomatic goodwill across @@REGION@@ is worth ten times the lost paper!\"",
+          "headline": "@@NAME@@ wins roaring applause across @@REGION@@ by canceling billions in sovereign foreign debts",
+          "effects": {
+            "foreign_aid": 55,
+            "compassion": 45,
+            "inclusiveness": 25,
+            "economy": -25,
+            "taxation": 20,
+            "pacifism": 20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chief Sovereign Bond Collector",
+          "quote": "\"A signed bond is sacred! Refuse to forgive a single @@CURRENCY@@, impose stern austerity milestones, and garnish their port tariffs until every penny of principal and interest returns to @@NAME@@'s vaults!\"",
+          "headline": "iron-fisted @@DEMONYM@@ treasury collectors enforce strict austerity on indebted foreign borrowers",
+          "effects": {
+            "economy": 30,
+            "compassion": -45,
+            "foreign_aid": -40,
+            "average_income": 15,
+            "ideological_radicality": 15,
+            "patriotism": 15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Architect of Debt-for-Nature Swaps",
+          "quote": "\"Cancel half the balance on one ironclad, audited condition: every forgiven @@CURRENCY@@ must go straight into rainforest sanctuaries, solar microgrids, and verifiable rural clinics!\"",
+          "headline": "innovative debt-for-nature swaps trade @@NAME@@'s foreign loans for protected forests and clean grids",
+          "effects": {
+            "eco_friendliness": 45,
+            "environmental_beauty": 35,
+            "foreign_aid": 30,
+            "compassion": 25,
+            "epistemic_calibration": 15,
+            "economy": -10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Grand Geopolitical Deal-Maker",
+          "quote": "\"Generosity is even sweeter with leverage! Forgive their overdue loans immediately—in exchange for ninety-nine-year sovereign leases on their deep-water naval harbors, airstrips, and lithium valleys!\"",
+          "headline": "@@NAME@@ trades forgiven foreign debts for ninety-nine-year naval harbor and mineral leases",
+          "enacts_policy": "interventionist_world_police",
+          "effects": {
+            "weaponization": 30,
+            "mining": 35,
+            "economy": 25,
+            "corruption": 25,
+            "compassion": -30,
+            "pacifism": -25
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_274",
+      "origin": "classic_nationstates",
+      "title": "Cheddar, Steel, and Trade Spite",
+      "category": "classic_ns_foreign_defense",
+      "tags": ["classic-ns", "trade-war", "cheese", "tariffs"],
+      "summary": "A touchy trading partner across @@REGION@@ has abruptly slapped a punishing two-hundred-percent tariff on @@NAME@@'s treasured cheese exports in retaliation for a bruising quarrel over subsidized steel girders. Incensed dairymen are constructing aromatic barricades of ripening brie outside Parliament in @@CAPITAL@@ while foundry bosses bellow for thunderous counter-duties.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Retaliatory Trade Hawk",
+          "quote": "\"Hit our brie and we'll flatten their exports! Slap a three-hundred-percent Protectionist Tariff Wall onto their sedans, girders, and sparkling wines until their parliament begs for a truce!\"",
+          "headline": "escalating retaliatory tariffs ignite a fierce cheddar-and-steel trade war across @@REGION@@",
+          "enacts_policy": "protectionist_tariffs",
+          "effects": {
+            "manufacturing": 35,
+            "automobile_manufacturing": 25,
+            "patriotism": 30,
+            "economy": -35,
+            "cheese_exports": -35,
+            "retail": -25,
+            "black_market": 25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Unilateral Free-Trade Purist",
+          "quote": "\"When your neighbor drops rocks into his own harbor, you don't drop boulders into yours! Slash @@NAME@@'s tariffs to zero unilaterally—our shoppers thrive while their citizens pay double for smuggled @@DEMONYM@@ cheddar!\"",
+          "headline": "@@NAME@@ answers foreign trade spite with zero-tariff free trade, turning its cheeses into hot contraband",
+          "enacts_policy": "free_trade_haven",
+          "effects": {
+            "economy": 40,
+            "retail": 30,
+            "cheese_exports": 25,
+            "black_market": 20,
+            "manufacturing": -25,
+            "average_income": 20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Senior International Trade Litigator",
+          "quote": "\"Keep cool heads and bury them in jurisprudence! File a devastating nine-hundred-page violation brief at the World Trade Tribunal while extending low-interest bridge loans to our embattled cheesemakers.\"",
+          "headline": "world trade arbitrators hear @@NAME@@'s meticulous cheese-tariff complaint while bridge loans aid dairies",
+          "effects": {
+            "business_subsidization": 25,
+            "cheese_exports": 20,
+            "government_size": 15,
+            "epistemic_calibration": 20,
+            "pacifism": 15,
+            "taxation": 10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Minister of Patriotic Dairy Consumption",
+          "quote": "\"Turn crisis into melted glory! Have the Treasury buy up every unexported wheel of cheddar and distribute free fondue pots to every household, cafeteria, and parliamentarian across @@NAME@@!\"",
+          "headline": "state-bought surplus cheddar sparks a nationwide fondue boom across @@NAME@@'s cafeterias",
+          "effects": {
+            "cheese_exports": 30,
+            "agriculture": 30,
+            "culture": 20,
+            "health": -20,
+            "taxation": 20,
+            "unforeseen_partying": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_275",
+      "origin": "classic_nationstates",
+      "title": "Runaway Budgets for Buzzing Drones",
+      "category": "classic_ns_foreign_defense",
+      "tags": ["classic-ns", "defense-budget", "drones", "procurement"],
+      "summary": "Treasury auditors in @@CAPITAL@@ are popping antacids after Project Hornet—an ambitious autonomous military drone-swarm program—blew past its budget by nine hundred percent while prototype units still mistake main battle tanks for pastel ice-cream vans. The defense conglomerate swears just three billion more @@CURRENCYPLURAL@@ will fix the optical glare.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Vice President of Autonomous Munitions",
+          "quote": "\"Breakthrough defense hardware never comes cheap! Write the check and let our swarm engineers conquer the skies—stopping at ninety percent completion leaves @@NAME@@ defending itself with museum rifles!\"",
+          "headline": "@@NAME@@ pours billions more into autonomous military drone swarms despite glaring cost overruns",
+          "effects": {
+            "arms_manufacturing": 45,
+            "weaponization": 40,
+            "scientific_advancement": 25,
+            "taxation": 35,
+            "corruption": 30,
+            "pacifism": -30,
+            "torment_nexus_output": 25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chair of the Public Accounts Committee",
+          "quote": "\"Enough burning taxpayer @@CURRENCYPLURAL@@ on airborne lawnmowers that chase ice-cream jingles! Cancel Project Hornet today, claw back the contractor's bonuses, and pour those billions into hospitals and commuter trains!\"",
+          "headline": "furious auditors cancel @@NAME@@'s bloated drone-swarm boondoggle to fund clinics and rail",
+          "effects": {
+            "corruption": -35,
+            "public_healthcare": 30,
+            "public_transport": 30,
+            "pacifism": 25,
+            "arms_manufacturing": -35,
+            "weaponization": -25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Brigadier of Frugal Engineering",
+          "quote": "\"Fire the bloated mega-contractor and fund local robotics clubs and polytechnic students to bolt off-the-shelf quadcopters together for three hundred @@CURRENCYPLURAL@@ apiece—half the ego, ten times the uptime!\"",
+          "headline": "polytechnic hobbyists build rugged, dirt-cheap defense quadcopters at a fraction of contractor bids",
+          "effects": {
+            "information_technology": 35,
+            "scientific_advancement": 30,
+            "public_education": 20,
+            "weaponization": 20,
+            "corruption": -25,
+            "taxation": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Director of Dual-Use Commercialization",
+          "quote": "\"Salvage the sunken billions! Unbolt the warheads and lease the whole buzzing drone fleet to @@NAME@@'s pizza delivery parlors, orchard sprayers, and urgent parcel couriers—just warn drivers not to play ice-cream chimes!\"",
+          "headline": "disarmed military drone swarms buzz over @@CAPITAL@@ delivering piping-hot pizzas in record time",
+          "effects": {
+            "pizza_delivery": 50,
+            "agriculture": 25,
+            "economy": 20,
+            "safety": -20,
+            "pacifism": 15,
+            "information_technology": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_276",
+      "origin": "classic_nationstates",
+      "title": "Clipboards at the Chlorine Factory",
+      "category": "classic_ns_foreign_defense",
+      "tags": ["classic-ns", "chemical-weapons", "inspections", "treaties"],
+      "summary": "International chemical-weapons inspectors wearing immaculate blue vests and lugging humming mass spectrometers have landed in @@CAPITAL@@ demanding surprise, no-notice access to @@NAME@@'s fertilizer plants and soap refineries following anonymous rumors of banned nerve agents. Indignant factory managers swear their vats brew nothing fiercer than turnip mulch and lavender bleach.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Envoy for Open Disarmament",
+          "quote": "\"Unlock every boiler room, hand the inspectors hard hats and fresh biscuits, and publish every laboratory assay live under radical sunshine laws! Nothing silences paranoid rivals like total, verifiable transparency!\"",
+          "headline": "surprise international weapons inspectors roam @@NAME@@'s factories freely under radical disclosure laws",
+          "enacts_policy": "radical_sunshine_disclosure",
+          "effects": {
+            "pacifism": 35,
+            "corruption": -30,
+            "inclusiveness": 25,
+            "safety": 20,
+            "cautionary_tale_compliance": 25,
+            "patriotism": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Minister of Industrial Secrecy",
+          "quote": "\"Put those snooping clipboards right back on the tarmac! Our chemical plants guard priceless trade formulas and sovereign defense secrets—seal the gates under an ironclad Official Secrets Act!\"",
+          "headline": "@@NAME@@ turns foreign weapons inspectors away at the tarmac behind a strict Official Secrets Act",
+          "enacts_policy": "state_secrets_act",
+          "effects": {
+            "authoritarianism": 35,
+            "patriotism": 25,
+            "weaponization": 25,
+            "manufacturing": 20,
+            "pacifism": -30,
+            "foreign_aid": -25,
+            "safety": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Reciprocal Treaty Negotiator",
+          "quote": "\"Fair is fair! Grant the blue-vest team full access to our bleach vats—strictly one-for-one in exchange for @@DEMONYM@@ scientists conducting surprise walk-throughs of our accusers' mysterious mountain laboratories!\"",
+          "headline": "reciprocal inspection treaties trade factory walk-throughs across @@REGION@@ on a strict one-for-one basis",
+          "effects": {
+            "intelligence": 25,
+            "pacifism": 20,
+            "safety": 20,
+            "scientific_advancement": 15,
+            "epistemic_calibration": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_277",
+      "origin": "classic_nationstates",
+      "title": "The Island Missing From Maps",
+      "category": "classic_ns_foreign_defense",
+      "tags": ["classic-ns", "espionage", "black-sites", "civil-rights"],
+      "summary": "Investigative journalists have published leaked charter-flight manifests revealing that @@NAME@@'s intelligence service runs a windowless interrogation compound on a rented coral reef far beyond domestic courts, holding foreign espionage suspects without lawyers or trial dates. Spymasters insist the shadows keep @@CAPITAL@@ safe, while legal scholars call it a grotesque constitutional stain.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Director of Clandestine Operations",
+          "quote": "\"Gentle courtroom etiquette won't stop saboteurs poisoning reservoirs! Keep the coral compound open, seal the flight logs, and lock up the meddling journalists under an ironclad Official Secrets Act!\"",
+          "headline": "@@NAME@@ expands secret overseas interrogation sites and prosecutes reporters under official secrecy laws",
+          "enacts_policy": "state_secrets_act",
+          "effects": {
+            "authoritarianism": 55,
+            "civil_rights": -55,
+            "compassion": -45,
+            "safety": 25,
+            "law_enforcement": 30,
+            "corruption": 30
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chair of the Constitutional Rights Bench",
+          "quote": "\"Close the unmarked island tonight, fly every detainee home for open civilian trials with real defense counsel, and ground @@NAME@@'s justice system in due process and rehabilitation—never torture!\"",
+          "headline": "@@NAME@@ shutters its secret overseas black sites and moves all espionage cases into open courts",
+          "enacts_policy": "rehabilitative_justice",
+          "effects": {
+            "civil_rights": 50,
+            "compassion": 45,
+            "political_freedom": 30,
+            "authoritarianism": -45,
+            "safety": -15,
+            "corruption": -25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Chief Treason Prosecutor",
+          "quote": "\"Stop hiding offshore like embarrassed amateurs! Shutter the coral island, try accused foreign spies openly right here in @@CAPITAL@@, and carry out swift, televised capital sentences for proven espionage!\"",
+          "headline": "@@NAME@@ closes offshore black sites in favor of swift, televised capital trials for captured spies",
+          "enacts_policy": "capital_punishment",
+          "effects": {
+            "law_enforcement": 45,
+            "authoritarianism": 35,
+            "compassion": -40,
+            "civil_rights": -25,
+            "patriotism": 25,
+            "safety": 20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Parliamentary Intelligence Ombudsman",
+          "quote": "\"Keep emergency detention powers only under strict closed-door judicial warrants, surprise unannounced visits by parliamentary inspectors, and a hard thirty-day clock before charges must be filed.\"",
+          "headline": "judicial warrants and surprise parliamentary audits rein in @@NAME@@'s overseas intelligence holding cells",
+          "effects": {
+            "civil_rights": 20,
+            "safety": 15,
+            "government_size": 20,
+            "corruption": -20,
+            "law_enforcement": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_278",
+      "origin": "classic_nationstates",
+      "title": "Where Did the Aid Crates Go?",
+      "category": "classic_ns_foreign_defense",
+      "tags": ["classic-ns", "foreign-aid", "corruption", "audits"],
+      "summary": "A scorching forensic audit of @@NAME@@'s overseas foreign-aid budget has revealed that half of last year's drought-relief transfers meant for rural clinics in @@REGION@@ somehow transmuted into crystal chandeliers and twelve lime-green sports cars for a partner minister's nephew. Incensed taxpayers in @@CAPITAL@@ are demanding heads—or at least receipts.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Isolationist Fiscal Hawk",
+          "quote": "\"Not one more @@CURRENCY@@ of @@DEMONYM@@ taxes for foreign despots' sports cars! Slash the foreign-aid ledger to zero, pull back into strict isolationism, and fix our own leaky bridges before wiring cash abroad!\"",
+          "headline": "@@NAME@@ slashes foreign aid to zero and embraces isolationism after overseas graft scandals",
+          "enacts_policy": "hermit_isolationism",
+          "effects": {
+            "foreign_aid": -60,
+            "taxation": -25,
+            "compassion": -30,
+            "inclusiveness": -25,
+            "patriotism": 25,
+            "corruption": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Director of Evidence-Based Altruism",
+          "quote": "\"Don't punish starving villages because a palace nephew is crooked! Cut corrupt ministries clean out of the loop and deliver audited direct mobile cash transfers, bednets, and solar water pumps straight to local families!\"",
+          "headline": "audited direct cash transfers and village clinics bypass foreign middlemen in @@NAME@@'s overhauled aid program",
+          "effects": {
+            "foreign_aid": 40,
+            "compassion": 40,
+            "corruption": -35,
+            "epistemic_calibration": 30,
+            "health": 15,
+            "taxation": 10
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Chief Anti-Graft Prosecutor",
+          "quote": "\"Freeze every disbursement immediately until the partner government auctions off those twelve lime-green sports cars, prosecutes the embezzlers, and opens its treasury books to forensic auditors from @@CAPITAL@@!\"",
+          "headline": "@@NAME@@ freezes overseas aid until foreign capitals prosecute embezzlers and auction off graft sports cars",
+          "effects": {
+            "corruption": -40,
+            "law_enforcement": 20,
+            "foreign_aid": -15,
+            "intelligence": 15,
+            "safety": 10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Secretary of Tied Export Relief",
+          "quote": "\"Never ship loose cash—ship goods! Convert every foreign-aid grant into 'tied aid' crates of @@DEMONYM@@-built tractors, grain, and bandages bought exclusively from domestic factories and farms!\"",
+          "headline": "foreign aid shifts exclusively to @@DEMONYM@@-made tractors and grain crates, delighting domestic exporters",
+          "effects": {
+            "agriculture": 30,
+            "manufacturing": 30,
+            "business_subsidization": 25,
+            "foreign_aid": 15,
+            "economy": 20,
+            "compassion": -10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_279",
+      "origin": "classic_nationstates",
+      "title": "The Diplomatic License Plate Racket",
+      "category": "classic_ns_foreign_defense",
+      "tags": ["classic-ns", "diplomacy", "parking", "embassies"],
+      "summary": "A full-blown civic mutiny has erupted along @@CAPITAL@@'s stately Embassy Row after foreign diplomats racked up forty thousand unpaid parking citations, double-parked armored sedans across tram tracks, and openly toasted weeping traffic wardens from balcony brunches. Furious residents and striking meter maids have surrounded the boulevards with wheel-clamps demanding @@LEADER@@ crack down.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Furious Chief of Municipal Traffic",
+          "quote": "\"Diplomatic immunity wasn't written for fire hydrants! Clamp every offending limousine on sight, tow repeat scofflaws to the impound yard, and withhold embassy visa renewals until every single @@CURRENCY@@ is settled!\"",
+          "headline": "wheel-clamped diplomatic limousines line @@CAPITAL@@'s impound lots as @@NAME@@ crushes parking immunity",
+          "effects": {
+            "law_enforcement": 35,
+            "patriotism": 30,
+            "public_transport": 25,
+            "corruption": -25,
+            "foreign_aid": -20,
+            "inclusiveness": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Protocol-Minded Foreign Secretary",
+          "quote": "\"Start towing ambassadors here and our own envoys abroad will have their sedans impounded by sunset! Respect the Vienna accords strictly—and quietly deduct their unpaid parking balance straight from their nations' foreign-aid ledgers.\"",
+          "headline": "@@NAME@@ calmly deducts foreign embassies' unpaid parking tickets directly from overseas aid grants",
+          "effects": {
+            "intelligence": 25,
+            "foreign_aid": -20,
+            "government_size": 15,
+            "taxation": -10,
+            "pacifism": 15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Petty Urban-Planning Engineer",
+          "quote": "\"Never lay a finger on an ambassador's car—simply install gleaming retractable steel bollards around Embassy Row that stay serenely raised until each mission's municipal ticket balance mysteriously hits zero!\"",
+          "headline": "automated hydraulic bollards politely trap ticket-dodging embassy limousines until balances hit zero",
+          "effects": {
+            "public_transport": 25,
+            "law_enforcement": 20,
+            "culture": 15,
+            "information_technology": 15,
+            "corruption": -20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Civic Shaming Campaigner",
+          "quote": "\"Leave the tow trucks parked and erect a towering neon 'Embassy Parking Deadbeat Leaderboard' right across from Parliament—nothing terrifies prideful foreign ministries like trailing their archrivals in public courtesy!\"",
+          "headline": "a towering neon leaderboard shaming deadbeat embassies triggers a frantic rush to settle parking fines",
+          "effects": {
+            "culture": 25,
+            "corruption": -25,
+            "civil_rights": 15,
+            "economy": 10,
+            "public_transport": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_280",
+      "origin": "classic_nationstates",
+      "title": "Blue Helmets in the Crossfire",
+      "category": "classic_ns_foreign_defense",
+      "tags": ["classic-ns", "peacekeeping", "foreign-policy", "military"],
+      "summary": "The World Assembly has appealed to @@NAME@@ to contribute five thousand blue-helmeted peacekeepers to patrol a shaky ceasefire line halfway across @@REGION@@, where rival militias still test truces with 'accidental' mortar rounds before lunch. Idealists hail a noble duty for @@FULLNAME@@, while anxious parents dread flag-draped returns to @@CAPITAL@@.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Coalition Expeditionary General",
+          "quote": "\"Don't send five thousand timid observers—deploy ten thousand armored peace-enforcers with full rules of engagement! Showing steel across @@REGION@@ stops warlords cold and cements @@NAME@@'s seat at the top table!\"",
+          "headline": "heavily armored @@DEMONYM@@ peacekeepers enforce regional truces with muscular rules of engagement",
+          "enacts_policy": "interventionist_world_police",
+          "effects": {
+            "weaponization": 40,
+            "pacifism": -40,
+            "patriotism": 30,
+            "arms_manufacturing": 25,
+            "safety": -15,
+            "taxation": 20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Non-Aligned Isolationist Senator",
+          "quote": "\"Politely decline and lock the barracks gate! Foreign civil wars turn into twenty-year quagmires—not one @@DEMONYM@@ soldier should catch stray shrapnel policing somebody else's fragile ceasefire!\"",
+          "headline": "@@NAME@@ declines international peacekeeping appeals in favor of strict diplomatic isolationism",
+          "enacts_policy": "hermit_isolationism",
+          "effects": {
+            "pacifism": 35,
+            "foreign_aid": -35,
+            "safety": 20,
+            "compassion": -25,
+            "taxation": -15,
+            "inclusiveness": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Commander of the Medical and Demining Corps",
+          "quote": "\"Send zero rifle infantry—dispatch unarmed field surgeons, mine-clearing engineers, and clean-water trucks! We save thousands of innocent lives without ever pulling a single trigger!\"",
+          "headline": "unarmed @@DEMONYM@@ field surgeons and demining teams earn global gratitude in regional ceasefire zones",
+          "effects": {
+            "compassion": 45,
+            "pacifism": 35,
+            "foreign_aid": 35,
+            "public_healthcare": 15,
+            "weaponization": -15,
+            "taxation": 10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Checkbook Diplomacy Treasurer",
+          "quote": "\"Keep @@NAME@@'s sons and daughters safe at home and wire a generous peacekeeping grant in @@CURRENCYPLURAL@@ so neighboring allies supply the boots while our budget buys the helmets and rations!\"",
+          "headline": "@@NAME@@ practices checkbook diplomacy, funding allied peacekeepers while keeping its own troops home",
+          "effects": {
+            "foreign_aid": 30,
+            "taxation": 15,
+            "safety": 15,
+            "pacifism": 15,
+            "patriotism": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_281",
+      "origin": "classic_nationstates",
+      "title": "Icebreakers and Frozen Shipping Claims",
+      "category": "classic_ns_foreign_defense",
+      "tags": ["classic-ns", "arctic", "shipping", "geopolitics"],
+      "summary": "Retreating polar sea ice has unexpectedly carved open a brisk shortcut shipping route along the frozen northern fringe of @@REGION@@—above rumors of immense undersea gas pockets—setting off a frantic Arctic gold rush as rival powers drop titanium flags onto the seabed and ram giant icebreakers through the slush.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Admiral of the Northern Fleet",
+          "quote": "\"First flag on the seabed owns the shortcut! Rush a squadron of armored icebreakers north, plant a bronze @@ANIMAL@@ on the ocean floor, and collect sovereign transit tolls from every hull crossing our ice!\"",
+          "headline": "@@NAME@@ dispatches armored icebreakers to plant flags and levy tolls on polar shipping lanes",
+          "enacts_policy": "interventionist_world_police",
+          "effects": {
+            "weaponization": 35,
+            "patriotism": 35,
+            "pacifism": -30,
+            "economy": 20,
+            "environmental_beauty": -25,
+            "taxation": 15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Polar Conservation Biologist",
+          "quote": "\"Melting ice isn't a business opportunity—it's a flashing warning light! Rally @@REGION@@ behind an ironclad Polar Sanctuary Treaty outlawing seabed drilling and industrial trawlers across the fragile cap!\"",
+          "headline": "@@NAME@@ leads a push to turn melting polar waters into a strictly protected wildlife sanctuary",
+          "enacts_policy": "rewilding_conservation",
+          "effects": {
+            "eco_friendliness": 50,
+            "environmental_beauty": 45,
+            "scientific_advancement": 20,
+            "mining": -30,
+            "economy": -20,
+            "pacifism": 20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Minister of Open Seas and Commerce",
+          "quote": "\"Declare the newly thawed strait a tariff-free international shipping highway! Pool navigation beacons and ice-rescue choppers with our neighbors so freight flows faster and cheaper to every harbor in @@NAME@@!\"",
+          "headline": "tariff-free polar shipping highways slash freight costs across @@REGION@@ under shared rescue treaties",
+          "enacts_policy": "free_trade_haven",
+          "effects": {
+            "economy": 40,
+            "retail": 30,
+            "inclusiveness": 20,
+            "pacifism": 20,
+            "eco_friendliness": -20,
+            "manufacturing": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Polar Energy Syndicate Chief",
+          "quote": "\"Forget symbolic seabed flags—bring drill ships! Auction deep-arctic extraction leases to @@DEMONYM@@ rigs tomorrow morning and fuel @@MAJORINDUSTRY@@ for a century before rival icebreakers beat us to the gas!\"",
+          "headline": "@@DEMONYM@@ drill ships race into thawed arctic waters under deregulated extraction leases",
+          "enacts_policy": "drill_strip_mine_boom",
+          "effects": {
+            "mining": 50,
+            "economic_output": 35,
+            "economy": 30,
+            "eco_friendliness": -50,
+            "environmental_beauty": -40,
+            "business_subsidization": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_282",
+      "origin": "classic_nationstates",
+      "title": "Hack Back Before Breakfast",
+      "category": "classic_ns_foreign_defense",
+      "tags": ["classic-ns", "cyberwarfare", "espionage", "privacy"],
+      "summary": "State-backed hackers operating out of a hostile capital just rattled @@NAME@@'s civic infrastructure for six chaotic hours—flashing every traffic light in @@CAPITAL@@ disco-purple, warming dairy vaults to fondue temperature, and replacing Parliament's homepage with a tap-dancing potato. Cyber-command officers sit poised above glowing retaliation consoles awaiting @@LEADER@@'s command.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, General of Offensive Cyber-Command",
+          "quote": "\"Show them who owns the keyboards! Unleash our sleeper worm tonight to scramble their railway signals, freeze their central bank screens, and make every television in their capital play @@NAME@@'s anthem on repeat!\"",
+          "headline": "retaliatory @@DEMONYM@@ cyberworms scramble rival power grids and hijack foreign television broadcasts",
+          "effects": {
+            "weaponization": 40,
+            "information_technology": 35,
+            "patriotism": 30,
+            "pacifism": -40,
+            "safety": -20,
+            "torment_nexus_output": 25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chief Cryptographic Architect",
+          "quote": "\"Reckless hack-backs escalate into real-world blackouts! Pour the budget into air-gapped municipal grids, post-quantum encryption, and an airtight Constitutional Encryption Shield protecting every citizen's devices!\"",
+          "headline": "@@NAME@@ hardens its grids with post-quantum cryptography and constitutional privacy shields",
+          "enacts_policy": "constitutional_privacy",
+          "effects": {
+            "civil_rights": 40,
+            "information_technology": 35,
+            "safety": 35,
+            "post_quantum_readiness": 45,
+            "pacifism": 20,
+            "authoritarianism": -25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Director of the National Packet Firewall",
+          "quote": "\"An open internet is an unlocked back door! Erect a towering state firewall inspecting every packet entering or leaving @@NAME@@—foreign malware and domestic mischief will both stop dead at the router!\"",
+          "headline": "an all-seeing National Firewall inspects every byte crossing @@NAME@@'s digital borders",
+          "enacts_policy": "big_brother_surveillance",
+          "effects": {
+            "authoritarianism": 50,
+            "civil_rights": -50,
+            "law_enforcement": 35,
+            "safety": 25,
+            "information_technology": -20,
+            "political_freedom": -30
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Civic Bug-Bounty Coordinator",
+          "quote": "\"Turn our own basement tinkerers into a cyber-militia! Pay generous bounties in @@CURRENCYPLURAL@@ to independent white-hat hackers who patch municipal code and publicly humiliate the rival agency's sloppy malware!\"",
+          "headline": "crowdsourced white-hat bug bounties patch @@CAPITAL@@'s grids and publicly mock foreign spyware",
+          "effects": {
+            "information_technology": 40,
+            "intelligence": 25,
+            "safety": 25,
+            "economy": 15,
+            "government_size": -10,
+            "epistemic_calibration": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_283",
+      "origin": "classic_nationstates",
+      "title": "Alligators for the Border Moat?",
+      "category": "classic_ns_foreign_defense",
+      "tags": ["classic-ns", "borders", "immigration", "infrastructure"],
+      "summary": "Unimpressed by ordinary barbed wire along @@NAME@@'s frontier, a theatrical backbench lawmaker has unveiled a fifty-billion-@@CURRENCY@@ blueprint for a thirty-foot steel wall fronted by a crocodile-filled moat, laser tripwires, and loudspeakers reciting @@DEMONYM@@ tax statutes twenty-four hours a day. Concrete contractors are cheering while wildlife rangers stare in disbelief.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Grand Architect of Frontier Fortifications",
+          "quote": "\"Pour the concrete, flood the trench, and stock the moat with famously irritable @@ANIMALPLURAL@@! Nothing announces ironclad fortress borders like a medieval castle wall paired with biometric infrared turrets!\"",
+          "headline": "a towering steel wall and critter-filled moat turn @@NAME@@'s border into a medieval fortress",
+          "enacts_policy": "fortress_immigration",
+          "effects": {
+            "patriotism": 35,
+            "law_enforcement": 35,
+            "inclusiveness": -50,
+            "taxation": 35,
+            "environmental_beauty": -35,
+            "authoritarianism": 35,
+            "manufacturing": 20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Spokesperson for the Borderless Commons",
+          "quote": "\"Have we lost our collective minds? Tear down the rusty fences we already have, open @@NAME@@'s borders completely, and transform the frontier strip into a serene international bikeway and wildflower park!\"",
+          "headline": "@@NAME@@ demolishes border fences to build an international wildflower bikeway under open borders",
+          "enacts_policy": "open_borders",
+          "effects": {
+            "inclusiveness": 50,
+            "environmental_beauty": 35,
+            "civil_rights": 30,
+            "eco_friendliness": 25,
+            "patriotism": -25,
+            "law_enforcement": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Practical Customs Operations Chief",
+          "quote": "\"Cancel the alligator theater before the whole world laughs at us! Spend a fraction of that budget on modern license-plate scanners, well-staffed port crossings, and speedy legal visa counters that actually work!\"",
+          "headline": "@@NAME@@ scraps medieval border-moat plans in favor of brisk, high-tech customs checkpoints",
+          "effects": {
+            "safety": 20,
+            "economy": 20,
+            "information_technology": 20,
+            "taxation": -15,
+            "intelligence": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_284",
+      "origin": "classic_nationstates",
+      "title": "Turnip Bisque on Royal Lapels",
+      "category": "classic_ns_foreign_defense",
+      "tags": ["classic-ns", "diplomacy", "etiquette", "patronage"],
+      "summary": "A glittering state banquet in @@CAPITAL@@ meant to seal a landmark trade accord with @@NAME@@'s touchiest royal neighbor dissolved into farce when @@LEADER@@'s newly appointed ambassador—a lavish campaign donor—addressed the visiting king as 'Pal,' tipped scalding turnip bisque down his gilded sash, and asked why his anthem sounded like a congested foghorn.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Dean of the Career Foreign Service",
+          "quote": "\"This is what happens when embassies go to billionaire golf buddies! Recall the clumsy donor tonight, send a gracious apology, and outlaw political patronage appointments so only vetted career diplomats represent @@NAME@@!\"",
+          "headline": "banquet soup scandal prompts @@NAME@@ to ban donor ambassadorships in favor of career diplomats",
+          "effects": {
+            "corruption": -40,
+            "intelligence": 25,
+            "economy": 15,
+            "inclusiveness": 20,
+            "political_freedom": 15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Fierce Tabloid Patriot",
+          "quote": "\"Apologize to a stuffed-shirt foreign monarch over a drop of honest @@DEMONYM@@ soup? Never! Praise the ambassador's earthy charm, tell their palace to buy dry cleaning, and tighten flag-reverence laws against pompous critics!\"",
+          "headline": "@@NAME@@ refuses to apologize for royal soup spill and enforces fierce national reverence laws",
+          "enacts_policy": "mandatory_flag_reverence",
+          "effects": {
+            "patriotism": 45,
+            "authoritarianism": 25,
+            "civil_rights": -25,
+            "inclusiveness": -30,
+            "economy": -20,
+            "ignorance": 20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Minister of Lighthearted Cultural Ties",
+          "quote": "\"Defuse dignity with humor! Invite the visiting monarch back next autumn for an annual 'Great Turnip Bisque Reconciliation Gala' where both delegations toast trade deals wearing matching silk splash-bibs!\"",
+          "headline": "matching silk soup bibs turn a royal banquet blunder into an adored annual diplomatic festival",
+          "effects": {
+            "culture": 35,
+            "inclusiveness": 25,
+            "pacifism": 20,
+            "beverage_sales": 20,
+            "unforeseen_partying": 25
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Discreet Palace Fixer",
+          "quote": "\"Quietly reassign our clumsy donor to an empty weather station, suppress the banquet footage, and smooth royal feathers with a gilt crate of @@NAME@@'s finest aged cheese and a pedigree @@ANIMAL@@!\"",
+          "headline": "quiet cheese diplomacy and a pedigree @@ANIMAL@@ soothe bruised royal egos after banquet soup mishap",
+          "effects": {
+            "cheese_exports": 25,
+            "corruption": 25,
+            "economy": 15,
+            "civil_rights": -10,
+            "foreign_aid": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_285",
+      "origin": "classic_nationstates",
+      "title": "The Submarine Parked in the Marina",
+      "category": "classic_ns_foreign_defense",
+      "tags": ["classic-ns", "defectors", "asylum", "nuclear-weapons"],
+      "summary": "Early-morning anglers at @@NAME@@'s favorite coastal yacht marina nearly dropped their rods when a gleaming, top-secret nuclear ballistic submarine belonging to a rival power surfaced right beside the bait pier. Its weary captain climbed out waving a white bath towel, clutching the rival navy's master cipher books, and requesting political asylum plus a hot croissant.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Admiral of Submarine Warfare",
+          "quote": "\"Providence just delivered twenty years of atomic engineering straight to our pier! Grant the captain a secret villa, tow the submarine into drydock, reverse-engineer its warhead tubes, and launch @@NAME@@'s own sovereign nuclear deterrent!\"",
+          "headline": "@@NAME@@ reverse-engineers a defected stealth submarine to establish a sovereign nuclear deterrent",
+          "enacts_policy": "nuclear_deterrent_arsenal",
+          "effects": {
+            "weaponization": 55,
+            "scientific_advancement": 40,
+            "arms_manufacturing": 40,
+            "pacifism": -50,
+            "patriotism": 25,
+            "p_doom": 30
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Cautious Non-Aligned Envoy",
+          "quote": "\"Do you want their battleships shelling our harbors before dinner? Return the submarine, hand back the cipher books, and refuse to entangle @@NAME@@ in rival cold wars—hermit neutrality keeps our coasts peaceful!\"",
+          "headline": "@@NAME@@ hands back a defected stealth submarine to avoid entangling foreign confrontations",
+          "enacts_policy": "hermit_isolationism",
+          "effects": {
+            "pacifism": 30,
+            "compassion": -40,
+            "civil_rights": -25,
+            "safety": 20,
+            "patriotism": -25,
+            "foreign_aid": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Humanitarian Asylum Advocate",
+          "quote": "\"Give the brave skipper permanent asylum and all the croissants he can eat under open-hearted refugee law—while ceremoniously disarming the empty submarine under international inspectors and declaring @@NAME@@ nuclear-free!\"",
+          "headline": "a defected submarine captain receives asylum as @@NAME@@ dismantles the vessel's warheads under a nuclear-free charter",
+          "enacts_policy": "nuclear_free_zone",
+          "effects": {
+            "compassion": 40,
+            "pacifism": 45,
+            "civil_rights": 30,
+            "inclusiveness": 25,
+            "weaponization": -35
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Maritime Museum Entrepreneur",
+          "quote": "\"Hide the captain in witness protection, strip out the classified sonar, and park the colossal black submarine permanently beside the bait pier as a wildly profitable tourist museum and seafood bistro!\"",
+          "headline": "a defected rival stealth submarine becomes @@NAME@@'s hottest waterfront museum and clam-chowder bistro",
+          "effects": {
+            "culture": 35,
+            "retail": 30,
+            "economy": 25,
+            "trout_fishing": 15,
+            "compassion": 15,
+            "patriotism": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_286",
+      "origin": "classic_nationstates",
+      "title": "Howitzers, Champagne, and Tote Bags",
+      "category": "classic_ns_foreign_defense",
+      "tags": ["classic-ns", "arms-trade", "conventions", "disarmament"],
+      "summary": "@@CAPITAL@@'s sunlit convention center is set next month to host 'DefenseExpo,' the largest international arms bazaar in @@REGION@@, featuring velvet-roped booths hawking laser-guided howitzers, riot cannons, and complimentary stress balls shaped like cluster mines. Hoteliers are grinning over ten thousand expense-account visitors, while furious pacifists are chaining themselves to the revolving doors.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chair of the Munitions Trade Guild",
+          "quote": "\"Roll out the crimson carpet and pop the champagne! DefenseExpo packs every hotel in @@CAPITAL@@, flaunts @@NAME@@'s engineering prowess, and fills order books across @@MAJORINDUSTRY@@ for years to come!\"",
+          "headline": "glitzy international arms bazaars pack @@CAPITAL@@'s hotels and supercharge @@NAME@@'s munitions exports",
+          "effects": {
+            "arms_manufacturing": 55,
+            "economy": 35,
+            "retail": 25,
+            "weaponization": 30,
+            "pacifism": -45,
+            "compassion": -30
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Leader of the Citizens Against Weapons March",
+          "quote": "\"Shut down this merchants-of-death carnival tonight! Ban arms conventions from @@CAPITAL@@ forever and outlaw private lethal firearms nationwide while we're sweeping the showroom clean!\"",
+          "headline": "@@NAME@@ cancels international arms bazaars and enacts sweeping civilian disarmament laws",
+          "enacts_policy": "total_disarmament",
+          "effects": {
+            "pacifism": 50,
+            "weaponization": -55,
+            "arms_manufacturing": -45,
+            "compassion": 35,
+            "safety": 20,
+            "economy": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Municipal Sin-Tax Treasurer",
+          "quote": "\"Let the defense executives buy their overpriced canapés behind soundproof curtains—just slap a ferocious fifty-percent 'Arms Gala Surcharge' on every booth and donate every @@CURRENCY@@ straight to children's wards!\"",
+          "headline": "a steep surcharge on @@CAPITAL@@'s arms-trade convention funds gleaming new children's hospitals",
+          "effects": {
+            "public_healthcare": 35,
+            "taxation": 25,
+            "arms_manufacturing": 15,
+            "compassion": 15,
+            "pacifism": -15,
+            "corruption": 15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Civic Rebranding Director",
+          "quote": "\"Revoke weapons permits and rebrand the hall into a 'Global Disaster-Relief Expo'—defense contractors are welcome to rent booths only if they showcase water purifiers, folding bridges, and rescue helicopters!\"",
+          "headline": "@@CAPITAL@@ transforms a planned arms bazaar into a bustling international disaster-relief engineering expo",
+          "effects": {
+            "scientific_advancement": 25,
+            "foreign_aid": 30,
+            "compassion": 30,
+            "manufacturing": 20,
+            "pacifism": 25,
+            "arms_manufacturing": -25
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_287",
+      "origin": "classic_nationstates",
+      "title": "Letters of Marque for Hire",
+      "category": "classic_ns_foreign_defense",
+      "tags": ["classic-ns", "privateers", "navy", "maritime"],
+      "summary": "With @@NAME@@'s naval budget creaking and foreign smugglers thumbing their noses at patrol cutters, an eccentric maritime lawmaker has dusted off a seventeenth-century statute authorizing 'Letters of Marque'—legally deputizing heavily armed private tugboats and weekend yacht owners to seize hostile ships at sea and pocket half the cargo as prize money.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Swashbuckling Free-Enterprise MP",
+          "quote": "\"Sign those parchment Letters of Marque tomorrow! Free-market privateers patrol our sea lanes at zero taxpayer cost, reward nautical initiative, and put some glorious salt-air swagger back into @@NAME@@!\"",
+          "headline": "licensed @@DEMONYM@@ privateers roam the high seas seizing smugglers' cargo for legal prize money",
+          "effects": {
+            "weaponization": 40,
+            "economy": 25,
+            "government_size": -25,
+            "taxation": -20,
+            "crime": 30,
+            "pacifism": -35,
+            "black_market": 25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Fleet Admiral of the Regular Navy",
+          "quote": "\"Privateers are just pirates holding fancy calligraphy! Bury that medieval insanity, expand our disciplined regular navy through mandatory military conscription, and leave maritime warfare to trained sailors!\"",
+          "headline": "@@NAME@@ rejects privateer commissions and reinforces its regular fleet via mandatory conscription",
+          "enacts_policy": "military_conscription",
+          "effects": {
+            "weaponization": 40,
+            "law_enforcement": 30,
+            "patriotism": 25,
+            "civil_rights": -25,
+            "pacifism": -30,
+            "taxation": 20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Maritime Peace Jurist",
+          "quote": "\"Repeal the archaic pirate law forever, dismantle naval militarism altogether, and keep @@NAME@@'s waters safe solely through unarmed search-and-rescue treaties and peaceful coast-guard diplomacy!\"",
+          "headline": "@@NAME@@ repeals archaic privateer statutes and replaces naval patrols with unarmed maritime peace treaties",
+          "enacts_policy": "pacifist_demilitarization",
+          "effects": {
+            "pacifism": 55,
+            "weaponization": -50,
+            "arms_manufacturing": -35,
+            "inclusiveness": 20,
+            "safety": -20,
+            "taxation": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Admiralty Satellite-Tracking Officer",
+          "quote": "\"Keep cannons off weekend yachts—issue strictly unarmed 'Spotter Commissions' paying private boaters cash bounties in @@CURRENCYPLURAL@@ whenever their drones and radios lead our coast guard straight to illegal trawlers!\"",
+          "headline": "unarmed civilian spotter boats earn cash bounties guiding @@NAME@@'s coast guard to illegal smugglers",
+          "effects": {
+            "law_enforcement": 25,
+            "safety": 20,
+            "information_technology": 20,
+            "trout_fishing": 20,
+            "pacifism": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_288",
+      "origin": "classic_nationstates",
+      "title": "Whose Paycheck Prints the News?",
+      "category": "classic_ns_foreign_defense",
+      "tags": ["classic-ns", "propaganda", "media", "foreign-influence"],
+      "summary": "Counterintelligence sleuths have revealed that three booming cable networks and forty glossy weeklies in @@CAPITAL@@ are quietly bankrolled by a rival foreign ministry across @@REGION@@, tucking breathless praise of neighboring autocrats right between weather charts and pie recipes. Alarmed lawmakers are demanding mandatory 'Foreign Agent' warning banners—or padlocking the studios outright.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chair of the Patriotic Information Committee",
+          "quote": "\"Padlock their transmitters before the evening news! Seize foreign-backed studios and establish a vigilant State Censorship Board to screen every headline and broadcast in @@NAME@@ for treacherous influence!\"",
+          "headline": "a stern State Censorship Board shutters foreign-backed studios and vets all newsrooms across @@NAME@@",
+          "enacts_policy": "state_media_censorship",
+          "effects": {
+            "authoritarianism": 50,
+            "civil_rights": -50,
+            "political_freedom": -40,
+            "book_publishing": -30,
+            "patriotism": 25,
+            "ignorance": 25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Defender of Absolute Press Liberty",
+          "quote": "\"Hands off the printing presses! Enshrine an ironclad Free Press Shield—if @@DEMONYMPLURAL@@ can't spot clumsy foreign propaganda tucked beside a rhubarb-pie column, letting ministers edit the newsroom certainly won't enlighten them!\"",
+          "headline": "@@NAME@@ enacts an absolute Free Press Shield refusing to censor even clumsily foreign-funded tabloids",
+          "enacts_policy": "free_press_shield",
+          "effects": {
+            "civil_rights": 45,
+            "political_freedom": 35,
+            "book_publishing": 25,
+            "authoritarianism": -30,
+            "intelligence": 15,
+            "decoupling_index": 20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Media Disclosure Legislator",
+          "quote": "\"Let every outlet print and broadcast freely, but enforce a mandatory Foreign-Agent Registry requiring bold, unmistakable watermarks naming any foreign government paying more than five percent of the bills!\"",
+          "headline": "mandatory foreign-agent disclosure banners follow every foreign-funded news broadcast across @@NAME@@",
+          "effects": {
+            "intelligence": 25,
+            "epistemic_calibration": 30,
+            "corruption": -25,
+            "government_size": 15,
+            "civil_rights": -10,
+            "political_freedom": 15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Director of Public Cultural Broadcasting",
+          "quote": "\"Never ban weak propaganda—outshine it! Generously fund an independent, ad-free national public broadcaster delivering fearless journalism and crisp documentaries that make foreign tabloids look laughable!\"",
+          "headline": "@@NAME@@ counters foreign propaganda by generously expanding its trusted ad-free public broadcaster",
+          "enacts_policy": "state_public_broadcaster",
+          "effects": {
+            "culture": 35,
+            "intelligence": 30,
+            "public_education": 20,
+            "taxation": 20,
+            "government_size": 20,
+            "ignorance": -25
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_289",
+      "origin": "classic_nationstates",
+      "title": "War Games Beside the Fence",
+      "category": "classic_ns_foreign_defense",
+      "tags": ["classic-ns", "military-exercises", "alliances", "defense"],
+      "summary": "An allied defense bloc across @@REGION@@ has invited @@NAME@@ to co-host 'Operation Iron @@ANIMAL@@'—a thunderous three-week war game featuring forty thousand paratroopers, beach assaults, and live artillery rehearsals just ten kilometers from a notoriously twitchy rival's border. Allies call it vital deterrence, while rural farmers dread tank treads chewing up their prized cabbage fields.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Joint Coalition Field Marshal",
+          "quote": "\"Roll out every tank and rattle their teacups! Full-scale allied war games prove @@NAME@@ and its coalition partners stand ready to project overwhelming force anywhere across @@REGION@@!\"",
+          "headline": "thunderous allied war games along @@NAME@@'s border showcase muscular coalition firepower",
+          "enacts_policy": "interventionist_world_police",
+          "effects": {
+            "weaponization": 40,
+            "patriotism": 35,
+            "pacifism": -45,
+            "arms_manufacturing": 30,
+            "agriculture": -25,
+            "environmental_beauty": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Hermit Neutrality Advocate",
+          "quote": "\"Marching forty thousand troops past a nervous neighbor's porch is how 'accidental' wars begin! Cancel our participation, exit the military bloc, and return @@NAME@@ to strict non-aligned isolationism!\"",
+          "headline": "@@NAME@@ exits regional war games and military blocs to preserve strict diplomatic isolationism",
+          "enacts_policy": "hermit_isolationism",
+          "effects": {
+            "pacifism": 40,
+            "agriculture": 20,
+            "foreign_aid": -25,
+            "weaponization": -25,
+            "taxation": -15,
+            "safety": -10
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Director of Digital Command Simulations",
+          "quote": "\"Save the diesel and spare the cabbages! Keep every tank parked in its garage and run the entire joint coalition exercise inside high-speed networked command simulators in @@CAPITAL@@!\"",
+          "headline": "networked computer war-game simulators replace tank maneuvers, sparing @@NAME@@'s rural cabbages",
+          "effects": {
+            "information_technology": 35,
+            "eco_friendliness": 25,
+            "agriculture": 15,
+            "taxation": -15,
+            "intelligence": 20,
+            "pacifism": 15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Confidence-Building Envoy",
+          "quote": "\"Host the drill safely inland—and invite observers from the rival neighbor straight onto the viewing bleachers with complimentary binoculars and sandwiches so nobody mistakes a rehearsal for an invasion!\"",
+          "headline": "rival military observers munch complimentary sandwiches on the bleachers during @@NAME@@'s transparent drills",
+          "effects": {
+            "pacifism": 25,
+            "safety": 20,
+            "inclusiveness": 20,
+            "epistemic_calibration": 20,
+            "weaponization": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_290",
+      "origin": "classic_nationstates",
+      "title": "Smuggling Zeppelins Over the Customs Line",
+      "category": "classic_ns_foreign_defense",
+      "tags": ["classic-ns", "smuggling", "trade", "borders"],
+      "summary": "Customs inspectors along @@NAME@@'s foggy mountain frontier are tearing their hair out after brazen black-market syndicates began floating whisper-quiet cargo dirigibles over border fences after midnight, parachuting untaxed tobacco, bootleg cheese, and bargain electronics directly into suburban backyards.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Zero-Tariff Trade Economist",
+          "quote": "\"Why scramble fighter jets against blimps delivering cheap groceries? Abolish import tariffs completely—once legal shelves match street prices, the entire contraband zeppelin cartel goes bankrupt by Friday!\"",
+          "headline": "@@NAME@@ bankrupts contraband smuggling zeppelins overnight by abolishing all import tariffs",
+          "enacts_policy": "free_trade_haven",
+          "effects": {
+            "economy": 40,
+            "black_market": -45,
+            "crime": -30,
+            "retail": 30,
+            "manufacturing": -25,
+            "taxation": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Iron-Fist Customs Commissioner",
+          "quote": "\"Never surrender to airborne tax-cheats! Deploy radar-guided capture nets, hike protectionist tariff walls even steeper to safeguard @@DEMONYM@@ workshops, and auction every impounded blimp for the Treasury!\"",
+          "headline": "radar nets snare contraband dirigibles as @@NAME@@ fortifies its protectionist tariff walls",
+          "enacts_policy": "protectionist_tariffs",
+          "effects": {
+            "manufacturing": 35,
+            "law_enforcement": 35,
+            "taxation": 20,
+            "black_market": 20,
+            "economy": -20,
+            "retail": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Commander of Airspace Fortification",
+          "quote": "\"Seal the clouds as tightly as the highways! String tethered barrage balloons, blinding searchlights, and biometric drone checkpoints along every kilometer of @@NAME@@'s impenetrable fortress border!\"",
+          "headline": "tethered barrage balloons and searchlights lock down @@NAME@@'s skies behind fortress borders",
+          "enacts_policy": "fortress_immigration",
+          "effects": {
+            "law_enforcement": 40,
+            "authoritarianism": 35,
+            "safety": 25,
+            "environmental_beauty": -30,
+            "inclusiveness": -35,
+            "taxation": 25
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Whimsical Dirigible Portmaster",
+          "quote": "\"If citizens adore airborne delivery, license it! Legalize cross-border cargo zeppelins immediately, bolt mooring masts atop @@CAPITAL@@'s office towers, and collect a crisp flat sky-docking toll in @@CURRENCYPLURAL@@!\"",
+          "headline": "licensed cross-border cargo zeppelins dock peacefully atop @@CAPITAL@@'s skyscrapers for flat tolls",
+          "effects": {
+            "retail": 30,
+            "economy": 25,
+            "culture": 25,
+            "black_market": -25,
+            "public_transport": 15,
+            "taxation": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_291",
+      "origin": "classic_nationstates",
+      "title": "Orbital Lasers and the Star Treaty",
+      "category": "classic_ns_foreign_defense",
+      "tags": ["classic-ns", "space", "treaties", "weaponization"],
+      "summary": "At a tense orbital summit, rival superpowers are quietly trying to erase the 'Peaceful Cosmos' clause from the venerable Outer Space Treaty so they can park kinetic tungsten-rod platforms and anti-satellite lasers directly above @@NAME@@. Starry-eyed generals in @@CAPITAL@@ are already sketching blueprints for an orbital dreadnought.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Grand Admiral of the Orbital Armada",
+          "quote": "\"High ground wins every war since the sling! Tear up the dusty parchment and bankroll a towering State Space Armada—if rivals want an orbital arms race, @@NAME@@ will own both low orbit and the Moon!\"",
+          "headline": "@@NAME@@ pours massive funding into an orbital space armada to dominate the high frontier",
+          "enacts_policy": "state_space_armada",
+          "effects": {
+            "scientific_advancement": 55,
+            "weaponization": 45,
+            "arms_manufacturing": 40,
+            "patriotism": 30,
+            "taxation": 40,
+            "pacifism": -40
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Celestial Disarmament Ambassador",
+          "quote": "\"Keep the night sky free of laser battleships! Champion a binding Treaty of the Peaceful Heavens outlawing all orbital and nuclear weapons from space, sea, and soil alike!\"",
+          "headline": "@@NAME@@ champions a binding treaty keeping the heavens and its own territory permanently nuclear-free",
+          "enacts_policy": "nuclear_free_zone",
+          "effects": {
+            "pacifism": 50,
+            "weaponization": -45,
+            "environmental_beauty": 25,
+            "compassion": 25,
+            "scientific_advancement": 15,
+            "p_doom": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Grounded Earth-First Treasurer",
+          "quote": "\"Let pompous empires bankrupt themselves bolting ray-guns onto aluminum cans in vacuum! Defund @@NAME@@'s space agency altogether and spend every last @@CURRENCY@@ on terrestrial roads, clinics, and schools!\"",
+          "headline": "@@NAME@@ grounds its space program to spend every coin on terrestrial roads, farms, and clinics",
+          "enacts_policy": "earth_first_austerity",
+          "effects": {
+            "scientific_advancement": -45,
+            "public_healthcare": 30,
+            "public_education": 25,
+            "taxation": -25,
+            "welfare": 25,
+            "weaponization": -20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Orbital Mechanics Mischief Analyst",
+          "quote": "\"Never build an expensive space battleship—simply announce that if any rival aims a laser at @@NAME@@'s weather satellites, we will launch three tons of cheap steel ball bearings into retrograde orbit and ruin space for everybody!\"",
+          "headline": "@@NAME@@ deters orbital weapons by threatening a dirt-cheap storm of retrograde ball bearings",
+          "effects": {
+            "intelligence": 25,
+            "safety": 15,
+            "taxation": -15,
+            "cautionary_tale_compliance": -25,
+            "torment_nexus_output": 30,
+            "acausal_trade_volume": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_292",
+      "origin": "classic_nationstates",
+      "title": "Scenic Island For Sale, Barely Used",
+      "category": "classic_ns_foreign_defense",
+      "tags": ["classic-ns", "territory", "geopolitics", "diplomacy"],
+      "summary": "A cash-strapped neighboring archipelago in @@REGION@@—reeling on the brink of default after a calamitous gold-plated monorail fiasco—has quietly offered to sell @@NAME@@ one of its scenic outer islands, complete with two fishing harbors, a gently smoking volcano, and twelve thousand mildly baffled residents, for ten billion @@CURRENCYPLURAL@@.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Imperial Cartographer and Naval Planner",
+          "quote": "\"Wire the billions before sunset! Adding a prime volcanic harbor expands @@NAME@@'s maritime empire, anchors our naval reach across @@REGION@@, and looks magnificent on classroom wall maps!\"",
+          "headline": "@@NAME@@ buys a scenic volcanic island from a bankrupt neighbor to expand its maritime reach",
+          "enacts_policy": "interventionist_world_police",
+          "effects": {
+            "patriotism": 40,
+            "weaponization": 25,
+            "trout_fishing": 25,
+            "environmental_beauty": 20,
+            "taxation": 30,
+            "pacifism": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Isolationist Budget Watchdog",
+          "quote": "\"Hard pass! Buying somebody else's leaky volcano and twelve thousand grumpy commuters is a colonial money pit—stay strictly inside our own borders and let the neighbors pawn their gold monorail instead!\"",
+          "headline": "@@NAME@@ declines a cut-price island purchase to avoid expensive overseas entanglements",
+          "enacts_policy": "hermit_isolationism",
+          "effects": {
+            "taxation": -20,
+            "economy": 15,
+            "patriotism": -15,
+            "pacifism": 20,
+            "foreign_aid": -20,
+            "nothing_ever_happens_index": 25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Minister of Democratic Self-Determination",
+          "quote": "\"People aren't patio furniture you trade with a deed! Agree to purchase the island strictly if its twelve thousand residents vote overwhelmingly in a free, monitored referendum to join @@FULLNAME@@ as full equal citizens!\"",
+          "headline": "islanders vote in a historic self-determination referendum before joining @@NAME@@ as equal citizens",
+          "effects": {
+            "political_freedom": 40,
+            "civil_rights": 35,
+            "inclusiveness": 40,
+            "compassion": 30,
+            "taxation": 15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Offshore Sovereign-Finance Strategist",
+          "quote": "\"Don't buy the whole volcano—bail out the neighbor in exchange for a ninety-nine-year zero-income-tax commercial charter turning the harbor into @@NAME@@'s sun-drenched offshore tax haven and yacht paradise!\"",
+          "headline": "@@NAME@@ turns a leased volcanic harbor into a booming zero-income tax haven for global yachts",
+          "enacts_policy": "flat_tax_haven",
+          "effects": {
+            "economy": 40,
+            "taxation": -40,
+            "income_equality": -35,
+            "corruption": 30,
+            "retail": 25,
+            "welfare": -20
+          }
+        }
+      ]
+    }
+  ]
+}

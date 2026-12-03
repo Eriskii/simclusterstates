@@ -372,6 +372,7 @@ pub fn stat_icon(stat_id: &str) -> String {
 pub fn policy_icon(icon_key: &str) -> String {
     let inner = match icon_key {
         "ballot" => r#"<rect x="4" y="10" width="16" height="11" rx="1"/><path d="M8 10V6l4-3 4 3v4"/>"#,
+        "crown" => r#"<path d="M3 18h18l-2-10-4.5 4L12 5l-2.5 7L5 8 3 18Z"/>"#,
         "freedom" | "scales" => r#"<line x1="12" y1="3" x2="12" y2="21"/><path d="M5 7h14"/><path d="M3 14l2-7 2 7a2.5 2.5 0 0 1-4 0Z"/><path d="M17 14l2-7 2 7a2.5 2.5 0 0 1-4 0Z"/>"#,
         "sun" => r#"<circle cx="12" cy="12" r="4"/><line x1="12" y1="2" x2="12" y2="5"/><line x1="12" y1="19" x2="12" y2="22"/><line x1="2" y1="12" x2="5" y2="12"/><line x1="19" y1="12" x2="22" y2="12"/>"#,
         "shield" => r#"<path d="M12 2L4 5v6c0 5 3.4 9.5 8 11 4.6-1.5 8-6 8-11V5l-8-3Z"/>"#,

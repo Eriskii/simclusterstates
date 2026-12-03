@@ -1,0 +1,2241 @@
+{
+  "batch": "15_classic_ns_constitutional_politics",
+  "origin": "classic_nationstates",
+  "issues": [
+    {
+      "id": "ns_101",
+      "origin": "classic_nationstates",
+      "title": "A Crown Sitting in Storage",
+      "category": "classic_ns_governance",
+      "tags": [
+        "classic-ns",
+        "monarchy",
+        "republic",
+        "constitution"
+      ],
+      "summary": "During a routine inventory of the National Museum basement in @@CAPITAL@@, archivists uncovered two shocking artifacts: the mothballed Velvet Crown of @@NAME@@ and a dusty Royal Succession Charter that Parliament technically forgot to repeal a century ago. Before the ink on the museum press release even dried, an enterprising third cousin of the old royal line hired a marching band, printed commemorative biscuit tins, and demanded the keys to the palace.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Grand Herald of the Royalist League",
+          "quote": "\"Restore the throne at once! A hereditary constitutional monarch gives @@FULLNAME@@ timeless pageantry, booming teacup tourism, and an apolitical figurehead to cut ribbons while Parliament argues over potholes.\"",
+          "headline": "a hereditary monarch is crowned in @@CAPITAL@@ amid jubilant trumpets and brisk commemorative-plate sales",
+          "enacts_policy": "constitutional_monarchy",
+          "effects": {
+            "patriotism": 35,
+            "culture": 25,
+            "political_freedom": -20,
+            "government_size": 15,
+            "retail": 20,
+            "income_equality": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chair of the Citizens' Republic Caucus",
+          "quote": "\"No crown, no scepter, and no taxpayer-funded palaces for somebody's lucky great-grandnephew! Amend the constitution today to abolish hereditary monarchy and aristocratic titles forever, and melt that dusty circlet down for public transit tokens.\"",
+          "headline": "hereditary monarchy and royal titles are permanently outlawed across @@NAME@@",
+          "enacts_policy": "strict_republicanism",
+          "effects": {
+            "political_freedom": 35,
+            "civil_rights": 20,
+            "income_equality": 20,
+            "patriotism": -15,
+            "ideological_radicality": 15,
+            "culture": -10
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Minister of Tourism and Spectacle",
+          "quote": "\"Keep the glittering crown, ditch the bloodline! Auction off a one-year ceremonial reign every autumn to whichever civic-minded tycoon—or beloved local @@ANIMAL@@ shelter—bids the most @@CURRENCYPLURAL@@ for the national treasury.\"",
+          "headline": "@@NAME@@ auctions off a rotating one-year ceremonial crown to the highest patriotic bidder",
+          "effects": {
+            "economy": 25,
+            "taxation": -15,
+            "culture": 20,
+            "corruption": 20,
+            "gambling": 15,
+            "patriotism": 10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Personal Tailoring Attaché to @@LEADER@@",
+          "quote": "\"Why hand a perfectly good ruby crown to a museum stranger when @@LEADER@@ already looks magnificent in ermine? Proclaim @@LEADER@@ Sovereign Monarch for Life and spare @@DEMONYMPLURAL@@ the expense of two palaces!\"",
+          "headline": "@@LEADER@@ claims the rediscovered velvet crown as Sovereign Monarch for Life",
+          "enacts_policy": "constitutional_monarchy",
+          "effects": {
+            "authoritarianism": 50,
+            "political_freedom": -50,
+            "patriotism": 25,
+            "government_size": 20,
+            "corruption": 25,
+            "civil_rights": -25
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_102",
+      "origin": "classic_nationstates",
+      "title": "The Ministry of Heavy Black Ink",
+      "category": "classic_ns_governance",
+      "tags": [
+        "classic-ns",
+        "whistleblowers",
+        "transparency",
+        "secrecy"
+      ],
+      "summary": "A mortifying scandal has rattled @@CAPITAL@@ after a sleepy Treasury clerk accidentally uploaded fourteen gigabytes of unredacted Cabinet minutes to the municipal library Wi-Fi portal. Within minutes, @@DEMONYMPLURAL@@ were gleefully sharing secret submarine procurement bids, backroom deals with @@MAJORINDUSTRY@@ lobbyists, and an eighty-page memo investigating who keeps stealing labeled yogurts from the ministerial break room.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Director of National Classification",
+          "quote": "\"How can ministers make difficult decisions if every idle doodle ends up on the evening news? Pass an ironclad Official Secrets Act imposing thirty-year prison terms on leakers—with zero public-interest loopholes—and buy thicker black markers!\"",
+          "headline": "an ironclad Official Secrets Act threatens whistleblowers in @@NAME@@ with decades behind bars",
+          "enacts_policy": "state_secrets_act",
+          "effects": {
+            "authoritarianism": 45,
+            "civil_rights": -35,
+            "corruption": 35,
+            "law_enforcement": 25,
+            "political_freedom": -30,
+            "safety": 15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Founder of the Glass Parliament Coalition",
+          "quote": "\"Sunlight is the only disinfectant strong enough for this Cabinet! Enact Radical Open-Government Sunshine laws putting every ministerial memo, contract, and lunch receipt live online, with bulletproof legal immunity for whistleblowers.\"",
+          "headline": "radical open-government sunshine laws broadcast every Cabinet memo and contract live online",
+          "enacts_policy": "radical_sunshine_disclosure",
+          "effects": {
+            "corruption": -50,
+            "political_freedom": 40,
+            "civil_rights": 35,
+            "authoritarianism": -30,
+            "intelligence": 15,
+            "epistemic_calibration": 20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Chief Archivist of Strategic Obfuscation",
+          "quote": "\"Comply with transparency enthusiastically—by publishing every single email, sticky note, and cafeteria invoice in unsearchable eighty-thousand-page microfiche dumps at a single unheated depot in @@REGION@@! Nobody can complain we hid a thing.\"",
+          "headline": "government records are legally open in @@NAME@@, provided citizens can read ten-ton microfiche stacks",
+          "effects": {
+            "government_size": 30,
+            "corruption": 20,
+            "book_publishing": 15,
+            "ignorance": 15,
+            "political_freedom": -10,
+            "e_tsundoku_backlog": 25
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Deputy Auditor-General",
+          "quote": "\"Turn civic snitching into a growth industry! Pay civil-service whistleblowers a ten percent cash bounty in @@CURRENCYPLURAL@@ for every wasted procurement contract or crooked side-deal they expose—watch those ministerial yogurts stay untouched too.\"",
+          "headline": "civil servants compete for lucrative cash bounties by exposing ministerial graft across @@NAME@@",
+          "enacts_policy": "radical_sunshine_disclosure",
+          "effects": {
+            "corruption": -45,
+            "economy": 15,
+            "taxation": -15,
+            "government_size": -10,
+            "law_enforcement": 15,
+            "average_income": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_103",
+      "origin": "classic_nationstates",
+      "title": "Twelve Reluctant Peers in Box Four",
+      "category": "classic_ns_governance",
+      "tags": [
+        "classic-ns",
+        "juries",
+        "courts",
+        "justice"
+      ],
+      "summary": "A landmark embezzlement trial in @@CAPITAL@@ collapsed into farce yesterday after the twelve-citizen jury deadlocked for eleven hours over whether the defendant's paisley waistcoat looked 'suspiciously smug,' while two alternate jurors slipped out to a matinee. Court administrators complain that half of @@DEMONYMPLURAL@@ fake exotic tropical fevers the instant a jury summons lands in their mailbox.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, President of the Citizens' Justice Guild",
+          "quote": "\"Flawed or not, twelve ordinary neighbors are the last firewall against state tyranny! Lock in mandatory citizen jury trials for every criminal and major civil verdict, double the civic stipend, and fine summons-dodgers steeply.\"",
+          "headline": "mandatory citizen juries are constitutionally guaranteed for every major courtroom trial in @@NAME@@",
+          "enacts_policy": "citizen_jury_trials",
+          "effects": {
+            "political_freedom": 35,
+            "civil_rights": 30,
+            "authoritarianism": -25,
+            "government_size": 15,
+            "inclusiveness": 20,
+            "economic_output": -10
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chief Justice of the Appellate Bench",
+          "quote": "\"You wouldn't let twelve random commuters perform open-heart surgery, so why let them interpret corporate tax statutes? Abolish lay juries altogether and entrust every verdict to sober panels of trained professional magistrates.\"",
+          "headline": "professional magistrate panels replace lay citizen juries across @@NAME@@'s courthouses",
+          "enacts_policy": "technocratic_bench_tribunals",
+          "effects": {
+            "law_enforcement": 30,
+            "authoritarianism": 30,
+            "political_freedom": -30,
+            "safety": 20,
+            "intelligence": 20,
+            "civil_rights": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Minister of Civic Hospitality",
+          "quote": "\"People dodge jury box four because the chairs feel like medieval torture racks and the coffee tastes like boiled leather! Upgrade courthouse deliberation rooms with plush armchairs, catered @@MAJORINDUSTRY@@ gift bags, and fine local cheese platters.\"",
+          "headline": "citizens eagerly volunteer for jury duty in @@CAPITAL@@ to enjoy gourmet courtroom catering",
+          "enacts_policy": "citizen_jury_trials",
+          "effects": {
+            "civil_rights": 20,
+            "taxation": 15,
+            "cheese_exports": 20,
+            "beverage_sales": 15,
+            "compassion": 15,
+            "government_size": 10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Founder of VerdictGig Markets",
+          "quote": "\"Why drag unwilling plumbers off the job when retired armchair detectives would pay to sit in court? License freelance professional 'super-jurors' who bid on trials like gig-economy contractors and earn bonuses for unoverturned verdicts!\"",
+          "headline": "freelance gig-economy super-jurors bid for seats in @@NAME@@'s bustling courtrooms",
+          "effects": {
+            "economy": 20,
+            "corruption": 30,
+            "civil_rights": -15,
+            "gambling": 20,
+            "government_size": -15,
+            "average_income": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_104",
+      "origin": "classic_nationstates",
+      "title": "Shovels Before Diplomas for Every Teen",
+      "category": "classic_ns_governance",
+      "tags": [
+        "classic-ns",
+        "civic-service",
+        "youth",
+        "draft"
+      ],
+      "summary": "Lamenting that @@NAME@@'s eighteen-year-olds spend more hours lounging in espresso bars than knowing their neighbors, a somber bipartisan commission has unveiled a bold remedy: drafting every young adult into a uniformed National Civic Corps for twelve months of clearing forest trails, staffing rural clinics, and sandbagging flood levees. High-school student unions are already barricading gym doors in protest.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Commandant of the National Civic Corps",
+          "quote": "\"Nothing cures spoiled cynicism faster than blistering your palms beside citizens from every walk of life! Make one year of uniformed youth civic service strictly compulsory—no university seat or passport without a stamped shovel card!\"",
+          "headline": "every eighteen-year-old in @@NAME@@ completes a mandatory year of uniformed civic service",
+          "enacts_policy": "mandatory_civic_corps",
+          "effects": {
+            "patriotism": 35,
+            "government_size": 30,
+            "civil_rights": -35,
+            "environmental_beauty": 25,
+            "public_healthcare": 15,
+            "inclusiveness": 20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Spokesperson for the Free Youth League",
+          "quote": "\"Call it 'character building' all you like—forcing unpaid teenagers to scrub municipal culverts at threat of arrest is dressed-up serfdom! Outlaw compulsory civic service permanently and let young @@DEMONYMPLURAL@@ chart their own futures.\"",
+          "headline": "compulsory national civic service is constitutionally outlawed in @@NAME@@",
+          "enacts_policy": "total_individual_autonomy",
+          "effects": {
+            "civil_rights": 40,
+            "political_freedom": 25,
+            "authoritarianism": -25,
+            "economy": 15,
+            "patriotism": -20,
+            "government_size": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Minister of Higher Education",
+          "quote": "\"Skip the handcuffs and dangle a shiny carrot instead! Keep civic service completely voluntary, but reward every young volunteer with a generous stipend in @@CURRENCYPLURAL@@ and free tuition at any public college in @@FULLNAME@@.\"",
+          "headline": "voluntary youth civic corps swells with recruits chasing @@NAME@@'s free college tuition grants",
+          "enacts_policy": "total_individual_autonomy",
+          "effects": {
+            "public_education": 35,
+            "compassion": 25,
+            "taxation": 20,
+            "eco_friendliness": 20,
+            "welfare": 15,
+            "civil_rights": 15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Firebrand Student Union Treasurer",
+          "quote": "\"Why pick on teenagers when idle boardroom executives and retired clubmen are the ones lecturing us about civic grit? Draft citizens over fifty-five for a compulsory year of park-raking and nursery-school storytelling instead!\"",
+          "headline": "retired executives and clubmen are drafted into @@NAME@@'s compulsory senior trail-clearing corps",
+          "enacts_policy": "mandatory_civic_corps",
+          "effects": {
+            "ideological_radicality": 35,
+            "income_equality": 25,
+            "health": 20,
+            "political_freedom": -15,
+            "compassion": -15,
+            "environmental_beauty": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_105",
+      "origin": "classic_nationstates",
+      "title": "The Great Polyester Torch Debate",
+      "category": "classic_ns_governance",
+      "tags": [
+        "classic-ns",
+        "flag",
+        "free-speech",
+        "patriotism"
+      ],
+      "summary": "Tempers are blazing across @@CAPITAL@@ after an edgy avant-garde fashion house unveiled a runway line of flammable national-flag trench coats and capped the show by igniting twelve banners of @@NAME@@ outside the Foreign Ministry. Patriotic veterans' lodges are demanding immediate felony cuffs, while textile mills have quietly added a third night shift to keep up with booming flag orders from both sides.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Commander of the Heritage Banner Society",
+          "quote": "\"Our banner isn't kindling for smug art-school exhibitionists! Criminalize burning, trampling, or mocking the national flag with mandatory jail sentences, and require every plaza in @@FULLNAME@@ to salute it at sunrise!\"",
+          "headline": "desecrating or mocking the national flag carries steep prison sentences across @@NAME@@",
+          "enacts_policy": "mandatory_flag_reverence",
+          "effects": {
+            "patriotism": 45,
+            "civil_rights": -40,
+            "authoritarianism": 35,
+            "law_enforcement": 25,
+            "culture": -20,
+            "political_freedom": -25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Senior Counsel at the Free Expression Union",
+          "quote": "\"A flag that needs prison guards to protect its feelings isn't worth waving! Enshrine an ironclad constitutional right to burn, parody, or remix national symbols—if protesters want to buy flags from domestic mills just to roast them, let them.\"",
+          "headline": "symbolic flag-burning and political parody enjoy ironclad constitutional protection in @@NAME@@",
+          "enacts_policy": "symbolic_protest_protection",
+          "effects": {
+            "civil_rights": 45,
+            "political_freedom": 30,
+            "authoritarianism": -25,
+            "culture": 20,
+            "patriotism": -25,
+            "retail": 15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Chief Chemist at the Standards Bureau",
+          "quote": "\"Skip the constitutional brawl and solve this with materials science! Keep flag-burning technically legal, but mandate that every national flag sold in @@NAME@@ be woven from space-grade flameproof ceramic fibers—good luck lighting it with a pocket lighter!\"",
+          "headline": "protesters struggle hilariously to ignite @@NAME@@'s newly mandated flameproof ceramic flags",
+          "enacts_policy": "symbolic_protest_protection",
+          "effects": {
+            "scientific_advancement": 25,
+            "manufacturing": 25,
+            "safety": 20,
+            "civil_rights": 10,
+            "patriotism": 15,
+            "government_size": 15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Deputy Commissioner of Municipal Air Quality",
+          "quote": "\"Torch whatever symbols you please—just pay the Hazardous Synthetic Smoke Levy! Charge protesters five hundred @@CURRENCYPLURAL@@ per scorched polyester banner for an official Open-Air Incineration Permit and funnel the proceeds into park trees.\"",
+          "headline": "flag-burning protesters in @@CAPITAL@@ must purchase pricey municipal emissions permits first",
+          "effects": {
+            "eco_friendliness": 25,
+            "taxation": 15,
+            "government_size": 20,
+            "environmental_beauty": 15,
+            "civil_rights": -10,
+            "ideological_radicality": -10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_106",
+      "origin": "classic_nationstates",
+      "title": "Reading the Phonebook Until Dawn",
+      "category": "classic_ns_governance",
+      "tags": [
+        "classic-ns",
+        "filibuster",
+        "parliament",
+        "procedure"
+      ],
+      "summary": "For seventy-four uninterrupted hours, Opposition Senator @@RANDOMNAME1@@ has held the legislative floor in @@CAPITAL@@ to stall a modest bridge-repair bill—having already recited the complete maritime tariff code, three chapters of @@ANIMAL@@ husbandry lore, and now reading the entire residential telephone directory of @@REGION@@ in a croaking whisper. Bleary-eyed lawmakers are brewing instant soup behind their desks.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Hoarse Champion of Minority Obstruction",
+          "quote": "\"Ahem—excuse me, throat lozenge—the filibuster is the lone shield stopping a bare majority from steamrolling @@NAME@@! Keep unlimited debate sacred, though perhaps mandate that speakers stay standing without leaning on the podium or taking tea breaks.\"",
+          "headline": "parliamentary filibusters remain legal in @@NAME@@, evolving into grueling standing endurance marathons",
+          "effects": {
+            "political_freedom": 20,
+            "government_size": -20,
+            "health": -15,
+            "culture": 15,
+            "nothing_ever_happens_index": 35
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Impatient Majority Whip",
+          "quote": "\"Seventy-four hours of 'Smith, Arthur; Smith, Beatrice' isn't deliberation—it's legislative hostage-taking! Abolish the filibuster immediately so a simple majority can pass bills, fix our bridges, and let everyone go home for supper.\"",
+          "headline": "the parliamentary filibuster is abolished in @@NAME@@, letting ruling majorities pass laws at breakneck speed",
+          "effects": {
+            "government_size": 30,
+            "authoritarianism": 25,
+            "economic_output": 20,
+            "political_freedom": -25,
+            "public_transport": 15,
+            "nothing_ever_happens_index": -30
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Speaker of the Automated Timer",
+          "quote": "\"Install a ruthless five-minute speaking clock wired directly to an automatic microphone cutoff—and if an MP strays off-topic into soup recipes or phonebooks, a polite brass bell dings and the floor passes to the next speaker.\"",
+          "headline": "strict five-minute cutoff clocks silence marathon legislative ramblers in @@CAPITAL@@",
+          "effects": {
+            "intelligence": 20,
+            "government_size": 10,
+            "political_freedom": 10,
+            "epistemic_calibration": 20,
+            "culture": -10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Chair of the Parliamentary Broadcast Board",
+          "quote": "\"Don't stop the madness—monetize it! Stream marathon filibusters live with viewer donation pledges per hour survived, funneling every @@CURRENCY@@ straight into @@NAME@@'s rural hospital fund while citizens cheer on their favorite hoarse senator.\"",
+          "headline": "televised charity filibuster telethons fund rural hospitals across @@NAME@@",
+          "effects": {
+            "public_healthcare": 25,
+            "culture": 20,
+            "gambling": 15,
+            "political_freedom": 10,
+            "compassion": 15,
+            "government_size": -10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_107",
+      "origin": "classic_nationstates",
+      "title": "Knuckles and Gavels on the Floor",
+      "category": "classic_ns_governance",
+      "tags": [
+        "classic-ns",
+        "parliament",
+        "brawl",
+        "decorum"
+      ],
+      "summary": "A routine afternoon debate over @@MAJORINDUSTRY@@ tax credits detonated into an all-out parliamentary brawl yesterday when the Transport Minister hurled a leather-bound budget ledger across the aisle, igniting a three-row pileup of flying neckties and overturned inkwells. Foreign ambassadors expressed 'grave diplomatic dismay,' though domestic broadcast ratings across @@NAME@@'s @@POPULATION@@ citizens just shattered a forty-year record.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Sergeant-at-Arms of the Grand Chamber",
+          "quote": "\"This is a house of laws, not a dockside tavern! Bolt every lawmaker's desk to the floor, station armed security guards along the aisles, and haul any chair-throwing MP straight to municipal jail for thirty days.\"",
+          "headline": "armed guards patrol @@CAPITAL@@'s parliamentary aisles to arrest brawling lawmakers on sight",
+          "effects": {
+            "law_enforcement": 30,
+            "safety": 25,
+            "authoritarianism": 20,
+            "crime": -15,
+            "political_freedom": -15,
+            "culture": -10
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Minister of Athletic Statecraft",
+          "quote": "\"At least they finally care about the budget! Install a dignified velvet boxing ring right in the rotunda: whenever a bill deadlocks in committee, both party whips lace up leather gloves and settle the amendment in three clean rounds!\"",
+          "headline": "deadlocked bills in @@NAME@@ are settled inside a velvet parliamentary boxing ring",
+          "effects": {
+            "culture": 30,
+            "weaponization": 20,
+            "gambling": 30,
+            "pacifism": -30,
+            "health": 15,
+            "ideological_radicality": 25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Chief Parliamentary Accountant",
+          "quote": "\"Hit them where lawmakers actually bruise—their wallets! Automatically deduct twenty thousand @@CURRENCYPLURAL@@ from any brawling MP's annual salary per thrown ledger, plus full upholstery-cleaning bills for the chamber carpets.\"",
+          "headline": "hefty salary fines curb flying ledgers and torn neckties inside @@NAME@@'s Parliament",
+          "effects": {
+            "corruption": -15,
+            "safety": 15,
+            "government_size": -10,
+            "taxation": -10,
+            "intelligence": 10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Remote-Work Legislative Reformer",
+          "quote": "\"Why cram four hundred hot-tempered politicians into one stuffy room anyway? Move all parliamentary debates to muted video teleconferences where the Speaker can peacefully switch off anyone's audio with a single mouse click.\"",
+          "headline": "lawmakers in @@NAME@@ debate exclusively over muted remote teleconferences to prevent fistfights",
+          "effects": {
+            "information_technology": 25,
+            "safety": 20,
+            "pacifism": 15,
+            "culture": -20,
+            "political_freedom": -10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_108",
+      "origin": "classic_nationstates",
+      "title": "Cold Steel in the Upper Chamber",
+      "category": "classic_ns_governance",
+      "tags": [
+        "classic-ns",
+        "senate",
+        "swords",
+        "tradition"
+      ],
+      "summary": "Under an eccentric 1742 standing order nobody ever got around to repealing, every Senator in @@CAPITAL@@ remains legally entitled to wear a three-foot ceremonial rapier on the legislative floor. The archaic custom seemed charmingly quaint until two rival committee chairs drew steel during a heated dispute over dairy tariffs and accidentally skewered a stenographer's prized cheese sandwich.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Director of Capitol Occupational Safety",
+          "quote": "\"Somebody is going to lose an eyeball over a farm subsidy! Confiscate every antique blade at the cloakroom, install airport-grade metal detectors at the Senate portico, and confine swords strictly to museum display cases.\"",
+          "headline": "metal detectors replace antique ceremonial rapiers at the doors of @@NAME@@'s Senate",
+          "effects": {
+            "safety": 30,
+            "pacifism": 25,
+            "weaponization": -25,
+            "culture": -15,
+            "law_enforcement": 15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Master-at-Arms of the Equestrian Order",
+          "quote": "\"An unarmed legislature forgets the solemn weight of honor! Not only should senators keep their blades—issue every new MP a forged @@DEMONYM@@ saber and mandate compulsory Tuesday fencing drills so they at least wave them with proper footwork!\"",
+          "headline": "all lawmakers in @@NAME@@ carry state-issued sabers and attend mandatory fencing drills",
+          "effects": {
+            "weaponization": 35,
+            "patriotism": 25,
+            "culture": 25,
+            "pacifism": -30,
+            "arms_manufacturing": 20,
+            "safety": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Chair of the Practical Compromise Committee",
+          "quote": "\"Preserve the theatrical flourish without the puncture wounds! Swap out every steel rapier for an official gold-tasseled foam pool noodle so senators can duel over amendments all afternoon while stenographers eat lunch in peace.\"",
+          "headline": "senators in @@CAPITAL@@ duel dramatically with state-issued gilded foam pool noodles",
+          "effects": {
+            "safety": 20,
+            "pacifism": 20,
+            "culture": 15,
+            "patriotism": -15,
+            "retail": 10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Keeper of the Royal Wardrobe",
+          "quote": "\"Ordinary backbenchers have no business waving swords like common pirates! Restrict ceremonial rapiers exclusively to titled royal peers and palace heralds under a restored constitutional monarchy.\"",
+          "headline": "ceremonial swords are reserved exclusively for titled royal peers in @@NAME@@'s gilded chamber",
+          "enacts_policy": "constitutional_monarchy",
+          "effects": {
+            "patriotism": 25,
+            "culture": 20,
+            "income_equality": -20,
+            "political_freedom": -20,
+            "weaponization": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_109",
+      "origin": "classic_nationstates",
+      "title": "All in the Minister's Family",
+      "category": "classic_ns_governance",
+      "tags": [
+        "classic-ns",
+        "nepotism",
+        "corruption",
+        "cabinet"
+      ],
+      "summary": "Public outrage has boiled over across @@NAME@@ after a leaked payroll ledger revealed that the Minister of Public Works appointed his brother-in-law as Chief Bridge Inspector, his nineteen-year-old nephew as Deputy Undersecretary of Asphalt, and his favorite pet @@ANIMAL@@ as an honorary 'morale consultant' collecting a brisk pension in @@CURRENCYPLURAL@@. Career civil servants are threatening to walk out.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chair of the Civil Service Merit Board",
+          "quote": "\"A ministry isn't a family bakery! Pass a sweeping Anti-Nepotism Statute firing every unqualified relative immediately, banning officials' kin within four degrees from state payrolls, and enforcing strict blind entrance exams.\"",
+          "headline": "a strict Anti-Nepotism Act purges ministers' relatives and pet consultants from @@NAME@@'s payrolls",
+          "effects": {
+            "corruption": -45,
+            "intelligence": 25,
+            "government_size": -15,
+            "income_equality": 20,
+            "economic_output": 15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Director of Open-Payroll Watch",
+          "quote": "\"Don't stop at one awkward brother-in-law—throw open the entire state roster! Publish every Cabinet appointee's salary, exam score, and family tree live online under radical sunshine laws so voters can spot cronyism in three seconds flat.\"",
+          "headline": "every ministerial hire's resume and family tree are published live online in @@NAME@@",
+          "enacts_policy": "radical_sunshine_disclosure",
+          "effects": {
+            "corruption": -50,
+            "political_freedom": 30,
+            "civil_rights": 20,
+            "intelligence": 15,
+            "authoritarianism": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Senior Strategist for Traditional Patronage",
+          "quote": "\"Who better to watch a minister's back than loyal blood relatives—and honestly, that @@ANIMAL@@ boosted office morale thirty percent! Defend Cabinet appointment privilege and classify ministry payroll ledgers to prevent tabloid witch-hunts.\"",
+          "headline": "cabinet payrolls are classified as state secrets while ministers hire relatives unchecked in @@NAME@@",
+          "enacts_policy": "state_secrets_act",
+          "effects": {
+            "corruption": 50,
+            "authoritarianism": 30,
+            "political_freedom": -25,
+            "income_equality": -25,
+            "government_size": 20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Deputy Minister of Creative Revenue",
+          "quote": "\"If rich cousins want cushy deputy titles so badly, stop giving them away for free! Formally auction ceremonial deputy-minister badges to ambitious dynasties every fiscal year—taxpayers keep the revenue while trained engineers still inspect the bridges.\"",
+          "headline": "ceremonial deputy-minister badges are publicly auctioned to wealthy clans to fund @@NAME@@'s treasury",
+          "effects": {
+            "corruption": 35,
+            "economy": 20,
+            "taxation": -15,
+            "income_equality": -25,
+            "safety": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_110",
+      "origin": "classic_nationstates",
+      "title": "Champagne Hampers in the Hallway",
+      "category": "classic_ns_governance",
+      "tags": [
+        "classic-ns",
+        "lobbying",
+        "ethics",
+        "gifts"
+      ],
+      "summary": "Parliamentary corridors in @@CAPITAL@@ have turned into an obstacle course of towering wicker baskets stuffed with vintage champagne, aged cheddar wheels, and 'strictly educational' tropical yacht vouchers delivered by lobbyists from @@MAJORINDUSTRY@@. Ethics watchdogs accuse lawmakers of selling statutes for truffle salami, while wounded MPs insist turning down a festive pear is terribly impolite.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chief Investigator of the Clean Hands Commission",
+          "quote": "\"Zero gifts, zero loopholes! Ban lawmakers from accepting so much as a free sandwich, umbrella, or novelty ballpoint pen from any lobbyist—and expel anyone caught nibbling corporate hors d'oeuvres.\"",
+          "headline": "a zero-tolerance gift ban forbids @@NAME@@'s lawmakers from accepting even a lobbyist's ballpoint pen",
+          "effects": {
+            "corruption": -45,
+            "political_freedom": 25,
+            "business_subsidization": -25,
+            "cheese_exports": -15,
+            "beverage_sales": -15,
+            "income_equality": 15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chair of the Pragmatic Ethics Caucus",
+          "quote": "\"Banning a friendly cup of coffee is theatrical puritanism! Cap lobbyist gifts at the exact value of one plain lunchbox, and require every registered lobbyist in @@CAPITAL@@ to wear a bright fluorescent sponsor vest disclosing who signs their checks.\"",
+          "headline": "fluorescent-vested lobbyists in @@CAPITAL@@ are restricted to handing lawmakers modest plain lunches",
+          "effects": {
+            "corruption": -25,
+            "political_freedom": 15,
+            "retail": 10,
+            "culture": 10,
+            "government_size": 10
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Minister of Public Charities",
+          "quote": "\"Let corporate tycoons keep piling up lobster hampers and luxury watches outside Parliament—just pass a rule confiscating every single lobbyist gift into the National Soup Kitchen and Orphanage Auction at five o'clock sharp!\"",
+          "headline": "confiscated lobbyist champagne hampers fund soup kitchens and orphanages across @@NAME@@",
+          "effects": {
+            "compassion": 30,
+            "welfare": 25,
+            "corruption": -25,
+            "beverage_sales": 15,
+            "cheese_exports": 15,
+            "income_equality": 15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Chief Executive of the @@MAJORINDUSTRY@@ Trade Council",
+          "quote": "\"Why pretend lobbying doesn't exist when we can bring it out into the sunshine? Allow unlimited corporate gifts and let lawmakers stitch sponsor logos directly onto their parliamentary jackets like race-car drivers—saving taxpayers millions in MPs' salaries!\"",
+          "headline": "lawmakers in @@NAME@@ wear corporate sponsor patches on the parliamentary floor",
+          "effects": {
+            "corruption": 50,
+            "business_subsidization": 40,
+            "economy": 20,
+            "taxation": -15,
+            "political_freedom": -30,
+            "income_equality": -25
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_111",
+      "origin": "classic_nationstates",
+      "title": "Rank Your Ballot or Draw Straws",
+      "category": "classic_ns_governance",
+      "tags": [
+        "classic-ns",
+        "elections",
+        "voting-systems",
+        "sortition"
+      ],
+      "summary": "Exhausted by bitter two-party mudslinging in which half of @@DEMONYMPLURAL@@ spend four years howling that the winning forty-nine percent stole the country, electoral reformers have descended on @@CAPITAL@@ with dazzling rival blueprints. Mathematicians want ranked-choice ballots, while radical historians want to scrap elections entirely and select Parliament by pure random civic lottery.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Professor of Proportional Mathematics",
+          "quote": "\"End tactical nose-holding forever! Switch @@FULLNAME@@ to ranked-choice proportional voting and make casting a full preference ballot strictly compulsory so every faction earns seats matching its genuine share of the public.\"",
+          "headline": "ranked-choice proportional ballots and compulsory turnout reshape @@NAME@@'s Parliament",
+          "enacts_policy": "compulsory_voting",
+          "effects": {
+            "political_freedom": 40,
+            "inclusiveness": 35,
+            "intelligence": 15,
+            "government_size": 15,
+            "civil_rights": -10,
+            "epistemic_calibration": 20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Evangelist of Athenian Sortition",
+          "quote": "\"Anybody who actually wants to be a politician should be disqualified on sight! Abolish campaigns, donors, and parties altogether—draw three hundred ordinary citizens from the national registry by televised lottery every two years!\"",
+          "headline": "politicians are fired as @@NAME@@ draws its entire Parliament by random citizen lottery",
+          "effects": {
+            "ideological_radicality": 45,
+            "corruption": -45,
+            "income_equality": 30,
+            "political_freedom": 25,
+            "gambling": 20,
+            "ignorance": 15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Veteran Party Strategist",
+          "quote": "\"All this fancy algebra just produces fragile six-party coalitions that collapse over lunch! Keep crisp winner-take-all races and strictly voluntary voting—if citizens care enough to show up, they earn a decisive government.\"",
+          "headline": "winner-take-all elections and voluntary turnout remain entrenched in @@NAME@@",
+          "enacts_policy": "voluntary_voting",
+          "effects": {
+            "political_freedom": -10,
+            "civil_rights": 15,
+            "government_size": -10,
+            "nothing_ever_happens_index": 30,
+            "inclusiveness": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Dean of the Technocratic Institute",
+          "quote": "\"Why count an uninformed guess the same as an informed choice? Keep voluntary ballots, but weight each citizen's vote according to how many basic civics and budget questions they answer right at the polling booth.\"",
+          "headline": "polling booths in @@NAME@@ grade voters on civics quizzes to weight their ballots",
+          "enacts_policy": "voluntary_voting",
+          "effects": {
+            "intelligence": 30,
+            "political_freedom": -35,
+            "inclusiveness": -40,
+            "public_education": 20,
+            "authoritarianism": 25,
+            "epistemic_calibration": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_112",
+      "origin": "classic_nationstates",
+      "title": "Recess Bells and Ballot Boxes",
+      "category": "classic_ns_governance",
+      "tags": [
+        "classic-ns",
+        "voting-age",
+        "youth",
+        "elections"
+      ],
+      "summary": "Waving hand-painted banners reading 'No Homework Without Representation!' thousands of fiercely articulate twelve-year-olds have staged a polite sit-in outside Parliament in @@CAPITAL@@ demanding immediate voting rights. Youth activists argue preteens pay sales tax on comic books and will inherit @@NAME@@'s national debt, while terrified headmasters warn the next Cabinet will be elected on a pledge to abolish algebra.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Twelve-Year-Old Chair of the Junior Suffrage Front",
+          "quote": "\"Adults had their turn and look at the potholes! Lower the full national voting age to twelve, install polling booths beside every school gymnasium, and watch politicians finally take playgrounds and clean air seriously!\"",
+          "headline": "twelve-year-olds cast full parliamentary ballots inside school gymnasiums across @@NAME@@",
+          "effects": {
+            "political_freedom": 35,
+            "inclusiveness": 40,
+            "public_education": 25,
+            "eco_friendliness": 20,
+            "ignorance": 20,
+            "pizza_delivery": 25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Minister of Gradual Civic Entry",
+          "quote": "\"Give twelve-to-seventeen-year-olds a real voice without handing nuclear treaties to middle schoolers! Establish a funded Youth Parliament with binding say over school budgets, parks, and transit fares—plus an official half-vote at sixteen.\"",
+          "headline": "a funded Youth Parliament gives @@DEMONYM@@ teenagers direct authority over schools and parks",
+          "effects": {
+            "public_education": 30,
+            "inclusiveness": 25,
+            "political_freedom": 20,
+            "government_size": 15,
+            "public_transport": 15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Grumpy Elder of the Taxpaying Maturity League",
+          "quote": "\"Lower the voting age? Raise it to twenty-five! Nobody should decide tax policy for @@FULLNAME@@ until their frontal lobe finishes baking and they've personally wept over at least three annual tax returns!\"",
+          "headline": "@@NAME@@ raises the minimum voting age to twenty-five to keep impetuous youth off the rolls",
+          "effects": {
+            "political_freedom": -35,
+            "inclusiveness": -35,
+            "authoritarianism": 25,
+            "patriotism": 15,
+            "ideological_radicality": -20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Secretary of Symmetric Rights",
+          "quote": "\"Fine—let any twelve-year-old who wants a ballot register tomorrow, provided full adulthood comes as an indivisible package: voting rights, income taxes on lemonade stands, jury summonses, and mandatory attendance at four-hour zoning meetings!\"",
+          "headline": "twelve-year-olds may vote in @@NAME@@ only if they also accept jury duty and lemonade-stand taxes",
+          "effects": {
+            "civil_rights": 15,
+            "economy": 15,
+            "taxation": 15,
+            "compassion": -15,
+            "nothing_ever_happens_index": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_113",
+      "origin": "classic_nationstates",
+      "title": "Silver Hair, Double the Ballots",
+      "category": "classic_ns_governance",
+      "tags": [
+        "classic-ns",
+        "retirees",
+        "voting",
+        "demographics"
+      ],
+      "summary": "Spooked by impatient young parliamentarians whispering about trimming generous state pensions, the formidable Silver Coalition has launched an assertive campaign to award every @@DEMONYM@@ citizen over sixty-five two votes per election. Seniors argue fifty years of paying taxes in @@CURRENCYPLURAL@@ have earned them 'wisdom weighting,' while outraged twenty-somethings threaten to unplug the national Wi-Fi if elders double-stuff the ballot box.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Grand Matriarch of the Silver Coalition",
+          "quote": "\"We built every highway, library, and teacup factory in @@NAME@@! Award citizens over sixty-five a dignified second ballot to steady the ship of state against reckless youth fads and keep pensions sacred.\"",
+          "headline": "retirees over sixty-five cast double ballots in @@NAME@@'s elections, locking in generous pensions",
+          "effects": {
+            "welfare": 30,
+            "political_freedom": -35,
+            "inclusiveness": -30,
+            "taxation": 25,
+            "public_healthcare": 20,
+            "economic_output": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chair of the Equal Suffrage Watch",
+          "quote": "\"Every adult citizen gets one ballot—not two for gray hair and not half for freckles! Reject age-weighted voting completely, and institute compulsory turnout so younger generations stop letting pensioners outvote them three to one.\"",
+          "headline": "strict one-citizen-one-vote rules and compulsory turnout block retiree double-ballots in @@NAME@@",
+          "enacts_policy": "compulsory_voting",
+          "effects": {
+            "political_freedom": 35,
+            "inclusiveness": 30,
+            "civil_rights": -10,
+            "income_equality": 15,
+            "government_size": 15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Firebrand Actuary of the Long-Horizon Party",
+          "quote": "\"If we're weighting ballots by stake in the future, flip the formula upside down! Give twenty-year-olds triple voting power because they'll live with today's policies for six decades, and taper ballots down gently after seventy.\"",
+          "headline": "@@NAME@@ weights ballots by remaining life expectancy, handing sweeping power to young voters",
+          "effects": {
+            "ideological_radicality": 40,
+            "scientific_advancement": 25,
+            "eco_friendliness": 25,
+            "compassion": -25,
+            "political_freedom": -25,
+            "welfare": -20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Minister of Peaceful Bribery",
+          "quote": "\"Keep voting voluntary and equal—just offer every senior who voluntarily sits out election day an instant lifetime free tram pass, priority bingo hall seating, and a crisp tea-and-biscuit rebate! Everybody walks away smiling.\"",
+          "headline": "retirees in @@NAME@@ cheerfully trade voluntary election-day turnout for free tram passes and biscuits",
+          "enacts_policy": "voluntary_voting",
+          "effects": {
+            "public_transport": 20,
+            "corruption": 25,
+            "political_freedom": -15,
+            "welfare": 15,
+            "beverage_sales": 15,
+            "gambling": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_114",
+      "origin": "classic_nationstates",
+      "title": "All Roads Lead to @@LEADER@@",
+      "category": "classic_ns_governance",
+      "tags": [
+        "classic-ns",
+        "personality-cult",
+        "capital",
+        "naming"
+      ],
+      "summary": "Seeking an unforgettable monument to glorify @@LEADER@@'s stewardship, an ecstatic caucus of loyal backbenchers has filed legislation to rename @@CAPITAL@@—along with the central railway terminus, the main river, and every third boulevard—directly after @@LEADER@@. Atlas publishers are giddy over the forced-reprint windfall, while stubborn postal workers refuse to re-letter ten million street signs.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chair of the National Glorification Committee",
+          "quote": "\"History belongs to bold names! Rechristen @@CAPITAL@@ in honor of @@LEADER@@ by Friday, erect matching marble busts at every roundabout, and update school civics books to celebrate our luminous visionary!\"",
+          "headline": "@@CAPITAL@@ is officially renamed after @@LEADER@@ alongside a glowing new patriotic school curriculum",
+          "enacts_policy": "mandatory_civic_propaganda",
+          "effects": {
+            "authoritarianism": 45,
+            "patriotism": 40,
+            "political_freedom": -30,
+            "book_publishing": 25,
+            "ignorance": 25,
+            "taxation": 15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, President of the Historians' and Cartographers' Guild",
+          "quote": "\"Living politicians should earn roads after history finishes grading their homework! Pass a strict statute barring @@FULLNAME@@ from naming any city, bridge, or airport after anyone until they've been retired—or deceased—for at least fifty years.\"",
+          "headline": "@@NAME@@ bans naming cities, airports, or boulevards after living politicians",
+          "effects": {
+            "political_freedom": 30,
+            "authoritarianism": -30,
+            "culture": 20,
+            "intelligence": 15,
+            "corruption": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Chief Revenue Officer of @@CAPITAL@@",
+          "quote": "\"Why give away prime civic branding to a politician for free? Auction off the capital's official naming rights every four years to the highest-bidding @@MAJORINDUSTRY@@ corporation and use the cash to wipe out local property taxes!\"",
+          "headline": "@@CAPITAL@@ auctions its municipal naming rights to corporate sponsors every four years",
+          "effects": {
+            "economy": 30,
+            "taxation": -25,
+            "business_subsidization": 25,
+            "culture": -30,
+            "patriotism": -25,
+            "retail": 20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Minister of Digital Democracy",
+          "quote": "\"Let @@DEMONYMPLURAL@@ decide what to call their own capital via an unmoderated open online poll! Sure, '@@ANIMAL@@ville McCapitalface' is currently leading by four hundred thousand votes, but the voice of the people is sacred.\"",
+          "headline": "an unmoderated citizen poll nearly renames @@CAPITAL@@ after a beloved internet @@ANIMAL@@ joke",
+          "effects": {
+            "political_freedom": 25,
+            "culture": 25,
+            "information_technology": 15,
+            "patriotism": -15,
+            "unforeseen_partying": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_115",
+      "origin": "classic_nationstates",
+      "title": "The Sovereign Cul-de-Sac of Elm Street",
+      "category": "classic_ns_governance",
+      "tags": [
+        "classic-ns",
+        "micronation",
+        "secession",
+        "suburbs"
+      ],
+      "summary": "Exasperated by three years of ignored pothole tickets and a bitter spat over municipal hedge-trimming rules, six households on a leafy cul-de-sac outside @@CAPITAL@@ have erected a plywood tollgate, printed hand-glittered passports, crowned their neighborhood association treasurer 'Grand Archduke,' and formally seceded from @@FULLNAME@@. Commuters find the miniature border guard adorable, though the Tax Collector is incandescent.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Commander of the Federal Gendarmerie",
+          "quote": "\"Tolerate one rogue cul-de-sac today and half of @@REGION@@ will print its own postage stamps by Tuesday! Roll armored police vans right through that plywood gate, arrest the 'Archduke' for tax evasion, and annex their hydrangeas back immediately.\"",
+          "headline": "armored police smash a suburban cul-de-sac's plywood border gate to crush a six-house secession",
+          "effects": {
+            "law_enforcement": 35,
+            "authoritarianism": 35,
+            "civil_rights": -25,
+            "patriotism": 20,
+            "compassion": -20,
+            "taxation": 15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Diplomatic Hardliner at the Foreign Office",
+          "quote": "\"Take their pompous declaration completely literally! Recognize the 'Archduchy of Elm Street' as a foreign power—then slap a four-hundred-percent import tariff on their driveway, disconnect municipal water and sewage, and wait forty-eight hours for them to beg for annexation.\"",
+          "headline": "@@NAME@@ recognizes a rebel suburban cul-de-sac only to blockade its plumbing and driveways with tariffs",
+          "effects": {
+            "intelligence": 20,
+            "economy": 15,
+            "pacifism": 15,
+            "law_enforcement": 10,
+            "compassion": -10,
+            "nothing_ever_happens_index": 20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Director of Whimsical Tourism",
+          "quote": "\"They're practically handing us a postcard goldmine! Grant Elm Street ceremonial status as an official 'Autonomous Tourist Enclave'—they keep paying @@NAME@@ taxes and fixing their own potholes while selling glitter passports and fridge magnets to busloads of sightseers!\"",
+          "headline": "a quirky suburban micronation thrives as a tax-paying novelty tourist attraction outside @@CAPITAL@@",
+          "effects": {
+            "culture": 30,
+            "retail": 25,
+            "civil_rights": 15,
+            "inclusiveness": 20,
+            "economy": 15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Anarcho-Localist Pamphleteer",
+          "quote": "\"Honestly, six retirees with a clipboard already run their street better than @@CAPITAL@@ runs the country! Pass a Neighborhood Sovereignty Act allowing any dissatisfied block, village, or apartment building to secede into its own micro-republic.\"",
+          "headline": "dozens of suburban cul-de-sacs declare micro-republic independence under @@NAME@@'s Neighborhood Sovereignty Act",
+          "effects": {
+            "political_freedom": 40,
+            "government_size": -45,
+            "ideological_radicality": 40,
+            "taxation": -30,
+            "patriotism": -30,
+            "public_transport": -20
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_116",
+      "origin": "classic_nationstates",
+      "title": "Form 27-B/6 Reaches Critical Mass",
+      "category": "classic_ns_governance",
+      "tags": [
+        "classic-ns",
+        "bureaucracy",
+        "paperwork",
+        "deregulation"
+      ],
+      "summary": "Public patience with @@NAME@@'s labyrinthine permitting offices snapped yesterday after a neighborhood baker trying to replace a torn café awning was ordered to submit Form 27-B/6 in quadruplicate, notarized in emerald ink, with an official habitat survey of nearby @@ANIMALPLURAL@@. By noon, furious shopkeepers dumped forty tons of bureaucratic folders onto the Ministry of Licensing steps in @@CAPITAL@@ and burned their clipboards.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Minister of Radical Deregulation",
+          "quote": "\"Take a flamethrower to the filing cabinets! Abolish ninety percent of municipal licenses overnight, impose a strict one-page maximum on every remaining government form, and let bakers put up awnings without begging twelve clerks for mercy.\"",
+          "headline": "a sweeping paperwork bonfire slashes ninety percent of business permits across @@NAME@@",
+          "effects": {
+            "government_size": -45,
+            "economy": 40,
+            "economic_output": 30,
+            "retail": 25,
+            "safety": -20,
+            "eco_friendliness": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chief Architect of Unified Civic Telemetry",
+          "quote": "\"Paper forms only exist because citizens have to tell the state what they're doing! Replace every clipboard with a seamless Big Brother digital registry that tracks every bank swipe, awning, and citizen footprint automatically in real time.\"",
+          "headline": "paper permits vanish as an all-seeing digital registry monitors every business and citizen in @@NAME@@",
+          "enacts_policy": "big_brother_surveillance",
+          "effects": {
+            "information_technology": 35,
+            "authoritarianism": 45,
+            "civil_rights": -45,
+            "economy": 15,
+            "law_enforcement": 30,
+            "crime": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Undersecretary of Administrative Thoroughness",
+          "quote": "\"Burning forms is an unpermitted open-flame event! Restore order by hiring twenty thousand additional compliance clerks, tripling notarization fees in @@CURRENCYPLURAL@@, and introducing Form 27-B/7 specifically for citizens lodging complaints about Form 27-B/6.\"",
+          "headline": "angry citizens in @@NAME@@ must file Form 27-B/7 in triplicate just to complain about paperwork",
+          "effects": {
+            "government_size": 45,
+            "taxation": 25,
+            "economy": -30,
+            "authoritarianism": 20,
+            "book_publishing": 15,
+            "black_market": 25
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Reformist Ombudsman of Common Sense",
+          "quote": "\"Keep sensible safety rules, just reverse the burden of laziness! Enact an 'Approve-by-Default Clock': if a ministry fails to review a citizen's permit within seven business days, the request passes automatically and the clerk owes the applicant an apology.\"",
+          "headline": "an automatic seven-day approval clock forces @@NAME@@'s sleepy permitting offices into overdrive",
+          "effects": {
+            "economy": 25,
+            "government_size": -20,
+            "civil_rights": 20,
+            "corruption": -20,
+            "economic_output": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_117",
+      "origin": "classic_nationstates",
+      "title": "The Incumbent Cartographer's Octopus",
+      "category": "classic_ns_governance",
+      "tags": [
+        "classic-ns",
+        "gerrymandering",
+        "redistricting",
+        "elections"
+      ],
+      "summary": "Voters across @@NAME@@ rubbed their eyes in disbelief this morning after an insider leaked the Electoral Boundary Commission's latest map: rival parties had quietly struck a bipartisan 'Incumbent Protection Pact' carving constituencies into dizzying fractal spirals and two-meter highway corridors so that not a single sitting MP could ever lose re-election. Geographers insist District Fourteen literally violates Euclidean geometry.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chair of the Algorithmic Compactness League",
+          "quote": "\"Take the crayons away from politicians permanently! Hand redistricting to a transparent, open-source mathematical formula that draws clean, compact geometric polygons—and lock every mapmaker who touches a partisan database out of @@CAPITAL@@.\"",
+          "headline": "open-source geometric algorithms draw strictly compact, non-partisan voting districts across @@NAME@@",
+          "effects": {
+            "political_freedom": 40,
+            "corruption": -35,
+            "intelligence": 20,
+            "information_technology": 15,
+            "epistemic_calibration": 20,
+            "formal_verification_rigor": 15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Advocate of Proportional Party Lists",
+          "quote": "\"Why bother drawing district borders at all when lines on a map always get rigged? Abolish local single-member constituencies altogether and elect all of @@NAME@@'s Parliament via one clean nationwide proportional ballot!\"",
+          "headline": "single-member electoral districts are abolished in favor of nationwide proportional representation in @@NAME@@",
+          "effects": {
+            "political_freedom": 35,
+            "inclusiveness": 35,
+            "corruption": -25,
+            "government_size": 10,
+            "patriotism": -10
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Master Mapmaker of the Ruling Coalition",
+          "quote": "\"Quit whining about pretty shapes—creative cartography is how seasoned statespeople build stable majorities! Legalize unapologetic partisan redistricting and let whichever party holds power sketch whatever glorious paisley octopus secures its mandate.\"",
+          "headline": "ruling politicians openly carve @@NAME@@'s voting map into wildly partisan paisley octopuses",
+          "effects": {
+            "corruption": 45,
+            "political_freedom": -45,
+            "authoritarianism": 30,
+            "inclusiveness": -25,
+            "culture": -10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Mayor of Free-Agent Suburbia",
+          "quote": "\"Flip the power dynamic completely! Instead of politicians choosing their voters, let every town and parish auction itself off every four years to whichever parliamentary district promises the best train service and lowest tolls!\"",
+          "headline": "towns across @@NAME@@ transfer freely between parliamentary districts like pro-sports free agents",
+          "effects": {
+            "political_freedom": 20,
+            "public_transport": 25,
+            "economy": 15,
+            "corruption": 20,
+            "government_size": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_118",
+      "origin": "classic_nationstates",
+      "title": "Governing by Midnight Rubber Stamp",
+      "category": "classic_ns_governance",
+      "tags": [
+        "classic-ns",
+        "executive-orders",
+        "constitution",
+        "emergency-powers"
+      ],
+      "summary": "Constitutional watchdogs in @@CAPITAL@@ have sounded the alarm over an alarming trend: whenever Parliament bogs down over a contentious bill, @@LEADER@@ simply proclaims an urgent 'State of Administrative Emergency'—most recently over a mild regional shortage of brass paperclips—and signs sweeping executive decrees at 11:58 p.m. Legal scholars warn that @@FULLNAME@@'s emergency clauses have swallowed the entire legislature.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Dean of Constitutional Restraint",
+          "quote": "\"Slap iron chains on the midnight rubber stamp! Amend the constitution so every executive emergency decree automatically turns into a pumpkin after seventy-two hours unless a two-thirds majority of Parliament votes in daylight to extend it.\"",
+          "headline": "strict seventy-two-hour expiry limits shackle @@LEADER@@'s emergency executive decrees",
+          "effects": {
+            "political_freedom": 45,
+            "authoritarianism": -45,
+            "civil_rights": 30,
+            "corruption": -20,
+            "safety": -10
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chief Counsel to @@LEADER@@",
+          "quote": "\"While Parliament argues for six months over font sizes, crises wait for nobody! Codify sweeping executive decree powers allowing @@LEADER@@ to bypass legislative bickering whenever 'national urgency or strategic momentum' demands swift action.\"",
+          "headline": "@@LEADER@@ wields sweeping executive decree powers to bypass parliamentary debate at will",
+          "effects": {
+            "authoritarianism": 55,
+            "political_freedom": -50,
+            "civil_rights": -35,
+            "economic_output": 20,
+            "safety": 20,
+            "corruption": 25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Spokesperson for the Judicial Sunshine Coalition",
+          "quote": "\"Keep emergency powers for genuine hurricanes and invasions, just strip away the midnight cloak! Force the Supreme Court to audit every decree within twenty-four hours and publish every scrap of supporting evidence live online under radical sunshine laws.\"",
+          "headline": "courts and radical sunshine laws require live public proof for every emergency decree in @@NAME@@",
+          "enacts_policy": "radical_sunshine_disclosure",
+          "effects": {
+            "corruption": -35,
+            "political_freedom": 30,
+            "civil_rights": 25,
+            "authoritarianism": -25,
+            "safety": 15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Parliamentary Quota Reformer",
+          "quote": "\"Treat emergency decrees like scarce arcade tokens! Hand @@LEADER@@ exactly three laminated 'Emergency Panic Cards' per four-year term—spend one on a brass-paperclip shortage and you'll have nothing left when an actual volcano wakes up!\"",
+          "headline": "@@LEADER@@ is rationed to three laminated 'Emergency Panic Cards' per term in office",
+          "effects": {
+            "political_freedom": 25,
+            "authoritarianism": -20,
+            "intelligence": 15,
+            "culture": 10,
+            "epistemic_calibration": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_119",
+      "origin": "classic_nationstates",
+      "title": "Salaries for the Official Hecklers",
+      "category": "classic_ns_governance",
+      "tags": [
+        "classic-ns",
+        "opposition",
+        "cabinet",
+        "budget"
+      ],
+      "summary": "Insisting that holding the ruling government to account is grueling full-time labor, the Opposition Leader in @@CAPITAL@@ has demanded plush mahogany offices, chauffeured sedans, and full ministerial paychecks in @@CURRENCYPLURAL@@ for an entire forty-member 'Shadow Cabinet'—including a Shadow Minister of Cheese Exports and a Shadow Undersecretary for Ceremonial Ribbons. Grumbling taxpayers wonder why they must pay double for two parallel cabinets.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Leader of the Loyal Opposition",
+          "quote": "\"A starved opposition lets ministers sleepwalk into disaster! Generously fund a professional Shadow Cabinet complete with independent auditors and policy researchers so every shoddy bill gets shredded before it reaches a vote.\"",
+          "headline": "taxpayers generously fund a full-time professional Shadow Cabinet to scrutinize @@NAME@@'s government",
+          "effects": {
+            "political_freedom": 35,
+            "corruption": -30,
+            "taxation": 20,
+            "government_size": 25,
+            "intelligence": 15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Spokesperson for the Frugal Taxpayers' Union",
+          "quote": "\"You lost the election—why on earth should citizens buy you a velvet office to complain from? Slash Shadow Cabinet stipends to zero: opposition MPs can scrutinize the budget on standard backbencher benches with their own thermos of coffee!\"",
+          "headline": "shadow-cabinet perks and opposition ministerial salaries are axed in @@NAME@@",
+          "effects": {
+            "taxation": -20,
+            "government_size": -25,
+            "political_freedom": -20,
+            "corruption": 15,
+            "economy": 15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Minister of Performance Incentives",
+          "quote": "\"Pay the Shadow Cabinet strictly on bounty commission! Give opposition ministers zero base perks, but award their party a hefty bonus in @@CURRENCYPLURAL@@ every time they catch an actual crooked contract or botched bridge tender.\"",
+          "headline": "opposition lawmakers in @@NAME@@ earn commission bonuses exclusively for exposing real government waste",
+          "effects": {
+            "corruption": -40,
+            "economy": 20,
+            "government_size": -10,
+            "political_freedom": 20,
+            "intelligence": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_120",
+      "origin": "classic_nationstates",
+      "title": "Wigs, Hoodies, and the Speaker's Gavel",
+      "category": "classic_ns_governance",
+      "tags": [
+        "classic-ns",
+        "dress-code",
+        "parliament",
+        "decorum"
+      ],
+      "summary": "A noisy generational showdown halted parliamentary business in @@CAPITAL@@ yesterday when a newly elected twenty-four-year-old MP sauntered into Budget Question Time wearing rubber flip-flops, cargo shorts, and a mustard-stained hoodie—prompting two powdered-wig traditionalists to swoon onto the front benches. The furious Speaker has suspended voting until @@NAME@@ decrees what attire befits the nation's lawmakers.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Keeper of the Parliamentary Cravat",
+          "quote": "\"Dignity begins at the collar! Mandate starched tailcoats, polished oxfords, and powdered horsehair wigs on the legislative floor—and extend crisp public decency dress codes to every boulevard in @@FULLNAME@@ before society dissolves into sweatpants!\"",
+          "headline": "strict public decency dress codes mandate starched collars on @@NAME@@'s streets and powdered wigs in Parliament",
+          "enacts_policy": "mandatory_dress_codes",
+          "effects": {
+            "civil_rights": -35,
+            "authoritarianism": 25,
+            "retail": 30,
+            "culture": 15,
+            "inclusiveness": -25,
+            "patriotism": 15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Hoodie-Clad Representative for District Nine",
+          "quote": "\"I was elected to fix trains, not audition for a period drama! Abolish parliamentary dress codes completely: let MPs legislate in overalls, hoodies, or pajamas so long as they actually read the bills before voting!\"",
+          "headline": "lawmakers in @@CAPITAL@@ debate budgets in hoodies, overalls, and flip-flops after dress codes are scrapped",
+          "effects": {
+            "civil_rights": 30,
+            "inclusiveness": 30,
+            "political_freedom": 15,
+            "culture": 10,
+            "patriotism": -15,
+            "retail": -10
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Chair of Egalitarian Aesthetics",
+          "quote": "\"Both three-thousand-@@CURRENCY@@ silk suits and 'relatable' designer hoodies are tacky status games! Issue every member of Parliament an identical gray denim civic jumpsuit so nobody can tell a shipping baron from a baker on television.\"",
+          "headline": "every lawmaker in @@NAME@@ wears an identical gray civic jumpsuit during parliamentary sessions",
+          "effects": {
+            "income_equality": 25,
+            "authoritarianism": 20,
+            "culture": -25,
+            "government_size": 15,
+            "manufacturing": 15,
+            "civil_rights": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Radical Naturist Constitutionalist",
+          "quote": "\"If citizens want politicians with literally nothing to hide up their sleeves, ban clothing across both Parliament and public plazas alike! Nobody can pocket a lobbyist's envelope without pockets!\"",
+          "headline": "compulsory public nudity sweeps @@NAME@@, leaving both lawmakers and commuters blissfully pocket-free",
+          "enacts_policy": "compulsory_nudity",
+          "effects": {
+            "ideological_radicality": 45,
+            "corruption": -25,
+            "retail": -40,
+            "civil_rights": 25,
+            "religiousness": -35,
+            "health": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_121",
+      "origin": "classic_nationstates",
+      "title": "Dusting Off the House of Peers",
+      "category": "classic_ns_governance",
+      "tags": [
+        "classic-ns",
+        "upper-house",
+        "bicameralism",
+        "aristocracy"
+      ],
+      "summary": "@@NAME@@'s famously drowsy Upper House—crammed with octogenarian life appointees, hereditary grandees, and retired political cronies who famously napped through three consecutive budgets—jolted awake yesterday to veto a wildly popular commuter-rail bill simply because the tracks would pass near their favorite pheasant meadow. Furious commuters outside Parliament are demanding the entire second chamber be bulldozed.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Leader of the Unicameral Reform Front",
+          "quote": "\"One elected chamber is plenty! Abolish the unelected Upper House by nightfall, revoke every hereditary lordship and aristocratic stipend across @@FULLNAME@@, and convert their velvet hall into affordable apartments for rail workers!\"",
+          "headline": "@@NAME@@ abolishes its aristocratic Upper House and outlaws all hereditary titles forever",
+          "enacts_policy": "strict_republicanism",
+          "effects": {
+            "political_freedom": 40,
+            "income_equality": 30,
+            "public_transport": 25,
+            "government_size": -20,
+            "culture": -15,
+            "patriotism": -10
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Earl of High Meadow and Keeper of the Velvets",
+          "quote": "\"Unchecked lower-house populism is how great nations pave over their soul! Defend the hereditary House of Peers as an indispensable royal chamber of sober second thought under a proud constitutional monarchy.\"",
+          "headline": "the hereditary House of Peers retains its royal veto power over @@NAME@@'s elected lower chamber",
+          "enacts_policy": "constitutional_monarchy",
+          "effects": {
+            "patriotism": 25,
+            "culture": 25,
+            "political_freedom": -35,
+            "income_equality": -30,
+            "environmental_beauty": 20,
+            "public_transport": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Professor of Federal Institutional Design",
+          "quote": "\"Don't scrap checks and balances—modernize them! Replace hereditary peers with a directly elected Senate of regional representatives and term-limited civic experts who can delay hasty laws for ninety days without holding them hostage forever.\"",
+          "headline": "an elected Senate of term-limited regional experts replaces @@NAME@@'s sleepy hereditary peers",
+          "effects": {
+            "political_freedom": 30,
+            "intelligence": 25,
+            "inclusiveness": 20,
+            "corruption": -20,
+            "government_size": 10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Curator of Living Heritage",
+          "quote": "\"Strip away their veto power quietly—without actually telling half of them! Keep the Upper House open as a charming ceremonial museum where elderly peers may debate pheasant policy in Latin while real laws glide right past them.\"",
+          "headline": "@@NAME@@'s ceremonial Upper House debates passionately in Latin with zero actual legislative power",
+          "effects": {
+            "culture": 25,
+            "political_freedom": 15,
+            "public_transport": 20,
+            "taxation": 10,
+            "nothing_ever_happens_index": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_122",
+      "origin": "classic_nationstates",
+      "title": "Equal Coin for Every Soapbox",
+      "category": "classic_ns_governance",
+      "tags": [
+        "classic-ns",
+        "campaign-finance",
+        "elections",
+        "money"
+      ],
+      "summary": "After @@NAME@@'s recent parliamentary race degenerated into an arms race of billionaire-funded singing blimps, neon motorway billboards, and seventy-foot holograms of candidates kissing baby @@ANIMALPLURAL@@, exhausted voters are clamoring for campaign-finance reform. Egalitarians want every qualifying party handed an identical modest treasury grant, while wealthy donors insist giant musical blimps are cherished free expression.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Director of the Clean Ballot Foundation",
+          "quote": "\"Get billionaire checkbooks out of democracy! Outlaw all private campaign contributions and hand every qualifying candidate an identical, strictly audited grant of public @@CURRENCYPLURAL@@ so ideas—not blimp fleets—win elections.\"",
+          "headline": "private campaign donations are banned as every candidate in @@NAME@@ runs on equal public grants",
+          "effects": {
+            "corruption": -45,
+            "political_freedom": 30,
+            "income_equality": 30,
+            "taxation": 20,
+            "business_subsidization": -20,
+            "civil_rights": -10
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Spokesperson for the Unlimited Speech Syndicate",
+          "quote": "\"Capping how much citizens spend on political posters is blatant censorship! Scrap every donation limit and spending ceiling—if a wealthy @@MAJORINDUSTRY@@ tycoon wants to hire a symphony orchestra on a blimp, that's freedom and stimulus rolled into one!\"",
+          "headline": "unlimited billionaire donations fill @@NAME@@'s skies with towering campaign blimps and holograms",
+          "effects": {
+            "economy": 20,
+            "corruption": 45,
+            "political_freedom": -25,
+            "civil_rights": 20,
+            "income_equality": -35,
+            "retail": 20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Economist for Citizen Empowerment",
+          "quote": "\"Don't let bureaucrats decide which parties deserve treasury money—hand every adult citizen fifty @@CURRENCYPLURAL@@ in 'Democracy Vouchers' each election year to donate to whichever party, reformer, or eccentric pamphlet writer steals their heart!\"",
+          "headline": "voters distribute state-issued Democracy Vouchers to fund grassroots campaigns across @@NAME@@",
+          "effects": {
+            "political_freedom": 40,
+            "inclusiveness": 35,
+            "corruption": -35,
+            "taxation": 15,
+            "ideological_radicality": 20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Chair of the Civic Broadcasting Trust",
+          "quote": "\"Outlaw paid political advertising altogether! Fund a robust national public broadcaster and grant every qualifying party exactly five ad-free, equal-lighting minutes at prime time to make their case directly to @@DEMONYMPLURAL@@.\"",
+          "headline": "paid campaign ads are banned in favor of equal prime-time slots on @@NAME@@'s public broadcaster",
+          "enacts_policy": "state_public_broadcaster",
+          "effects": {
+            "corruption": -30,
+            "culture": 25,
+            "political_freedom": 20,
+            "taxation": 15,
+            "retail": -20,
+            "slop_resistance": 25
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_123",
+      "origin": "classic_nationstates",
+      "title": "Buzzers for Every Campaign Whopper",
+      "category": "classic_ns_governance",
+      "tags": [
+        "classic-ns",
+        "debates",
+        "fact-checking",
+        "press"
+      ],
+      "summary": "Fed up with televised election debates turning into two-hour contests over who can invent the wildest inflation figures with a straight face, a coalition of exasperated reporters and statisticians in @@CAPITAL@@ has unveiled a live 'Fact-Check Klaxon.' The instant a candidate utters a provable falsehood onstage, a deafening foghorn blares, red lights spin, and their podium microphone cuts dead for sixty seconds.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, President of the Independent Press Guild",
+          "quote": "\"Wire up the foghorns! Mandate independent journalist-run fact-check buzzers at every official debate—and pass an airtight Free Press Shield so furious politicians can never sue or censor reporters for hitting the red button.\"",
+          "headline": "independent journalists blast live fact-check klaxons whenever politicians fib onstage in @@NAME@@",
+          "enacts_policy": "free_press_shield",
+          "effects": {
+            "civil_rights": 35,
+            "intelligence": 30,
+            "corruption": -25,
+            "political_freedom": 25,
+            "ignorance": -25,
+            "epistemic_calibration": 35
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Deputy Director of Information Harmony",
+          "quote": "\"Unauthorized reporters cutting off leaders mid-sentence invites chaos! Put the fact-check buzzers strictly under the State Censorship Board so our officials can promptly silence 'destabilizing falsehoods' and unapproved opposition talking points.\"",
+          "headline": "the State Censorship Board operates debate buzzers in @@NAME@@, mysteriously muting only opposition candidates",
+          "enacts_policy": "state_media_censorship",
+          "effects": {
+            "authoritarianism": 50,
+            "civil_rights": -45,
+            "political_freedom": -45,
+            "ignorance": 30,
+            "corruption": 30,
+            "patriotism": 15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Libertarian Broadcast Producer",
+          "quote": "\"Keep game-show buzzers off the debate stage! Voters are grown-ups—let candidates ramble, exaggerate, and contradict themselves completely unmoderated so citizens can judge who's full of hot air without referees playing nanny.\"",
+          "headline": "unmoderated free-for-all campaign debates let @@NAME@@'s politicians fib freely without referee buzzers",
+          "effects": {
+            "civil_rights": 20,
+            "political_freedom": 15,
+            "ignorance": 20,
+            "culture": 15,
+            "government_size": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Chief Actuary of the Public Library Trust",
+          "quote": "\"Foghorns just interrupt the entertainment! Let politicians finish their tall tales, then let an independent panel audit the transcript after the show—fining a candidate's party ten thousand @@CURRENCYPLURAL@@ per proven whopper straight into the national library budget!\"",
+          "headline": "post-debate falsehood fines turn politicians' campaign whoppers into lavish funding for @@NAME@@'s libraries",
+          "effects": {
+            "public_education": 30,
+            "book_publishing": 25,
+            "intelligence": 20,
+            "corruption": -20,
+            "epistemic_calibration": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_124",
+      "origin": "classic_nationstates",
+      "title": "Diplomatic Passports for the Highest Bidder",
+      "category": "classic_ns_governance",
+      "tags": [
+        "classic-ns",
+        "diplomacy",
+        "passports",
+        "corruption"
+      ],
+      "summary": "Struggling to close a budget gap without raising taxes on ordinary @@DEMONYMPLURAL@@, the Foreign Ministry has quietly begun auctioning 'Honorary Ambassador-at-Large' diplomatic passports—complete with embossed leather jackets, VIP customs lanes, and parking-ticket immunity—to billionaire foreigners for two million @@CURRENCYPLURAL@@ apiece. Neighboring capitals are fuming after three newly minted @@DEMONYM@@ envoys parked golden sports cars inside foreign bike lanes.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Career Ambassador to @@REGION@@",
+          "quote": "\"We're turning @@FULLNAME@@'s sovereign seal into a tacky nightclub wristband! Cancel every purchased diplomatic passport immediately, prosecute the officials who pocketed finder's fees, and restrict diplomatic immunity strictly to vetted career envoys.\"",
+          "headline": "@@NAME@@ cancels all cash-for-immunity diplomatic passports and prosecutes corrupt ministry brokers",
+          "effects": {
+            "corruption": -45,
+            "patriotism": 25,
+            "law_enforcement": 20,
+            "economy": -15,
+            "foreign_aid": 15,
+            "safety": 15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Undersecretary of Sovereign Monetization",
+          "quote": "\"Why apologize for a bestseller? Launch a glossy tiered 'Platinum Diplomatic Club'—Silver gets shorter airport queues, Diamond gets diplomatic license plates and tax shelter status! Who cares about foreign parking wardens when our coffers overflow?\"",
+          "headline": "foreign tycoons snap up @@NAME@@'s luxury Diamond Diplomatic Passports, delighting treasurers and enraging neighbors",
+          "effects": {
+            "economy": 40,
+            "corruption": 50,
+            "taxation": -25,
+            "black_market": 30,
+            "crime": 20,
+            "income_equality": -30
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Minister of Harmless Vanity",
+          "quote": "\"Keep selling honorary ambassador certificates to vanity-hungry tycoons—just quietly strip out all actual legal immunity and tax breaks! They get a gorgeous feathered hat and an official wax seal; @@NAME@@ gets two million @@CURRENCYPLURAL@@ and zero diplomatic incidents.\"",
+          "headline": "wealthy foreigners happily pay millions for @@NAME@@'s purely decorative honorary ambassador hats",
+          "effects": {
+            "economy": 25,
+            "taxation": -15,
+            "culture": 15,
+            "corruption": 10,
+            "retail": 15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Reformer at the Civic Transparency Bureau",
+          "quote": "\"Stop backroom deals at the Foreign Office forever! Open the diplomatic corps strictly to competitive merit exams and publish the full registry, travel expenses, and tax filings of every diplomat live online under radical sunshine laws.\"",
+          "headline": "radical sunshine rules publish every @@DEMONYM@@ diplomat's credentials, perks, and tax returns online",
+          "enacts_policy": "radical_sunshine_disclosure",
+          "effects": {
+            "corruption": -50,
+            "intelligence": 20,
+            "political_freedom": 25,
+            "civil_rights": 15,
+            "authoritarianism": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_125",
+      "origin": "classic_nationstates",
+      "title": "The Royal Corgi Upkeep Crisis",
+      "category": "classic_ns_governance",
+      "tags": [
+        "classic-ns",
+        "monarchy",
+        "pets",
+        "budget"
+      ],
+      "summary": "A leaked palace ledger has ignited an uproar across @@NAME@@ after taxpayers learned the state shells out fourteen million @@CURRENCYPLURAL@@ annually pampering the ceremonial Royal Kennel of short-legged corgis and pedigree @@ANIMALPLURAL@@—covering bespoke cashmere sweaters, organic duck pâté, and a full-time Canine Harp Therapist. Royalist fan clubs call the adorable pack priceless soft power, while underpaid nurses are incandescent.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Master of the Royal Biscuit Tin",
+          "quote": "\"Pinching pennies on our beloved palace hounds is petty barbarism! Enshrine the hereditary monarchy and its ceremonial kennel endowment permanently in the constitutional civil list—and add two extra harpists for those regal little ears!\"",
+          "headline": "taxpayers permanently bankroll cashmere sweaters and harp therapists for @@NAME@@'s royal palace pack",
+          "enacts_policy": "constitutional_monarchy",
+          "effects": {
+            "patriotism": 30,
+            "culture": 25,
+            "taxation": 20,
+            "income_equality": -30,
+            "political_freedom": -20,
+            "public_healthcare": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chair of the Republic Now Movement",
+          "quote": "\"Fourteen million @@CURRENCYPLURAL@@ for aristocratic dog pâté while clinics ration bandages?! Abolish the monarchy and all hereditary privileges today, turn the royal palace into a public hospital wing, and adopt every last corgi out to ordinary @@DEMONYMPLURAL@@!\"",
+          "headline": "@@NAME@@ abolishes royal privileges, converts palace kennels into clinics, and adopts the royal hounds out to citizens",
+          "enacts_policy": "strict_republicanism",
+          "effects": {
+            "political_freedom": 35,
+            "income_equality": 35,
+            "public_healthcare": 30,
+            "compassion": 20,
+            "patriotism": -20,
+            "culture": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Director of National Merchandising",
+          "quote": "\"Put those adorable little freeloaders to work! License the royal corgis' fuzzy mugs onto postage stamps, tea tins, and export plushies so the palace kennel generates triple its own upkeep in booming global retail profits.\"",
+          "headline": "booming plushie and biscuit-tin royalties make @@NAME@@'s pampered royal corgis wildly self-funding",
+          "effects": {
+            "retail": 35,
+            "economy": 25,
+            "culture": 20,
+            "patriotism": 15,
+            "taxation": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Deputy Minister of Sensible Budgets",
+          "quote": "\"Keep the hounds, cut the absurd luxury! Cap palace pet upkeep at standard municipal shelter kibble rates—if aristocratic patrons want cashmere dog vests and string quartets, they can pass the hat among themselves.\"",
+          "headline": "budget cuts swap organic duck pâté for regular supermarket kibble at @@CAPITAL@@'s ceremonial kennel",
+          "effects": {
+            "taxation": -15,
+            "government_size": -15,
+            "income_equality": 15,
+            "public_healthcare": 15,
+            "culture": -10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_126",
+      "origin": "classic_nationstates",
+      "title": "Count Me Out of Your Census!",
+      "category": "classic_ns_governance",
+      "tags": [
+        "classic-ns",
+        "census",
+        "privacy",
+        "surveillance"
+      ],
+      "summary": "@@NAME@@'s decennial National Census has crashed into an organized grassroots boycott after privacy activists urged @@DEMONYMPLURAL@@ to slam doors on clipboard-wielding enumerators—or list their household size as 'Forty-Seven Invisible @@ANIMALPLURAL@@' and their occupation as 'None of Your Business, Tyrant.' Frantic demographers warn that without accurate headcounts, @@FULLNAME@@'s @@POPULATION@@ residents risk botched school and transit budgets.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Director of Total Demographic Visibility",
+          "quote": "\"Who needs polite doorbell knockers anymore? Authorize state agents to merge utility meters, mobile pings, bank swipes, and street-corner facial scans into a continuous Big Brother population register—nobody hides from the spreadsheet!\"",
+          "headline": "pervasive surveillance databases track every resident's address and habits automatically across @@NAME@@",
+          "enacts_policy": "big_brother_surveillance",
+          "effects": {
+            "authoritarianism": 50,
+            "civil_rights": -50,
+            "law_enforcement": 35,
+            "information_technology": 25,
+            "government_size": 25,
+            "crime": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chief Counsel of the Digital Privacy Shield",
+          "quote": "\"The state has zero business counting how many roommates or bathtubs live behind closed doors! Enshrine a strict Constitutional Privacy Shield banning mandatory household interrogations and restricting demographers to anonymous, purely opt-in sampling.\"",
+          "headline": "constitutional privacy protections ban mandatory household census questionnaires in @@NAME@@",
+          "enacts_policy": "constitutional_privacy",
+          "effects": {
+            "civil_rights": 45,
+            "political_freedom": 25,
+            "authoritarianism": -35,
+            "government_size": -20,
+            "public_transport": -10,
+            "public_education": -10
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Chief Statistician of the Republic",
+          "quote": "\"You can't build hospitals for invisible @@ANIMALPLURAL@@! Enforce the traditional census strictly—keep individual answers legally sealed for seventy years, but slap escalating fines in @@CURRENCYPLURAL@@ on households refusing to fill out the basic headcount.\"",
+          "headline": "strict census fines compel reluctant @@DEMONYMPLURAL@@ to submit truthful household headcounts",
+          "effects": {
+            "public_healthcare": 20,
+            "public_education": 20,
+            "government_size": 20,
+            "civil_rights": -20,
+            "epistemic_calibration": 20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Minister of Cheerful Incentives",
+          "quote": "\"Drop the fines and wave crisp banknotes instead! Strip the census down to three painless questions and mail every participating household an instant fifty-@@CURRENCY@@ rebate—watch citizens sprint after enumerators down the sidewalk!\"",
+          "headline": "citizens chase census enumerators down the street to claim @@NAME@@'s fifty-@@CURRENCY@@ headcount bonus",
+          "effects": {
+            "civil_rights": 15,
+            "welfare": 15,
+            "taxation": 15,
+            "public_transport": 15,
+            "compassion": 15,
+            "epistemic_calibration": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_127",
+      "origin": "classic_nationstates",
+      "title": "The Great Mustard Impeachment",
+      "category": "classic_ns_governance",
+      "tags": [
+        "classic-ns",
+        "impeachment",
+        "scandal",
+        "parliament"
+      ],
+      "summary": "Legislative business in @@CAPITAL@@ ground to a screeching halt this morning after tabloid paparazzi snapped the Prime Minister committing an allegedly unforgivable culinary betrayal: eating a beloved @@DEMONYM@@ working-class sandwich with a silver fork and knife—and requesting imported Dijon mustard. Within an hour, seventy incandescent opposition MPs filed Articles of Impeachment alleging 'Terminal Elitism and Conduct Unbecoming a Lunch Break.'",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Constitutional Scholar of Sober Thresholds",
+          "quote": "\"If we topple governments over condiment choices, nobody will govern for a week! Tighten the constitutional impeachment threshold strictly to treason, bribery, and serious felonies—leaving bad sandwich etiquette to voters at the next election.\"",
+          "headline": "constitutional reforms limit impeachment in @@NAME@@ strictly to treason and major felonies, sparing lunchroom gaffes",
+          "effects": {
+            "political_freedom": 15,
+            "intelligence": 20,
+            "safety": 15,
+            "authoritarianism": 15,
+            "nothing_ever_happens_index": 25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Gleeful Opposition Whip",
+          "quote": "\"A leader who eats street food with silver cutlery has clearly lost touch with @@DEMONYMPLURAL@@! Let Parliament impeach ministers over literally any grievance it pleases—and broadcast the Mustard Trial live in glorious high definition!\"",
+          "headline": "a televised parliamentary trial impeaches @@NAME@@'s Prime Minister over fancy mustard and silverware",
+          "effects": {
+            "political_freedom": 25,
+            "ideological_radicality": 30,
+            "culture": 20,
+            "ignorance": 25,
+            "economy": -20,
+            "unforeseen_partying": 20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Minister of Public Penance",
+          "quote": "\"Don't waste three months on an impeachment circus—pass a swift parliamentary censure requiring the Prime Minister to devour ten dripping street-cart sandwiches barehanded on live television while praising domestic @@MAJORINDUSTRY@@!\"",
+          "headline": "@@NAME@@'s Prime Minister dodges impeachment by eating ten messy street sandwiches barehanded on live TV",
+          "effects": {
+            "culture": 25,
+            "retail": 20,
+            "patriotism": 15,
+            "health": -10,
+            "copium_reserves": 20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Secretary of Ministerial Dignity",
+          "quote": "\"The real felony here is gutter tabloids stalking our leaders during lunch! Empower a State Censorship Board to ban disrespectful caricatures and unlicensed paparazzi photography of senior Cabinet officials.\"",
+          "headline": "state censors outlaw disrespectful tabloid coverage of @@NAME@@'s ministers after the mustard scandal",
+          "enacts_policy": "state_media_censorship",
+          "effects": {
+            "authoritarianism": 45,
+            "civil_rights": -45,
+            "political_freedom": -35,
+            "book_publishing": -20,
+            "corruption": 25
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_128",
+      "origin": "classic_nationstates",
+      "title": "The Turf War of Twin-Creek Borough",
+      "category": "classic_ns_governance",
+      "tags": [
+        "classic-ns",
+        "municipalities",
+        "local-government",
+        "mergers"
+      ],
+      "summary": "Hoping to trim overlapping bureaucracies, the Interior Ministry ordered two fiercely proud adjacent towns—historic Oldford and booming Newbridge—to merge into one efficient 'Greater Metro Municipality.' Instead of saving @@CURRENCYPLURAL@@, both mayors immediately dug shallow trenches across the shared main street, impounded each other's snowplows, and threatened to shut off the rival town's sewer trunk before Thursday.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Commissioner of Central Consolidation",
+          "quote": "\"Enough parochial sandbagging! Dissolve both petty town councils by ministerial decree, place Greater Twin-Creek under an appointed central administrator from @@CAPITAL@@, and unify every pipe, tram, and tax office nationwide.\"",
+          "headline": "central administrators dissolve squabbling town halls across @@NAME@@ into streamlined regional super-cities",
+          "effects": {
+            "government_size": 25,
+            "authoritarianism": 35,
+            "economy": 25,
+            "public_transport": 20,
+            "political_freedom": -30,
+            "culture": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, President of the Small-Town Mayors' Alliance",
+          "quote": "\"Proud towns aren't spreadsheet cells you paste together! Cancel forced municipal mergers permanently and enshrine ironclad Local Home Rule—even a hamlet of forty souls and a brass band deserves its own mayor and snowplow!\"",
+          "headline": "ironclad municipal home rule protects tiny rival towns and their beloved local mayors across @@NAME@@",
+          "effects": {
+            "political_freedom": 30,
+            "culture": 30,
+            "patriotism": 15,
+            "government_size": -15,
+            "taxation": 15,
+            "public_transport": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Regional Infrastructure Mediator",
+          "quote": "\"Let Oldford and Newbridge keep their separate town halls, mascots, and parade routes—just quietly strip water mains, snowplows, and commuter buses out of their mayors' reach and place utilities under a boring, non-partisan regional transit board.\"",
+          "headline": "rival @@DEMONYM@@ towns keep their ceremonial mayors while boring regional boards manage pipes and buses",
+          "effects": {
+            "public_transport": 30,
+            "safety": 20,
+            "economy": 15,
+            "culture": 15,
+            "government_size": 10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Minister of Civic Sportsmanship",
+          "quote": "\"Turn petty regional rivalry into a glorious annual holiday! Let merging towns settle their combined city name and mayoral chain through a televised tug-of-war championship across the creek—losers pay for the victory barbecue!\"",
+          "headline": "rival municipalities across @@NAME@@ settle territorial mergers via televised tug-of-war championships",
+          "effects": {
+            "culture": 30,
+            "health": 15,
+            "gambling": 20,
+            "unforeseen_partying": 25,
+            "government_size": -10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_129",
+      "origin": "classic_nationstates",
+      "title": "Sixteen Thousand Hours of Public Comment",
+      "category": "classic_ns_governance",
+      "tags": [
+        "classic-ns",
+        "public-hearings",
+        "permitting",
+        "infrastructure"
+      ],
+      "summary": "A modest municipal plan to repaint three park benches and add a bus shelter in @@CAPITAL@@ has dragged into its fourth agonizing year of stalemate because @@NAME@@'s zealous Civic Consultation Act grants every citizen unlimited microphone time at mandatory public hearings. Tuesday's session stretched past 4 a.m. while a retired notary recited a fourteen-thousand-word sonnet about bench varnish as cranes rusted outside.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Director of Accelerated Public Works",
+          "quote": "\"Democracy does not mean surrendering bus stops to whoever owns the loudest megaphone at three in the morning! Cap public comment at a brisk thirty-day written portal and strict two-minute floor speeches so @@FULLNAME@@ can actually build things again.\"",
+          "headline": "strict two-minute hearing caps break years of municipal deadlock across @@NAME@@",
+          "effects": {
+            "economic_output": 35,
+            "public_transport": 30,
+            "government_size": -15,
+            "political_freedom": -10,
+            "nothing_ever_happens_index": -30
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chair of the Sacred Town-Hall Coalition",
+          "quote": "\"If a citizen has fourteen thousand words of heartfelt varnish feedback, every syllable deserves to be heard! Protect unlimited open-mic public comment periods and require three separate neighborhood consensus hearings before a single paintbrush touches wood.\"",
+          "headline": "unlimited marathon public hearings paralyze park-bench repairs and transit upgrades across @@NAME@@",
+          "effects": {
+            "political_freedom": 25,
+            "civil_rights": 20,
+            "economic_output": -35,
+            "public_transport": -30,
+            "environmental_beauty": 15,
+            "nothing_ever_happens_index": 40
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Chief Municipal Engineer",
+          "quote": "\"Citizens elect a mayor to hire engineers, not to debate park-bench primer at midnight! Scrap mandatory public hearings for routine maintenance and infrastructure altogether—let licensed planners build swiftly and judge them at the ballot box.\"",
+          "headline": "abolished public hearings let municipal engineers build bridges and bus shelters overnight in @@NAME@@",
+          "effects": {
+            "economic_output": 45,
+            "public_transport": 35,
+            "authoritarianism": 25,
+            "political_freedom": -30,
+            "manufacturing": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_130",
+      "origin": "classic_nationstates",
+      "title": "Every Law Expires at Midnight",
+      "category": "classic_ns_governance",
+      "tags": [
+        "classic-ns",
+        "sunset-clauses",
+        "statutes",
+        "deregulation"
+      ],
+      "summary": "Horrified to learn that @@NAME@@'s criminal code still prohibits 'tethering a steam locomotive inside a turnip orchard on Thursdays' alongside four hundred thousand pages of dusty regulations, a spirited libertarian caucus has proposed a universal ten-year sunset clause on EVERY statute ever enacted. Unless Parliament explicitly re-passes each law every decade, it evaporates at midnight—potentially including traffic codes if lawmakers nod off before recess.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Firebrand of the Minimal-Statute League",
+          "quote": "\"Let the deadwood burn! Attach a merciless ten-year expiration date to every single law and tax code in @@FULLNAME@@—if a statute is truly vital, Parliament can get off its cushions and prove it every decade!\"",
+          "headline": "universal ten-year sunset clauses wipe thousands of forgotten statutes off @@NAME@@'s books every decade",
+          "effects": {
+            "government_size": -45,
+            "civil_rights": 35,
+            "economy": 30,
+            "crime": 20,
+            "safety": -20,
+            "ideological_radicality": 30
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chair of the Law Codification Commission",
+          "quote": "\"Accidentally legalizing embezzlement because Parliament ran out of time before July holidays is pure slapstick! Reject blanket sunset clauses and instead fund a quiet, permanent Law Revision Board to prune obsolete turnip-orchard relics safely.\"",
+          "headline": "a quiet Law Revision Board tidies up @@NAME@@'s obsolete statutes without risking midnight legal chaos",
+          "effects": {
+            "safety": 20,
+            "intelligence": 20,
+            "government_size": 15,
+            "law_enforcement": 15,
+            "nothing_ever_happens_index": 20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Civil-Liberties Constitutionalist",
+          "quote": "\"Keep core rights and criminal laws permanent, but slap an unbreakable five-year sunset clause on every surveillance bill, warrantless wiretap, and emergency tax hike—paired with an ironclad Constitutional Privacy Shield!\"",
+          "headline": "strict five-year expiry limits on surveillance bills reinforce @@NAME@@'s Constitutional Privacy Shield",
+          "enacts_policy": "constitutional_privacy",
+          "effects": {
+            "civil_rights": 45,
+            "political_freedom": 30,
+            "authoritarianism": -35,
+            "taxation": -15,
+            "safety": 10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Minister of Direct Referenda",
+          "quote": "\"Why let bored parliamentarians pick which laws live or die? Turn every tenth New Year's Eve into a joyous 'National Statute Renewal Festival' where @@DEMONYMPLURAL@@ vote live by referendum on which rules survive another decade!\"",
+          "headline": "citizens celebrate a rowdy decennial festival voting live on which national laws survive another ten years",
+          "effects": {
+            "political_freedom": 40,
+            "culture": 25,
+            "unforeseen_partying": 35,
+            "ideological_radicality": 25,
+            "law_enforcement": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_131",
+      "origin": "classic_nationstates",
+      "title": "I Solemnly Swear on This Cookbook",
+      "category": "classic_ns_governance",
+      "tags": [
+        "classic-ns",
+        "oaths",
+        "religion",
+        "secularism"
+      ],
+      "summary": "A noisy constitutional row erupted at the opening of Parliament in @@CAPITAL@@ after three newly elected lawmakers declined to swear their oath of office upon the sacred scripture of @@FAITH@@—placing their hands instead on a dog-eared space-opera paperback, a family casserole cookbook, and a hollow porcelain @@ANIMAL@@. Outraged clerics call the stunt sacrilege, while secularists argue an oath binds the conscience, not the bookbinding.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, High Prelate of @@FAITH@@",
+          "quote": "\"An oath sworn on a casserole recipe is a farce before heaven and @@NAME@@! Enshrine @@FAITH@@ as the official state religion and require every incoming lawmaker and judge to swear strictly upon orthodox scripture or forfeit their seat!\"",
+          "headline": "officials in @@NAME@@ must swear oaths strictly on the sacred texts of @@FAITH@@ as the official state faith",
+          "enacts_policy": "state_religion",
+          "effects": {
+            "religiousness": 50,
+            "civil_rights": -35,
+            "inclusiveness": -35,
+            "patriotism": 20,
+            "political_freedom": -25,
+            "authoritarianism": 20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chair of the Secular Republic Society",
+          "quote": "\"Keep both scriptures and cookbooks off the Speaker's lectern! Establish strict secularism across all public institutions, replacing religious swearing-in rituals with a crisp, non-sectarian affirmation upon the Constitution of @@FULLNAME@@.\"",
+          "headline": "strict secularism removes all religious texts from parliamentary oaths and public ceremonies in @@NAME@@",
+          "enacts_policy": "strict_secularism",
+          "effects": {
+            "religiousness": -45,
+            "civil_rights": 30,
+            "inclusiveness": 30,
+            "political_freedom": 20,
+            "intelligence": 15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Minister of Pluralistic Pageantry",
+          "quote": "\"Let every newly elected MP swear upon whichever sacred text, tattered sci-fi novel, grandmother's cookbook, or artisanal wicker basket genuinely symbolizes their honor! Inauguration morning will become the best literary showcase in @@REGION@@!\"",
+          "headline": "incoming lawmakers in @@CAPITAL@@ swear oaths on beloved cookbooks, novels, and family heirlooms",
+          "effects": {
+            "civil_rights": 35,
+            "inclusiveness": 40,
+            "culture": 30,
+            "book_publishing": 25,
+            "religiousness": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Chief Prosecutor of Contract Law",
+          "quote": "\"Ceremonial hand-raising hasn't stopped a single crooked politician in five hundred years! Scrap swearing-in rituals completely and make every incoming MP sign a ruthless perjury bond forfeiting half their net worth in @@CURRENCYPLURAL@@ if they break office.\"",
+          "headline": "ceremonial oaths are replaced by steep financial perjury bonds for incoming lawmakers in @@NAME@@",
+          "effects": {
+            "corruption": -35,
+            "law_enforcement": 20,
+            "religiousness": -20,
+            "culture": -15,
+            "economy": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_132",
+      "origin": "classic_nationstates",
+      "title": "Day 412 of the Constitutional Convention",
+      "category": "classic_ns_governance",
+      "tags": [
+        "classic-ns",
+        "constitution",
+        "gridlock",
+        "referendum"
+      ],
+      "summary": "Summoned to draft a gleaming modern constitution for @@FULLNAME@@, three hundred distinguished delegates locked inside @@CAPITAL@@'s Grand Rotunda have entered Day 412 deadlocked over Sentence One—unable to settle whether @@NAME@@ is a parliamentary republic, a decentralized commune, or whether the preamble ought to salute @@ANIMALPLURAL@@. Catering tabs have topped nine million @@CURRENCYPLURAL@@, and rival factions have started carving slogans into the mahogany benches.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Stern Chair of the Conclave",
+          "quote": "\"They're stalling because the lobster pastries are too good! Bolt the rotunda doors, cut off the catering budget, and serve nothing but dry crackers and tap water until they emerge with a crisp, ratified democratic republic—zero kings, zero loopholes!\"",
+          "headline": "locked delegates surviving on tap water finally ratify a strict democratic republican constitution for @@NAME@@",
+          "enacts_policy": "strict_republicanism",
+          "effects": {
+            "political_freedom": 40,
+            "civil_rights": 25,
+            "government_size": -15,
+            "corruption": -20,
+            "patriotism": 15,
+            "taxation": -10
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Historian of Muddy Traditions",
+          "quote": "\"Send all three hundred philosophers home before they eat another million @@CURRENCYPLURAL@@ in scones! Dissolve the convention and stick with @@NAME@@'s famously messy unwritten constitution of ancient precedents, court rulings, and improvised gentlemen's agreements.\"",
+          "headline": "@@NAME@@ dissolves its bickering convention and sticks with a wonderfully vague unwritten constitution",
+          "effects": {
+            "culture": 20,
+            "taxation": -15,
+            "political_freedom": -10,
+            "government_size": -10,
+            "nothing_ever_happens_index": 35
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Commissioner of Direct Referenda",
+          "quote": "\"Fire the bickering delegates and let @@DEMONYMPLURAL@@ write the charter themselves! Put every rival constitutional clause onto a giant national referendum ballot and make voting strictly compulsory so the public settles Paragraph One by Sunday!\"",
+          "headline": "compulsory national referenda let ordinary @@DEMONYMPLURAL@@ assemble their own constitution clause by clause",
+          "enacts_policy": "compulsory_voting",
+          "effects": {
+            "political_freedom": 45,
+            "inclusiveness": 30,
+            "civil_rights": -10,
+            "ideological_radicality": 25,
+            "government_size": 15,
+            "patriotism": 15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Chief of Staff to @@LEADER@@",
+          "quote": "\"Fourteen months for one sentence proves committees can't draft a shopping list! Dismiss the squabbling rotunda tonight and empower @@LEADER@@ to issue a streamlined, decisive Executive Charter by decree before breakfast.\"",
+          "headline": "@@LEADER@@ dismisses the gridlocked convention and promulgates a streamlined Executive Charter by decree",
+          "effects": {
+            "authoritarianism": 60,
+            "political_freedom": -55,
+            "civil_rights": -40,
+            "economic_output": 20,
+            "safety": 15,
+            "corruption": 30
+          }
+        }
+      ]
+    }
+  ]
+}

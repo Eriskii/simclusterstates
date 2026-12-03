@@ -1,0 +1,2130 @@
+{
+  "batch": "17_classic_ns_crime_policing_justice",
+  "origin": "classic_nationstates",
+  "issues": [
+    {
+      "id": "ns_165",
+      "origin": "classic_nationstates",
+      "title": "Armored Cars on Quiet Cul-de-Sacs",
+      "category": "classic_ns_law",
+      "tags": ["classic-ns", "policing", "militarization", "community"],
+      "summary": "Eyebrows shot skyward in a sleepy suburb of @@CAPITAL@@ when the local precinct rolled out a surplus amphibious troop carrier to investigate a noisy lawnmower complaint and a runaway @@ANIMAL@@. While tactical-gear lobbyists hail the arrival of modern deterrence across @@NAME@@, neighborhood groups say sending battle armor down maple-lined avenues makes routine policing look like an occupation.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Director of Tactical Procurement",
+          "quote": "\"Criminals don't fear polite clipboards—they fear twelve tons of reactive armor and flashbangs! Outfit every municipal precinct in @@NAME@@ with surplus military vehicles, heavy body armor, and rapid-response SWAT squads.\"",
+          "headline": "heavily armored tactical units patrol quiet residential avenues across @@NAME@@",
+          "enacts_policy": "militarized_police_force",
+          "effects": {
+            "law_enforcement": 50,
+            "safety": 20,
+            "crime": -25,
+            "civil_rights": -35,
+            "authoritarianism": 30,
+            "arms_manufacturing": 25,
+            "taxation": 20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chair of the Peaceful Streets Alliance",
+          "quote": "\"When your only tool is a battering ram, every neighbor's door looks like a hostage crisis! Auction off the surplus tanks, disarm beat officers, and pair unarmed community constables with trained mediators and social workers.\"",
+          "headline": "unarmed community constables patrol @@NAME@@ on bicycles alongside neighborhood mediators",
+          "enacts_policy": "community_unarmed_constables",
+          "effects": {
+            "civil_rights": 35,
+            "compassion": 35,
+            "pacifism": 30,
+            "law_enforcement": -40,
+            "crime": 15,
+            "taxation": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Precinct Fleet Monetization Officer",
+          "quote": "\"Why let expensive armored cars gather dust between raids? Keep the tactical hardware, but rent the troop carriers out on weekends for bachelor parties, prom arrivals, and @@MAJORINDUSTRY@@ corporate retreats so the precinct turns a tidy profit!\"",
+          "headline": "municipal SWAT tanks double as weekend party rentals to pad precinct budgets in @@NAME@@",
+          "effects": {
+            "law_enforcement": 15,
+            "economy": 15,
+            "corruption": 25,
+            "taxation": -20,
+            "culture": 10,
+            "safety": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Chief Inspector of Non-Lethal Novelties",
+          "quote": "\"Give the public peace of mind without leaving constables empty-handed! Replace lethal firearms and armored turrets with high-pressure neon paintball launchers and deafeningly polite brass whistles.\"",
+          "headline": "@@NAME@@'s constables swap heavy firepower for neon paintball guns and deafening whistles",
+          "effects": {
+            "pacifism": 20,
+            "safety": 10,
+            "civil_rights": 15,
+            "law_enforcement": -15,
+            "crime": 10,
+            "culture": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_166",
+      "origin": "classic_nationstates",
+      "title": "Ticker Symbols on the Cellblock",
+      "category": "classic_ns_law",
+      "tags": ["classic-ns", "prisons", "privatization", "rehabilitation"],
+      "summary": "Overcrowding at @@CAPITAL@@'s historic stone penitentiary has grown so acute that wardens are bunking petty pickpockets atop the folding tables in the prison laundry. Now a coalition of publicly traded correctional conglomerates wants to buy out @@NAME@@'s entire prison network, while humanitarian jurists urge replacing lockups with sunny, open vocational campuses.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chief Executive of Lockup Holdings Corp.",
+          "quote": "\"Government bureaucrats couldn't organize a broom closet! Privatize every penitentiary in @@NAME@@, guarantee our shareholders ninety-five percent cell occupancy in the contract, and let free-market efficiency slash correctional costs!\"",
+          "headline": "publicly traded prison corporations operate @@NAME@@'s penitentiaries under occupancy quotas",
+          "enacts_policy": "private_for_profit_prisons",
+          "effects": {
+            "economy": 25,
+            "taxation": -20,
+            "crime": 20,
+            "corruption": 35,
+            "compassion": -40,
+            "civil_rights": -30,
+            "law_enforcement": 20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Minister of Restorative Corrections",
+          "quote": "\"Cramming desperate citizens into concrete cages only graduates better burglars! Demolish the iron cellblocks and build open rehabilitative campuses with woodworking studios, herb gardens, and supervised weekend passes.\"",
+          "headline": "open rehabilitative campuses with kitchens and libraries replace traditional prisons in @@NAME@@",
+          "enacts_policy": "open_nordic_prisons",
+          "effects": {
+            "compassion": 45,
+            "civil_rights": 25,
+            "crime": -20,
+            "taxation": 25,
+            "law_enforcement": -25,
+            "public_education": 15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Hardline Warden of Northgate Lockup",
+          "quote": "\"Skip both Wall Street profiteers and country-club day spas! Construct one bleak, state-run concrete fortress on a windy rock where inmates eat plain oatmeal, stare at gray walls, and vow never to reoffend.\"",
+          "headline": "inmates across @@NAME@@ serve austere sentences inside a bleak, no-frills state fortress",
+          "effects": {
+            "law_enforcement": 35,
+            "authoritarianism": 30,
+            "compassion": -35,
+            "safety": 15,
+            "crime": -15,
+            "government_size": 15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Free-Market Restitution Advocate",
+          "quote": "\"Why should taxpayers buy dinner for the burglar who stole their television? Scrap prison cells for nonviolent offenders altogether and garnish their paychecks until they pay victims triple restitution in @@CURRENCYPLURAL@@!\"",
+          "headline": "nonviolent offenders in @@NAME@@ dodge prison cells by paying triple cash restitution to victims",
+          "effects": {
+            "economy": 20,
+            "taxation": -25,
+            "government_size": -25,
+            "average_income": 15,
+            "crime": 15,
+            "compassion": -10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_167",
+      "origin": "classic_nationstates",
+      "title": "Twelve Peers or Three Robes?",
+      "category": "classic_ns_law",
+      "tags": ["classic-ns", "courts", "juries", "judiciary"],
+      "summary": "A landmark pastry-chain embezzlement trial in @@CAPITAL@@ collapsed into an embarrassing mistrial after three jurors came to blows over the deli sandwiches and a fourth spent closing arguments sketching the prosecutor as a grumpy @@ANIMAL@@. Exhausted legal scholars are demanding @@LEADER@@ decide whether ordinary @@DEMONYMPLURAL@@ can still be trusted with verdicts—or if trained magistrates should take over permanently.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, President of the Trial Barristers' Guild",
+          "quote": "\"Messy or not, twelve ordinary citizens are the last bulwark against rubber-stamp state convictions! Mandate citizen juries for every criminal and major civil trial in @@NAME@@—and double juror stipends and lunch quality so they pay attention.\"",
+          "headline": "twelve-citizen juries remain mandatory across @@NAME@@'s courts with upgraded deli stipends",
+          "enacts_policy": "citizen_jury_trials",
+          "effects": {
+            "political_freedom": 30,
+            "civil_rights": 30,
+            "authoritarianism": -25,
+            "taxation": 15,
+            "law_enforcement": -10
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chief Justice of the Appellate Bench",
+          "quote": "\"You wouldn't ask twelve random commuters to perform open-heart surgery, so why let them interpret corporate tax statutes? Abolish lay juries and empower expert three-magistrate panels backed by statistical law clerks.\"",
+          "headline": "professional three-magistrate tribunals replace lay citizen juries in @@NAME@@'s courtrooms",
+          "enacts_policy": "technocratic_bench_tribunals",
+          "effects": {
+            "authoritarianism": 30,
+            "intelligence": 20,
+            "law_enforcement": 25,
+            "political_freedom": -30,
+            "civil_rights": -25,
+            "government_size": 15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Populist Direct-Democracy Organizer",
+          "quote": "\"Twelve jurors is practically an elitist clique! Stream every courtroom hearing nationwide and let all @@POPULATION@@ @@DEMONYMPLURAL@@ cast binding guilty-or-innocent votes straight from their phones!\"",
+          "headline": "court verdicts in @@NAME@@ are decided by nationwide live text-message polls",
+          "effects": {
+            "political_freedom": 25,
+            "civil_rights": -35,
+            "ignorance": 30,
+            "culture": 15,
+            "crime": 15,
+            "ideological_radicality": 25
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Keeper of Obscure Legal Traditions",
+          "quote": "\"Clear the civil docket the dignified old-fashioned way! Let feuding neighbors settle property and contract disputes via televised padded-lance jousting on the courthouse lawn—no appeals, no billable hours!\"",
+          "headline": "civil litigants in @@CAPITAL@@ settle contract disputes via padded-lance courthouse jousting",
+          "effects": {
+            "culture": 30,
+            "gambling": 25,
+            "government_size": -20,
+            "safety": -15,
+            "intelligence": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_168",
+      "origin": "classic_nationstates",
+      "title": "Every Alleyway Gets a Lens",
+      "category": "classic_ns_law",
+      "tags": ["classic-ns", "surveillance", "privacy", "encryption"],
+      "summary": "Following a baffling spree of midnight bicycle thefts across @@CAPITAL@@, the Ministry of Internal Security has pitched 'Project Owl'—a gleaming central dashboard linking every doorbell camera, intersection lens, and smartphone chat in @@NAME@@. Civil libertarians are already marching with cardboard periscopes, warning that catching bike thieves shouldn't mean inviting inspectors into everyone's living room.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Director of Internal Security",
+          "quote": "\"If you aren't stealing tandem bicycles, you have nothing to hide! Wire every street corner, doorbell feed, and messaging server in @@NAME@@ into Project Owl—mandatory decryption keys included!\"",
+          "headline": "state surveillance hub Project Owl links every street camera and chat line across @@NAME@@",
+          "enacts_policy": "big_brother_surveillance",
+          "effects": {
+            "law_enforcement": 50,
+            "safety": 30,
+            "crime": -35,
+            "civil_rights": -55,
+            "authoritarianism": 45,
+            "information_technology": 15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chair of the Cipher Liberty Institute",
+          "quote": "\"Once you hand the state a master key to every lock, somebody always copies it! Enshrine end-to-end encryption as an inviolable constitutional right and throw any official caught conducting warrantless spying straight in jail.\"",
+          "headline": "constitutional encryption shields outlaw warrantless surveillance across @@NAME@@",
+          "enacts_policy": "constitutional_privacy",
+          "effects": {
+            "civil_rights": 50,
+            "authoritarianism": -35,
+            "information_technology": 25,
+            "law_enforcement": -30,
+            "crime": 15,
+            "safety": -10
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Venture Partner at Watchful Eye LLC",
+          "quote": "\"Don't burden taxpayers with state spy towers—let private neighborhood syndicates subscribe to corporate camera networks and license-plate scanners, selling theft alerts directly to insurers!\"",
+          "headline": "private subscription camera syndicates monitor @@NAME@@'s neighborhoods for insurance discounts",
+          "effects": {
+            "economy": 20,
+            "safety": 15,
+            "civil_rights": -25,
+            "taxation": -15,
+            "corruption": 20,
+            "information_technology": 20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Veteran Homicide Detective",
+          "quote": "\"Cameras just give you grainy clips of hoodies! Scrap the spy gadgets and triple the budget for old-fashioned trench-coated detectives who walk the beat, drink awful coffee, and actually talk to witnesses.\"",
+          "headline": "trench-coated human detectives replace automated spy cameras on @@CAPITAL@@'s streets",
+          "effects": {
+            "law_enforcement": 25,
+            "crime": -20,
+            "civil_rights": 15,
+            "taxation": 20,
+            "culture": 15,
+            "government_size": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_169",
+      "origin": "classic_nationstates",
+      "title": "The Gallows or the Workshop?",
+      "category": "classic_ns_law",
+      "tags": ["classic-ns", "justice", "capital-punishment", "rehabilitation"],
+      "summary": "Public fury boiled over after a notorious jewel-ring mastermind escaped a maximum-security transport van for the third time—leaving behind a scented thank-you card addressed personally to @@LEADER@@. Now @@NAME@@'s Parliament is deadlocked between hardliners demanding the swift return of capital sentences and reformers insisting @@FULLNAME@@ must outgrow vengeful justice forever.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Attorney General for Stern Deterrence",
+          "quote": "\"Hardened felons laugh at revolving prison doors! Reinstate swift, decisive capital punishment for the gravest violent and repeat crimes—there hasn't been a single jailbreak from the cemetery yet.\"",
+          "headline": "swift capital punishment is reinstated in @@NAME@@ for severe and repeat felonies",
+          "enacts_policy": "capital_punishment",
+          "effects": {
+            "law_enforcement": 45,
+            "safety": 20,
+            "crime": -25,
+            "compassion": -50,
+            "civil_rights": -30,
+            "authoritarianism": 30
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Director of the Restorative Justice Council",
+          "quote": "\"State executions don't erase crime—they just stain our courts when an innocent citizen gets framed! Abolish the death penalty permanently and channel prison budgets into therapy, trade apprenticeships, and victim mediation.\"",
+          "headline": "@@NAME@@ bans capital punishment permanently in favor of restorative workshops and mediation",
+          "enacts_policy": "rehabilitative_justice",
+          "effects": {
+            "compassion": 50,
+            "civil_rights": 30,
+            "law_enforcement": -20,
+            "crime": -10,
+            "taxation": 15,
+            "pacifism": 20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Maritime Secretary for Remote Territories",
+          "quote": "\"Why argue over execution versus pampering when @@REGION@@ has a perfectly good windswept gravel islet forty miles offshore? Drop repeat masterminds there with a tent, a fishing pole, and zero ferry schedules!\"",
+          "headline": "notorious repeat felons are marooned on a windswept gravel islet off @@NAME@@'s coast",
+          "effects": {
+            "crime": -20,
+            "taxation": -15,
+            "compassion": -25,
+            "civil_rights": -20,
+            "trout_fishing": 15,
+            "safety": 15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Commissioner of Public Works",
+          "quote": "\"Dead convicts don't fix potholes! Put our most notorious repeat offenders in brightly striped coveralls repaving every crumbling highway and scrubbing graffiti across @@CAPITAL@@ for the next forty years.\"",
+          "headline": "striped convict road crews repave every pothole along @@NAME@@'s highways",
+          "effects": {
+            "public_transport": 20,
+            "economy": 15,
+            "law_enforcement": 25,
+            "compassion": -25,
+            "civil_rights": -20,
+            "crime": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_170",
+      "origin": "classic_nationstates",
+      "title": "Holsters at the Grocery Checkout",
+      "category": "classic_ns_law",
+      "tags": ["classic-ns", "firearms", "self-defense", "weapons"],
+      "summary": "Security footage of an eighty-year-old @@DEMONYM@@ baker fending off two armed checkout bandits with an heirloom hunting rifle—and accidentally blasting a pyramid of artisanal @@MAJORINDUSTRY@@ merchandise—has gone viral across @@NAME@@. Militia clubs are cheering the baker as a civic hero, while horrified grocers and peace coalitions demand an end to everyday firepower.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Commander of the Citizens' Rifle League",
+          "quote": "\"An armed society is a remarkably polite society! Make firearm ownership compulsory for every adult household in @@NAME@@, complete with annual range inspections and state-subsidized gun oil.\"",
+          "headline": "every household in @@NAME@@ is required by law to maintain a rifle and pass annual range tests",
+          "enacts_policy": "compulsory_gun_ownership",
+          "effects": {
+            "weaponization": 55,
+            "arms_manufacturing": 40,
+            "crime": -20,
+            "safety": -30,
+            "pacifism": -45,
+            "civil_rights": -10
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Founder of Ploughshares Not Pistols",
+          "quote": "\"One stray bullet nearly flattened aisle four! Launch a compulsory nationwide buyback, outlaw private gun ownership completely, and melt every confiscated barrel into handsome park benches across @@CAPITAL@@.\"",
+          "headline": "private firearms are outlawed across @@NAME@@ and melted down into municipal park benches",
+          "enacts_policy": "total_disarmament",
+          "effects": {
+            "weaponization": -55,
+            "pacifism": 45,
+            "safety": 35,
+            "arms_manufacturing": -40,
+            "civil_rights": -20,
+            "crime": -10
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Chief Actuary of Prudential Risk Group",
+          "quote": "\"Leave gun bans out of it and let insurance math settle the debate! Keep firearms legal only for citizens who pass strict safe-storage inspections and carry hefty private accident-liability policies.\"",
+          "headline": "firearm owners in @@NAME@@ must carry steep private liability insurance and pass storage audits",
+          "effects": {
+            "safety": 25,
+            "economy": 15,
+            "weaponization": -15,
+            "crime": -15,
+            "income_equality": -15,
+            "government_size": 10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Master of the Historical Fencing Society",
+          "quote": "\"Modern repeating firearms are vulgar and noisy! Outlaw semi-automatics entirely, but uphold every @@DEMONYM@@'s right to carry a single-shot flintlock pistol or a tasteful gilded dueling rapier.\"",
+          "headline": "modern guns are banned in @@NAME@@ while ornate dueling rapiers and flintlocks remain legal",
+          "effects": {
+            "culture": 30,
+            "weaponization": -20,
+            "safety": 10,
+            "arms_manufacturing": -15,
+            "ideological_radicality": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_171",
+      "origin": "classic_nationstates",
+      "title": "Swabbed in the Delivery Room",
+      "category": "classic_ns_law",
+      "tags": ["classic-ns", "dna", "forensics", "privacy"],
+      "summary": "Forensic technicians at @@CAPITAL@@'s crime lab have unveiled a dazzlingly efficient proposal: collect a painless cheek swab from every newborn delivered in @@NAME@@'s maternity wards and store the profile in a national database. Detectives promise burglaries and cold cases would practically solve themselves, while furious parents say babies shouldn't get criminal dossiers before their first diaper change.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chief Superintendent of Forensics",
+          "quote": "\"Leave a single eyelash at a crime scene and we'll have your home address before lunch! Mandate cradle-to-grave DNA registration for all @@POPULATION@@ citizens and watch @@NAME@@'s unsolved crime rate vanish.\"",
+          "headline": "hospitals across @@NAME@@ swab every newborn for the national forensic DNA registry",
+          "enacts_policy": "big_brother_surveillance",
+          "effects": {
+            "law_enforcement": 45,
+            "crime": -40,
+            "safety": 25,
+            "civil_rights": -45,
+            "authoritarianism": 35,
+            "scientific_advancement": 15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Bioethics Legal Counsel",
+          "quote": "\"Your genetic blueprint belongs to you—not the Ministry of Interior! Pass an ironclad Bodily Autonomy Charter banning involuntary DNA collection and destroying any samples taken without explicit consent.\"",
+          "headline": "involuntary genetic swabbing is outlawed under @@NAME@@'s strict Bodily Autonomy Charter",
+          "enacts_policy": "bodily_autonomy_charter",
+          "effects": {
+            "civil_rights": 40,
+            "authoritarianism": -25,
+            "law_enforcement": -20,
+            "crime": 10,
+            "health": 10
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Senior Constitutional Defender",
+          "quote": "\"Keep maternity wards out of police work! Restrict forensic DNA indexing strictly to convicted violent felons, with automatic deletion the moment an acquittal or dismissal hits the clerk's desk.\"",
+          "headline": "@@NAME@@'s forensic DNA registry is strictly limited to convicted violent felons",
+          "enacts_policy": "constitutional_privacy",
+          "effects": {
+            "civil_rights": 25,
+            "law_enforcement": 15,
+            "crime": -15,
+            "safety": 15,
+            "government_size": 10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Deputy Minister of Treasury Incentives",
+          "quote": "\"Don't force anyone—just dangle a sweet five-percent income tax rebate for citizens who voluntarily mail in a saliva tube! Law-abiding taxpayers save @@CURRENCYPLURAL@@, and suspects practically flag themselves by refusing!\"",
+          "headline": "taxpayers in @@NAME@@ mail in voluntary DNA swabs to claim a five-percent tax rebate",
+          "effects": {
+            "taxation": -20,
+            "law_enforcement": 25,
+            "crime": -20,
+            "civil_rights": -15,
+            "economy": 10,
+            "corruption": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_172",
+      "origin": "classic_nationstates",
+      "title": "Wanted Posters Hit Main Street",
+      "category": "classic_ns_law",
+      "tags": ["classic-ns", "bounty-hunters", "fugitives", "policing"],
+      "summary": "With arrest-warrant backlogs piling to the ceiling in @@CAPITAL@@, flamboyant freelance bounty hunters in leather dusters have started tackling bail-jumpers inside crowded espresso bars—including one mortifying mix-up where an innocent twin brother was handcuffed to a pastry display. Police unions are livid, yet bail-bond agencies insist freelancers drag fugitives into court at a fraction of the state's cost.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, President of the Frontier Bail-Trackers Union",
+          "quote": "\"Red tape lets crooks catch the night train! Deregulate bounty hunting nationwide, post generous cash rewards in @@CURRENCYPLURAL@@ at every post office, and let enterprising citizens bring bail-jumpers in by sundown!\"",
+          "headline": "deregulated freelance bounty hunters chase fugitives down @@NAME@@'s espresso-lined boulevards",
+          "effects": {
+            "crime": -25,
+            "safety": -25,
+            "civil_rights": -30,
+            "taxation": -15,
+            "economy": 15,
+            "weaponization": 20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chief Constable of @@CAPITAL@@",
+          "quote": "\"Arresting citizens is a sovereign duty, not a gig-economy side hustle! Outlaw private bounty hunting immediately and hire a dedicated fleet of salaried municipal warrant officers.\"",
+          "headline": "private bounty hunting is outlawed in @@NAME@@ as professional police warrant squads expand",
+          "effects": {
+            "law_enforcement": 30,
+            "safety": 20,
+            "civil_rights": 20,
+            "taxation": 20,
+            "government_size": 20,
+            "crime": -10
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Commissioner of Occupational Licensing",
+          "quote": "\"Keep the bounty hunters, just tame the cowboys! Require a written identity-verification exam, mandatory wrongful-tackle insurance, and a strict ban on bursting into bakeries during the morning rush.\"",
+          "headline": "licensed bounty hunters in @@NAME@@ carry wrongful-tackle insurance and polite-arrest manuals",
+          "effects": {
+            "safety": 15,
+            "crime": -15,
+            "government_size": 15,
+            "economy": 10,
+            "civil_rights": 10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Behavioral Economics Advisor",
+          "quote": "\"Cut out the middleman! Allow wanted bail-jumpers to march into the courthouse, surrender themselves peacefully, and collect half their own cash bounty as credit toward their court fines.\"",
+          "headline": "fugitives line up at @@CAPITAL@@'s courthouse to turn themselves in for half their own bounties",
+          "effects": {
+            "crime": -20,
+            "safety": 20,
+            "taxation": -10,
+            "law_enforcement": -10,
+            "intelligence": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_173",
+      "origin": "classic_nationstates",
+      "title": "Masked Crusaders on Maple Street",
+      "category": "classic_ns_law",
+      "tags": ["classic-ns", "vigilantes", "crime", "suburbs"],
+      "summary": "Ever since a mild-mannered @@DEMONYM@@ accountant calling himself 'The Crimson @@ANIMAL@@' duct-taped three parcel thieves to a lamppost, spandex-clad suburbanites have begun prowling @@CAPITAL@@'s rooftops with grappling hooks and utility belts. Parcel theft has plunged overnight, though emergency rooms are reporting a sharp spike in middle-aged ankles sprained while leaping off garage roofs.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Spokesperson for the Cape-and-Cowl Coalition",
+          "quote": "\"Who says civic spirit can't wear Lycra? Officially deputize registered costumed vigilantes as unpaid auxiliary crimefighters—think of the budget savings and the sheer terror in every mugger's heart!\"",
+          "headline": "deputized costumed vigilantes patrol @@NAME@@'s rooftops as unpaid auxiliary crimefighters",
+          "effects": {
+            "crime": -25,
+            "safety": -20,
+            "culture": 25,
+            "taxation": -15,
+            "law_enforcement": -15,
+            "health": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Deputy Minister of Public Order",
+          "quote": "\"Armed hobbyists in bedsheet capes aren't heroes—they're a lawsuit waiting to happen! Arrest anyone skulking in masks after dark for unlawful vigilantism and leave law enforcement strictly to professionals.\"",
+          "headline": "masked suburban vigilantes face swift arrest under @@NAME@@'s strict anti-cape statute",
+          "effects": {
+            "law_enforcement": 30,
+            "safety": 25,
+            "civil_rights": -15,
+            "culture": -15,
+            "crime": 10
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Registrar of Civic Associations",
+          "quote": "\"Don't ban heroes—regulate them! Force every masked crusader to register their real tax ID behind closed doors, pass first-aid training, and pay a modest municipal cape-liability fee.\"",
+          "headline": "costumed vigilantes in @@NAME@@ must file secret-identity tax forms and pass first-aid exams",
+          "effects": {
+            "government_size": 20,
+            "safety": 15,
+            "crime": -15,
+            "civil_rights": -10,
+            "culture": 15,
+            "taxation": 10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Director of Municipal Tourism",
+          "quote": "\"Channel that theatrical energy somewhere harmless! Ban vigilante arrests, but hire the best-costumed crusaders to march in neighborhood safety parades and teach schoolchildren how to look both ways.\"",
+          "headline": "former rooftop vigilantes lead cheerful crosswalk-safety parades across @@CAPITAL@@",
+          "effects": {
+            "culture": 25,
+            "safety": 20,
+            "public_education": 15,
+            "compassion": 15,
+            "taxation": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_174",
+      "origin": "classic_nationstates",
+      "title": "Slaps on Gold-Plated Wrists",
+      "category": "classic_ns_law",
+      "tags": ["classic-ns", "white-collar-crime", "corruption", "justice"],
+      "summary": "Public outrage shook @@CAPITAL@@ after three @@MAJORINDUSTRY@@ executives who embezzled billions of @@CURRENCYPLURAL@@ from worker pensions strolled out of court with a tidy administrative fine—roughly what they spend each summer waxing their yachts. Furious retirees are rattling placards outside Parliament, demanding to know why stealing a bicycle gets prison while stealing a pension fund gets a tax-deductible settlement.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Firebrand Prosecutor for Economic Justice",
+          "quote": "\"Fines are just an operating expense to crooks in silk suits! Impose mandatory twenty-year prison sentences and total personal asset forfeiture on every executive caught looting pensions or rigging books.\"",
+          "headline": "corrupt corporate executives face mandatory twenty-year prison terms and asset seizure in @@NAME@@",
+          "effects": {
+            "corruption": -40,
+            "income_equality": 30,
+            "law_enforcement": 25,
+            "crime": -20,
+            "economy": -20,
+            "business_subsidization": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chair of the Commercial Stability Board",
+          "quote": "\"Perp-walking chief executives spooks foreign investors and tanks the stock exchange! Keep corporate fraud resolutions purely financial—let firms pay quiet civil settlements so factories keep humming.\"",
+          "headline": "quiet financial settlements shield @@NAME@@'s corporate executives from criminal prison cells",
+          "effects": {
+            "economy": 25,
+            "economic_output": 20,
+            "corruption": 40,
+            "income_equality": -35,
+            "crime": 20,
+            "political_freedom": -10
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Radical Anti-Plunder Tribune",
+          "quote": "\"Ruining ten thousand retirees is worse than highway robbery! Reclassify billion-@@CURRENCY@@ pension looting as a capital offense—hang one crooked financier and the rest will learn honest arithmetic overnight!\"",
+          "headline": "grand corporate embezzlement carries the death penalty under @@NAME@@'s stern new fraud code",
+          "enacts_policy": "capital_punishment",
+          "effects": {
+            "corruption": -45,
+            "compassion": -45,
+            "authoritarianism": 35,
+            "ideological_radicality": 35,
+            "economy": -30,
+            "crime": -25
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Minister of Creative Restitution",
+          "quote": "\"Don't just lock them up—make them live like the people they cheated! Seize their mansions, auction their yachts on the courthouse steps, and sentence embezzlers to five years living on minimum wage while auditing municipal budgets.\"",
+          "headline": "convicted embezzlers in @@NAME@@ lose their yachts at auction and serve five years on minimum wage",
+          "effects": {
+            "corruption": -30,
+            "income_equality": 25,
+            "average_income": 15,
+            "culture": 15,
+            "compassion": 15,
+            "economy": -10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_175",
+      "origin": "classic_nationstates",
+      "title": "Behind Bars for Unpaid Tabs",
+      "category": "classic_ns_law",
+      "tags": ["classic-ns", "debt", "prisons", "finance"],
+      "summary": "Alarmed by a wave of unpaid credit-card balances and overdue rent across @@NAME@@, a powerful cartel of banks and landlords is lobbying Parliament to revive nineteenth-century debtors' prisons. Lenders insist deadbeats will miraculously discover their checkbooks once jail bars loom, while consumer groups warn that jailing the broke only turns temporary bad luck into lifelong ruin.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, President of the Creditors' Clearinghouse",
+          "quote": "\"A promise to pay @@CURRENCYPLURAL@@ means nothing without teeth! Reopen private workhouse debtors' prisons where delinquent borrowers stitch mailbags until every single coin plus interest is paid off!\"",
+          "headline": "private debtors' prisons reopen across @@NAME@@ for citizens behind on loans and rent",
+          "enacts_policy": "private_for_profit_prisons",
+          "effects": {
+            "economy": 25,
+            "compassion": -50,
+            "civil_rights": -40,
+            "income_equality": -40,
+            "crime": 15,
+            "manufacturing": 15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chair of the Fresh-Start Bankruptcy Commission",
+          "quote": "\"Poverty isn't a felony! Constitutionally ban imprisonment for unpaid debt, expand quick personal bankruptcy protection, and remind banks that risky lending is their own gamble.\"",
+          "headline": "@@NAME@@ constitutionally outlaws debtors' prisons and streamlines personal bankruptcy relief",
+          "effects": {
+            "civil_rights": 35,
+            "compassion": 40,
+            "income_equality": 25,
+            "welfare": 20,
+            "economy": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Chief Clerk of the Treasury Garnishment Office",
+          "quote": "\"Locking borrowers up stops them from earning a paycheck! Keep everyone out of jail, but let automated treasury clerks deduct modest monthly installments straight from delinquent debtors' wages.\"",
+          "headline": "automated wage garnishment settles overdue debts in @@NAME@@ without filling jail cells",
+          "effects": {
+            "economy": 15,
+            "government_size": 20,
+            "civil_rights": -10,
+            "average_income": -10,
+            "corruption": -10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Populist Anti-Usury Campaigner",
+          "quote": "\"You're pointing the handcuffs at the wrong side of the ledger! Cap annual interest rates at ten percent and throw predatory payday-loan barons into debtors' prison instead!\"",
+          "headline": "predatory high-interest lenders face jail sentences under @@NAME@@'s fierce anti-usury crackdown",
+          "effects": {
+            "income_equality": 30,
+            "compassion": 25,
+            "ideological_radicality": 20,
+            "economy": -20,
+            "black_market": 20,
+            "law_enforcement": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_176",
+      "origin": "classic_nationstates",
+      "title": "Price Tags on Pretrial Freedom",
+      "category": "classic_ns_law",
+      "tags": ["classic-ns", "bail", "courts", "equality"],
+      "summary": "A sobering audit of @@CAPITAL@@'s municipal jails revealed that nearly half the inmates awaiting trial haven't been convicted of anything—they simply couldn't scrape together 500 @@CURRENCYPLURAL@@ for bail on petty charges. Meanwhile, a wealthy art forger arrested Tuesday morning was back sipping champagne by lunchtime, igniting a fierce battle over whether freedom before trial should depend on a bank balance.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Director of the Equal Justice Project",
+          "quote": "\"Cash bail is just a ransom paid by the poor! Abolish money bail altogether—release nonviolent suspects on written promise to appear, and detain only those proven to pose an imminent flight or safety threat.\"",
+          "headline": "cash bail is abolished across @@NAME@@ so pretrial freedom no longer depends on wealth",
+          "enacts_policy": "rehabilitative_justice",
+          "effects": {
+            "civil_rights": 35,
+            "income_equality": 30,
+            "compassion": 35,
+            "crime": 15,
+            "law_enforcement": -20,
+            "taxation": -10
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Owner of Honest Al's 24-Hour Bail Bonds",
+          "quote": "\"Nothing motivates a suspect to show up for court like Aunt Mildred's house sitting on the line! Keep cash bail high across @@NAME@@ and license commercial bail-bond parlors on every avenue around the courthouse.\"",
+          "headline": "neon bail-bond parlors flourish outside @@NAME@@'s courts as steep cash bail stays intact",
+          "effects": {
+            "law_enforcement": 25,
+            "safety": 15,
+            "income_equality": -35,
+            "compassion": -30,
+            "economy": 15,
+            "corruption": 20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Progressive Sentencing Mathematician",
+          "quote": "\"Keep bail as collateral, just make it sting equally! Peg every suspect's bail strictly to ten percent of their verified net worth—ten @@CURRENCYPLURAL@@ for a dishwasher, ten million for a shipping magnate!\"",
+          "headline": "wealth-scaled bail ties pretrial deposits in @@NAME@@ strictly to each defendant's net worth",
+          "effects": {
+            "income_equality": 30,
+            "civil_rights": 15,
+            "safety": 15,
+            "government_size": 15,
+            "intelligence": 10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Inventor of Civic Telemetry Devices",
+          "quote": "\"Skip cash deposits and jail cells alike! Strap every released suspect with a tamper-proof ankle monitor that blares @@NAME@@'s national anthem through a megaphone if they step outside their postal code.\"",
+          "headline": "pretrial suspects in @@NAME@@ wear ankle monitors that blare brass fanfares if they stray off-route",
+          "effects": {
+            "crime": -20,
+            "safety": 20,
+            "civil_rights": -25,
+            "patriotism": 15,
+            "information_technology": 15,
+            "taxation": -10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_177",
+      "origin": "classic_nationstates",
+      "title": "Finders Keepers at the Precinct",
+      "category": "classic_ns_law",
+      "tags": ["classic-ns", "policing", "property-rights", "forfeiture"],
+      "summary": "Investigative reporters in @@NAME@@ caught rural sheriff's deputies confiscating envelopes of cash, vintage sports cars, and even a prize-winning @@ANIMAL@@ trailer from passing motorists who were never charged with a single offense. Worse still, receipts showed one county precinct blew its seized cash on a commercial frozen-margarita machine and leather recliners for the break room.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Counsel for the Property Liberty Foundation",
+          "quote": "\"Highway robbery in a shiny badge is still robbery! Outlaw civil asset forfeiture completely unless prosecutors win an actual felony conviction in court—and return every confiscated car and @@CURRENCY@@ immediately!\"",
+          "headline": "civil asset forfeiture without a felony conviction is outlawed nationwide in @@NAME@@",
+          "effects": {
+            "civil_rights": 45,
+            "corruption": -35,
+            "economy": 15,
+            "law_enforcement": -25,
+            "taxation": 10
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, President of the County Sheriffs' Syndicate",
+          "quote": "\"Smugglers haul suitcases of untaxed cash down our backroads every night! Let tactical precincts keep seizing suspect property on sight—it starves cartels and funds armored squad cars without raising taxes.\"",
+          "headline": "tactical police precincts across @@NAME@@ fund their armories by seizing motorists' suspect cash",
+          "enacts_policy": "militarized_police_force",
+          "effects": {
+            "law_enforcement": 40,
+            "corruption": 40,
+            "civil_rights": -45,
+            "taxation": -20,
+            "crime": -15,
+            "authoritarianism": 25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Auditor General of Public Revenues",
+          "quote": "\"Keep asset seizure for genuine contraband, just break the precinct piggybank! Route every seized @@CURRENCY@@ straight into @@NAME@@'s public library and school-lunch fund so sheriffs have zero incentive to shop on the highway.\"",
+          "headline": "seized contraband cash flows exclusively into @@NAME@@'s public schools instead of police lounges",
+          "effects": {
+            "corruption": -25,
+            "public_education": 25,
+            "civil_rights": 15,
+            "law_enforcement": -10,
+            "safety": 10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Ombudsman for Wronged Motorists",
+          "quote": "\"Hit overzealous agencies right in their pride and budget! Mandate triple damages plus a framed, handwritten apology from the sheriff whenever seized property turns out to belong to an innocent traveler.\"",
+          "headline": "sheriffs in @@NAME@@ owe triple damages and handwritten apologies for wrongful roadside seizures",
+          "effects": {
+            "civil_rights": 30,
+            "corruption": -25,
+            "law_enforcement": -15,
+            "compassion": 15,
+            "government_size": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_178",
+      "origin": "classic_nationstates",
+      "title": "Lens Caps Over the Badge",
+      "category": "classic_ns_law",
+      "tags": ["classic-ns", "policing", "transparency", "body-cameras"],
+      "summary": "Citizens across @@CAPITAL@@ are raising skeptical eyebrows after precinct body cameras suffered mysterious 'spontaneous battery failures' seconds before twelve consecutive controversial arrests. Watchdog groups demand uninterrupted public livestreams of every badge, while police unions complain that hostile spectators treat routine street stops like audition tapes.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Director of the Civic Sunshine Coalition",
+          "quote": "\"If a camera miraculously dies mid-arrest, the arrest shouldn't stand! Mandate tamper-proof, always-on bodycams uploaded instantly to an open public archive—any missing footage triggers automatic case dismissal.\"",
+          "headline": "always-on police body cameras stream to a public archive under @@NAME@@'s open-sunshine law",
+          "enacts_policy": "radical_sunshine_disclosure",
+          "effects": {
+            "civil_rights": 40,
+            "corruption": -35,
+            "political_freedom": 25,
+            "law_enforcement": -20,
+            "information_technology": 15,
+            "taxation": 15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chairman of the Fraternal Order of Officers",
+          "quote": "\"Armchair critics freeze-framing split-second street decisions wreck morale and tip off gang tactics! Classify precinct arrest footage under an ironclad Official Secrets Act so only internal commanders review it.\"",
+          "headline": "police body-camera recordings in @@NAME@@ are sealed under a strict Official Secrets Act",
+          "enacts_policy": "state_secrets_act",
+          "effects": {
+            "law_enforcement": 35,
+            "authoritarianism": 40,
+            "civil_rights": -45,
+            "corruption": 35,
+            "safety": 10
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Reformer for Neighborhood Peacekeeping",
+          "quote": "\"You wouldn't need spy cams on constables if they weren't busting heads in the first place! Disarm street patrols into friendly community constables armed only with mediation training and notebooks.\"",
+          "headline": "unarmed community constables replace camera-clad tactical patrols on @@NAME@@'s streets",
+          "enacts_policy": "community_unarmed_constables",
+          "effects": {
+            "civil_rights": 30,
+            "compassion": 30,
+            "pacifism": 25,
+            "law_enforcement": -35,
+            "crime": 15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Chair of the Independent Civilian Review Board",
+          "quote": "\"Balance privacy and accountability! Keep cameras rolling on every call, blur uninvolved bystanders' faces automatically, and hand raw footage solely to a citizen-led oversight panel when a complaint is filed.\"",
+          "headline": "an independent civilian oversight panel audits blurred police body-camera recordings in @@NAME@@",
+          "effects": {
+            "civil_rights": 25,
+            "corruption": -20,
+            "safety": 15,
+            "government_size": 15,
+            "law_enforcement": -5
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_179",
+      "origin": "classic_nationstates",
+      "title": "Porch-Light Commandos Check Passports",
+      "category": "classic_ns_law",
+      "tags": ["classic-ns", "militias", "suburbs", "neighborhood-watch"],
+      "summary": "Impatient with twenty-minute police response times, suburban homeowners' associations around @@CAPITAL@@ have escalated their neighborhood watches from yellow window stickers to sandbagged barricades, walkie-talkie callsigns, and demanding photo ID from pizza delivery drivers. Residents brag that mailbox vandalism has hit zero, though couriers are threatening a total boycott of gated avenues.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Self-Appointed Colonel of Oakridge Estates",
+          "quote": "\"Nobody protects a cul-de-sac like the folks paying its mortgage! Charter neighborhood watches as an official armed home guard and require every household to maintain a ready rifle.\"",
+          "headline": "armed suburban neighborhood militias operate as @@NAME@@'s official citizen home guard",
+          "enacts_policy": "compulsory_gun_ownership",
+          "effects": {
+            "weaponization": 45,
+            "crime": -20,
+            "safety": -25,
+            "inclusiveness": -35,
+            "civil_rights": -20,
+            "pizza_delivery": -25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Minister of Civil Harmony",
+          "quote": "\"Amateur checkpoints turn suburbs into paranoid micro-fortresses! Bulldoze the sandbags, outlaw private citizen patrols, and disarm civilian weapons nationwide so nobody gets hassled over pepperoni.\"",
+          "headline": "private suburban roadblocks are demolished as @@NAME@@ enforces strict civilian disarmament",
+          "enacts_policy": "total_disarmament",
+          "effects": {
+            "weaponization": -45,
+            "pacifism": 35,
+            "inclusiveness": 30,
+            "pizza_delivery": 25,
+            "safety": 20,
+            "civil_rights": -10
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Coordinator of Municipal Block Captains",
+          "quote": "\"Keep neighborly vigilance without the camouflage pants! Fold neighborhood watches into a network of unarmed community constables focused on broken streetlights, porch chats, and peaceful dispute mediation.\"",
+          "headline": "unarmed community constables and friendly block captains replace suburban sandbag checkpoints in @@NAME@@",
+          "enacts_policy": "community_unarmed_constables",
+          "effects": {
+            "compassion": 30,
+            "inclusiveness": 25,
+            "civil_rights": 20,
+            "law_enforcement": -25,
+            "safety": 15,
+            "pizza_delivery": 15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Municipal Tax Assessor",
+          "quote": "\"If wealthy suburbs want two-minute patrol response times, let them pay for real police! Outlaw amateur barricades and levy a special neighborhood security surtax to fund extra professional cruisers.\"",
+          "headline": "suburban homeowner associations pay a special security surtax for extra municipal police cruisers",
+          "effects": {
+            "law_enforcement": 25,
+            "taxation": 20,
+            "safety": 20,
+            "income_equality": 15,
+            "crime": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_180",
+      "origin": "classic_nationstates",
+      "title": "Back to the Town Pillory",
+      "category": "classic_ns_law",
+      "tags": ["classic-ns", "punishment", "shaming", "misdemeanors"],
+      "summary": "Fed up with overflowing jails and brazen public littering, a nostalgic mayor in @@NAME@@ bolted polished oak stocks beside the central fountain—offering rude jaywalkers and graffiti vandals a choice between thirty days in lockup or three mortifying hours wearing a cardboard confession sign. Tourists love the photo opportunity, while human-rights lawyers are howling that medieval humiliation has no place in @@FULLNAME@@.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Mayor of Old Towne Plaza",
+          "quote": "\"Nothing cures petty selfishness like facing your neighbors in oak stocks! Roll out town-square pillories nationwide for misdemeanors—and sell official baskets of overripe tomatoes to fund municipal flowerbeds!\"",
+          "headline": "wooden shaming stocks return to town squares across @@NAME@@ alongside state tomato stalls",
+          "effects": {
+            "crime": -25,
+            "compassion": -45,
+            "civil_rights": -40,
+            "agriculture": 15,
+            "culture": 15,
+            "taxation": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chair of the Human Dignity Commission",
+          "quote": "\"Public humiliation belongs in history museums, not court sentences! Ban shaming penalties outright and sentence petty vandals to restorative community service—cleaning up the very parks they trashed.\"",
+          "headline": "public-shaming stocks are banned in @@NAME@@ in favor of restorative community-service cleanups",
+          "enacts_policy": "rehabilitative_justice",
+          "effects": {
+            "compassion": 40,
+            "civil_rights": 35,
+            "environmental_beauty": 20,
+            "crime": -10,
+            "law_enforcement": -10
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Pragmatic Magistrate of Traffic Court",
+          "quote": "\"Make it strictly optional! If a litterbug would rather stand outside City Hall for three hours wearing a 'I Dropped My Wrapper' sandwich board than pay five hundred @@CURRENCYPLURAL@@, why stop them?\"",
+          "headline": "misdemeanants in @@NAME@@ may voluntarily wear apologetic sandwich boards instead of paying fines",
+          "effects": {
+            "civil_rights": 15,
+            "crime": -15,
+            "culture": 20,
+            "income_equality": 15,
+            "compassion": -10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Digital Outdoor Advertising Director",
+          "quote": "\"Oak stocks are hopelessly analog! Keep offenders off the sidewalks and flash their mugshots and petty offenses in glorious neon across downtown municipal billboards for a week.\"",
+          "headline": "downtown LED billboards broadcast petty offenders' mugshots across @@CAPITAL@@",
+          "effects": {
+            "crime": -20,
+            "civil_rights": -30,
+            "compassion": -30,
+            "information_technology": 15,
+            "authoritarianism": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_181",
+      "origin": "classic_nationstates",
+      "title": "Push-Ups for Truant Teens",
+      "category": "classic_ns_law",
+      "tags": ["classic-ns", "juvenile-justice", "youth", "boot-camps"],
+      "summary": "After a pack of thrill-seeking teenagers hotwired three municipal street-sweepers and staged a midnight demolition derby around @@CAPITAL@@'s central fountain, discipline hawks demanded replacing youth detention centers with dawn-to-dusk wilderness boot camps. Child psychologists counter that barking drill sergeants only turn rebellious kids into fitter, angrier repeat offenders.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Retired Sergeant Major of Youth Discipline",
+          "quote": "\"Idle hands steal street-sweepers! Send delinquent teens to muddy wilderness boot camps—better yet, institute a mandatory year of disciplined civic service for every eighteen-year-old in @@NAME@@!\"",
+          "headline": "compulsory youth civic service and dawn boot camps instill stern discipline across @@NAME@@",
+          "enacts_policy": "mandatory_civic_corps",
+          "effects": {
+            "crime": -25,
+            "patriotism": 30,
+            "health": 20,
+            "civil_rights": -35,
+            "government_size": 25,
+            "compassion": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chief Youth Psychiatrist",
+          "quote": "\"Yelling at troubled kids in mud pits never fixed a broken home! Replace juvenile lockups with open rehabilitative campuses offering trade apprenticeships, music rooms, and family counseling.\"",
+          "headline": "open mentorship campuses and music workshops replace youth detention lockups in @@NAME@@",
+          "enacts_policy": "open_nordic_prisons",
+          "effects": {
+            "compassion": 40,
+            "public_education": 25,
+            "crime": -20,
+            "culture": 15,
+            "taxation": 20,
+            "law_enforcement": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Municipal Fleet Repair Treasurer",
+          "quote": "\"Quit letting moms and dads shrug off juvenile chaos! Keep kids out of boot camps, but bill parents directly for every single @@CURRENCY@@ of broken street-sweeper axles and fountain stonework.\"",
+          "headline": "parents in @@NAME@@ are billed directly for every cent of their teenagers' vandalism",
+          "effects": {
+            "taxation": -15,
+            "crime": -15,
+            "average_income": -15,
+            "compassion": -15,
+            "law_enforcement": 15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Superintendent of Sanitation Garages",
+          "quote": "\"Since these teens love municipal vehicles so much, let them get acquainted with the grease pit! Sentence juvenile joyriders to spend their weekends scrubbing, waxing, and repairing city trucks for a full year.\"",
+          "headline": "juvenile joyriders spend every Saturday scrubbing and repairing @@CAPITAL@@'s sanitation fleet",
+          "effects": {
+            "public_transport": 15,
+            "crime": -15,
+            "compassion": 15,
+            "environmental_beauty": 10,
+            "taxation": -10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_182",
+      "origin": "classic_nationstates",
+      "title": "Gavel Drops After These Messages",
+      "category": "classic_ns_law",
+      "tags": ["classic-ns", "courts", "media", "television"],
+      "summary": "Television ratings smashed every record in @@NAME@@ when a cash-strapped courthouse in @@CAPITAL@@ sold live broadcast rights to a juicy inheritance-fraud trial—complete with dramatic violin stings, soda-brand banners behind the witness stand, and halftime commentary from retired prosecutors. Network bosses want cameras in every courtroom nationwide, while horrified jurists warn justice is morphing into a daytime soap opera.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chief Executive of PrimeTime Gavel Network",
+          "quote": "\"Sunlight is the best disinfectant—and advertisers pay top @@CURRENCYPLURAL@@ for it! Auction exclusive courtroom broadcast rights to competing commercial networks and watch justice-system taxes tumble!\"",
+          "headline": "commercial TV networks broadcast @@NAME@@'s criminal trials complete with sponsored witness stands",
+          "enacts_policy": "commercial_media_free_for_all",
+          "effects": {
+            "economy": 25,
+            "retail": 20,
+            "taxation": -20,
+            "civil_rights": -25,
+            "culture": -15,
+            "ignorance": 20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Director of the National Civic Broadcaster",
+          "quote": "\"Citizens have a right to watch their courts without beverage jingles interrupting cross-examination! Ban private TV crews and let an ad-free public broadcaster air sober, unedited trial feeds.\"",
+          "headline": "an ad-free public broadcaster airs sober, unedited courtroom hearings across @@NAME@@",
+          "enacts_policy": "state_public_broadcaster",
+          "effects": {
+            "political_freedom": 25,
+            "intelligence": 15,
+            "culture": 15,
+            "taxation": 15,
+            "corruption": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Senior Presiding Judge of @@CAPITAL@@",
+          "quote": "\"The second a red camera light blinks on, lawyers start mugging for book deals and witnesses freeze in terror! Ban all cameras and microphones from @@NAME@@'s courtrooms permanently—stick to charcoal sketch artists!\"",
+          "headline": "cameras are barred from @@NAME@@'s courtrooms, reviving the noble craft of courthouse sketching",
+          "effects": {
+            "civil_rights": 20,
+            "safety": 15,
+            "culture": 15,
+            "law_enforcement": 10,
+            "political_freedom": -10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Secretary of the Actors' and Jurors' Guild",
+          "quote": "\"If television moguls are going to turn jury duty into primetime entertainment, at least cut the cast in! Allow courtroom broadcasts only if networks pay every juror full syndication residuals in @@CURRENCYPLURAL@@.\"",
+          "headline": "televised jurors in @@NAME@@ collect lucrative syndication residuals from network reruns",
+          "effects": {
+            "average_income": 20,
+            "culture": 15,
+            "political_freedom": 15,
+            "economy": 10,
+            "corruption": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_183",
+      "origin": "classic_nationstates",
+      "title": "Sign Here and Skip Trial",
+      "category": "classic_ns_law",
+      "tags": ["classic-ns", "courts", "plea-bargains", "due-process"],
+      "summary": "A startling parliamentary inquiry revealed that ninety-seven percent of criminal cases in @@NAME@@ never see a courtroom anymore. Overwhelmed prosecutors routinely stack absurd forty-year charges on minor defendants until terrified citizens—some plainly innocent—sign quick guilty pleas on a clipboard in the courthouse hallway just to avoid gambling on trial.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chief Public Defender of @@CAPITAL@@",
+          "quote": "\"Plea-bargain factories extort confessions from the poor! Outlaw coercive plea deals completely, hire twice as many public defenders, and guarantee every accused @@DEMONYM@@ a real trial before twelve citizens.\"",
+          "headline": "coercive hallway plea bargains are outlawed as @@NAME@@ guarantees citizen jury trials for all",
+          "enacts_policy": "citizen_jury_trials",
+          "effects": {
+            "civil_rights": 45,
+            "political_freedom": 25,
+            "taxation": 30,
+            "government_size": 25,
+            "law_enforcement": -20,
+            "corruption": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chair of Judicial Efficiency",
+          "quote": "\"Full jury trials for every fender-bender will gridlock justice until the next century! Replace sloppy hallway pleas with brisk, professional three-magistrate sentencing tribunals that deliver verdicts in forty-eight hours.\"",
+          "headline": "brisk professional magistrate tribunals replace hallway plea-bargain factories in @@NAME@@",
+          "enacts_policy": "technocratic_bench_tribunals",
+          "effects": {
+            "law_enforcement": 30,
+            "authoritarianism": 25,
+            "government_size": 15,
+            "civil_rights": -25,
+            "political_freedom": -25,
+            "crime": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, District Attorney of @@CAPITAL@@",
+          "quote": "\"Don't touch the assembly line! Without fast plea deals, our dockets would collapse overnight and violent felons would walk free on speedy-trial technicalities. Keep the clipboards moving!\"",
+          "headline": "overworked prosecutors keep hallway plea-bargain clipboards humming across @@NAME@@",
+          "effects": {
+            "law_enforcement": 20,
+            "taxation": -15,
+            "civil_rights": -35,
+            "compassion": -25,
+            "corruption": 20,
+            "crime": -10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Legal Reform Scholar",
+          "quote": "\"Keep voluntary plea deals for genuinely open-and-shut cases, just outlaw prosecutorial bluffing! Cap the 'trial penalty' so losing in court can never carry more than twenty percent extra time over a plea offer.\"",
+          "headline": "@@NAME@@ caps prosecutorial trial penalties to curb coerced hallway guilty pleas",
+          "effects": {
+            "civil_rights": 30,
+            "intelligence": 15,
+            "corruption": -20,
+            "law_enforcement": -10,
+            "taxation": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_184",
+      "origin": "classic_nationstates",
+      "title": "Smokejumpers in Orange Jumpsuits",
+      "category": "classic_ns_law",
+      "tags": ["classic-ns", "prisons", "labor", "firefighting"],
+      "summary": "Every parched summer across @@NAME@@, brave brigades of prison inmates hike into raging forest fires armed with axes and hoses for a paltry two @@CURRENCYPLURAL@@ a day. Yet the moment these seasoned smokejumpers finish their sentences, municipal fire departments reject their applications outright because of their criminal records—sparking furious debate over prison labor and second chances.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, President of the Firefighters' Solidarity Union",
+          "quote": "\"Anyone brave enough to stare down a wall of flames deserves real pay and a real career! Guarantee inmate firefighters a full statutory living wage and expunge nonviolent records so they can join city firehouses upon release.\"",
+          "headline": "inmate wildfire crews in @@NAME@@ earn full living wages and guaranteed municipal firehouse pathways",
+          "enacts_policy": "high_living_wage",
+          "effects": {
+            "compassion": 40,
+            "income_equality": 30,
+            "average_income": 20,
+            "environmental_beauty": 20,
+            "taxation": 20,
+            "crime": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Operations Chief of Corrections-for-Hire Inc.",
+          "quote": "\"Why stop at forest fires? Turn over correctional labor to private for-profit prison operators and lease low-wage inmate crews out for highway paving, call centers, and @@MAJORINDUSTRY@@ packaging!\"",
+          "headline": "private prison firms lease low-wage inmate crews across @@NAME@@'s highways and wildfire lines",
+          "enacts_policy": "private_for_profit_prisons",
+          "effects": {
+            "economy": 30,
+            "manufacturing": 20,
+            "taxation": -25,
+            "compassion": -45,
+            "civil_rights": -35,
+            "income_equality": -35
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Minister of Forestry and Labor Standards",
+          "quote": "\"Convicts shouldn't be risking their lungs as cheap emergency labor at all! Abolish prison firefighting camps completely and fund a full-time professional civilian wildfire corps instead.\"",
+          "headline": "@@NAME@@ ends inmate firefighting camps and hires a salaried professional forestry corps",
+          "effects": {
+            "safety": 25,
+            "compassion": 25,
+            "environmental_beauty": 20,
+            "taxation": 25,
+            "government_size": 20,
+            "average_income": 15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Warden of Timberline Correctional Camp",
+          "quote": "\"Pay inmates modest stipends, but reward genuine heroism with freedom! Shave two full weeks off a convict's sentence for every wildfire contained and hand them a certified forestry diploma on parole day.\"",
+          "headline": "inmate smokejumpers earn swift sentence reductions and forestry diplomas across @@NAME@@",
+          "effects": {
+            "compassion": 25,
+            "environmental_beauty": 20,
+            "crime": -15,
+            "public_education": 15,
+            "taxation": -10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_185",
+      "origin": "classic_nationstates",
+      "title": "Nice Shop You've Got Here",
+      "category": "classic_ns_law",
+      "tags": ["classic-ns", "organized-crime", "racketeering", "policing"],
+      "summary": "Bakeries and bookshops along @@CAPITAL@@'s bustling dockfront have quietly been handing ten percent of their weekly tills to 'The Velvet @@ANIMAL@@ Benevolent Society'—a pinstriped syndicate selling suspiciously mandatory 'window-breakage insurance.' Embarrassingly for the Interior Ministry, merchants admit muggings have vanished on syndicate-patrolled blocks, leaving @@LEADER@@ with an awkward criminal headache.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Commander of the Anti-Racketeering Task Force",
+          "quote": "\"No mob boss collects taxes in @@FULLNAME@@! Flood the dockfront with armored tactical SWAT units, freeze every syndicate bank account, and haul the pinstriped extortionists away in leg irons!\"",
+          "headline": "armored tactical raids smash dockfront protection rackets across @@CAPITAL@@",
+          "enacts_policy": "militarized_police_force",
+          "effects": {
+            "law_enforcement": 45,
+            "crime": -30,
+            "black_market": -30,
+            "safety": 15,
+            "civil_rights": -30,
+            "authoritarianism": 25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chair of the Vice Revenue Commission",
+          "quote": "\"Protection rackets thrive because prohibition funds the mob! Legalize and openly tax casinos, backroom poker parlors, and wagers across @@NAME@@—nothing starves gangsters faster than licensed corporate competition.\"",
+          "headline": "legalized, taxed casinos undercut organized-crime syndicates along @@NAME@@'s waterfront",
+          "enacts_policy": "legalized_gambling",
+          "effects": {
+            "gambling": 45,
+            "black_market": -30,
+            "economy": 25,
+            "crime": -15,
+            "religiousness": -20,
+            "taxation": -10
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Cynical Municipal Liaison",
+          "quote": "\"Look at the dockfront mugging statistics—zero! Sign a quiet backroom understanding letting the Velvet @@ANIMAL@@ keep order along the wharves so long as they pay business taxes and stop smashing bakery glass.\"",
+          "headline": "a quiet backroom truce lets waterfront crime bosses police @@CAPITAL@@'s docks in exchange for peace",
+          "effects": {
+            "corruption": 50,
+            "black_market": 35,
+            "safety": 20,
+            "law_enforcement": -30,
+            "retail": 15,
+            "crime": 15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Small-Business Neighborhood Organizer",
+          "quote": "\"Tank raids scare off customers as fast as mobsters do! Pair anonymous extortion hotlines and glass-replacement grants with unarmed community constables who know every merchant by first name.\"",
+          "headline": "community constables and merchant security grants squeeze protection rackets off @@CAPITAL@@'s docks",
+          "enacts_policy": "community_unarmed_constables",
+          "effects": {
+            "retail": 25,
+            "compassion": 25,
+            "civil_rights": 20,
+            "crime": -15,
+            "law_enforcement": -20,
+            "taxation": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_186",
+      "origin": "classic_nationstates",
+      "title": "Espresso Tunnels Under the Border",
+      "category": "classic_ns_law",
+      "tags": ["classic-ns", "smuggling", "borders", "contraband"],
+      "summary": "Border inspectors patrolling @@NAME@@'s frontier stumbled upon a subterranean masterpiece: a climate-controlled, narrow-gauge smuggling rail tunnel complete with tiled ceilings, espresso carts, and bulk crates of untaxed cheese, outlawed stimulants, and bootleg @@MAJORINDUSTRY@@ parts. Customs chiefs are mortified—not least because the smugglers' trains run markedly more punctually than the national subway.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, General of Border Fortifications",
+          "quote": "\"Our frontier looks like Swiss cheese! Pour ten thousand tons of concrete into every tunnel, plant deep seismic sensors, and seal @@NAME@@ behind impenetrable biometric fortress checkpoints!\"",
+          "headline": "seismic sensors and fortress border walls seal @@NAME@@'s frontier against underground smugglers",
+          "enacts_policy": "fortress_immigration",
+          "effects": {
+            "law_enforcement": 35,
+            "patriotism": 25,
+            "black_market": -30,
+            "taxation": 25,
+            "inclusiveness": -35,
+            "economy": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Free-Movement Trade Economist",
+          "quote": "\"Nobody digs a million-@@CURRENCY@@ subway just to smuggle cheddar unless your border rules are absurd! Open @@NAME@@'s borders and slash entry friction so merchants use the front road in broad daylight.\"",
+          "headline": "open borders make @@NAME@@'s lavish underground smuggling tunnels obsolete overnight",
+          "enacts_policy": "open_borders",
+          "effects": {
+            "economy": 35,
+            "inclusiveness": 35,
+            "black_market": -35,
+            "cheese_exports": 20,
+            "patriotism": -25,
+            "law_enforcement": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Narcotics Interdiction Czar",
+          "quote": "\"It's those illicit stimulants bankrolling the whole subterranean railroad! Declare a zero-tolerance war on intoxicants nationwide and raid every warehouse, cellar, and suspicious espresso bar in @@REGION@@!\"",
+          "headline": "zero-tolerance narcotics squads raid subterranean smugglers and warehouses across @@NAME@@",
+          "enacts_policy": "zero_tolerance_drug_war",
+          "effects": {
+            "law_enforcement": 40,
+            "recreational_drug_use": -45,
+            "civil_rights": -35,
+            "crime": 15,
+            "black_market": 20,
+            "authoritarianism": 30
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Minister of Commuter Rail",
+          "quote": "\"Honestly, have you seen the tiling job down there? Confiscate the tunnel, slap official customs turnstiles at both ends, and run it as @@NAME@@'s sleekest cross-border commuter express—espresso cart included!\"",
+          "headline": "@@NAME@@ nationalizes a confiscated smuggling tunnel into a punctual cross-border commuter subway",
+          "effects": {
+            "public_transport": 35,
+            "economy": 20,
+            "beverage_sales": 15,
+            "black_market": -15,
+            "taxation": -10,
+            "culture": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_187",
+      "origin": "classic_nationstates",
+      "title": "Your Grandson Needs Wire Transfers",
+      "category": "classic_ns_law",
+      "tags": ["classic-ns", "cybercrime", "fraud", "surveillance"],
+      "summary": "A gleaming mirrored office park on the edge of @@CAPITAL@@ turned out to house four hundred headset-wearing 'Grandparent Emergency Support' agents bilking gullible retirees across @@REGION@@ out of millions of @@CURRENCYPLURAL@@ in gift cards and urgent wire transfers. Angry neighboring ambassadors are demanding immediate raids, though a few shameless local landlords note the scammers always pay their rent on time.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chief of Signals Intelligence",
+          "quote": "\"Scammers hide behind encrypted voice apps and burner trunks! Authorize blanket real-time wiretapping across every phone exchange and fiber hub in @@NAME@@ so fraudsters can't dial a single digit unseen.\"",
+          "headline": "state wiretaps monitor every phone line and packet stream in @@NAME@@ to hunt scam call centers",
+          "enacts_policy": "big_brother_surveillance",
+          "effects": {
+            "law_enforcement": 40,
+            "crime": -30,
+            "safety": 20,
+            "civil_rights": -50,
+            "authoritarianism": 40,
+            "information_technology": -10
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Digital Privacy Advocate and Cyber-Prosecutor",
+          "quote": "\"Don't shred every citizen's privacy to catch crooks sitting in a rented glass office! Safeguard constitutional encryption while shutting down scam compounds with targeted warrants and mandatory bank-fraud refunds.\"",
+          "headline": "targeted cyber-fraud prosecutions and bank-refund mandates shut down @@NAME@@'s scam hubs without mass wiretaps",
+          "enacts_policy": "constitutional_privacy",
+          "effects": {
+            "civil_rights": 40,
+            "crime": -25,
+            "information_technology": 25,
+            "compassion": 20,
+            "safety": 15,
+            "economy": -10
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Shameless Commercial Leasing Lobbyist",
+          "quote": "\"Let's be realistic—they're bringing foreign @@CURRENCYPLURAL@@ straight into @@CAPITAL@@'s economy! Ban them from calling @@DEMONYM@@ retirees, collect a hefty corporate licensing fee, and turn a blind eye to outbound calls.\"",
+          "headline": "@@NAME@@ quietly taxes outbound scam call centers so long as domestic retirees remain off-limits",
+          "effects": {
+            "economy": 25,
+            "corruption": 45,
+            "black_market": 30,
+            "crime": 25,
+            "compassion": -35,
+            "foreign_aid": -25
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Director of Mischievous Counter-Measures",
+          "quote": "\"Hit them where it hurts—their hourly productivity! Deploy a fleet of state-funded automated robocall bots programmed to keep scam operators on hold for twelve hours a day reciting @@NAME@@'s unabridged tax code.\"",
+          "headline": "state robocall bots tie up scam call centers for hours by reciting @@NAME@@'s tax statutes",
+          "effects": {
+            "information_technology": 25,
+            "crime": -20,
+            "culture": 20,
+            "intelligence": 15,
+            "government_size": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_188",
+      "origin": "classic_nationstates",
+      "title": "Light Fingers at the Monument",
+      "category": "classic_ns_law",
+      "tags": ["classic-ns", "theft", "tourism", "policing"],
+      "summary": "Tour buses unloading wide-eyed visitors beside @@CAPITAL@@'s colossal bronze @@ANIMAL@@ statue have become an all-you-can-lift buffet for choreographed pickpocket rings. Last Tuesday alone, sightseers lost forty wallets, twelve wristwatches, and—in a feat that baffled even veteran detectives—a tightly belted trench coat, threatening to ruin @@NAME@@'s hospitality reputation across @@REGION@@.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Superintendent of Monument Security",
+          "quote": "\"Tourists shouldn't need padlocks on their trousers! Flood the plaza with heavy tactical patrols, authorize random stop-and-frisk bag searches, and slap convicted pickpockets with five-year mandatory sentences.\"",
+          "headline": "heavy tactical patrols and stop-and-frisk sweeps guard @@CAPITAL@@'s tourist monuments",
+          "enacts_policy": "militarized_police_force",
+          "effects": {
+            "law_enforcement": 40,
+            "crime": -30,
+            "safety": 20,
+            "civil_rights": -40,
+            "inclusiveness": -25,
+            "retail": 15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Minister of Restorative Arts",
+          "quote": "\"If someone can slip a belted trench coat off a moving tourist, that's misdirected theatrical genius! Offer full amnesty and stage-magic apprenticeships to reformed pickpockets who work as undercover plaza spotters.\"",
+          "headline": "reformed pickpockets perform sleight-of-hand magic and spot thieves around @@CAPITAL@@'s monuments",
+          "enacts_policy": "rehabilitative_justice",
+          "effects": {
+            "compassion": 35,
+            "culture": 30,
+            "crime": -20,
+            "civil_rights": 15,
+            "law_enforcement": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Executive at TapPay FinTech",
+          "quote": "\"Nothing to pick if nobody carries cash! Convert the entire tourist district into a strictly cashless, biometric-tap zone so paper wallets become as obsolete as floppy disks.\"",
+          "headline": "the monument district of @@CAPITAL@@ goes strictly cashless to leave pickpockets empty-handed",
+          "effects": {
+            "information_technology": 25,
+            "crime": -20,
+            "retail": 20,
+            "civil_rights": -20,
+            "income_equality": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Souvenir Marketing Director",
+          "quote": "\"Turn a civic embarrassment into a booming souvenir line! Post towering cartoon warnings around the plaza and hand every disembarking tourist a steel-chained fanny pack embossed with @@LEADER@@'s smiling face.\"",
+          "headline": "tourists in @@CAPITAL@@ sport complimentary steel-chained fanny packs bearing @@LEADER@@'s portrait",
+          "effects": {
+            "retail": 20,
+            "patriotism": 20,
+            "culture": 15,
+            "crime": -15,
+            "safety": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_189",
+      "origin": "classic_nationstates",
+      "title": "Parole Decided by Spreadsheet",
+      "category": "classic_ns_law",
+      "tags": ["classic-ns", "parole", "algorithms", "courts"],
+      "summary": "Hoping to clear a mountain of overdue parole hearings, the Corrections Ministry purchased a proprietary risk-scoring formula from a slick consulting vendor. Whistleblowers just leaked the source criteria—revealing that the spreadsheet routinely denies inmates early release based on their childhood postal code, their father's parking tickets, and whether an uncle owns a loud motorcycle.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Civil Rights Data Auditor",
+          "quote": "\"Secret vendor formulas just launder old prejudices through shiny decimal points! Scrap proprietary risk algorithms completely and require transparent, open-source audits plus human appeals for every parole decision.\"",
+          "headline": "@@NAME@@ bans secret parole algorithms in favor of open-source audits and human hearings",
+          "effects": {
+            "civil_rights": 35,
+            "compassion": 25,
+            "intelligence": 20,
+            "corruption": -25,
+            "taxation": 15,
+            "epistemic_calibration": 20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Dean of the Judicial Statistics College",
+          "quote": "\"Both biased spreadsheets and gullible parole boards fail the public! Abolish lay hearing panels and put parole and criminal rulings squarely under professional magistrate tribunals trained in rigorous statistical law.\"",
+          "headline": "professional magistrate tribunals oversee parole and verdicts across @@NAME@@ using strict statistical rubrics",
+          "enacts_policy": "technocratic_bench_tribunals",
+          "effects": {
+            "intelligence": 25,
+            "law_enforcement": 25,
+            "authoritarianism": 25,
+            "political_freedom": -25,
+            "civil_rights": -20,
+            "safety": 15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Vice President of LockScore Analytics",
+          "quote": "\"The spreadsheet isn't prejudiced—it's ruthlessly prudent! Expand predictive incarceration scoring across every privately managed penitentiary in @@NAME@@; if the index blinks red, keep the cell bolted!\"",
+          "headline": "predictive risk spreadsheets keep cells filled across @@NAME@@'s privately operated prisons",
+          "enacts_policy": "private_for_profit_prisons",
+          "effects": {
+            "law_enforcement": 30,
+            "safety": 15,
+            "civil_rights": -45,
+            "compassion": -40,
+            "corruption": 30,
+            "inclusiveness": -30
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Restorative Community Advocate",
+          "quote": "\"Throw out algorithms and distant bureaucrats alike! Let a panel of prison counselors, former employers, and local neighbors interview each inmate face-to-face before deciding who's ready to come home.\"",
+          "headline": "face-to-face neighborhood panels and counselors decide prisoner parole across @@NAME@@",
+          "effects": {
+            "compassion": 35,
+            "inclusiveness": 25,
+            "civil_rights": 20,
+            "law_enforcement": -15,
+            "government_size": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_190",
+      "origin": "classic_nationstates",
+      "title": "Speed Traps Behind the Hedge",
+      "category": "classic_ns_law",
+      "tags": ["classic-ns", "traffic", "policing", "revenue"],
+      "summary": "Commuters driving through a sleepy hamlet outside @@CAPITAL@@ were stunned to find the highway speed limit plunging abruptly from 100 to 25 km/h behind a suspiciously well-pruned privet hedge. An audit confirmed three hidden radar cameras now generate eighty-two percent of the village's municipal budget—plus a shiny gilded statue of its town councilor.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Director of Zero-Collision Enforcement",
+          "quote": "\"Complaining motorists should try using the brake pedal! Expand laser-guided speed cameras nationwide with strict 30 km/h urban caps and instant automated bank-account fine deductions.\"",
+          "headline": "laser speed cameras enforce crawl-pace limits with instant bank deductions across @@NAME@@",
+          "enacts_policy": "strict_automated_speed_traps",
+          "effects": {
+            "safety": 40,
+            "law_enforcement": 35,
+            "health": 15,
+            "civil_rights": -30,
+            "automobile_manufacturing": -25,
+            "taxation": 20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, President of the Open-Throttle Motorists' Club",
+          "quote": "\"Speed traps are highway extortion dressed up in neon vests! Rip out every roadside radar box and abolish highway speed limits across @@NAME@@ so commuters can finally use fifth gear!\"",
+          "headline": "speed cameras are torn down as @@NAME@@ opens unlimited-speed autobahns nationwide",
+          "enacts_policy": "unlimited_autobahn_highways",
+          "effects": {
+            "automobile_manufacturing": 40,
+            "civil_rights": 25,
+            "economy": 15,
+            "safety": -40,
+            "health": -20,
+            "eco_friendliness": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Inspector General of Municipal Finance",
+          "quote": "\"Keep sensible speed limits, just remove the gravy train! Forbid towns from pocketing their own ticket money—route every traffic fine directly into national pothole-repair and driver-education grants.\"",
+          "headline": "towns in @@NAME@@ can no longer keep traffic-ticket cash, ending sneaky hedge-trap budgets",
+          "effects": {
+            "corruption": -30,
+            "safety": 20,
+            "public_transport": 15,
+            "civil_rights": 15,
+            "taxation": -10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Whimsical Signage Commissioner",
+          "quote": "\"If speed traps are truly about safety instead of sneaky revenue, make them impossible to miss! Require every radar box to be painted fluorescent orange with a giant flashing clown arrow half a kilometer ahead.\"",
+          "headline": "neon-orange clown signs announce every roadside speed camera half a kilometer early in @@NAME@@",
+          "effects": {
+            "safety": 20,
+            "culture": 20,
+            "civil_rights": 15,
+            "corruption": -15,
+            "environmental_beauty": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_191",
+      "origin": "classic_nationstates",
+      "title": "Five-Finger Flash Mobs Hit Malls",
+      "category": "classic_ns_law",
+      "tags": ["classic-ns", "shoplifting", "retail", "policing"],
+      "summary": "Organized waves of masked teenagers have been sprinting into @@CAPITAL@@'s flagship department stores, sweeping luxury perfume and @@MAJORINDUSTRY@@ gadgets into duffel bags in ninety seconds flat, and vanishing before clerks finish unlocking the toothpaste cabinets. Furious shopkeepers are locking even socks behind thick plexiglass while demanding Parliament restore order to Main Street.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chair of the Retailers' Defense Federation",
+          "quote": "\"Soft misdemeanor limits turned our shopping centers into free buffets! Drop felony theft thresholds to fifty @@CURRENCYPLURAL@@ and station heavily armed tactical rapid-response units right inside major malls!\"",
+          "headline": "heavily armed tactical police units patrol shopping malls across @@NAME@@ under stern felony-theft laws",
+          "enacts_policy": "militarized_police_force",
+          "effects": {
+            "law_enforcement": 40,
+            "retail": 25,
+            "crime": -25,
+            "civil_rights": -35,
+            "compassion": -25,
+            "authoritarianism": 25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Director of Youth Opportunity Programs",
+          "quote": "\"Arresting bored kids over stolen sneakers just fills cells without fixing empty neighborhoods! Fund paid teen summer jobs, after-school clubs, and unarmed community constables walking shopping strips.\"",
+          "headline": "youth job programs and unarmed community constables curb mall flash-mob thefts in @@NAME@@",
+          "enacts_policy": "community_unarmed_constables",
+          "effects": {
+            "compassion": 35,
+            "welfare": 25,
+            "crime": -15,
+            "taxation": 20,
+            "law_enforcement": -25,
+            "inclusiveness": 20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Chief Architect of Biometric Retail Gates",
+          "quote": "\"Keep thieves from even crossing the threshold! Authorize department stores to link facial-recognition entry turnstiles straight into the national police watchlist—flagged shoplifters stay locked outside.\"",
+          "headline": "facial-recognition turnstiles linked to state watchlists guard department store doors in @@NAME@@",
+          "enacts_policy": "big_brother_surveillance",
+          "effects": {
+            "crime": -30,
+            "retail": 25,
+            "information_technology": 20,
+            "civil_rights": -45,
+            "authoritarianism": 35
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Laissez-Faire Consumer Columnist",
+          "quote": "\"Megachains cut floor staff to the bone and now want taxpayers to play mall cop! Keep misdemeanor laws sensible and let retail conglomerates eat shrinkage through private insurance—or hire actual cashiers again.\"",
+          "headline": "retail chains in @@NAME@@ hire extra floor clerks instead of relying on police sweeps for shoplifting",
+          "effects": {
+            "average_income": 15,
+            "civil_rights": 15,
+            "business_subsidization": -20,
+            "retail": -15,
+            "crime": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_192",
+      "origin": "classic_nationstates",
+      "title": "The Safe House Makes Headlines",
+      "category": "classic_ns_law",
+      "tags": ["classic-ns", "witness-protection", "press-freedom", "secrets"],
+      "summary": "Panic gripped @@NAME@@'s Witness Protection Bureau this morning when @@CAPITAL@@'s loudest gossip tabloid ran a glossy front-page spread exposing the suburban bungalow, false mustache, and bowling-league pseudonym of the star informant testifying against a notorious smuggling syndicate. Prosecutors are frantically packing moving vans while screaming for the editor's head.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Director of National Prosecution",
+          "quote": "\"Printing an informant's address is practically hiring the hitman! Enact an ironclad Official Secrets Act authorizing immediate newsroom raids and twenty-year prison terms for anyone who publishes classified justice files.\"",
+          "headline": "an ironclad Official Secrets Act empowers newsroom raids and steep prison terms for leakers in @@NAME@@",
+          "enacts_policy": "state_secrets_act",
+          "effects": {
+            "law_enforcement": 35,
+            "safety": 20,
+            "authoritarianism": 45,
+            "civil_rights": -50,
+            "book_publishing": -25,
+            "political_freedom": -30
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, President of the Free Journalists' Association",
+          "quote": "\"Don't shred the press because your own ministry can't guard a filing cabinet! Enshrine an absolute Free Press Shield—and prosecute the careless government clerk who sold the informant's bowling schedule instead.\"",
+          "headline": "@@NAME@@ upholds absolute press freedom while tightening internal locks on witness-protection clerks",
+          "enacts_policy": "free_press_shield",
+          "effects": {
+            "civil_rights": 40,
+            "political_freedom": 30,
+            "book_publishing": 20,
+            "corruption": -20,
+            "safety": -15,
+            "law_enforcement": -10
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Chief of Encrypted Court Technology",
+          "quote": "\"Suburban safe houses and glue-on mustaches are relics of the seventies! Let endangered witnesses relocate quietly abroad and testify via voice-scrambled, holographic courtroom feeds with zero paper trail.\"",
+          "headline": "endangered witnesses testify via voice-scrambled remote feeds across @@NAME@@'s courts",
+          "effects": {
+            "safety": 25,
+            "information_technology": 25,
+            "crime": -15,
+            "civil_rights": -10,
+            "taxation": -10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Deputy Chief of Counter-Gossip Disinformation",
+          "quote": "\"Fight tabloid leaks with weaponized noise! Feed gossip columnists ten thousand fake safe-house sightings—complete with bogus bowling-league rosters—every single week until mob hitmen drown in dead ends.\"",
+          "headline": "thousands of decoy safe-house rumors flood @@CAPITAL@@'s tabloids to baffle smuggling cartels",
+          "effects": {
+            "safety": 15,
+            "culture": 15,
+            "ignorance": 20,
+            "crime": -15,
+            "government_size": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_193",
+      "origin": "classic_nationstates",
+      "title": "Campaign Billboards on the Bench",
+      "category": "classic_ns_law",
+      "tags": ["classic-ns", "judiciary", "elections", "corruption"],
+      "summary": "Highway billboards across @@NAME@@ now feature stern-faced judicial candidates brandishing oversized wooden gavels, boasting about record prison-sentence tallies, and promising 'zero mercy by Tuesday.' Watchdog groups noticed many judges' slickest ads are bankrolled by the very trial lawyers and @@MAJORINDUSTRY@@ conglomerates arguing cases in their courtrooms the following morning.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chancellor of the Independent Bar",
+          "quote": "\"Judges shouldn't be passing donation hats to the litigants standing before them! Abolish judicial elections completely and appoint impartial career magistrates through a nonpartisan professional tribunal.\"",
+          "headline": "judicial elections are abolished in @@NAME@@ in favor of nonpartisan professional magistrate panels",
+          "enacts_policy": "technocratic_bench_tribunals",
+          "effects": {
+            "corruption": -40,
+            "intelligence": 20,
+            "authoritarianism": 20,
+            "political_freedom": -25,
+            "civil_rights": 15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chair of Clean-Ballot Democracy",
+          "quote": "\"Keep judges accountable to ordinary @@DEMONYMPLURAL@@—just kick corporate checkbooks out of the courthouse! Fund judicial elections exclusively through modest public vouchers and outlaw donations from attorneys or firms.\"",
+          "headline": "publicly funded judicial campaigns bar lawyer and corporate donations across @@NAME@@",
+          "effects": {
+            "political_freedom": 30,
+            "corruption": -35,
+            "civil_rights": 20,
+            "taxation": 15,
+            "income_equality": 15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Campaign Manager for 'Hang-'Em-High' Judges",
+          "quote": "\"Voters deserve to know who'll lock up crooks and who'll hand out hugs! Protect unrestricted judicial campaigning and fundraising—a robust billboard war keeps soft-hearted benches on their toes!\"",
+          "headline": "gavel-waving judicial campaign billboards and corporate court donors dominate @@NAME@@'s highways",
+          "effects": {
+            "corruption": 40,
+            "law_enforcement": 25,
+            "political_freedom": 15,
+            "civil_rights": -25,
+            "compassion": -20,
+            "retail": 10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Philosopher of Sortition Governance",
+          "quote": "\"Nobody seeking power over gavel and jail should ever be trusted with it! Pick trial judges strictly by random lottery from retired law professors for a single non-renewable term—zero campaigns, zero favors.\"",
+          "headline": "retired law professors are chosen by lottery for single-term judicial service across @@NAME@@",
+          "effects": {
+            "corruption": -35,
+            "intelligence": 25,
+            "public_education": 15,
+            "political_freedom": 10,
+            "law_enforcement": -10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_194",
+      "origin": "classic_nationstates",
+      "title": "Iron Spikes on Park Benches",
+      "category": "classic_ns_law",
+      "tags": ["classic-ns", "hostile-architecture", "homelessness", "urban-law"],
+      "summary": "Shopkeepers along @@CAPITAL@@'s marble promenade have welded steel pyramids onto stone steps, divided park benches with iron bars every forty centimeters, and mounted high-pitched mosquito buzzers outside doorways to drive away unhoused drifters and loitering teens. Outraged citizens complain that nobody—not even exhausted grandmothers carrying groceries—can find a comfortable spot to sit anymore.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Minister of Shelter and Civic Dignity",
+          "quote": "\"Steel spikes don't solve homelessness—they just torture tired legs! Outlaw hostile architecture immediately and guarantee abundant public social housing and warm drop-in centers across @@NAME@@.\"",
+          "headline": "anti-loitering bench spikes are outlawed as @@NAME@@ builds universal public social housing",
+          "enacts_policy": "social_housing_guarantee",
+          "effects": {
+            "compassion": 45,
+            "welfare": 40,
+            "inclusiveness": 30,
+            "taxation": 30,
+            "environmental_beauty": 15,
+            "economy": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, President of the Downtown Promenade Merchants",
+          "quote": "\"Shoppers step over sleeping bags and take their @@CURRENCYPLURAL@@ to the suburbs! Legalize anti-loitering hardware and enforce strict nightly plaza-clearing ordinances so sidewalks stay spotless for commerce.\"",
+          "headline": "spiked benches and nightly anti-loitering sweeps keep @@CAPITAL@@'s shopping plazas spotless",
+          "effects": {
+            "retail": 30,
+            "law_enforcement": 25,
+            "safety": 15,
+            "compassion": -45,
+            "inclusiveness": -35,
+            "civil_rights": -25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Progressive Urban Tax Planner",
+          "quote": "\"Let landlords weld all the iron pyramids they like—just slap them with a steep 'spite-architecture tax' per square meter and funnel every coin into plush, heated public pavilions across the street!\"",
+          "headline": "a steep spite-architecture tax on spiked sidewalks funds plush heated public benches in @@NAME@@",
+          "effects": {
+            "compassion": 25,
+            "taxation": 15,
+            "environmental_beauty": 20,
+            "income_equality": 20,
+            "retail": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Director of Acoustic Aesthetics",
+          "quote": "\"Rip out the ugly metal spikes and piercing buzzers—pipe booming nineteenth-century grand opera over plaza speakers instead! Teenagers scatter in thirty seconds flat, and cultured tourists applaud!\"",
+          "headline": "booming classical opera replaces iron bench spikes on @@CAPITAL@@'s commercial boulevards",
+          "effects": {
+            "culture": 30,
+            "retail": 15,
+            "environmental_beauty": 15,
+            "compassion": 10,
+            "inclusiveness": -10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_195",
+      "origin": "classic_nationstates",
+      "title": "Twenty-Three Hours in Concrete",
+      "category": "classic_ns_law",
+      "tags": ["classic-ns", "prisons", "solitary-confinement", "human-rights"],
+      "summary": "A leaked prison-inspector dossier sent shockwaves across @@NAME@@ after revealing hundreds of inmates spend months sealed alone in windowless concrete boxes for twenty-three hours a day—scores of them not for violent assaults, but for talking back to guards or hoarding extra mashed potatoes. Psychiatrists call prolonged isolation legalized torture, while correctional unions warn removing isolation wings will leave staff defenseless.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chair of the Penal Human Rights League",
+          "quote": "\"Driving human beings mad in concrete closets makes nobody safer when they walk out the gate! Abolish solitary confinement completely and convert cellblocks into open rehabilitative living campuses.\"",
+          "headline": "solitary confinement is abolished in @@NAME@@ as prisons transition to open rehabilitative units",
+          "enacts_policy": "open_nordic_prisons",
+          "effects": {
+            "compassion": 50,
+            "civil_rights": 40,
+            "health": 20,
+            "taxation": 20,
+            "law_enforcement": -25,
+            "safety": -10
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, President of the Correctional Officers' Union",
+          "quote": "\"Spend five minutes breaking up a cafeteria riot before lecturing guards from an armchair! Keep maximum-security isolation wings fully intact—gang kingpins belong behind double steel doors.\"",
+          "headline": "maximum-security solitary confinement blocks remain a cornerstone of prison order in @@NAME@@",
+          "effects": {
+            "law_enforcement": 35,
+            "safety": 15,
+            "authoritarianism": 30,
+            "compassion": -45,
+            "civil_rights": -40,
+            "health": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Chief Forensic Psychologist",
+          "quote": "\"Reserve isolation strictly for imminent physical violence—never for sassy remarks or mashed potatoes! Cap solitary stays at seventy-two hours maximum with mandatory daily physician visits and sunlit exercise yards.\"",
+          "headline": "@@NAME@@ caps prison solitary confinement at seventy-two hours for imminent violence only",
+          "effects": {
+            "compassion": 30,
+            "civil_rights": 25,
+            "health": 20,
+            "safety": 15,
+            "government_size": 10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Reformer of Intellectual Deterrence",
+          "quote": "\"Replace sensory-deprivation closets with brightly lit 'quiet contemplation rooms' stocked with tea, comfy chairs, and nothing to read except four thousand pages of dry municipal tariff history. Inmates beg to behave within an hour!\"",
+          "headline": "unruly inmates in @@NAME@@ cool off in quiet libraries stocked solely with dull tariff volumes",
+          "effects": {
+            "compassion": 20,
+            "intelligence": 15,
+            "book_publishing": 15,
+            "civil_rights": 15,
+            "safety": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_196",
+      "origin": "classic_nationstates",
+      "title": "Tuxedo Burglar Seeks Sovereign Mercy",
+      "category": "classic_ns_law",
+      "tags": ["classic-ns", "pardons", "celebrity", "justice"],
+      "summary": "Half of @@NAME@@ is swooning and the other half is sputtering with rage after a silver-screen matinee idol—caught scaling @@CAPITAL@@'s museum skylight in a silk tuxedo with a diamond @@ANIMAL@@ brooch tucked in his cummerbund—petitioned @@LEADER@@ for an executive pardon. Adoring fans have camped outside the palace gates singing ballads, while prosecutors fume that charisma shouldn't outrank the penal code.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Grand Chamberlain of Ceremonial Grace",
+          "quote": "\"Every great realm needs a dash of velvet romance! Grant a grand royal pardon—better yet, formalize hereditary sovereign clemency and ceremonial nobility so @@NAME@@ shines with regal majesty!\"",
+          "headline": "a dashing celebrity cat burglar walks free on a royal pardon amid cheering crowds in @@CAPITAL@@",
+          "enacts_policy": "constitutional_monarchy",
+          "effects": {
+            "culture": 35,
+            "patriotism": 25,
+            "corruption": 35,
+            "income_equality": -25,
+            "law_enforcement": -25,
+            "crime": 15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Leader of the Egalitarian Republic Caucus",
+          "quote": "\"Executive pardons are a moldy leftover from absolute kings! Deny the actor's plea, abolish royal titles and sovereign clemency forever, and declare that not even @@LEADER@@ can rescue a crook from a jury's verdict!\"",
+          "headline": "@@NAME@@ abolishes royal clemency and hereditary privileges so no celebrity stands above the law",
+          "enacts_policy": "strict_republicanism",
+          "effects": {
+            "political_freedom": 35,
+            "income_equality": 25,
+            "corruption": -35,
+            "law_enforcement": 20,
+            "patriotism": -15,
+            "culture": -10
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Chief Curator of the National Museum",
+          "quote": "\"Burglary in a silk tuxedo is still burglary! Keep executive clemency reserved for true miscarriages of justice, reject this shameless publicity stunt, and let the star serve his full ten-year stretch like anyone else.\"",
+          "headline": "executive clemency is denied to a tuxedoed celebrity cat burglar in @@NAME@@",
+          "effects": {
+            "law_enforcement": 25,
+            "corruption": -25,
+            "safety": 15,
+            "crime": -15,
+            "culture": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME4@@, Director of Cultural Security Audits",
+          "quote": "\"Don't waste talent that bypassed six laser grids in patent-leather loafers! Commute his prison term to five years of unpaid security auditing—forcing him to burglar-proof every vault and museum across @@NAME@@.\"",
+          "headline": "a pardoned celebrity cat burglar spends five years burglar-proofing @@NAME@@'s national museums",
+          "effects": {
+            "safety": 25,
+            "crime": -20,
+            "culture": 20,
+            "taxation": -10,
+            "law_enforcement": 10,
+            "corruption": 10
+          }
+        }
+      ]
+    }
+  ]
+}
