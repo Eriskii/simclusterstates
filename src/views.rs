@@ -62,6 +62,7 @@ impl IssueTimerStatus {
 pub struct PageCtx<'a> {
     pub title: &'a str,
     pub active_nav: &'a str,
+    pub base_path: &'a str,
     pub session: Option<&'a Session>,
     pub has_nation: bool,
     pub data: &'a GameData,
@@ -69,6 +70,38 @@ pub struct PageCtx<'a> {
     pub issue_timer: Option<IssueTimerStatus>,
     pub notice: Option<&'a str>,
     pub error: Option<&'a str>,
+}
+
+fn prefix_root_attr(html: &str, needle: &str, base_path: &str) -> String {
+    let mut out = String::with_capacity(html.len() + 256);
+    let mut rest = html;
+    while let Some(idx) = rest.find(needle) {
+        out.push_str(&rest[..idx]);
+        let after = &rest[idx + needle.len()..];
+        if after.starts_with('/') {
+            // Preserve protocol-relative URLs like `href="//..."`
+            out.push_str(needle);
+        } else {
+            out.push_str(&needle[..needle.len() - 1]);
+            out.push_str(base_path);
+            out.push('/');
+        }
+        rest = after;
+    }
+    out.push_str(rest);
+    out
+}
+
+pub fn apply_base_path(html: String, base_path: &str) -> String {
+    let bp = base_path.trim_end_matches('/');
+    if bp.is_empty() {
+        return html;
+    }
+    let s = prefix_root_attr(&html, "href=\"/", bp);
+    let s = prefix_root_attr(&s, "action=\"/", bp);
+    let s = prefix_root_attr(&s, "src=\"/", bp);
+    let s = prefix_root_attr(&s, "fetch('/", bp);
+    prefix_root_attr(&s, "window.location='/", bp)
 }
 
 pub fn layout(ctx: &PageCtx<'_>, body: &str) -> String {
@@ -137,7 +170,7 @@ pub fn layout(ctx: &PageCtx<'_>, body: &str) -> String {
         String::new()
     };
 
-    format!(
+    let html = format!(
         r#"<!doctype html>
 <html lang="en">
 <head>
@@ -180,6 +213,7 @@ pub fn layout(ctx: &PageCtx<'_>, body: &str) -> String {
         <h4>ATProto</h4>
         <ul class="ns-nav-list">
           <li><a href="/oauth/client-metadata.json" target="_blank"><span>OAuth Metadata</span></a></li>
+          <li><a href="/oauth/jwks.json" target="_blank"><span>OAuth JWKS</span></a></li>
           <li><a href="/api/nations" target="_blank"><span>Nations JSON</span></a></li>
           <li><a href="/api/stats" target="_blank"><span>Stats Schema ({stat_count})</span></a></li>
         </ul>
@@ -250,7 +284,8 @@ pub fn layout(ctx: &PageCtx<'_>, body: &str) -> String {
         sim_issues = ctx.data.simcluster_issue_count(),
         alert_html = alert_html,
         body = body,
-    )
+    );
+    apply_base_path(html, ctx.base_path)
 }
 
 /// Generate a procedural SVG illustrated hero banner matching a nation's theme (like NationStates banners!).
@@ -434,8 +469,9 @@ pub fn render_login(ctx: &PageCtx<'_>, config: &Config) -> String {
         )
     } else {
         format!(
-            "Running in <strong>Public Web OAuth mode</strong> with client metadata at <code>{}</code>.",
-            esc(&config.client_id())
+            "Running in <strong>ATProto Confidential Web OAuth mode</strong> (<code>private_key_jwt</code> ES256 client assertions + DPoP + PKCE S256 + PAR) with metadata at <code>{}</code> and public keys at <code>{}</code>.",
+            esc(&config.client_id()),
+            esc(config.jwks_uri().as_deref().unwrap_or("")),
         )
     };
 

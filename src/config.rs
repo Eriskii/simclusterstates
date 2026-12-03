@@ -32,6 +32,18 @@ impl Config {
             .ok()
             .map(|s| s.trim().trim_end_matches('/').to_string())
             .filter(|s| !s.is_empty());
+        if let Some(ref url_str) = public_url {
+            let parsed = url::Url::parse(url_str)
+                .unwrap_or_else(|e| panic!("Invalid PUBLIC_URL '{url_str}': {e}"));
+            assert!(
+                parsed.scheme() == "https",
+                "PUBLIC_URL must use https:// for ATProto web OAuth, got '{url_str}'"
+            );
+            assert!(
+                parsed.query().is_none() && parsed.fragment().is_none(),
+                "PUBLIC_URL must not contain query or fragment: '{url_str}'"
+            );
+        }
         let issue_interval_secs = env::var("ISSUE_INTERVAL_SECS")
             .ok()
             .and_then(|v| v.parse::<i64>().ok())
@@ -72,6 +84,68 @@ impl Config {
         format!("{}/oauth/callback", self.base_url())
     }
 
+    pub fn jwks_uri(&self) -> Option<String> {
+        self.public_url
+            .as_ref()
+            .map(|pub_url| format!("{pub_url}/oauth/jwks.json"))
+    }
+
+    pub fn is_confidential(&self) -> bool {
+        !self.is_loopback()
+    }
+
+    pub fn expected_origin(&self) -> String {
+        url::Url::parse(&self.base_url())
+            .map(|u| u.origin().ascii_serialization())
+            .unwrap_or_else(|_| self.base_url())
+    }
+
+    /// Optional URL path prefix extracted from `PUBLIC_URL` (e.g. `""` or `"/simclusterstates"`).
+    pub fn base_path(&self) -> String {
+        let Some(ref pub_url) = self.public_url else {
+            return String::new();
+        };
+        url::Url::parse(pub_url)
+            .ok()
+            .map(|u| u.path().trim_end_matches('/').to_string())
+            .filter(|p| !p.is_empty() && p != "/")
+            .unwrap_or_default()
+    }
+
+    /// Prefix an internal root-relative path (e.g. `"/my-nation?notice=..."`) with `base_path()`.
+    pub fn url_path(&self, path: &str) -> String {
+        let bp = self.base_path();
+        if bp.is_empty() {
+            return path.to_string();
+        }
+        if path == "/" {
+            format!("{bp}/")
+        } else if path.starts_with("/?") {
+            format!("{bp}/{path_rest}", path_rest = &path[1..])
+        } else if path.starts_with('/') {
+            format!("{bp}{path}")
+        } else {
+            format!("{bp}/{path}")
+        }
+    }
+
+    pub fn cookie_path(&self) -> String {
+        let bp = self.base_path();
+        if bp.is_empty() {
+            "/".to_string()
+        } else {
+            bp
+        }
+    }
+
+    pub fn session_max_age_secs(&self) -> i64 {
+        if self.is_confidential() {
+            14 * 86_400
+        } else {
+            86_400
+        }
+    }
+
     pub fn oauth_scope(&self) -> &'static str {
         "atproto transition:generic"
     }
@@ -93,17 +167,34 @@ impl Config {
     }
 
     pub fn client_metadata_json(&self) -> serde_json::Value {
-        serde_json::json!({
-            "client_id": self.client_id(),
-            "client_name": "sim(cluster)states",
-            "client_uri": self.base_url(),
-            "redirect_uris": [self.redirect_uri()],
-            "scope": self.oauth_scope(),
-            "grant_types": ["authorization_code", "refresh_token"],
-            "response_types": ["code"],
-            "token_endpoint_auth_method": "none",
-            "application_type": if self.is_loopback() { "native" } else { "web" },
-            "dpop_bound_access_tokens": true
-        })
+        if let Some(jwks_uri) = self.jwks_uri() {
+            serde_json::json!({
+                "client_id": self.client_id(),
+                "client_name": "sim(cluster)states",
+                "client_uri": self.base_url(),
+                "redirect_uris": [self.redirect_uri()],
+                "scope": self.oauth_scope(),
+                "grant_types": ["authorization_code", "refresh_token"],
+                "response_types": ["code"],
+                "token_endpoint_auth_method": "private_key_jwt",
+                "token_endpoint_auth_signing_alg": "ES256",
+                "jwks_uri": jwks_uri,
+                "application_type": "web",
+                "dpop_bound_access_tokens": true
+            })
+        } else {
+            serde_json::json!({
+                "client_id": self.client_id(),
+                "client_name": "sim(cluster)states",
+                "client_uri": self.base_url(),
+                "redirect_uris": [self.redirect_uri()],
+                "scope": self.oauth_scope(),
+                "grant_types": ["authorization_code", "refresh_token"],
+                "response_types": ["code"],
+                "token_endpoint_auth_method": "none",
+                "application_type": "native",
+                "dpop_bound_access_tokens": true
+            })
+        }
     }
 }

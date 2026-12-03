@@ -2,7 +2,7 @@ use std::collections::{BTreeMap, BTreeSet, HashMap};
 use std::sync::Arc;
 
 use axum::extract::{Form, Path, Query, State};
-use axum::http::header::{COOKIE, SET_COOKIE};
+use axum::http::header::{CACHE_CONTROL, COOKIE, SET_COOKIE};
 use axum::http::{HeaderMap, StatusCode};
 use axum::response::{Html, IntoResponse, Redirect, Response};
 use axum::Json;
@@ -32,6 +32,18 @@ fn enc(s: impl AsRef<str>) -> String {
 }
 
 pub const SESSION_COOKIE: &str = "scs_session";
+
+fn app_redirect(config: &Config, path: &str) -> Redirect {
+    Redirect::to(&config.url_path(path))
+}
+
+fn session_cookie_header(config: &Config, value: &str, max_age: i64) -> String {
+    let secure_attr = if config.is_loopback() { "" } else { "; Secure" };
+    format!(
+        "{SESSION_COOKIE}={value}; Path={}; HttpOnly; SameSite=Lax{secure_attr}; Max-Age={max_age}",
+        config.cookie_path()
+    )
+}
 
 pub struct AppState {
     pub config: Config,
@@ -253,9 +265,11 @@ pub async fn home(
     let nations = state.db.list_nations().unwrap_or_default();
     let has_nation = my_nation.is_some();
     let timer = session_timer(&state, session.as_ref(), has_nation);
+    let bp = state.config.base_path();
     let ctx = PageCtx {
         title: "Home",
         active_nav: "home",
+        base_path: &bp,
         session: session.as_ref(),
         has_nation,
         data: &state.data,
@@ -279,9 +293,11 @@ pub async fn login_page(
         .is_some();
     let total = state.db.count_nations().unwrap_or(0);
     let timer = session_timer(&state, session.as_ref(), has_nation);
+    let bp = state.config.base_path();
     let ctx = PageCtx {
         title: "PDS OAuth Login",
         active_nav: "login",
+        base_path: &bp,
         session: session.as_ref(),
         has_nation,
         data: &state.data,
@@ -306,7 +322,7 @@ pub async fn oauth_start(
         Ok(auth_url) => Redirect::to(&auth_url).into_response(),
         Err(e) => {
             let msg = enc(format!("PDS OAuth initiation failed: {e}"));
-            Redirect::to(&format!("/login?error={msg}")).into_response()
+            app_redirect(&state.config, &format!("/login?error={msg}")).into_response()
         }
     }
 }
@@ -327,12 +343,12 @@ pub async fn oauth_callback(
     if let Some(err) = q.error {
         let desc = q.error_description.unwrap_or(err);
         let msg = enc(format!("Authorization denied: {desc}"));
-        return Redirect::to(&format!("/login?error={msg}")).into_response();
+        return app_redirect(&state.config, &format!("/login?error={msg}")).into_response();
     }
 
     let (Some(st), Some(code), Some(iss)) = (q.state, q.code, q.iss) else {
         let msg = urlencoding::encode("Missing OAuth callback parameters (state/code/iss).");
-        return Redirect::to(&format!("/login?error={msg}")).into_response();
+        return app_redirect(&state.config, &format!("/login?error={msg}")).into_response();
     };
 
     match state
@@ -371,17 +387,18 @@ pub async fn oauth_callback(
                 )
             };
 
-            let cookie = format!(
-                "{SESSION_COOKIE}={}; Path=/; HttpOnly; SameSite=Lax; Max-Age=86400",
-                session.session_id
+            let cookie = session_cookie_header(
+                &state.config,
+                &session.session_id,
+                state.config.session_max_age_secs(),
             );
             let mut headers = HeaderMap::new();
             headers.insert(SET_COOKIE, cookie.parse().unwrap());
-            (headers, Redirect::to(&target)).into_response()
+            (headers, app_redirect(&state.config, &target)).into_response()
         }
         Err(e) => {
             let msg = enc(format!("OAuth callback failed: {e}"));
-            Redirect::to(&format!("/login?error={msg}")).into_response()
+            app_redirect(&state.config, &format!("/login?error={msg}")).into_response()
         }
     }
 }
@@ -390,18 +407,35 @@ pub async fn logout(State(state): State<Arc<AppState>>, headers: HeaderMap) -> R
     if let Some(sid) = extract_cookie(&headers, SESSION_COOKIE) {
         let _ = state.db.delete_session(&sid);
     }
-    let cookie = format!("{SESSION_COOKIE}=; Path=/; HttpOnly; SameSite=Lax; Max-Age=0");
+    let cookie = session_cookie_header(&state.config, "", 0);
     let mut out_headers = HeaderMap::new();
     out_headers.insert(SET_COOKIE, cookie.parse().unwrap());
     (
         out_headers,
-        Redirect::to("/?notice=Signed%20out%20successfully."),
+        app_redirect(&state.config, "/?notice=Signed%20out%20successfully."),
     )
         .into_response()
 }
 
-pub async fn oauth_client_metadata(State(state): State<Arc<AppState>>) -> Json<serde_json::Value> {
-    Json(state.config.client_metadata_json())
+pub async fn oauth_client_metadata(State(state): State<Arc<AppState>>) -> impl IntoResponse {
+    (
+        [(CACHE_CONTROL, "public, max-age=300")],
+        Json(state.config.client_metadata_json()),
+    )
+}
+
+pub async fn oauth_jwks(State(state): State<Arc<AppState>>) -> Response {
+    match state.oauth.jwks_json(&state.db) {
+        Ok(jwks) => ([(CACHE_CONTROL, "public, max-age=300")], Json(jwks)).into_response(),
+        Err(e) => {
+            tracing::error!("Failed to serialize JWKS: {e}");
+            (
+                StatusCode::INTERNAL_SERVER_ERROR,
+                Json(serde_json::json!({"error": "jwks_unavailable"})),
+            )
+                .into_response()
+        }
+    }
 }
 
 pub async fn found_page(
@@ -410,16 +444,21 @@ pub async fn found_page(
     Query(flash): Query<FlashQuery>,
 ) -> Response {
     let Some(session) = current_session(&state, &headers) else {
-        return Redirect::to("/login?error=Sign%20in%20with%20your%20PDS%20to%20found%20a%20nation.")
-            .into_response();
+        return app_redirect(
+            &state.config,
+            "/login?error=Sign%20in%20with%20your%20PDS%20to%20found%20a%20nation.",
+        )
+        .into_response();
     };
     let existing = state.db.get_nation(&session.did).ok().flatten();
     let total = state.db.count_nations().unwrap_or(0);
     let has_nation = existing.is_some();
     let timer = session_timer(&state, Some(&session), has_nation);
+    let bp = state.config.base_path();
     let ctx = PageCtx {
         title: "Found Your Nation",
         active_nav: "found",
+        base_path: &bp,
         session: Some(&session),
         has_nation,
         data: &state.data,
@@ -437,7 +476,8 @@ pub async fn found_submit(
     Form(fields): Form<HashMap<String, String>>,
 ) -> Response {
     let Some(mut session) = current_session(&state, &headers) else {
-        return Redirect::to("/login?error=Please%20sign%20in%20first.").into_response();
+        return app_redirect(&state.config, "/login?error=Please%20sign%20in%20first.")
+            .into_response();
     };
 
     let name = fields
@@ -446,8 +486,11 @@ pub async fn found_submit(
         .unwrap_or("")
         .to_string();
     if name.is_empty() || name.len() > 64 {
-        return Redirect::to("/found?error=Nation%20name%20must%20be%201%E2%80%9364%20characters.")
-            .into_response();
+        return app_redirect(
+            &state.config,
+            "/found?error=Nation%20name%20must%20be%201%E2%80%9364%20characters.",
+        )
+        .into_response();
     }
 
     let get_field = |k: &str, default: &str, max_len: usize| -> String {
@@ -549,7 +592,7 @@ pub async fn found_submit(
                 let msg = enc(format!(
                     "Record written to PDS, but local index failed: {e}"
                 ));
-                return Redirect::to(&format!("/found?error={msg}")).into_response();
+                return app_redirect(&state.config, &format!("/found?error={msg}")).into_response();
             }
 
             let mut notice = format!(
@@ -578,11 +621,12 @@ pub async fn found_submit(
 
             // Initialize 2-hour schedule (grants 2 immediate welcome issues!)
             let _ = sync_issue_schedule(&state, &nation.did);
-            Redirect::to(&format!("/my-nation?notice={}", enc(&notice))).into_response()
+            app_redirect(&state.config, &format!("/my-nation?notice={}", enc(&notice)))
+                .into_response()
         }
         Err(e) => {
             let msg = enc(format!("Failed to write record to PDS: {e}"));
-            Redirect::to(&format!("/found?error={msg}")).into_response()
+            app_redirect(&state.config, &format!("/found?error={msg}")).into_response()
         }
     }
 }
@@ -593,10 +637,10 @@ pub async fn my_nation(
     Query(flash): Query<FlashQuery>,
 ) -> Response {
     let Some(session) = current_session(&state, &headers) else {
-        return Redirect::to("/login").into_response();
+        return app_redirect(&state.config, "/login").into_response();
     };
     let Some(nation) = state.db.get_nation(&session.did).ok().flatten() else {
-        return Redirect::to("/found").into_response();
+        return app_redirect(&state.config, "/found").into_response();
     };
     let all_nations = state.db.list_nations().unwrap_or_default();
     let ranks = compute_ranks(&all_nations, &state.data, &nation.did);
@@ -605,9 +649,11 @@ pub async fn my_nation(
     let manifold = project_world_manifold(&all_nations, Some(&nation.did), &state.data);
     let active_tab = flash.tab.as_deref().unwrap_or("overview");
     let timer = Some(sync_issue_schedule(&state, &nation.did));
+    let bp = state.config.base_path();
     let ctx = PageCtx {
         title: &nation.full_title(),
         active_nav: "my_nation",
+        base_path: &bp,
         session: Some(&session),
         has_nation: true,
         data: &state.data,
@@ -635,10 +681,10 @@ pub async fn my_nation_resync(
     headers: HeaderMap,
 ) -> Response {
     let Some(mut session) = current_session(&state, &headers) else {
-        return Redirect::to("/login").into_response();
+        return app_redirect(&state.config, "/login").into_response();
     };
     let Some(mut nation) = state.db.get_nation(&session.did).ok().flatten() else {
-        return Redirect::to("/found").into_response();
+        return app_redirect(&state.config, "/found").into_response();
     };
     nation.updated_at = Utc::now().to_rfc3339();
     match state
@@ -650,13 +696,16 @@ pub async fn my_nation_resync(
             nation.at_uri = res.uri;
             nation.cid = Some(res.cid);
             let _ = state.db.upsert_nation(&nation);
-            Redirect::to("/my-nation?notice=Re-published%20nation%20record%20to%20your%20PDS.")
-                .into_response()
+            app_redirect(
+                &state.config,
+                "/my-nation?notice=Re-published%20nation%20record%20to%20your%20PDS.",
+            )
+            .into_response()
         }
-        Err(e) => Redirect::to(&format!(
-            "/my-nation?error={}",
-            enc(format!("PDS sync failed: {e}"))
-        ))
+        Err(e) => app_redirect(
+            &state.config,
+            &format!("/my-nation?error={}", enc(format!("PDS sync failed: {e}"))),
+        )
         .into_response(),
     }
 }
@@ -685,9 +734,11 @@ pub async fn view_nation(
     let active_tab = flash.tab.as_deref().unwrap_or("overview");
     let timer = session_timer(&state, session.as_ref(), has_nation);
     let title = nation.full_title();
+    let bp = state.config.base_path();
     let ctx = PageCtx {
         title: &title,
         active_nav: if is_owner { "my_nation" } else { "browse" },
+        base_path: &bp,
         session: session.as_ref(),
         has_nation,
         data: &state.data,
@@ -773,9 +824,11 @@ pub async fn browse_nations(
     }
 
     let timer = session_timer(&state, session.as_ref(), has_nation);
+    let bp = state.config.base_path();
     let ctx = PageCtx {
         title: "Browse Nations",
         active_nav: "browse",
+        base_path: &bp,
         session: session.as_ref(),
         has_nation,
         data: &state.data,
@@ -813,18 +866,19 @@ pub async fn browse_sync(
                 nation.handle,
                 nation.pds_url
             ));
-            Redirect::to(&format!("/nation/{}?notice={msg}", enc(&nation.did))).into_response()
+            app_redirect(&state.config, &format!("/nation/{}?notice={msg}", enc(&nation.did)))
+                .into_response()
         }
         Ok(None) => {
             let msg = enc(format!(
                 "No net.simclusterstates.nation record found on PDS for '{}'.",
                 form.actor.trim()
             ));
-            Redirect::to(&format!("/browse?error={msg}")).into_response()
+            app_redirect(&state.config, &format!("/browse?error={msg}")).into_response()
         }
         Err(e) => {
             let msg = enc(format!("PDS lookup failed: {e}"));
-            Redirect::to(&format!("/browse?error={msg}")).into_response()
+            app_redirect(&state.config, &format!("/browse?error={msg}")).into_response()
         }
     }
 }
@@ -858,9 +912,11 @@ pub async fn census_stat(
 
     let timer = session_timer(&state, session.as_ref(), has_nation);
     let title = format!("World Census: {}", stat_def.name);
+    let bp = state.config.base_path();
     let ctx = PageCtx {
         title: &title,
         active_nav: "census",
+        base_path: &bp,
         session: session.as_ref(),
         has_nation,
         data: &state.data,
@@ -889,9 +945,11 @@ pub async fn policies_page(
         .is_some();
     let all = state.db.list_nations().unwrap_or_default();
     let timer = session_timer(&state, session.as_ref(), has_nation);
+    let bp = state.config.base_path();
     let ctx = PageCtx {
         title: "National Policies",
         active_nav: "policies",
+        base_path: &bp,
         session: session.as_ref(),
         has_nation,
         data: &state.data,
@@ -920,9 +978,11 @@ pub async fn dimensions_page(
     let report = analyze_nation_dimensions(&featured, &all, &state.data);
     let manifold = project_world_manifold(&all, Some(&featured.did), &state.data);
     let timer = session_timer(&state, session.as_ref(), has_nation);
+    let bp = state.config.base_path();
     let ctx = PageCtx {
         title: "4D Mobius Dimensionality Lab",
         active_nav: "dimensions",
+        base_path: &bp,
         session: session.as_ref(),
         has_nation,
         data: &state.data,
@@ -940,10 +1000,11 @@ pub async fn issues_inbox(
     Query(flash): Query<FlashQuery>,
 ) -> Response {
     let Some(session) = current_session(&state, &headers) else {
-        return Redirect::to("/login?error=Sign%20in%20to%20answer%20issues.").into_response();
+        return app_redirect(&state.config, "/login?error=Sign%20in%20to%20answer%20issues.")
+            .into_response();
     };
     let Some(nation) = state.db.get_nation(&session.did).ok().flatten() else {
-        return Redirect::to("/found").into_response();
+        return app_redirect(&state.config, "/found").into_response();
     };
 
     let timer = sync_issue_schedule(&state, &nation.did);
@@ -959,9 +1020,11 @@ pub async fn issues_inbox(
         .collect();
 
     let total = state.db.count_nations().unwrap_or(0);
+    let bp = state.config.base_path();
     let ctx = PageCtx {
         title: "Issues Desk",
         active_nav: "issues",
+        base_path: &bp,
         session: Some(&session),
         has_nation: true,
         data: &state.data,
@@ -982,10 +1045,11 @@ pub async fn issues_inbox(
 
 pub async fn issues_draw(State(state): State<Arc<AppState>>, headers: HeaderMap) -> Response {
     let Some(session) = current_session(&state, &headers) else {
-        return Redirect::to("/login").into_response();
+        return app_redirect(&state.config, "/login").into_response();
     };
     if !state.config.allow_instant_draw {
-        return Redirect::to(
+        return app_redirect(
+            &state.config,
             "/issues?error=Issues%20arrive%20automatically%20every%202%20hours.",
         )
         .into_response();
@@ -994,7 +1058,7 @@ pub async fn issues_draw(State(state): State<Arc<AppState>>, headers: HeaderMap)
     if existing.len() < state.config.max_queued_issues {
         let _ = pick_one_issue(&state, &session.did, None);
     }
-    Redirect::to("/issues").into_response()
+    app_redirect(&state.config, "/issues").into_response()
 }
 
 pub async fn issue_detail(
@@ -1003,10 +1067,10 @@ pub async fn issue_detail(
     Path(issue_id): Path<String>,
 ) -> Response {
     let Some(session) = current_session(&state, &headers) else {
-        return Redirect::to(&format!("/codex/{}", enc(&issue_id))).into_response();
+        return app_redirect(&state.config, &format!("/codex/{}", enc(&issue_id))).into_response();
     };
     let Some(nation) = state.db.get_nation(&session.did).ok().flatten() else {
-        return Redirect::to("/found").into_response();
+        return app_redirect(&state.config, "/found").into_response();
     };
     let Some(def) = state.data.issue(&issue_id) else {
         return (StatusCode::NOT_FOUND, "Issue not found").into_response();
@@ -1014,14 +1078,16 @@ pub async fn issue_detail(
 
     let timer = sync_issue_schedule(&state, &nation.did);
     let Some(active) = state.db.get_active_issue(&nation.did, &issue_id).ok().flatten() else {
-        return Redirect::to(&format!("/codex/{}", enc(&issue_id))).into_response();
+        return app_redirect(&state.config, &format!("/codex/{}", enc(&issue_id))).into_response();
     };
 
     let rendered = render_issue(def, &nation, active.seed, &state.data);
     let total = state.db.count_nations().unwrap_or(0);
+    let bp = state.config.base_path();
     let ctx = PageCtx {
         title: &rendered.title,
         active_nav: "issues",
+        base_path: &bp,
         session: Some(&session),
         has_nation: true,
         data: &state.data,
@@ -1045,23 +1111,26 @@ pub async fn issue_resolve(
     Form(form): Form<ResolveForm>,
 ) -> Response {
     let Some(mut session) = current_session(&state, &headers) else {
-        return Redirect::to("/login").into_response();
+        return app_redirect(&state.config, "/login").into_response();
     };
     let Some(mut nation) = state.db.get_nation(&session.did).ok().flatten() else {
-        return Redirect::to("/found").into_response();
+        return app_redirect(&state.config, "/found").into_response();
     };
     let Some(def) = state.data.issue(&issue_id) else {
         return (StatusCode::NOT_FOUND, "Issue not found").into_response();
     };
 
     let Some(active) = state.db.get_active_issue(&nation.did, &issue_id).ok().flatten() else {
-        return Redirect::to("/issues?error=That%20issue%20is%20no%20longer%20on%20your%20desk.")
-            .into_response();
+        return app_redirect(
+            &state.config,
+            "/issues?error=That%20issue%20is%20no%20longer%20on%20your%20desk.",
+        )
+        .into_response();
     };
 
     let rendered = render_issue(def, &nation, active.seed, &state.data);
     let Some(chosen) = rendered.options.iter().find(|o| o.id == form.option_id) else {
-        return Redirect::to(&format!("/issues/{}", enc(&issue_id))).into_response();
+        return app_redirect(&state.config, &format!("/issues/{}", enc(&issue_id))).into_response();
     };
 
     let now = Utc::now().to_rfc3339();
@@ -1120,9 +1189,11 @@ pub async fn issue_resolve(
 
     let timer = sync_issue_schedule(&state, &nation.did);
     let total = state.db.count_nations().unwrap_or(0);
+    let bp = state.config.base_path();
     let ctx = PageCtx {
         title: "Legislation Enacted",
         active_nav: "issues",
+        base_path: &bp,
         session: Some(&session),
         has_nation: true,
         data: &state.data,
@@ -1152,7 +1223,7 @@ pub async fn issue_dismiss(
     if let Some(session) = current_session(&state, &headers) {
         let _ = state.db.remove_active_issue(&session.did, &issue_id);
     }
-    Redirect::to("/issues?notice=Issue%20dismissed.").into_response()
+    app_redirect(&state.config, "/issues?notice=Issue%20dismissed.").into_response()
 }
 
 #[derive(Deserialize, Default)]
@@ -1217,9 +1288,11 @@ pub async fn codex_list(
 
     let total = state.db.count_nations().unwrap_or(0);
     let timer = session_timer(&state, session.as_ref(), has_nation);
+    let bp = state.config.base_path();
     let ctx = PageCtx {
         title: "Issue Codex",
         active_nav: "codex",
+        base_path: &bp,
         session: session.as_ref(),
         has_nation,
         data: &state.data,
@@ -1275,9 +1348,11 @@ pub async fn codex_preview(
     let rendered = render_issue(def, &preview_nation, seed, &state.data);
     let total = state.db.count_nations().unwrap_or(0);
     let timer = session_timer(&state, session.as_ref(), has_nation);
+    let bp = state.config.base_path();
     let ctx = PageCtx {
         title: &rendered.title,
         active_nav: "codex",
+        base_path: &bp,
         session: session.as_ref(),
         has_nation,
         data: &state.data,
@@ -1371,9 +1446,11 @@ pub async fn cultural_report(
     let timer = session_timer(&state, session.as_ref(), has_nation);
     let md = std::fs::read_to_string("docs/simcluster-cultural-report.md")
         .unwrap_or_else(|_| "# Cultural Report\n\nReport file not found.".to_string());
+    let bp = state.config.base_path();
     let ctx = PageCtx {
         title: "Simcluster Cultural Report",
         active_nav: "report",
+        base_path: &bp,
         session: session.as_ref(),
         has_nation,
         data: &state.data,

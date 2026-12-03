@@ -8,6 +8,14 @@ use serde::{Deserialize, Serialize};
 use crate::game::flags::FlagSpec;
 
 #[derive(Debug, Clone)]
+pub struct OAuthClientKey {
+    pub kid: String,
+    pub jwk_private: String,
+    pub active: bool,
+    pub created_at: i64,
+}
+
+#[derive(Debug, Clone)]
 pub struct PendingOAuthState {
     pub state: String,
     pub pkce_verifier: String,
@@ -19,6 +27,7 @@ pub struct PendingOAuthState {
     pub token_endpoint: String,
     pub issuer: String,
     pub dpop_nonce: Option<String>,
+    pub client_key_kid: Option<String>,
     pub created_at: i64,
 }
 
@@ -29,12 +38,14 @@ pub struct Session {
     pub handle: String,
     pub pds_url: String,
     pub auth_server: String,
+    pub issuer: String,
     pub token_endpoint: String,
     pub access_token: String,
     pub refresh_token: Option<String>,
     pub dpop_jwk: String,
     pub auth_dpop_nonce: Option<String>,
     pub pds_dpop_nonce: Option<String>,
+    pub client_key_kid: Option<String>,
     pub expires_at: i64,
     pub created_at: i64,
 }
@@ -147,6 +158,13 @@ impl Db {
             PRAGMA journal_mode = WAL;
             PRAGMA foreign_keys = ON;
 
+            CREATE TABLE IF NOT EXISTS oauth_client_keys (
+                kid TEXT PRIMARY KEY,
+                jwk_private TEXT NOT NULL,
+                active INTEGER NOT NULL DEFAULT 1,
+                created_at INTEGER NOT NULL
+            );
+
             CREATE TABLE IF NOT EXISTS oauth_states (
                 state TEXT PRIMARY KEY,
                 pkce_verifier TEXT NOT NULL,
@@ -158,6 +176,7 @@ impl Db {
                 token_endpoint TEXT NOT NULL,
                 issuer TEXT NOT NULL,
                 dpop_nonce TEXT,
+                client_key_kid TEXT,
                 created_at INTEGER NOT NULL
             );
 
@@ -167,12 +186,14 @@ impl Db {
                 handle TEXT NOT NULL,
                 pds_url TEXT NOT NULL,
                 auth_server TEXT NOT NULL,
+                issuer TEXT NOT NULL DEFAULT '',
                 token_endpoint TEXT NOT NULL,
                 access_token TEXT NOT NULL,
                 refresh_token TEXT,
                 dpop_jwk TEXT NOT NULL,
                 auth_dpop_nonce TEXT,
                 pds_dpop_nonce TEXT,
+                client_key_kid TEXT,
                 expires_at INTEGER NOT NULL,
                 created_at INTEGER NOT NULL
             );
@@ -233,25 +254,106 @@ impl Db {
             CREATE INDEX IF NOT EXISTS idx_decisions_did ON decisions(did, id DESC);
             ",
         )?;
-        // Seamless schema migration for existing DB files created before policies_json
+        // Seamless schema migrations for existing DB files
         let _ = conn.execute(
             "ALTER TABLE nations ADD COLUMN policies_json TEXT NOT NULL DEFAULT '[]'",
             [],
         );
+        let _ = conn.execute("ALTER TABLE oauth_states ADD COLUMN client_key_kid TEXT", []);
+        let _ = conn.execute(
+            "ALTER TABLE sessions ADD COLUMN issuer TEXT NOT NULL DEFAULT ''",
+            [],
+        );
+        let _ = conn.execute("ALTER TABLE sessions ADD COLUMN client_key_kid TEXT", []);
         Ok(Self {
             conn: Mutex::new(conn),
         })
     }
 
+    pub fn list_oauth_client_keys(&self) -> Result<Vec<OAuthClientKey>, rusqlite::Error> {
+        let conn = self.conn.lock().unwrap();
+        let mut stmt = conn.prepare(
+            "SELECT kid, jwk_private, active, created_at
+             FROM oauth_client_keys ORDER BY active DESC, created_at DESC",
+        )?;
+        let rows = stmt.query_map([], |r| {
+            let active: i64 = r.get(2)?;
+            Ok(OAuthClientKey {
+                kid: r.get(0)?,
+                jwk_private: r.get(1)?,
+                active: active != 0,
+                created_at: r.get(3)?,
+            })
+        })?;
+        let mut out = Vec::new();
+        for r in rows {
+            out.push(r?);
+        }
+        Ok(out)
+    }
+
+    pub fn get_active_oauth_client_key(&self) -> Result<Option<OAuthClientKey>, rusqlite::Error> {
+        let conn = self.conn.lock().unwrap();
+        conn.query_row(
+            "SELECT kid, jwk_private, active, created_at
+             FROM oauth_client_keys WHERE active = 1 ORDER BY created_at DESC LIMIT 1",
+            [],
+            |r| {
+                let active: i64 = r.get(2)?;
+                Ok(OAuthClientKey {
+                    kid: r.get(0)?,
+                    jwk_private: r.get(1)?,
+                    active: active != 0,
+                    created_at: r.get(3)?,
+                })
+            },
+        )
+        .optional()
+    }
+
+    pub fn get_oauth_client_key(&self, kid: &str) -> Result<Option<OAuthClientKey>, rusqlite::Error> {
+        let conn = self.conn.lock().unwrap();
+        conn.query_row(
+            "SELECT kid, jwk_private, active, created_at
+             FROM oauth_client_keys WHERE kid = ?1",
+            params![kid],
+            |r| {
+                let active: i64 = r.get(2)?;
+                Ok(OAuthClientKey {
+                    kid: r.get(0)?,
+                    jwk_private: r.get(1)?,
+                    active: active != 0,
+                    created_at: r.get(3)?,
+                })
+            },
+        )
+        .optional()
+    }
+
+    pub fn insert_oauth_client_key(&self, key: &OAuthClientKey) -> Result<(), rusqlite::Error> {
+        let conn = self.conn.lock().unwrap();
+        conn.execute(
+            "INSERT OR REPLACE INTO oauth_client_keys (kid, jwk_private, active, created_at)
+             VALUES (?1, ?2, ?3, ?4)",
+            params![
+                key.kid,
+                key.jwk_private,
+                if key.active { 1 } else { 0 },
+                key.created_at,
+            ],
+        )?;
+        Ok(())
+    }
+
     pub fn save_oauth_state(&self, st: &PendingOAuthState) -> Result<(), rusqlite::Error> {
         let conn = self.conn.lock().unwrap();
-        // Clean stale states older than 15 minutes
-        let cutoff = st.created_at - 900;
+        // Clean stale states older than 10 minutes
+        let cutoff = st.created_at - 600;
         let _ = conn.execute("DELETE FROM oauth_states WHERE created_at < ?1", params![cutoff]);
         conn.execute(
             "INSERT OR REPLACE INTO oauth_states
-             (state, pkce_verifier, dpop_jwk, did, handle, pds_url, auth_server, token_endpoint, issuer, dpop_nonce, created_at)
-             VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9, ?10, ?11)",
+             (state, pkce_verifier, dpop_jwk, did, handle, pds_url, auth_server, token_endpoint, issuer, dpop_nonce, client_key_kid, created_at)
+             VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9, ?10, ?11, ?12)",
             params![
                 st.state,
                 st.pkce_verifier,
@@ -263,6 +365,7 @@ impl Db {
                 st.token_endpoint,
                 st.issuer,
                 st.dpop_nonce,
+                st.client_key_kid,
                 st.created_at,
             ],
         )?;
@@ -273,7 +376,7 @@ impl Db {
         let conn = self.conn.lock().unwrap();
         let row = conn
             .query_row(
-                "SELECT state, pkce_verifier, dpop_jwk, did, handle, pds_url, auth_server, token_endpoint, issuer, dpop_nonce, created_at
+                "SELECT state, pkce_verifier, dpop_jwk, did, handle, pds_url, auth_server, token_endpoint, issuer, dpop_nonce, client_key_kid, created_at
                  FROM oauth_states WHERE state = ?1",
                 params![state],
                 |r| {
@@ -288,7 +391,8 @@ impl Db {
                         token_endpoint: r.get(7)?,
                         issuer: r.get(8)?,
                         dpop_nonce: r.get(9)?,
-                        created_at: r.get(10)?,
+                        client_key_kid: r.get(10)?,
+                        created_at: r.get(11)?,
                     })
                 },
             )
@@ -301,22 +405,27 @@ impl Db {
 
     pub fn save_session(&self, s: &Session) -> Result<(), rusqlite::Error> {
         let conn = self.conn.lock().unwrap();
+        // Periodically prune sessions older than 30 days
+        let stale_cutoff = chrono::Utc::now().timestamp() - 30 * 86_400;
+        let _ = conn.execute("DELETE FROM sessions WHERE created_at < ?1", params![stale_cutoff]);
         conn.execute(
             "INSERT OR REPLACE INTO sessions
-             (session_id, did, handle, pds_url, auth_server, token_endpoint, access_token, refresh_token, dpop_jwk, auth_dpop_nonce, pds_dpop_nonce, expires_at, created_at)
-             VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9, ?10, ?11, ?12, ?13)",
+             (session_id, did, handle, pds_url, auth_server, issuer, token_endpoint, access_token, refresh_token, dpop_jwk, auth_dpop_nonce, pds_dpop_nonce, client_key_kid, expires_at, created_at)
+             VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9, ?10, ?11, ?12, ?13, ?14, ?15)",
             params![
                 s.session_id,
                 s.did,
                 s.handle,
                 s.pds_url,
                 s.auth_server,
+                s.issuer,
                 s.token_endpoint,
                 s.access_token,
                 s.refresh_token,
                 s.dpop_jwk,
                 s.auth_dpop_nonce,
                 s.pds_dpop_nonce,
+                s.client_key_kid,
                 s.expires_at,
                 s.created_at,
             ],
@@ -326,29 +435,50 @@ impl Db {
 
     pub fn get_session(&self, session_id: &str) -> Result<Option<Session>, rusqlite::Error> {
         let conn = self.conn.lock().unwrap();
-        conn.query_row(
-            "SELECT session_id, did, handle, pds_url, auth_server, token_endpoint, access_token, refresh_token, dpop_jwk, auth_dpop_nonce, pds_dpop_nonce, expires_at, created_at
-             FROM sessions WHERE session_id = ?1",
-            params![session_id],
-            |r| {
-                Ok(Session {
-                    session_id: r.get(0)?,
-                    did: r.get(1)?,
-                    handle: r.get(2)?,
-                    pds_url: r.get(3)?,
-                    auth_server: r.get(4)?,
-                    token_endpoint: r.get(5)?,
-                    access_token: r.get(6)?,
-                    refresh_token: r.get(7)?,
-                    dpop_jwk: r.get(8)?,
-                    auth_dpop_nonce: r.get(9)?,
-                    pds_dpop_nonce: r.get(10)?,
-                    expires_at: r.get(11)?,
-                    created_at: r.get(12)?,
-                })
-            },
-        )
-        .optional()
+        let row = conn
+            .query_row(
+                "SELECT session_id, did, handle, pds_url, auth_server, issuer, token_endpoint, access_token, refresh_token, dpop_jwk, auth_dpop_nonce, pds_dpop_nonce, client_key_kid, expires_at, created_at
+                 FROM sessions WHERE session_id = ?1",
+                params![session_id],
+                |r| {
+                    let auth_server: String = r.get(4)?;
+                    let raw_issuer: String = r.get(5)?;
+                    let issuer = if raw_issuer.is_empty() {
+                        auth_server.clone()
+                    } else {
+                        raw_issuer
+                    };
+                    Ok(Session {
+                        session_id: r.get(0)?,
+                        did: r.get(1)?,
+                        handle: r.get(2)?,
+                        pds_url: r.get(3)?,
+                        auth_server,
+                        issuer,
+                        token_endpoint: r.get(6)?,
+                        access_token: r.get(7)?,
+                        refresh_token: r.get(8)?,
+                        dpop_jwk: r.get(9)?,
+                        auth_dpop_nonce: r.get(10)?,
+                        pds_dpop_nonce: r.get(11)?,
+                        client_key_kid: r.get(12)?,
+                        expires_at: r.get(13)?,
+                        created_at: r.get(14)?,
+                    })
+                },
+            )
+            .optional()?;
+        if let Some(ref s) = row {
+            let max_age = 30 * 86_400;
+            if chrono::Utc::now().timestamp() - s.created_at > max_age {
+                let _ = conn.execute(
+                    "DELETE FROM sessions WHERE session_id = ?1",
+                    params![session_id],
+                );
+                return Ok(None);
+            }
+        }
+        Ok(row)
     }
 
     pub fn delete_session(&self, session_id: &str) -> Result<(), rusqlite::Error> {
