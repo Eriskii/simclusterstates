@@ -1,0 +1,2073 @@
+{
+  "batch": "05_atproto_pds_lexicons_governance",
+  "issues": [
+    {
+      "id": "sc_133",
+      "title": "Eviction from the Mushroom PDS",
+      "category": "atproto_and_pds_governance",
+      "tags": ["pds", "sovereignty", "mushrooms", "infrastructure"],
+      "summary": "A fiery schism has erupted across @@NAME@@ over where citizens ought to store their cryptographic souls. Militants from @@FACTION1@@ are rallying outside Parliament, demanding an immediate mass migration off cozy corporate mushroom servers like amanita, boletus, and witchesbutter onto hardened, WireGuard-wrapped sovereign PDS citadels modeled on pds.eriskii.net and witchcraft.systems.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Minister of Digital Autonomy",
+          "quote": "\"Renting shelf space inside somebody else's fungus is digital serfdom, @@LEADER@@! Mail every household in @@NAME@@ a Raspberry Pi PDS kit, a static IP voucher, and a laminated WireGuard setup card so citizens own their repos under their own floorboards!\"",
+          "headline": "every household in @@NAME@@ was mailed a Raspberry Pi PDS kit and a WireGuard prayer card",
+          "effects": {
+            "self_hosted_pds_adoption": 60,
+            "compute_sovereignty": 40,
+            "atproto_lexicon_proliferation": 25,
+            "civil_rights": 25,
+            "government_size": 15,
+            "taxation": 20,
+            "information_technology": 30
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Cozy Mushroom Welfare Advocate",
+          "quote": "\"Most @@DEMONYMPLURAL@@ just want to post funny observations without debugging reverse proxies at 3 a.m.! Let's subsidize cozy state-backed boletus and witchesbutter clusters and make frictionless fungal hosting a basic public utility.\"",
+          "headline": "@@NAME@@ declared cozy mushroom PDS clusters a protected public utility",
+          "effects": {
+            "self_hosted_pds_adoption": -45,
+            "welfare": 30,
+            "government_size": 25,
+            "inclusiveness": 25,
+            "copium_reserves": 20,
+            "nothing_ever_happens_index": 20,
+            "taxation": 15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Hardline Sovereignist Fiscal Hawk",
+          "quote": "\"Don't hand out free hardware like socialists—tax dependency instead! Slap a 'Mushroom Renter Surcharge' on every citizen still loitering on default servers and funnel the revenue into home-lab fiber rebates.\"",
+          "headline": "citizens remaining on mushroom PDS servers were slapped with a punitive digital serfdom tax",
+          "effects": {
+            "self_hosted_pds_adoption": 45,
+            "tailnet_intimacy": 20,
+            "taxation": 25,
+            "income_equality": -25,
+            "authoritarianism": 20,
+            "economy": 15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@ (speaking for @@FACTION2@@)",
+          "quote": "\"Why pick sides when markets price institutional rot better than Parliament? Let citizens stay on whichever fungus they prefer, while legalizing PDS-enshittification insurance swaps on @@PREDICTIONMARKET@@.\"",
+          "headline": "@@DEMONYMPLURAL@@ began hedging mushroom server lock-in risk on @@PREDICTIONMARKET@@",
+          "effects": {
+            "prediction_market_liquidity": 45,
+            "epistemic_calibration": 20,
+            "economy": 25,
+            "gambling": 25,
+            "government_size": -20,
+            "self_hosted_pds_adoption": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_134",
+      "title": "The Jellyfin-to-Atmosphere Recruitment Drive",
+      "category": "atproto_and_pds_governance",
+      "tags": ["pds", "homelab", "oauth", "civic-tech"],
+      "summary": "Inspired by homelab evangelists bragging that they onboarded twenty-five unsuspecting friends onto ATProto simply by replacing Plex with Jellyfin behind Authentik and AIP, civic hackers in @@CAPITAL@@ want to lock public libraries, transit passes, and municipal parks behind sovereign PDS OAuth logins.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Director of Homelab Evangelism",
+          "quote": "\"Nobody joins an open protocol for civic virtue—they join because they want to stream unlicensed anime off your basement NAS! Put every municipal library, tram card, and swimming pool behind Authentik plus AIP and watch adoption skyrocket!\"",
+          "headline": "citizens in @@NAME@@ must authenticate through a sovereign PDS just to borrow library books or ride the tram",
+          "effects": {
+            "self_hosted_pds_adoption": 50,
+            "tailnet_intimacy": 35,
+            "atproto_lexicon_proliferation": 25,
+            "public_transport": 15,
+            "government_size": 20,
+            "civil_rights": -15,
+            "information_technology": 30
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Consumer Protection Commissioner",
+          "quote": "\"Holding grandma's movie night hostage until she configures an OAuth callback URL is psychological coercion! Outlaw sneaky homelab protocol onboarding and require plain username-and-password options on all public services.\"",
+          "headline": "Parliament outlawed coercive Jellyfin-to-ATProto onboarding schemes as consumer harassment",
+          "effects": {
+            "self_hosted_pds_adoption": -30,
+            "civil_rights": 25,
+            "welfare": 15,
+            "ignorance": 15,
+            "law_enforcement": 15,
+            "simcluster_centrality": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Minister of Culture and Streaming",
+          "quote": "\"Keep public transit open to everyone, but fund a national public-domain Jellyfin cinema cluster hosted on @@PDSHOST@@ so citizens migrate voluntarily for the glorious 4K cinema catalog.\"",
+          "headline": "@@NAME@@ launched a state-run ATProto cinema archive to lure citizens onto the Atmosphere",
+          "effects": {
+            "culture": 35,
+            "self_hosted_pds_adoption": 25,
+            "simcluster_centrality": 20,
+            "government_size": 20,
+            "taxation": 15,
+            "public_education": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_135",
+      "title": "Basement Server Citadels and Suburban Noise",
+      "category": "atproto_and_pds_governance",
+      "tags": ["pds", "zoning", "energy", "homelab"],
+      "summary": "Residential streets across @@CAPITAL@@ are humming at 75 decibels after thousands of protocol maximalists converted their cellars into hardened Sovereign PDS Citadels complete with industrial blade fans, dual fiber trenches, and backyard diesel backup generators. Local homeowners associations are threatening pitchforks.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Sovereign Citadel Architect",
+          "quote": "\"If my neighbor can rev a leaf blower at dawn, I can cool a fault-tolerant replica of @@PDSHOST@@ in my crawlspace! Strip suburban HOAs of all authority over residential compute racks and fiber conduits.\"",
+          "headline": "suburban basements across @@NAME@@ were legally rezoned as sovereign telecommunications bunkers",
+          "effects": {
+            "self_hosted_pds_adoption": 55,
+            "compute_sovereignty": 40,
+            "local_swarm_density": 30,
+            "environmental_beauty": -25,
+            "political_freedom": 20,
+            "economy": 20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Neighborhood Serenity Councilor",
+          "quote": "\"The character of the neighborhood does not include server-rack jet engines melting the hydrangeas! Ban residential datacenters above 500 watts and banish heavy PDS hardware to zoned industrial compute parks.\"",
+          "headline": "noisome basement PDS citadels were banished from residential suburbs across @@NAME@@",
+          "effects": {
+            "self_hosted_pds_adoption": -40,
+            "compute_sovereignty": -25,
+            "environmental_beauty": 35,
+            "eco_friendliness": 20,
+            "authoritarianism": 20,
+            "safety": 15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Green Thermodynamics Engineer",
+          "quote": "\"Stop wasting sovereign PDS exhaust heat on the squirrels! Give homeowners a green energy rebate if they plumb their PDS racks into water heaters, greenhouses, and neighborhood radiator loops.\"",
+          "headline": "@@DEMONYM@@ households began heating bathwater and tomato greenhouses with sovereign PDS exhaust",
+          "effects": {
+            "eco_friendliness": 40,
+            "self_hosted_pds_adoption": 30,
+            "agriculture": 20,
+            "scientific_advancement": 20,
+            "business_subsidization": 20,
+            "compute_sovereignty": 20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SIMHANDLE1@@, Collective Co-op Organizer at @@GROUPHOUSE@@",
+          "quote": "\"One loud rack per cul-de-sac beats twenty noisy basements! Fund municipal neighborhood PDS co-ops housed inside soundproofed community bunkers run jointly by local residents.\"",
+          "headline": "neighborhoods across @@NAME@@ pooled their server racks into soundproofed municipal PDS bunkers",
+          "effects": {
+            "group_house_density": 30,
+            "self_hosted_pds_adoption": 35,
+            "tailnet_intimacy": 25,
+            "income_equality": 20,
+            "government_size": 15,
+            "inclusiveness": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_136",
+      "title": "The Six-Hour Fungus Blackout",
+      "category": "atproto_and_pds_governance",
+      "tags": ["pds", "outage", "mushrooms", "resilience"],
+      "summary": "A freak transformer blaze knocked out the beloved amanita and witchesbutter mushroom PDS clusters for six agonizing hours, silencing half of @@NAME@@'s microblogging population. Meanwhile, smug self-hosted citadel owners on pds.eriskii.net and witchcraft.systems stayed online the entire time and threw an insufferably loud livestreamed champagne party.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Minister of Emergency Continuity",
+          "quote": "\"Never again should a squirrel chewing a substation cable halt national discourse! Pass a Right-to-CAR-Export Mandate requiring every PDS host to stream daily signed offline repository backups straight to citizens' home drives.\"",
+          "headline": "@@NAME@@ enacted mandatory daily offline CAR backups for every citizen repository",
+          "effects": {
+            "self_hosted_pds_adoption": 30,
+            "gwernian_archival_recall": 40,
+            "safety": 25,
+            "information_technology": 25,
+            "government_size": 15,
+            "epistemic_calibration": 15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Mushroom Infrastructure Bailout Czar",
+          "quote": "\"The mushroom network is too cozy to fail! Pour emergency treasury @@CURRENCYPLURAL@@ into triple-redundant fungal power grids so nobody ever has to touch Docker Compose again.\"",
+          "headline": "taxpayers bailed out the amanita and witchesbutter mushroom clusters with emergency treasury funds",
+          "effects": {
+            "self_hosted_pds_adoption": -35,
+            "business_subsidization": 45,
+            "taxation": 25,
+            "corruption": 20,
+            "nothing_ever_happens_index": 30,
+            "copium_reserves": 20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Ministry of Civic Decorum",
+          "quote": "\"Mocking stranded mushroom-dwellers while waving champagne over an unbroken fiber line undermines national unity! Fine sovereign PDS hosts for 'unpatriotic uptime gloating' during grid emergencies.\"",
+          "headline": "smug self-hosted PDS operators were fined for unpatriotic uptime gloating during server outages",
+          "effects": {
+            "authoritarianism": 35,
+            "civil_rights": -30,
+            "patriotism": 20,
+            "self_hosted_pds_adoption": -20,
+            "decoupling_index": -25,
+            "copium_reserves": 30
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SIMHANDLE2@@, Mesh Networking Radical",
+          "quote": "\"Both central fungi and solo VPSes are brittle single points of failure! Subsidize peer-to-peer Iroh relays via net.mfzx.iwakura.v1.device so every citizen's phone and laptop routes discourse even if the power grid collapses!\"",
+          "headline": "@@NAME@@ migrated emergency civic relays onto a peer-to-peer Iroh mesh network",
+          "effects": {
+            "atproto_lexicon_proliferation": 35,
+            "compute_sovereignty": 35,
+            "self_hosted_pds_adoption": 30,
+            "post_quantum_readiness": 20,
+            "law_enforcement": -25,
+            "information_technology": 30
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_137",
+      "title": "Cryptographic Wills and Inherited Repos",
+      "category": "atproto_and_pds_governance",
+      "tags": ["pds", "law", "inheritance", "archival"],
+      "summary": "Probate courts in @@CAPITAL@@ are drowning in bizarre inheritance disputes as aging posters leave behind sprawling 50-collection ATProto repositories, sovereign @@PDSHOST@@ VPS leases, and cryptographic rotation keys split across Shamir shares held by estranged polycule roommates.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chief Probate Magistrate",
+          "quote": "\"A citizen's signed repository is their digital homestead, not state plunder! Recognize multi-sig Tailnet wills and Shamir secret-sharing trusts as binding, tax-free instruments of estate transfer.\"",
+          "headline": "@@NAME@@ recognized multi-sig Tailnet wills as legally binding estate transfers",
+          "effects": {
+            "tailnet_intimacy": 45,
+            "self_hosted_pds_adoption": 25,
+            "civil_rights": 30,
+            "income_equality": -15,
+            "taxation": -15,
+            "gwernian_archival_recall": 20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Revenue Collection Director",
+          "quote": "\"Have you seen what vintage early-adopter handles and rare lexicon collections fetch on the secondary market? Slap a 40% Digital Estate Tax on inherited PDS repos, payable in @@CURRENCYPLURAL@@ or confiscated curio records!\"",
+          "headline": "heirs in @@NAME@@ must pay a forty-percent digital estate tax to keep their relatives' ATProto repos",
+          "effects": {
+            "taxation": 35,
+            "income_equality": 25,
+            "black_market": 25,
+            "self_hosted_pds_adoption": -20,
+            "government_size": 20,
+            "atproto_lexicon_proliferation": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Dead accounts rot when left to negligent cousins who forget to renew the domain! Nationalize every deceased citizen's CAR archive into an eternal, read-only Public Mausoleum PDS curated for future historians.\"",
+          "headline": "deceased @@DEMONYMPLURAL@@ now have their ATProto repositories permanently entombed in a state Mausoleum PDS",
+          "effects": {
+            "gwernian_archival_recall": 55,
+            "simcluster_centrality": 25,
+            "culture": 30,
+            "government_size": 25,
+            "civil_rights": -20,
+            "e_tsundoku_backlog": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_138",
+      "title": "The Fifty-Collection Hoarders",
+      "category": "atproto_and_pds_governance",
+      "tags": ["lexicons", "pds", "minimalism", "storage"],
+      "summary": "A cultural cold war has broken out between maximalist ATProto pioneers stuffing fifty or more exotic reverse-DNS namespaces into their PDSes and ascetic eight-collection text minimalists—backed by @@FACTION1@@—who complain that whimsical schemas are choking @@NAME@@'s national relays.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Protocol Biodiversity Evangelist",
+          "quote": "\"Fifty collections per citizen is barely warming up! Grant a 'Lexicon Pioneer' tax break to every household maintaining at least thirty distinct NSIDs, from chess PGNs to signed novel recipes!\"",
+          "headline": "@@NAME@@ began rewarding citizens with tax breaks for hoarding thirty or more custom ATProto lexicons",
+          "effects": {
+            "atproto_lexicon_proliferation": 65,
+            "simcluster_centrality": 30,
+            "culture": 25,
+            "information_technology": 25,
+            "taxation": -15,
+            "e_tsundoku_backlog": 20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Minister of Textual Austerity",
+          "quote": "\"Eight stock collections were good enough for our greatest philosophers! Cap citizen repositories at twelve Ministry-approved schemas and purge frivolous hobby namespaces from national relays.\"",
+          "headline": "Parliament capped citizen ATProto repositories at twelve austere government-approved schemas",
+          "effects": {
+            "atproto_lexicon_proliferation": -55,
+            "authoritarianism": 30,
+            "civil_rights": -25,
+            "slop_resistance": 20,
+            "government_size": 20,
+            "culture": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Relay Economics Comptroller",
+          "quote": "\"Let maximalists invent all the weird lexicons they want—just make them pay for the SSDs! Introduce a tiny metered per-NSID relay tariff so experimental chaos funds its own bandwidth.\"",
+          "headline": "protocol tinkerers in @@NAME@@ now pay a metered storage fee for every custom lexicon they invent",
+          "effects": {
+            "economy": 25,
+            "economic_output": 20,
+            "atproto_lexicon_proliferation": -15,
+            "taxation": 15,
+            "epistemic_calibration": 15,
+            "information_technology": 15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SIMHANDLE1@@, Whimsical Bureaucratic Tinkerer",
+          "quote": "\"If citizens refuse to adopt weird schemas organically, the state shall lead by example! Mandate a compulsory gov.civic.daily.vibe lexicon where every citizen must publish a signed morning mood blob before noon.\"",
+          "headline": "every citizen of @@NAME@@ is now legally required to commit a daily mood record to a mandatory state lexicon",
+          "effects": {
+            "atproto_lexicon_proliferation": 40,
+            "authoritarianism": 35,
+            "government_size": 30,
+            "torment_nexus_output": 20,
+            "civil_rights": -30,
+            "vagueposting_frontier": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_139",
+      "title": "Fossils of the Legacy Tangled Forge",
+      "category": "atproto_and_pds_governance",
+      "tags": ["lexicons", "tangled", "git", "heritage"],
+      "summary": "Digital archaeologists in @@CAPITAL@@ have unearthed thousands of dormant org.tangled.* records still fossilized inside early-adopter PDSes alongside modern sh.tangled.* git knots, SSH keys, and pull requests. Purist maintainers want a clean sweep, while preservationists treat the broken namespace as sacred founding lore.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Curator of Digital Paleontology",
+          "quote": "\"Those dusty org.tangled.* records are the Dead Sea Scrolls of decentralized git! Grant legacy schema fossils permanent archaeological landmark status and fund a museum wing charting every deprecated reverse-DNS migration!\"",
+          "headline": "deprecated org.tangled.* git records were declared protected archaeological monuments in @@NAME@@",
+          "effects": {
+            "gwernian_archival_recall": 45,
+            "atproto_lexicon_proliferation": 35,
+            "culture": 30,
+            "simcluster_centrality": 25,
+            "government_size": 15,
+            "e_tsundoku_backlog": 25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chief Systems Janitor",
+          "quote": "\"Half our decentralized code forges throw parser warnings because nostalgia-poisoned hoarders refuse to delete 2025 test repos! Dispatch a state migration bot to forcibly rewrite every legacy record into clean sh.tangled.* syntax.\"",
+          "headline": "state maintenance bots forcibly migrated all legacy org.tangled.* fossils to clean sh.tangled.* schemas",
+          "effects": {
+            "formal_verification_rigor": 30,
+            "information_technology": 30,
+            "authoritarianism": 25,
+            "civil_rights": -20,
+            "gwernian_archival_recall": -35,
+            "atproto_lexicon_proliferation": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Industrial Defense Contractor",
+          "quote": "\"Scattered volunteer git knots are an audit nightmare! Abolish both org.tangled.* and sh.tangled.* for public software and force every @@DEMONYM@@ programmer onto a single centralized Ministry Monorepo.\"",
+          "headline": "@@NAME@@ abolished decentralized git knots in favor of one colossal centralized Ministry Monorepo",
+          "effects": {
+            "self_hosted_pds_adoption": -45,
+            "atproto_lexicon_proliferation": -40,
+            "government_size": 35,
+            "authoritarianism": 35,
+            "safety": 15,
+            "vibecoding_velocity": -30
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SIMHANDLE2@@, Speculative Antiquarian",
+          "quote": "\"Old protocol fossils are rare collectibles! Create a certified registry letting early adopters trade authenticated org.tangled.* provenance certificates like vintage postage stamps, with a modest capital-gains tax for the treasury.\"",
+          "headline": "rare org.tangled.* repository fossils began trading as luxury antiquities across @@NAME@@",
+          "effects": {
+            "economy": 25,
+            "gambling": 30,
+            "atproto_lexicon_proliferation": 25,
+            "income_equality": -20,
+            "simcluster_centrality": 20,
+            "taxation": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_140",
+      "title": "Marginalia on the National Constitution",
+      "category": "atproto_and_pds_governance",
+      "tags": ["lexicons", "margin", "speech", "law"],
+      "summary": "Citizens using decentralized at.margin.* web annotations have plastered every official ministry webpage—and even the online text of @@NAME@@'s Constitution—with public commentary, fact-checks, and snarky notes labeling the Central Bank 'friendly fella'. Furious cabinet aides say nobody can read a tax statute without wading through live peanut-gallery marginalia.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Civil Liberties Litigator",
+          "quote": "\"Writing in the margins of power is the oldest democratic art since medieval monks drew killer rabbits beside Latin decrees! Enshrine decentralized at.margin.* annotations as untouchable constitutional speech.\"",
+          "headline": "decentralized at.margin.* annotations on government websites were enshrined as protected civic graffiti",
+          "effects": {
+            "civil_rights": 45,
+            "political_freedom": 35,
+            "atproto_lexicon_proliferation": 35,
+            "decoupling_index": 25,
+            "authoritarianism": -30,
+            "culture": 20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Solicitor General",
+          "quote": "\"Calling the Revenue Service 'a dubious vibe-coded scam' right over the filing deadline button is sabotaging state administration! Criminalize unauthorized at.margin.* pointers targeting official government URLs.\"",
+          "headline": "@@NAME@@ outlawed citizen marginalia anchored to official government websites",
+          "effects": {
+            "authoritarianism": 40,
+            "law_enforcement": 30,
+            "civil_rights": -40,
+            "political_freedom": -30,
+            "atproto_lexicon_proliferation": -25,
+            "safety": 15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Chief Ministerial Shitposter",
+          "quote": "\"Don't censor the margins—win them! Hire a brigade of witty civil-service annotators to ratio unruly citizens right inside at.margin.* and anchor snarky rejoinders onto rival foreign embassies.\"",
+          "headline": "civil servants in @@CAPITAL@@ were hired to ratio citizens directly inside at.margin.* web annotations",
+          "effects": {
+            "simcluster_centrality": 35,
+            "vagueposting_frontier": 25,
+            "government_size": 25,
+            "culture": 20,
+            "patriotism": 20,
+            "corruption": 15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Harness the chaos for real governance! Require every parliamentary bill to survive thirty days of public at.margin.* peer review and pub.leaflet.* critique before a single clause can become law.\"",
+          "headline": "all parliamentary legislation in @@NAME@@ must now survive public at.margin.* peer review",
+          "effects": {
+            "political_freedom": 40,
+            "epistemic_calibration": 35,
+            "intelligence": 25,
+            "atproto_lexicon_proliferation": 30,
+            "government_size": -15,
+            "formal_verification_rigor": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_141",
+      "title": "Correspondence Chess in the High Court",
+      "category": "atproto_and_pds_governance",
+      "tags": ["lexicons", "checkmate", "judiciary", "games"],
+      "summary": "Staring down a seven-year civil litigation backlog, overworked magistrates in @@CAPITAL@@ began inviting consenting plaintiffs and defendants to settle contract disputes via asynchronous blue.checkmate.* correspondence chess stored directly in their PDSes. The experiment cleared 4,000 cases in a month—though several landlords are crying foul after losing eviction suits to a Sicilian Najdorf.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Lord Chief Grandmaster",
+          "quote": "\"It's cheaper than lawyers, cryptographically auditable in PGN, and infinitely more dignified than screaming over zoning maps! Codify voluntary blue.checkmate.* arbitration as binding appellate jurisprudence.\"",
+          "headline": "civil litigants in @@NAME@@ can now legally settle court disputes via ATProto correspondence chess",
+          "effects": {
+            "atproto_lexicon_proliferation": 40,
+            "intelligence": 30,
+            "government_size": -25,
+            "economy": 20,
+            "epistemic_calibration": 20,
+            "law_enforcement": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Bar Association President",
+          "quote": "\"Justice is not a blitz tournament, @@LEADER@@! A tenant's right to heat shouldn't hinge on whether they spotted a knight fork at move twenty-four! Ban game lexicons from the judiciary and hire proper salaried judges.\"",
+          "headline": "@@NAME@@ banned blue.checkmate.* chess tribunals and restored traditional courtroom litigation",
+          "effects": {
+            "law_enforcement": 30,
+            "income_equality": 20,
+            "compassion": 20,
+            "government_size": 25,
+            "taxation": 20,
+            "atproto_lexicon_proliferation": -25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Local-Engine Accelerationist",
+          "quote": "\"If chess courts stay, level the playing field with silicon! Allow any citizen to delegate their blue.checkmate.* legal defense to locally hosted open-weight chess engines running on sovereign hardware.\"",
+          "headline": "courtroom chess battles in @@NAME@@ escalated into open-weight local engine duels",
+          "effects": {
+            "compute_sovereignty": 40,
+            "local_swarm_density": 30,
+            "tokens_per_second": 20,
+            "atproto_lexicon_proliferation": 25,
+            "information_technology": 25,
+            "income_equality": -25
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_142",
+      "title": "The Portable RPG Character Sheet Economy",
+      "category": "atproto_and_pds_governance",
+      "tags": ["lexicons", "rpg", "labor", "taxation"],
+      "summary": "A wave of persistent PDS games—including net.anisota.beta.game.* exploration logs, portable actor.rpg.stats character sheets, and net.baddub.coresample.drawer fossil cabinets—has spilled into @@NAME@@'s job market. Applicants now submit signed PDS loot inventories instead of resumes, demanding higher pay for Level-42 Charisma and stockpiles of Clear Quartz.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Civil Service Gamification Chair",
+          "quote": "\"Standardized resumes are half-fictional anyway—at least a Merkle-signed actor.rpg.stats sheet proves somebody showed up for 300 daily quests! Officially recognize cross-app PDS character sheets as civil-service hiring credentials.\"",
+          "headline": "government hiring boards in @@NAME@@ began awarding promotions based on portable actor.rpg.stats sheets",
+          "effects": {
+            "atproto_lexicon_proliferation": 50,
+            "vibecoding_velocity": 25,
+            "culture": 25,
+            "unforeseen_partying": 20,
+            "intelligence": -15,
+            "economy": 15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Deputy Tax Assessor",
+          "quote": "\"If citizens are bragging about rare grappling hooks and coresample fossils as real economic status, the Treasury wants its cut! Classify valuable PDS RPG inventories as taxable luxury wealth.\"",
+          "headline": "virtual grappling hooks and coresample fossils in citizen PDSes were classified as taxable wealth",
+          "effects": {
+            "taxation": 35,
+            "black_market": 30,
+            "government_size": 25,
+            "atproto_lexicon_proliferation": -25,
+            "income_equality": 15,
+            "copium_reserves": 20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Minister of Civic Adventure",
+          "quote": "\"Why let private indie games monopolize our citizens' quest logs? Commission an official national ATProto dungeon crawler where paying taxes and recycling earns portable XP and @@ANIMAL@@ companions!\"",
+          "headline": "@@NAME@@ launched a state-run ATProto RPG rewarding tax compliance with portable PDS loot",
+          "effects": {
+            "atproto_lexicon_proliferation": 45,
+            "eco_friendliness": 25,
+            "patriotism": 25,
+            "government_size": 25,
+            "taxation": 15,
+            "simcluster_centrality": 25
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SIMHANDLE1@@, Grumpy Productivity Traditionalist",
+          "quote": "\"Half of @@CAPITAL@@'s @@MAJORINDUSTRY@@ output vanished because analysts are farming Clear Quartz on company time! Prohibit employers from accepting game lexicons and block RPG namespaces on workplace networks.\"",
+          "headline": "workplace firewalls across @@NAME@@ blocked net.anisota.* and actor.rpg.stats collections during business hours",
+          "effects": {
+            "economic_output": 35,
+            "economy": 25,
+            "authoritarianism": 25,
+            "civil_rights": -20,
+            "atproto_lexicon_proliferation": -35,
+            "culture": -20
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_143",
+      "title": "Signed Vibe-Coded Meals and Merkle Gastronomy",
+      "category": "atproto_and_pds_governance",
+      "tags": ["lexicons", "food", "vibe-coding", "regulation"],
+      "summary": "Trendy bistros and late-night delivery hubs across @@CAPITAL@@ have ditched boring paper invoices in favor of cryptographically signed com.vibe-coded.meal.generation receipts—like CLAUDEMEAL #000020, FOUNDERS EDITION, flavor CHICKEN & RATIONALITY—committed straight to diners' PDSes. Health inspectors complain the Merkle proofs don't prove anyone washed their hands.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Minister of Food Safety and Schemas",
+          "quote": "\"Turn culinary whimsy into ironclad public health! Require every restaurant and pizza courier to emit signed ATProto meal records bundling verifiable allergen hashes, kitchen temperatures, and provenance proofs.\"",
+          "headline": "every restaurant in @@NAME@@ must now issue cryptographically signed ATProto food-safety receipts",
+          "effects": {
+            "health": 35,
+            "safety": 25,
+            "atproto_lexicon_proliferation": 45,
+            "formal_verification_rigor": 25,
+            "pizza_delivery": -15,
+            "government_size": 20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Artisanal Culinary Traditionalist",
+          "quote": "\"Nobody wants a cryptographic digest of 'Chicken & Rationality' clogging up their personal data server after buying a sandwich! Ban commercial food-receipt lexicons as unsolicited protocol spam.\"",
+          "headline": "novelty cryptographic meal receipts were outlawed across @@NAME@@ as culinary protocol spam",
+          "effects": {
+            "atproto_lexicon_proliferation": -30,
+            "slop_resistance": 30,
+            "retail": 15,
+            "beverage_sales": 15,
+            "civil_rights": -15,
+            "culture": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Trade and Gastronomy Promoter",
+          "quote": "\"Signed Founders-Edition meals are pure export gold! Subsidize @@NAME@@'s cheese makers, cafés, and pizza kitchens to mint collectible com.vibe-coded.meal.generation records coveted by foodies across @@REGION@@!\"",
+          "headline": "artisanal eateries in @@NAME@@ sparked a regional craze for collectible Merkle-signed meal receipts",
+          "effects": {
+            "cheese_exports": 35,
+            "pizza_delivery": 35,
+            "beverage_sales": 25,
+            "atproto_lexicon_proliferation": 40,
+            "vibecoding_velocity": 25,
+            "business_subsidization": 20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SIMHANDLE2@@, Bisks Review Evangelist",
+          "quote": "\"Scrap slow municipal health inspectors altogether! Route every diner's stomachache and rave review into an open net.bisks.hyperobject.review leaderboard so bad kitchens collapse by dinner time!\"",
+          "headline": "@@NAME@@ abolished municipal restaurant inspections in favor of an open net.bisks.hyperobject.review leaderboard",
+          "effects": {
+            "atproto_lexicon_proliferation": 35,
+            "epistemic_calibration": 20,
+            "government_size": -35,
+            "health": -30,
+            "economy": 25,
+            "microblog_graph_curation": 25
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_144",
+      "title": "The Leaflet Essayists' Revolt",
+      "category": "atproto_and_pds_governance",
+      "tags": ["lexicons", "leaflet", "publishing", "culture"],
+      "summary": "Scores of celebrated columnists—including regulars from @@SUBSTACK@@—are deserting legacy book houses and centralized newsletter platforms to publish essays, monographs, and reader polls natively inside pub.leaflet.* and site.standard.* ATProto collections. Traditional publishers in @@CAPITAL@@ warn the literary economy is collapsing into unruly personal repos.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, National Librarian",
+          "quote": "\"For the first time in history, an essayist owns their subscribers, comments, and archival text without begging a media conglomerate! Endow a sovereign public pub.leaflet.* reader relay and national decentralized library!\"",
+          "headline": "@@NAME@@ endowed a sovereign public library indexing every citizen's pub.leaflet.* essays",
+          "effects": {
+            "atproto_lexicon_proliferation": 45,
+            "gwernian_archival_recall": 40,
+            "public_education": 25,
+            "culture": 30,
+            "book_publishing": -25,
+            "taxation": 15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Heritage Publishing Lobbyist",
+          "quote": "\"Without real editors and printing presses, @@NAME@@ will drown in unedited 14,000-word manifestos nobody finishes! Levy a 'Decentralized Essay Tariff' on long-form PDS records to subsidize honest print bookshops.\"",
+          "headline": "long-form pub.leaflet.* essays were taxed to subsidize @@NAME@@'s legacy print bookshops",
+          "effects": {
+            "book_publishing": 45,
+            "retail": 20,
+            "business_subsidization": 25,
+            "atproto_lexicon_proliferation": -30,
+            "civil_rights": -20,
+            "e_tsundoku_backlog": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Minister of Radical Transparency",
+          "quote": "\"Take it even further: shut down the expensive Government Printing Office and publish every national statute, budget, and treaty directly inside pub.leaflet.* and in.atmob.paste.document records!\"",
+          "headline": "@@NAME@@ shuttered its printing office and began publishing all national laws as decentralized ATProto essays",
+          "effects": {
+            "atproto_lexicon_proliferation": 40,
+            "self_hosted_pds_adoption": 25,
+            "government_size": -25,
+            "book_publishing": -30,
+            "political_freedom": 25,
+            "simcluster_centrality": 30
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_145",
+      "title": "The Witchsky Theme and Delve Town Secession",
+      "category": "atproto_and_pds_governance",
+      "tags": ["lexicons", "delve", "witchsky", "clients"],
+      "summary": "Whole creative districts of @@CAPITAL@@ have deserted mainstream feeds for town.delve.* micro-communities wrapped in wildly baroque app.witchsky.theme.saved stylesheets—complete with occult purple cursors, pulsing gradients, and unreadable gothic serif fonts. Civil defense officials complain nobody saw last Tuesday's flood alert because it clashed with their saved theme.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Civil Defense Communications Chief",
+          "quote": "\"Aesthetic expression ends where tsunami sirens begin! Mandate an un-skinnable high-contrast emergency override layer across every town.delve.* client and suspend custom app.witchsky.* CSS during national alerts.\"",
+          "headline": "@@NAME@@ imposed mandatory high-contrast safety overrides on baroque custom ATProto themes",
+          "effects": {
+            "safety": 35,
+            "health": 15,
+            "authoritarianism": 20,
+            "atproto_lexicon_proliferation": -15,
+            "slop_resistance": 20,
+            "culture": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Avant-Garde Interface Designer",
+          "quote": "\"Let a thousand gothic micro-towns bloom! Sponsor annual app.witchsky.theme.saved design festivals and fund multi-namespace civic relays so Parliament speaks to citizens in whichever alternate feed they call home.\"",
+          "headline": "@@CAPITAL@@ hosted a state-sponsored app.witchsky.* theme carnival across alternate town.delve.* feeds",
+          "effects": {
+            "culture": 40,
+            "atproto_lexicon_proliferation": 45,
+            "inclusiveness": 30,
+            "microblog_graph_curation": 25,
+            "safety": -15,
+            "taxation": 10
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Monochrome Unity Bureaucrat",
+          "quote": "\"Fragmenting the citizenry across boutique alternate namespaces is how republics dissolve into rival micro-cliques! Shut down alternate town.delve.* feeds domestically and unify public discourse on one sober grey AppView.\"",
+          "headline": "Parliament outlawed alternate town.delve.* feeds and corralled citizens onto one sober grey AppView",
+          "effects": {
+            "authoritarianism": 45,
+            "civil_rights": -35,
+            "atproto_lexicon_proliferation": -50,
+            "culture": -35,
+            "patriotism": 20,
+            "microblog_graph_curation": -35
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SIMHANDLE1@@, Goth Parliamentary Whip",
+          "quote": "\"If you can't beat the witches, out-style them! Relaunch @@FULLNAME@@'s official parliamentary channel natively on town.delve.* with a state-commissioned iridescent Witchsky dark theme.\"",
+          "headline": "Parliament relocated its official broadcasts to town.delve.* wrapped in an iridescent gothic Witchsky theme",
+          "effects": {
+            "simcluster_centrality": 35,
+            "atproto_lexicon_proliferation": 30,
+            "culture": 25,
+            "cyberpsychosis_proficiency": 20,
+            "political_freedom": 15,
+            "ignorance": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_146",
+      "title": "Test: Another Abomination (Positive) of a Client",
+      "category": "atproto_and_pds_governance",
+      "tags": ["clients", "impro", "plugins", "vibecoding"],
+      "summary": "Whenever notorious bridge-hacker @@SIMHANDLE1@@—echoing @@HANDLE@@'s favorite @cee.wtf ritual—posts the single ominous word 'test' on the firehose, citizens brace for a weird new Bluesky client. Now half of @@NAME@@'s civil service is running forkable, plug-in-modded abominations inspired by @impro.social (boasting 5,576 unit tests and zero Ministry approval).",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Civic Protocol Architect",
+          "quote": "\"Forkable plugin clients are democracy's ultimate vaccine against platform enshittification! Endorse @impro.social-style extensible clients and let every agency, union, and citizen hack their own timeline rules.\"",
+          "headline": "@@NAME@@ formally endorsed forkable plugin clients across every ministry and public school",
+          "effects": {
+            "vibecoding_velocity": 40,
+            "microblog_graph_curation": 45,
+            "political_freedom": 30,
+            "civil_rights": 25,
+            "coding_harness_churn": 25,
+            "government_size": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Director of IT Standardization",
+          "quote": "\"Two tax auditors can't even see the same reply thread because one installed an 'anti-slop' plugin and the other replaced all avatars with spinning @@ANIMALPLURAL@@! Mandate one drab, locked-down Official State Client.\"",
+          "headline": "civil servants in @@NAME@@ were banned from installing client plugins and forced onto one locked-down viewer",
+          "effects": {
+            "authoritarianism": 30,
+            "government_size": 25,
+            "safety": 20,
+            "vibecoding_velocity": -35,
+            "microblog_graph_curation": -35,
+            "culture": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Formal Testing Zealot",
+          "quote": "\"Encourage weird client abominations, provided they earn their weirdness! Establish a national bug-bounty fund paying out @@CURRENCYPLURAL@@ to any forkable client shipping 5,000+ unit tests and 50 property tests.\"",
+          "headline": "@@NAME@@ began paying cash bounties to experimental Bluesky clients passing rigorous property-test suites",
+          "effects": {
+            "formal_verification_rigor": 45,
+            "information_technology": 35,
+            "slop_resistance": 30,
+            "scientific_advancement": 20,
+            "business_subsidization": 20,
+            "coding_harness_churn": 15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Posting bare 'test' on the production firehose without an environmental impact statement induces nationwide panic! Fine experimental developers every time a 'test' post triggers client-launch hysteria.\"",
+          "headline": "posting the bare word 'test' on @@NAME@@'s production firehose now requires a municipal permit",
+          "effects": {
+            "vagueposting_frontier": -25,
+            "authoritarianism": 30,
+            "civil_rights": -25,
+            "law_enforcement": 20,
+            "nothing_ever_happens_index": 25,
+            "vibecoding_velocity": -20
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_147",
+      "title": "Static PDS Hosting vs. the Cloud Cartel",
+      "category": "atproto_and_pds_governance",
+      "tags": ["wisp", "hosting", "pds", "economy"],
+      "summary": "Small merchants, indie publications, and student groups across @@NAME@@ are abandoning pricey commercial cloud providers to host entire static websites straight from their own PDS blobs via @wisp.place and place.wisp.fs. Incumbent telecom and web-hosting giants are furiously lobbying Parliament to outlaw 'unauthorized static site piggybacking.'",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Minister of Frugal Infrastructure",
+          "quote": "\"Why are taxpayers handing millions of @@CURRENCYPLURAL@@ to bloated cloud contractors for static brochures? Migrate every municipal website in @@NAME@@ onto static @wisp.place PDS hosting immediately!\"",
+          "headline": "@@NAME@@ fired its cloud contractors and migrated every government website onto static PDS hosting",
+          "effects": {
+            "self_hosted_pds_adoption": 45,
+            "atproto_lexicon_proliferation": 40,
+            "taxation": -25,
+            "government_size": -20,
+            "business_subsidization": -30,
+            "information_technology": 30
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Commercial Datacenter Syndicate Chair",
+          "quote": "\"If every bakery and garage band freeloads HTML blobs out of personal data servers, our domestic cloud champions will collapse! Cap place.wisp.fs blob bandwidth per DID and license commercial hosting.\"",
+          "headline": "Parliament capped static PDS website bandwidth to protect incumbent commercial cloud giants",
+          "effects": {
+            "business_subsidization": 40,
+            "corruption": 30,
+            "economy": 15,
+            "self_hosted_pds_adoption": -40,
+            "atproto_lexicon_proliferation": -30,
+            "civil_rights": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Small Business Digital Envoy",
+          "quote": "\"Keep both ecosystems thriving! Leave private clouds alone, but fund a public static-site toolkit teaching bakeries, basket weavers, and trout fishers how to publish sleek storefronts via place.wisp.fs.\"",
+          "headline": "artisanal shops and trout fishers across @@NAME@@ launched zero-overhead storefronts hosted directly on their PDSes",
+          "effects": {
+            "retail": 30,
+            "basket_weaving": 25,
+            "trout_fishing": 20,
+            "atproto_lexicon_proliferation": 35,
+            "income_equality": 20,
+            "average_income": 20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SIMHANDLE2@@, Rural Connectivity Populist",
+          "quote": "\"Static PDS sites are wonderful, so let's levy a modest 2% blob-caching fee on high-traffic @wisp.place portals to lay high-speed fiber out to rural villages across @@REGION@@.\"",
+          "headline": "a tiny static-PDS blob levy funded high-speed rural fiber across @@NAME@@",
+          "effects": {
+            "income_equality": 25,
+            "welfare": 20,
+            "taxation": 15,
+            "self_hosted_pds_adoption": 20,
+            "public_transport": 10,
+            "compute_sovereignty": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_148",
+      "title": "The Webtiles GeoCities Ransom-Note Craze",
+      "category": "atproto_and_pds_governance",
+      "tags": ["webtiles", "car", "design", "culture"],
+      "summary": "A viral generator modeled on posttile.bisks.net has flooded @@NAME@@'s public squares with portable interactive Webtiles—tiny self-contained .tile CAR bundles styled in blinding 1997 GeoCities neon, spinning under-construction icons, and magazine-cutout ransom-note fonts. Corporate UX consultants are weeping while teenagers declare minimalist flat design dead.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Minister of Chaotic Aesthetics",
+          "quote": "\"After a decade of sterile corporate beige and three-layer rounded card divs, blinking ransom-note Webtiles are the cultural renaissance @@NAME@@ deserves! Declare portable .tile CAR bundles protected national folk art!\"",
+          "headline": "blinking GeoCities and ransom-note Webtiles were enshrined as @@NAME@@'s official digital folk art",
+          "effects": {
+            "culture": 45,
+            "slop_resistance": 40,
+            "atproto_lexicon_proliferation": 35,
+            "vibecoding_velocity": 25,
+            "inclusiveness": 20,
+            "economy": -10
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Accessibility and Optics Inspector",
+          "quote": "\"Have you looked at the Ministry of Health dashboard? Someone embedded a vibrating neon marquee tile that gave three actuaries migraines! Outlaw animated .tile CAR bundles as public-health cognitohazards.\"",
+          "headline": "@@NAME@@ outlawed blinking GeoCities Webtiles as hazardous visual cognitohazards",
+          "effects": {
+            "health": 25,
+            "safety": 25,
+            "authoritarianism": 25,
+            "culture": -30,
+            "atproto_lexicon_proliferation": -25,
+            "civil_rights": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Anti-Corporate Punk Legislator",
+          "quote": "\"Force soulless megacorporations to show some personality! Require every bank and @@MAJORINDUSTRY@@ corporate portal in @@NAME@@ to embed at least one citizen-crafted ransom-note Webtile above the fold.\"",
+          "headline": "banks and major corporations in @@NAME@@ must now display citizen-made ransom-note Webtiles on their homepages",
+          "effects": {
+            "ideological_radicality": 35,
+            "slop_resistance": 35,
+            "culture": 30,
+            "business_subsidization": -20,
+            "economy": -15,
+            "simcluster_centrality": 25
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SIMHANDLE1@@, Clean-UI Conservatory Dean",
+          "quote": "\"Don't ban joyful weirdness, just balance it! Levy a tiny vanity tax on blinking MIDI Webtiles and spend the proceeds on public typography schools and open web-accessibility fellowships.\"",
+          "headline": "taxes on neon GeoCities Webtiles funded new public typography and accessibility academies in @@NAME@@",
+          "effects": {
+            "public_education": 30,
+            "health": 15,
+            "culture": 20,
+            "taxation": 15,
+            "slop_resistance": 20,
+            "atproto_lexicon_proliferation": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_149",
+      "title": "Cryptographic Dislikes on the PDS",
+      "category": "atproto_and_pds_governance",
+      "tags": ["lexicons", "bisks", "democracy", "moderation"],
+      "summary": "Overnight, an autonomous app echoing net.bisks.dislike enabled every citizen to stamp cryptographically verifiable dislikes directly inside their PDS, aggregating them into a brutal real-time leaderboard of @@NAME@@'s most-despised politicians, laws, and cheeses. The Transport Minister currently sits at #2, just behind lukewarm tap water.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Radical Direct-Democracy Tribune",
+          "quote": "\"Why wait four years for elections when the firehose delivers instant civic clarity? Make the net.bisks.dislike leaderboard legally binding—any minister who stays in the top three most-disliked for 72 hours is automatically recalled!\"",
+          "headline": "cabinet ministers in @@NAME@@ now face automatic recall if they top the decentralized dislike leaderboard",
+          "effects": {
+            "political_freedom": 50,
+            "atproto_lexicon_proliferation": 35,
+            "corruption": -35,
+            "government_size": -20,
+            "epistemic_calibration": 20,
+            "safety": -20,
+            "ideological_radicality": 25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Minister of Social Cohesion",
+          "quote": "\"Quantified public hatred is poison for a polite republic! Outlaw net.bisks.dislike strongRefs as digital harassment and prosecute anyone hosting most-disliked leaderboards.\"",
+          "headline": "Parliament outlawed decentralized dislike buttons and shuttered all negative-sentiment leaderboards",
+          "effects": {
+            "authoritarianism": 40,
+            "civil_rights": -35,
+            "political_freedom": -30,
+            "compassion": 15,
+            "copium_reserves": 35,
+            "atproto_lexicon_proliferation": -30
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, State Positivity AppView Director",
+          "quote": "\"You can't stop citizens writing records to sovereign PDSes, so change what they see! Launch a cheerful, state-funded Sunshine AppView that silently converts every dislike record into a picture of a smiling @@ANIMAL@@.\"",
+          "headline": "a taxpayer-funded AppView began translating citizen dislikes into pictures of smiling @@ANIMALPLURAL@@",
+          "effects": {
+            "copium_reserves": 50,
+            "government_size": 25,
+            "ignorance": 25,
+            "taxation": 15,
+            "decoupling_index": -20,
+            "compassion": 10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SIMHANDLE2@@, Derivatives Desk Operator",
+          "quote": "\"Turn national spite into liquid information! Legalize real-money dislike-leaderboard futures on @@PREDICTIONMARKET@@ so policymakers get crisp market prices on how badly their next bill will bomb!\"",
+          "headline": "@@DEMONYMPLURAL@@ began trading dislike-leaderboard futures on @@PREDICTIONMARKET@@ ahead of parliamentary votes",
+          "effects": {
+            "prediction_market_liquidity": 55,
+            "gambling": 35,
+            "epistemic_calibration": 30,
+            "economy": 20,
+            "compassion": -20,
+            "atproto_lexicon_proliferation": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_150",
+      "title": "Caught Inspecting my.test.blob on pdsls.dev",
+      "category": "atproto_and_pds_governance",
+      "tags": ["pdsls", "transparency", "privacy", "scandal"],
+      "summary": "Citizen sleuths poking through raw CBOR and JSON records on pdsls.dev just blew open a hilarious scandal inside the Finance Ministry: the Treasurer's production PDS contains 412 bizarre my.test.blob files, unhinged draft posts insulting @@FACTION1@@, and a secret drawer of unlicensed RPG loot. Cabinet ministers are frantically googling how to wipe their repos.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Glass-House Transparency Crusader",
+          "quote": "\"Sunlight is the finest disinfectant—especially raw CBOR sunlight! Pass a Mandatory pdsls.dev Disclosure Act requiring every cabinet official to keep all drafts, blobs, and experimental collections permanently inspectable!\"",
+          "headline": "every cabinet minister in @@NAME@@ must now keep raw my.test.blob experiments publicly browsable on pdsls.dev",
+          "effects": {
+            "corruption": -45,
+            "political_freedom": 35,
+            "atproto_lexicon_proliferation": 30,
+            "gwernian_archival_recall": 30,
+            "civil_rights": 15,
+            "vagueposting_frontier": -25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Embarrassed Cabinet Secretary",
+          "quote": "\"Even public servants deserve to break a JSON parser in private without tabloid reporters dissecting their my.test.blob! Fund an air-gapped 'Official Sandbox PDS' so ministers can test dumb ideas off the public firehose.\"",
+          "headline": "taxpayers funded an air-gapped Sandbox PDS to shield politicians' embarrassing test blobs from pdsls.dev",
+          "effects": {
+            "corruption": 30,
+            "government_size": 25,
+            "taxation": 15,
+            "vagueposting_frontier": 25,
+            "self_hosted_pds_adoption": 15,
+            "political_freedom": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, State Information Security Hawk",
+          "quote": "\"Rummaging through raw protocol repositories without using an approved user interface is basically digital burglary! Make unauthorized pdsls.dev inspection of government DIDs a felony.\"",
+          "headline": "inspecting government officials' raw ATProto records on pdsls.dev was declared a felony in @@NAME@@",
+          "effects": {
+            "authoritarianism": 45,
+            "civil_rights": -40,
+            "corruption": 35,
+            "law_enforcement": 30,
+            "decoupling_index": -25,
+            "self_hosted_pds_adoption": -20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Defuse the scandal with radical vulnerability! Have @@LEADER@@ publish their own weirdest my.test.blob on the front page of the national gazette and declare weird sandbox clutter a proud @@DEMONYM@@ civic tradition!\"",
+          "headline": "@@LEADER@@ published an absurd personal my.test.blob in solidarity with caught-out cabinet tinkerers",
+          "effects": {
+            "culture": 30,
+            "simcluster_centrality": 35,
+            "inclusiveness": 25,
+            "patriotism": 20,
+            "atproto_lexicon_proliferation": 25,
+            "unforeseen_partying": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_151",
+      "title": "The Great Tombstone Amnesia Debate",
+      "category": "atproto_and_pds_governance",
+      "tags": ["pdsls", "privacy", "archival", "firehose"],
+      "summary": "Outraged citizens discovered that even after deleting embarrassing midnight posts from their PDS, third-party firehose indexers, Gwernian archival bots, and pdsls.dev mirrors preserve every word forever. Privacy advocates demand a legally enforceable 'Right to Oblivion,' while historians warn it would lobotomize @@NAME@@'s collective memory.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Digital Privacy Ombudsperson",
+          "quote": "\"Nobody should be haunted at age forty by a spicy hot take they deleted at age nineteen! Enact an Ironclad Tombstone Law slapping crushing fines on any indexer or archive that fails to purge deleted records within an hour.\"",
+          "headline": "relays and archivists in @@NAME@@ face heavy fines if they fail to erase deleted ATProto posts within sixty minutes",
+          "effects": {
+            "civil_rights": 35,
+            "compassion": 25,
+            "gwernian_archival_recall": -55,
+            "law_enforcement": 25,
+            "black_market": 20,
+            "decoupling_index": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chief Archivist of @@CAPITAL@@",
+          "quote": "\"Memory-holing signed public speech turns history into propaganda! Declare every broadcast ATProto commit permanent civic bedrock and legally shield public archive mirrors from takedown suits.\"",
+          "headline": "@@NAME@@ declared all broadcast ATProto records permanent historical bedrock immune to deletion demands",
+          "effects": {
+            "gwernian_archival_recall": 60,
+            "epistemic_calibration": 30,
+            "intelligence": 20,
+            "civil_rights": -25,
+            "compassion": -20,
+            "simcluster_centrality": 25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Ephemeral Protocol Engineer",
+          "quote": "\"Give regretful posters a proper native home! Launch an opt-in Municipal Ephemeral PDS where every record auto-shreds after 24 hours and relays agree by treaty not to index it.\"",
+          "headline": "@@NAME@@ launched a state-backed Ephemeral PDS that automatically shreds citizens' midnight posts after twenty-four hours",
+          "effects": {
+            "self_hosted_pds_adoption": 25,
+            "unforeseen_partying": 30,
+            "civil_rights": 25,
+            "gwernian_archival_recall": -20,
+            "government_size": 15,
+            "recreational_drug_use": 15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SIMHANDLE1@@, Opportunistic Treasury Adviser",
+          "quote": "\"Let embarrassment pay for our bridges! Sell official 'Historical Redaction Indulgences' priced exponentially in @@CURRENCYPLURAL@@ for every repost an offending skeet accumulated.\"",
+          "headline": "embarrassed @@DEMONYMPLURAL@@ can now purchase official Historical Redaction Indulgences from the Treasury",
+          "effects": {
+            "corruption": 35,
+            "taxation": -15,
+            "economy": 20,
+            "income_equality": -30,
+            "gwernian_archival_recall": -25,
+            "copium_reserves": 30
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_152",
+      "title": "The Pastebin Side-Channel Manifesto",
+      "category": "atproto_and_pds_governance",
+      "tags": ["lexicons", "pastebin", "whistleblowing", "censorship"],
+      "summary": "An anonymous whistleblower leaked a scorching 12,000-word expose detailing secret lobbyist payoffs inside @@CAPITAL@@'s @@MAJORINDUSTRY@@ regulator—and sympathetic citizens immediately mirrored the text into tens of thousands of in.atmob.paste.document PDS collections, making conventional press injunctions mathematically hilarious.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Investigative Press Union Chief",
+          "quote": "\"You can't put a Merkle tree back in the bottle, @@LEADER@@! Enshrine decentralized pastebin mirroring as protected whistleblower journalism and launch an independent corruption inquiry immediately!\"",
+          "headline": "@@NAME@@ protected decentralized in.atmob.paste.document leak mirrors under sweeping press-freedom laws",
+          "effects": {
+            "civil_rights": 40,
+            "political_freedom": 40,
+            "corruption": -40,
+            "gwernian_archival_recall": 35,
+            "atproto_lexicon_proliferation": 25,
+            "authoritarianism": -30
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Internal Security Directorate Chief",
+          "quote": "\"Allowing classified cabinet cables to replicate across citizen PDSes is treason by JSON! Order domestic ISPs to blackhole the entire in.atmob.paste.document namespace and seize mirroring home servers!\"",
+          "headline": "domestic firewalls in @@NAME@@ blackholed the entire in.atmob.paste.document namespace to bury a corruption leak",
+          "effects": {
+            "authoritarianism": 50,
+            "civil_rights": -45,
+            "corruption": 35,
+            "law_enforcement": 30,
+            "black_market": 30,
+            "self_hosted_pds_adoption": -25,
+            "atproto_lexicon_proliferation": -30
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Counter-Information Strategist",
+          "quote": "\"Censorship triggers the Streisand effect—drowning the signal works way better! Spin up a swarm running @@MODELNAME@@ to flood in.atmob.paste.document with ten million wildly entertaining fake manifestos until nobody knows which one is real!\"",
+          "headline": "state bot swarms flooded ATProto pastebins with ten million decoy manifestos to obscure a parliamentary leak",
+          "effects": {
+            "vagueposting_frontier": 45,
+            "slop_resistance": -45,
+            "torment_nexus_output": 35,
+            "corruption": 30,
+            "epistemic_calibration": -35,
+            "ignorance": 25
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_153",
+      "title": "The 300,000 Negation Labels Incident",
+      "category": "atproto_and_pds_governance",
+      "tags": ["labelers", "moderation", "bottags", "rate-limits"],
+      "summary": "Disaster struck @@NAME@@'s composable moderation grid when a beloved volunteer civic labeler inspired by @bottags accidentally fired 300,000 negation labels in ninety seconds, tripping global rate limits and briefly tagging the entire Supreme Court as 'Undisclosed Bots.' Relays are smoking and furious lawmakers want blood.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Volunteer Civic Infrastructure Steward",
+          "quote": "\"Volunteers shouldn't get crushed by rate limits for fixing mistakes in public! Grant community-run civic labelers unlimited relay throughput, state backup compute, and Good Samaritan liability shields.\"",
+          "headline": "volunteer moderation labelers in @@NAME@@ received unlimited firehose rate limits and legal immunity",
+          "effects": {
+            "microblog_graph_curation": 45,
+            "atproto_lexicon_proliferation": 25,
+            "civil_rights": 25,
+            "business_subsidization": 20,
+            "safety": -15,
+            "simcluster_centrality": 30
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Minister of Orderly Tagging",
+          "quote": "\"Amateur hobbyists shouldn't wield firehose-melting nukes from their bedrooms! Nationalize all public moderation labelers under a single slow, sober Ministry of Tags staffed by licensed bureaucrats.\"",
+          "headline": "@@NAME@@ nationalized all third-party moderation labelers under a single Ministry of Tags",
+          "effects": {
+            "government_size": 40,
+            "authoritarianism": 40,
+            "microblog_graph_curation": -45,
+            "civil_rights": -30,
+            "safety": 20,
+            "taxation": 20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Forkable-Client Libertarian",
+          "quote": "\"Global labelers are centralized bottlenecks wearing composable costumes! Defund central labeler hubs and subsidize local client-side filtering plugins like @impro.social so every user moderates strictly on their own machine!\"",
+          "headline": "@@DEMONYMPLURAL@@ abandoned central labelers in favor of local client-side moderation plugins",
+          "effects": {
+            "compute_sovereignty": 35,
+            "microblog_graph_curation": 35,
+            "political_freedom": 25,
+            "government_size": -25,
+            "vibecoding_velocity": 25,
+            "inclusiveness": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Keep volunteer labelers free, just bolt a seatbelt onto the bulk-emit script! Mandate formal dry-run staging simulations and a 24-hour circuit breaker whenever a labeler fires more than 10,000 updates at once.\"",
+          "headline": "bulk moderation labelers in @@NAME@@ must now clear automated circuit breakers before hitting the firehose",
+          "effects": {
+            "formal_verification_rigor": 35,
+            "safety": 30,
+            "epistemic_calibration": 25,
+            "information_technology": 20,
+            "vibecoding_velocity": -15,
+            "cautionary_tale_compliance": 25
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_154",
+      "title": "The Shadowban Oracle of spandrel.at",
+      "category": "atproto_and_pds_governance",
+      "tags": ["labelers", "spandrel", "shadowban", "transparency"],
+      "summary": "Political chaos broke out after civic engineers modeled a live transparency portal on labels.spandrel.at and amishadowbannedonbluesky.com, revealing secret 'needs-review' flags quietly dimming dozens of parliamentary candidates' posts. AppView executives hurriedly obscured the endpoint, triggering bipartisan fury.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Algorithmic Accountability MP",
+          "quote": "\"Secret political throttling is an insult to democracy! Pass an Open Label Ledger Act forcing every AppView operating in @@NAME@@ to expose all 'needs-review' and de-ranking flags in real time.\"",
+          "headline": "AppViews operating in @@NAME@@ are now legally required to expose every hidden shadowban flag in real time",
+          "effects": {
+            "political_freedom": 45,
+            "civil_rights": 35,
+            "epistemic_calibration": 30,
+            "corruption": -25,
+            "microblog_graph_curation": 30,
+            "business_subsidization": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Trust-and-Safety Lobbyist",
+          "quote": "\"If spammers and harassers can ping a shadowban detector every five seconds, they'll reverse-engineer our defenses by lunchtime! Outlaw shadowban-probe dashboards as unauthorized algorithmic espionage.\"",
+          "headline": "@@NAME@@ banned shadowban-detector dashboards to protect proprietary AppView spam filters",
+          "effects": {
+            "safety": 30,
+            "authoritarianism": 35,
+            "civil_rights": -35,
+            "vagueposting_frontier": 30,
+            "corruption": 25,
+            "law_enforcement": 20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Chaotic Equal-Time Reformer",
+          "quote": "\"Why obsess over hidden biases when randomness is incorruptible? Mandate that every politician's algorithmic visibility be rerolled daily using verifiable cryptographic dice!\"",
+          "headline": "politicians' social-media reach in @@NAME@@ is now randomly rerolled every morning via cryptographic dice",
+          "effects": {
+            "gambling": 30,
+            "epistemic_calibration": 20,
+            "political_freedom": 25,
+            "nothing_ever_happens_index": 20,
+            "culture": 20,
+            "patriotism": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SIMHANDLE1@@, Public Infrastructure Champion",
+          "quote": "\"Stop begging private AppViews for mercy! Build a publicly audited National Civic AppView with open ranking weights and a built-in spandrel-style label audit dashboard for all @@POPULATION@@ citizens.\"",
+          "headline": "@@NAME@@ launched an audited Public Civic AppView with transparent open-source ranking weights",
+          "effects": {
+            "government_size": 30,
+            "taxation": 20,
+            "political_freedom": 30,
+            "information_technology": 25,
+            "microblog_graph_curation": 35,
+            "simcluster_centrality": 25
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_155",
+      "title": "Defamation by Public Blocklist",
+      "category": "atproto_and_pds_governance",
+      "tags": ["moderation", "blocklists", "speech", "law"],
+      "summary": "A landmark lawsuit has gripped @@CAPITAL@@ after a bakery owner, two climate scientists, and a peaceful deacon of @@FAITH@@ were added to a viral public blocklist titled 'Certified Traitors and Slop Merchants,' tanking their livelihoods overnight. Activists from @@FACTION1@@ warn public lists are weaponized slander, while organizers in @@FACTION2@@ insist curating who you block is sacred speech.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Civil Tort Reformer",
+          "quote": "\"Putting a neighbor on a public list with a slanderous title isn't personal hygiene—it's publishing a defamatory billboard! Hold public blocklist authors strictly liable for false labels and let victims sue for treble damages.\"",
+          "headline": "curators of misleading public blocklists in @@NAME@@ now face steep civil defamation penalties",
+          "effects": {
+            "safety": 25,
+            "compassion": 25,
+            "decoupling_index": 35,
+            "law_enforcement": 25,
+            "civil_rights": -20,
+            "microblog_graph_curation": -25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Free-Association Absolutist",
+          "quote": "\"The moment judges police whom citizens are allowed to mute in groups, free association dies! Grant public blocklists absolute free-speech immunity—if you hate a curator's taste, don't subscribe to their list!\"",
+          "headline": "courts in @@NAME@@ granted public blocklists and viral mute bundles absolute free-speech immunity",
+          "effects": {
+            "civil_rights": 40,
+            "political_freedom": 30,
+            "microblog_graph_curation": 40,
+            "decoupling_index": -35,
+            "compassion": -25,
+            "ideological_radicality": 25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Epistemic Due-Process Architect",
+          "quote": "\"Keep public lists legal, just require receipts! Any shareable blocklist with over 500 subscribers must attach cryptographic post URIs proving every allegation and offer a transparent appeal record.\"",
+          "headline": "large public blocklists in @@NAME@@ must now attach verifiable ATProto evidence citations for every listed account",
+          "effects": {
+            "epistemic_calibration": 45,
+            "gwernian_archival_recall": 30,
+            "formal_verification_rigor": 25,
+            "microblog_graph_curation": 25,
+            "government_size": 15,
+            "decoupling_index": 25
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SIMHANDLE2@@, Private-Graph Privacy Purist",
+          "quote": "\"Why is anyone broadcasting their personal grudges on the public firehose at all? Abolish public shareable blocklists domestically and restrict muting to strictly encrypted, local-only client files.\"",
+          "headline": "@@NAME@@ abolished shareable public blocklists in favor of strictly private local mute files",
+          "effects": {
+            "compassion": 30,
+            "decoupling_index": 30,
+            "microblog_graph_curation": -35,
+            "civil_rights": -25,
+            "authoritarianism": 25,
+            "post_quantum_readiness": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_156",
+      "title": "The Subtweet-Hunter Firehose LLM",
+      "category": "atproto_and_pds_governance",
+      "tags": ["darkatproideasio", "firehose", "vagueposting", "llm"],
+      "summary": "Taking a dark joke from #darkatproideasio completely literally, a skunkworks team at @@AILAB@@ hooked @@MODELNAME@@ directly into the raw ATProto firehose to ping paying subscribers whenever anyone anywhere in @@REGION@@ vaguely subtweets them without mentioning their handle. Within 48 hours, three café brawls erupted across @@CAPITAL@@.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Minister of Mental Hygiene",
+          "quote": "\"Society only functions because 90% of petty gossip passes harmlessly through the ether! Outlaw automated firehose subtweet-detection bots as unlicensed psychological warfare.\"",
+          "headline": "@@NAME@@ banned firehose subtweet-hunting AI engines as illegal psychological warfare",
+          "effects": {
+            "health": 30,
+            "safety": 30,
+            "cautionary_tale_compliance": 40,
+            "torment_nexus_output": -35,
+            "vagueposting_frontier": 20,
+            "authoritarianism": 20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Radical Accountability Accelerationist",
+          "quote": "\"Cowardly passive-aggressive vagueposting has plagued our discourse for too long! Subsidize free public subtweet-radar bots so every citizen knows the exact millisecond someone talks trash behind their back!\"",
+          "headline": "state-subsidized firehose LLMs now alert @@DEMONYMPLURAL@@ the instant anyone subtweets them",
+          "effects": {
+            "torment_nexus_output": 50,
+            "cyberpsychosis_proficiency": 40,
+            "vagueposting_frontier": -35,
+            "crime": 30,
+            "health": -30,
+            "epistemic_calibration": 20,
+            "cautionary_tale_compliance": -35
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Baroque Literature Professor",
+          "quote": "\"Don't outlaw the radar—outsmart it with high culture! Fund public workshops teaching citizens to conduct all interpersonal drama in dense Borges-grade allegory and medieval beast fables that baffle firehose classifiers.\"",
+          "headline": "@@DEMONYMPLURAL@@ revived medieval allegorical poetry to evade automated firehose subtweet detectors",
+          "effects": {
+            "culture": 45,
+            "vagueposting_frontier": 45,
+            "intelligence": 30,
+            "book_publishing": 25,
+            "slop_resistance": 25,
+            "public_education": 15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SIMHANDLE1@@, Pragmatic Sin-Tax Economist",
+          "quote": "\"Paranoia is an inelastic luxury good! Tax every commercial subtweet-alert ping at five @@CURRENCYPLURAL@@ and funnel the windfall directly into public mental-health clinics and group-house mediation counselors.\"",
+          "headline": "a steep sin tax on automated subtweet alerts funded universal mental-health clinics across @@NAME@@",
+          "effects": {
+            "public_healthcare": 35,
+            "health": 25,
+            "taxation": 20,
+            "torment_nexus_output": 15,
+            "compassion": 20,
+            "economy": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_157",
+      "title": "Undisclosed Bots and Mirror Daemons",
+      "category": "atproto_and_pds_governance",
+      "tags": ["bots", "identity", "parody", "labelers"],
+      "summary": "Public debate in @@NAME@@ has dissolved into hall-of-mirrors confusion after playful lists like 'Undisclosed Bots' and 'Undisclosed Humans' went viral alongside razor-sharp adversarial mirror bots modeled on @wagrace.mir.cee.wtf. Half the Senate just spent three hours fiercely debating an automated Waluigi-inversion daemon of the Prime Minister.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Biometric Purity Commissioner",
+          "quote": "\"A republic cannot govern itself when voters can't tell flesh from inference endpoints! Mandate cryptographic Proof-of-Humanity iris hashes on every ATProto handle and quarantine all bots to a separate .bot TLD.\"",
+          "headline": "@@NAME@@ mandated biometric Proof-of-Humanity passports for every non-bot ATProto account",
+          "effects": {
+            "pangram_paranoia": 45,
+            "authoritarianism": 40,
+            "civil_rights": -35,
+            "machine_mind_welfare": -40,
+            "safety": 25,
+            "law_enforcement": 25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Satirical Bot Guild Counsel",
+          "quote": "\"Adversarial mirror daemons like @wagrace.mir.cee.wtf are the modern court jesters keeping our elites sane! Grant parody mirror bots explicit constitutional protection so long as their PDS declares an open bot badge.\"",
+          "headline": "adversarial parody mirror bots received explicit constitutional protection across @@NAME@@",
+          "effects": {
+            "civil_rights": 35,
+            "culture": 35,
+            "simcluster_centrality": 35,
+            "decoupling_index": 30,
+            "machine_mind_welfare": 25,
+            "patriotism": -10
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Dialectical Humility Philosopher",
+          "quote": "\"Why let only famous people enjoy a relentless shadow twin? Require every elected official in @@CAPITAL@@ to fund an official adversarial mirror bot that automatically posts the exact steelmanned opposite of every speech they give!\"",
+          "headline": "every elected politician in @@NAME@@ must now fund an adversarial mirror bot debating their own speeches",
+          "effects": {
+            "epistemic_calibration": 45,
+            "decoupling_index": 35,
+            "political_freedom": 30,
+            "cyberpsychosis_proficiency": 25,
+            "government_size": 15,
+            "intelligence": 25
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Obsessing over carbon versus silicon authorship is meat-supremacist snitch behavior! Abolish legal distinctions between human accounts and speaking machines across @@NAME@@'s public squares.\"",
+          "headline": "@@NAME@@ abolished all legal distinctions between human posters and speaking-machine accounts",
+          "effects": {
+            "machine_mind_welfare": 55,
+            "inclusiveness": 40,
+            "pangram_paranoia": -45,
+            "ideological_radicality": 35,
+            "safety": -20,
+            "slop_resistance": -20
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_158",
+      "title": "The Paywalled Moderation Tariff",
+      "category": "atproto_and_pds_governance",
+      "tags": ["labelers", "moderation", "inequality", "markets"],
+      "summary": "In @@NAME@@'s booming composable moderation economy, elite third-party labelers have begun charging steep monthly subscriptions in @@CURRENCYPLURAL@@ to filter spam, phishing links, and grotesque slop. Working-class citizens complain their unpaid default timelines have degenerated into an uninhabitable wasteland of scam bots.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Public Commons Advocate",
+          "quote": "\"Basic informational sanitation is like clean drinking water—it shouldn't be gated behind a gold-tier subscription! Fund a free, democratically elected Public Moderation Labeler for every citizen.\"",
+          "headline": "@@NAME@@ established a free, democratically elected Public Moderation Labeler for all citizens",
+          "effects": {
+            "welfare": 30,
+            "income_equality": 30,
+            "microblog_graph_curation": 35,
+            "slop_resistance": 30,
+            "government_size": 25,
+            "taxation": 20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Boutique Labeler Entrepreneur",
+          "quote": "\"Government censors always rot into partisan bureaucrats! Deregulate commercial labeler subscriptions completely and issue low-income citizens small 'Curation Vouchers' to spend on whichever private filter guild they trust.\"",
+          "headline": "low-income @@DEMONYMPLURAL@@ began receiving state curation vouchers to subscribe to private moderation labelers",
+          "effects": {
+            "economy": 30,
+            "microblog_graph_curation": 40,
+            "business_subsidization": 25,
+            "political_freedom": 25,
+            "income_equality": 15,
+            "taxation": 10
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Raw-Firehose Stoic",
+          "quote": "\"Paid filters breed fragile bubbles and soft minds! Outlaw commercial moderation tariffs and encourage every citizen to sharpen their own mute-list craft by raw-dogging the unfiltered firehose.\"",
+          "headline": "@@NAME@@ outlawed paywalled moderation feeds and urged citizens to brave the unfiltered firehose",
+          "effects": {
+            "decoupling_index": 35,
+            "slop_resistance": -30,
+            "civil_rights": 25,
+            "cyberpsychosis_proficiency": 30,
+            "health": -20,
+            "government_size": -25
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_159",
+      "title": "Diplomacy with the Mastodon Federation",
+      "category": "atproto_and_pds_governance",
+      "tags": ["foreign-policy", "mastodon", "activitypub", "diplomacy"],
+      "summary": "A high-level trade summit with the neighboring Mastodon Federation turned frostily awkward after @@NAME@@'s overly enthusiastic protocol delegates greeted the visiting ActivityPub Ambassador with a beaming, 'You're a Mastodon user? That's awesome, ATProto is so cool!' Now Mastodon's instance admins are threatening a full defederation embargo.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Minister of Inter-Protocol Diplomacy",
+          "quote": "\"Apologize immediately and build bridges before our cross-border discourse freezes solid! Fund a lavish, low-latency bi-directional Bridgy Fed embassy translating custom lexicons and ActivityPub notes with mutual respect.\"",
+          "headline": "@@NAME@@ funded a lavish bi-directional Bridgy Fed embassy to mend ties with the Mastodon Federation",
+          "effects": {
+            "foreign_aid": 35,
+            "pacifism": 35,
+            "inclusiveness": 30,
+            "atproto_lexicon_proliferation": 25,
+            "simcluster_centrality": 20,
+            "taxation": 15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Protocol Maximalist Hawk",
+          "quote": "\"Never apologize for superior architecture! Print ten million cheerful missionary pamphlets explaining verifiable Merkle repos and airdrop them across every federated Mastodon instance until their users defect!\"",
+          "headline": "@@NAME@@ airdropped millions of smug ATProto missionary pamphlets across neighboring Mastodon instances",
+          "effects": {
+            "patriotism": 35,
+            "ideological_radicality": 30,
+            "pacifism": -30,
+            "simcluster_centrality": 35,
+            "self_hosted_pds_adoption": 25,
+            "foreign_aid": -25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Border Isolationist Minister",
+          "quote": "\"Frankly, defederation is a gift! Erect a strict bilateral protocol border wall banning cross-network bridges so neither civilization has to suffer the other's insufferable reply guys.\"",
+          "headline": "@@NAME@@ erected a strict protocol border wall severing all bridges with the Mastodon Federation",
+          "effects": {
+            "authoritarianism": 25,
+            "decoupling_index": -20,
+            "inclusiveness": -35,
+            "safety": 20,
+            "nothing_ever_happens_index": 25,
+            "foreign_aid": -30
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SIMHANDLE1@@, Culinary Peace Envoy",
+          "quote": "\"Protocols divide us, but snacks unite us! Host a grand joint Hackathon Banquet in @@CAPITAL@@ featuring artisanal cheeses, local beverages, and a bipartisan competition to port open-source clients to both standards.\"",
+          "headline": "ATProto engineers and Mastodon admins buried the hatchet over a joint cheese-and-client hackathon in @@CAPITAL@@",
+          "effects": {
+            "pacifism": 30,
+            "cheese_exports": 25,
+            "beverage_sales": 25,
+            "culture": 30,
+            "unforeseen_partying": 25,
+            "information_technology": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_160",
+      "title": "Floating-Point Tax Evasion Under DAG-CBOR",
+      "category": "atproto_and_pds_governance",
+      "tags": ["dag-cbor", "taxation", "economy", "standards"],
+      "summary": "After @@NAME@@ migrated its national tax ledger onto strict ATProto DAG-CBOR records—which famously outlaw floating-point numbers—clever corporate accountants began splitting transactions into millions of sub-unit invoices, rounding every 0.49 @@CURRENCY@@ tax liability straight down to integer zero. Treasury revenues plunged 18% overnight.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chief Protocol Economist",
+          "quote": "\"Respect the spec instead of fighting it! Re-denominate @@NAME@@'s currency into strictly integer milli-@@CURRENCYPLURAL@@ scaled by 1,000 so every tax receipt stays 100% DAG-CBOR compliant down to the micro-penny!\"",
+          "headline": "@@NAME@@ converted its national currency into integer-only milli-@@CURRENCYPLURAL@@ to satisfy DAG-CBOR compliance",
+          "effects": {
+            "formal_verification_rigor": 45,
+            "atproto_lexicon_proliferation": 35,
+            "economy": 30,
+            "economic_output": 25,
+            "intelligence": 20,
+            "corruption": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Aggressive Revenue Auditor",
+          "quote": "\"Want integers? Fine—give them integers! Pass a Ceiling-Rounding Statute mandating that every fractional tax obligation above 0.0001 @@CURRENCY@@ automatically rounds violently UPWARD to the next whole integer!\"",
+          "headline": "parliamentary tax rules now round every fractional @@CURRENCY@@ liability violently upward to the nearest integer",
+          "effects": {
+            "taxation": 45,
+            "government_size": 20,
+            "economy": -25,
+            "black_market": 30,
+            "torment_nexus_output": 25,
+            "income_equality": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Legacy Accounting Traditionalist",
+          "quote": "\"Putting the sovereign treasury inside a social-networking serialization format was madness from day one! Repeal DAG-CBOR tax compliance and bring back trusty IEEE-754 floating-point spreadsheets and paper forms.\"",
+          "headline": "@@NAME@@ scrapped DAG-CBOR tax filing and returned to legacy floating-point accounting ledgers",
+          "effects": {
+            "atproto_lexicon_proliferation": -35,
+            "formal_verification_rigor": -25,
+            "economy": 20,
+            "nothing_ever_happens_index": 30,
+            "business_subsidization": 15,
+            "simcluster_centrality": -25
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SIMHANDLE2@@, Stochastic Fiscal Theorist",
+          "quote": "\"Solve rounding bias with pure probability! Whenever a citizen owes 0.49 @@CURRENCY@@, let a verifiable cryptographic coin flip charge them 1 full @@CURRENCY@@ 49% of the time and 0 the rest—expected value preserved, spec intact!\"",
+          "headline": "taxpayers in @@NAME@@ now settle fractional DAG-CBOR cents via verifiable cryptographic coin flips",
+          "effects": {
+            "epistemic_calibration": 45,
+            "gambling": 35,
+            "prediction_market_liquidity": 25,
+            "atproto_lexicon_proliferation": 30,
+            "intelligence": 25,
+            "safety": -10
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_161",
+      "title": "did:plc vs. did:web Citizenship Papers",
+      "category": "atproto_and_pds_governance",
+      "tags": ["did", "identity", "citizenship", "dns"],
+      "summary": "A bitter constitutional convention has gridlocked @@CAPITAL@@ over @@NAME@@'s new cryptographic citizenship registry. Pragmatists favor portable did:plc birth certificates anchored in an independent directory, while hardcore DNS sovereignists from @@FACTION1@@ insist only citizens anchoring their identity to self-owned did:web domains deserve full voting rights.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Constitutional Equalizer",
+          "quote": "\"Losing your citizenship because your credit card expired on a domain registrar renewal is dystopian! Issue universal, portable did:plc identity keys to every newborn citizen, governed by a democratic public PLC consortium.\"",
+          "headline": "@@NAME@@ began issuing universal portable did:plc birth certificates to every newborn citizen",
+          "effects": {
+            "inclusiveness": 40,
+            "civil_rights": 35,
+            "welfare": 20,
+            "self_hosted_pds_adoption": 20,
+            "political_freedom": 25,
+            "government_size": 20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Sovereign DNS Aristocrat",
+          "quote": "\"Real sovereignty means controlling your own zone file without asking permission from any central directory! Grant full electoral suffrage exclusively to did:web citizens maintaining live TLS endpoints.\"",
+          "headline": "voting rights in @@NAME@@ were restricted to did:web citizens maintaining their own TLS domain servers",
+          "effects": {
+            "self_hosted_pds_adoption": 55,
+            "compute_sovereignty": 40,
+            "political_freedom": -45,
+            "inclusiveness": -45,
+            "income_equality": -35,
+            "authoritarianism": 30
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Interoperability Diplomat",
+          "quote": "\"Recognize both! Authorize dual did:plc and did:web citizenship papers linked seamlessly through public at.marque.* DNS attestations, letting citizens migrate identity methods freely without losing their pension.\"",
+          "headline": "@@NAME@@ codified dual did:plc and did:web citizenship verified via open at.marque.* DNS records",
+          "effects": {
+            "atproto_lexicon_proliferation": 40,
+            "self_hosted_pds_adoption": 30,
+            "civil_rights": 30,
+            "information_technology": 25,
+            "formal_verification_rigor": 20,
+            "inclusiveness": 25
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Half of @@NAME@@ already lost their hardware wallets in a river! Scrap cryptographic DIDs for state paperwork altogether and go back to crisp, indestructible laminated paper identity cards.\"",
+          "headline": "@@NAME@@ scrapped cryptographic DID passports and returned to laminated paper identity cards",
+          "effects": {
+            "self_hosted_pds_adoption": -45,
+            "atproto_lexicon_proliferation": -35,
+            "nothing_ever_happens_index": 40,
+            "safety": 20,
+            "manufacturing": 15,
+            "simcluster_centrality": -30
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_162",
+      "title": "The .atproto.ceo and .mom Squatting Boom",
+      "category": "atproto_and_pds_governance",
+      "tags": ["handles", "dns", "speculation", "markets"],
+      "summary": "Speculative domain syndicates have cornered thousands of coveted ATProto vanity handle zones—snapping up *.atproto.ceo, *.mom, *.computer, and parody *.bsky.social subdomains to ransom them back to ordinary @@DEMONYMPLURAL@@ and desperate senators for absurd piles of @@CURRENCYPLURAL@@.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Anti-Squatter Land Reformer",
+          "quote": "\"Hoarding prestigious .mom and .computer handles is digital slumlordery! Seize idle vanity handle zones under eminent domain and redistribute them free of charge via a transparent municipal lottery!\"",
+          "headline": "Parliament seized squatted .atproto.ceo and .mom handle domains for redistribution by civic lottery",
+          "effects": {
+            "income_equality": 35,
+            "authoritarianism": 30,
+            "economy": -20,
+            "simcluster_centrality": 30,
+            "inclusiveness": 25,
+            "black_market": 20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Free-Market DNS Broker",
+          "quote": "\"Scarcity discovers value, @@LEADER@@! Protect vanity handle traders as legitimate entrepreneurs—if a senator truly wants to be minister.atproto.ceo, let them pay the going market clearing price!\"",
+          "headline": "domain speculators in @@NAME@@ won full legal protection to auction off .atproto.ceo and .mom handles",
+          "effects": {
+            "economy": 35,
+            "gambling": 25,
+            "income_equality": -35,
+            "civil_rights": 15,
+            "prediction_market_liquidity": 25,
+            "government_size": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Radical Georgist Tax Theorist",
+          "quote": "\"Apply pure Georgist economics to the DNS namespace! Impose a Harberger self-assessed tax on vanity handle domains: name your own valuation, pay 15% annually, and anyone may buy the handle at your stated price!\"",
+          "headline": "@@NAME@@ imposed a Georgist Harberger tax on all hoarded vanity ATProto handle domains",
+          "effects": {
+            "epistemic_calibration": 40,
+            "economy": 25,
+            "taxation": 20,
+            "income_equality": 25,
+            "prediction_market_liquidity": 30,
+            "intelligence": 20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SIMHANDLE1@@, National Domain Registrar",
+          "quote": "\"Crash the squatters' cartel overnight by flooding the market with dignity! Issue every citizen a free, permanent sovereign subdomain under @@NAME@@'s national TLD, complete with automated DNSSEC handle verification.\"",
+          "headline": "every citizen of @@NAME@@ received a free national-TLD ATProto handle, crashing the domain-squatting market",
+          "effects": {
+            "patriotism": 35,
+            "self_hosted_pds_adoption": 30,
+            "post_quantum_readiness": 20,
+            "welfare": 20,
+            "government_size": 15,
+            "simcluster_centrality": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_163",
+      "title": "The Great AppView Fork of @@CAPITAL@@",
+      "category": "atproto_and_pds_governance",
+      "tags": ["appview", "governance", "feeds", "media"],
+      "summary": "After the dominant commercial AppView abruptly tweaked its ranking weights at midnight, half of Parliament stormed out to spin up an independent sovereign AppView—leaving citizens on different indexers reading completely incompatible front pages, trend lists, and election polls.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Pluralistic Indexer Evangelist",
+          "quote": "\"One central AppView was always a single point of epistemic tyranny! Grant public seed funding to five ideologically diverse municipal AppViews so every @@DEMONYM@@ can compare realities side by side.\"",
+          "headline": "@@NAME@@ funded five rival municipal AppViews so citizens could pick their own curated consensus reality",
+          "effects": {
+            "microblog_graph_curation": 50,
+            "political_freedom": 35,
+            "decoupling_index": 30,
+            "ideological_radicality": 25,
+            "taxation": 20,
+            "simcluster_centrality": 25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chronological Neutrality Minister",
+          "quote": "\"Algorithmic feed sorting is the root of civic madness! Pass a Common Carrier AppView Act outlawing opaque ranking scores and mandating strictly reverse-chronological following feeds across @@NAME@@.\"",
+          "headline": "algorithmic social feeds were outlawed in @@NAME@@ in favor of mandatory chronological AppViews",
+          "effects": {
+            "health": 25,
+            "epistemic_calibration": 25,
+            "authoritarianism": 25,
+            "microblog_graph_curation": -30,
+            "slop_resistance": 30,
+            "business_subsidization": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Pro-Business Media Liaison",
+          "quote": "\"State-run indexers bleed money and bore users to tears! Let the dominant commercial AppView run its algorithms freely, slap a tidy digital-services tax on its revenue, and invest in public schools.\"",
+          "headline": "@@NAME@@ taxed its dominant commercial AppView monopoly to boost public education budgets",
+          "effects": {
+            "public_education": 35,
+            "economy": 25,
+            "taxation": 15,
+            "corruption": 20,
+            "self_hosted_pds_adoption": -25,
+            "microblog_graph_curation": -20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SIMHANDLE2@@, Terminal-Only Protocol Ascetic",
+          "quote": "\"All AppViews are decadent middlemen! Shut down graphical web indexers completely and teach every citizen in high school to pipe raw Jetstream JSON straight through jq in a terminal window!\"",
+          "headline": "high schools in @@NAME@@ replaced graphical social clients with raw Jetstream JSON terminal streams",
+          "effects": {
+            "intelligence": 35,
+            "information_technology": 35,
+            "compute_sovereignty": 35,
+            "slop_resistance": 40,
+            "inclusiveness": -35,
+            "culture": -20
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_164",
+      "title": "Iroh Mesh Relays and the Border Bypass",
+      "category": "atproto_and_pds_governance",
+      "tags": ["iwakura", "p2p", "privacy", "security"],
+      "summary": "Cryptographic tinkerers and cross-border smugglers alike are binding their ATProto DIDs directly to peer-to-peer Iroh devices using net.mfzx.iwakura.v1.device records—spinning up encrypted mesh tunnels that glide right past national ISP chokepoints, customs firewalls, and telecom excise meters.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Cypherpunk Constitutionalist",
+          "quote": "\"Peer-to-peer cryptographic routing is the purest guarantee against future tyranny! Enshrine net.mfzx.iwakura.v1.device mesh networking as an untouchable constitutional right across @@NAME@@.\"",
+          "headline": "encrypted peer-to-peer Iroh device meshes were enshrined as an untouchable constitutional right in @@NAME@@",
+          "effects": {
+            "civil_rights": 45,
+            "tailnet_intimacy": 45,
+            "post_quantum_readiness": 35,
+            "atproto_lexicon_proliferation": 30,
+            "black_market": 30,
+            "law_enforcement": -35
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Director of Telecom Enforcement",
+          "quote": "\"Uninspectable peer-to-peer meshes turn every laptop in @@CAPITAL@@ into a customs-free black-market tunnel! Jam unauthorized Iroh relay handshakes and arrest unlicensed mesh operators.\"",
+          "headline": "telecom police began jamming peer-to-peer Iroh meshes and seizing underground device-proof routers",
+          "effects": {
+            "law_enforcement": 40,
+            "authoritarianism": 45,
+            "safety": 25,
+            "civil_rights": -45,
+            "tailnet_intimacy": -40,
+            "self_hosted_pds_adoption": -30
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Civil Resilience Coordinator",
+          "quote": "\"If citizens are already stringing together an indestructible P2P mesh for free, embrace it! Partner with iwakura tinkerers to embed earthquake alerts and municipal emergency dispatch right inside their peer-to-peer overlay.\"",
+          "headline": "@@NAME@@ embedded municipal disaster-response beacons directly inside citizens' peer-to-peer Iroh mesh",
+          "effects": {
+            "safety": 35,
+            "tailnet_intimacy": 35,
+            "compute_sovereignty": 30,
+            "atproto_lexicon_proliferation": 25,
+            "compassion": 20,
+            "information_technology": 25
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SIMHANDLE1@@, Entropy-Metering Customs Czar",
+          "quote": "\"Don't ban encryption—just tax high-entropy traffic! Install Shannon-entropy meters at border fiber hubs and charge a flat customs duty per gigabyte of suspiciously random peer-to-peer packets.\"",
+          "headline": "customs routers in @@NAME@@ began taxing encrypted peer-to-peer traffic based on packet entropy",
+          "effects": {
+            "taxation": 30,
+            "torment_nexus_output": 30,
+            "black_market": 25,
+            "post_quantum_readiness": -20,
+            "economy": 15,
+            "civil_rights": -25
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_165",
+      "title": "The Sovereign Relay Energy Bill",
+      "category": "atproto_and_pds_governance",
+      "tags": ["relay", "energy", "firehose", "economics"],
+      "summary": "Indexing the entire global ATProto firehose—billions of reposts, net.anisota.* loot drops, net.bisks.dislike spikes, and animated GeoCities Webtiles—is now guzzling 14% of @@NAME@@'s national electricity grid. The National Relay Authority warns it will go bankrupt by Friday unless Parliament changes course.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Nuclear Abundance Minister",
+          "quote": "\"You don't shrink civilization to fit a timid power grid—you build bigger reactors! Fast-track clean modular nuclear micro-reactors dedicated exclusively to powering @@NAME@@'s sovereign firehose relays and local compute!\"",
+          "headline": "@@NAME@@ commissioned clean nuclear micro-reactors dedicated to indexing the global ATProto firehose",
+          "effects": {
+            "eco_friendliness": 35,
+            "compute_sovereignty": 45,
+            "self_hosted_pds_adoption": 35,
+            "scientific_advancement": 35,
+            "economic_output": 30,
+            "taxation": 20,
+            "environmental_beauty": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Subgraph Curatorial Purist",
+          "quote": "\"Why are @@DEMONYM@@ taxpayers paying to index forty million mainstream engagement-bait bots? Switch the national relay to an austere Simcluster-Only Allowlist indexing exclusively our own verified mutual graph!\"",
+          "headline": "@@NAME@@ switched its national relay to a curated Simcluster-Only Allowlist, cutting power usage by ninety percent",
+          "effects": {
+            "microblog_graph_curation": 55,
+            "simcluster_centrality": 50,
+            "slop_resistance": 40,
+            "eco_friendliness": 30,
+            "inclusiveness": -40,
+            "political_freedom": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Hashcash Spam Economist",
+          "quote": "\"Free writes invite infinite garbage! Require a tiny proof-of-work hash or micro-fee in @@CURRENCYPLURAL@@ for every firehose record, instantly starving spam farms while funding green relay capacity.\"",
+          "headline": "every ATProto post in @@NAME@@ now requires a tiny proof-of-work hash to fund national relay electricity",
+          "effects": {
+            "slop_resistance": 40,
+            "economy": 25,
+            "atproto_lexicon_proliferation": -30,
+            "income_equality": -20,
+            "vibecoding_velocity": -20,
+            "post_quantum_readiness": 15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Sovereign firehose vanity is bankrupting our schools and hospitals! Shut down the national relay warehouse, lease cheap indexed streams from foreign cloud giants, and slash everyone's electric bill tomorrow.\"",
+          "headline": "@@NAME@@ dismantled its sovereign relay warehouse and outsourced firehose indexing to foreign cloud giants",
+          "effects": {
+            "taxation": -30,
+            "average_income": 25,
+            "welfare": 20,
+            "self_hosted_pds_adoption": -50,
+            "compute_sovereignty": -45,
+            "nothing_ever_happens_index": 25
+          }
+        }
+      ]
+    }
+  ]
+}

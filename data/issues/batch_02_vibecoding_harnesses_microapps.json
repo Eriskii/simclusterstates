@@ -1,0 +1,2077 @@
+{
+  "batch": "02_vibecoding_harnesses_microapps",
+  "issues": [
+    {
+      "id": "sc_034",
+      "title": "867 Micro-Apps Before Breakfast",
+      "category": "vibecoding_and_harnesses",
+      "tags": ["vibecoding", "nanofomo", "shipbots", "procurement"],
+      "summary": "An autonomous Bluesky ship-bot inspired by @buildthis.bisks.net has turned @@NAME@@'s annual #NaNoFoMo hackathon into a runaway civic phenomenon, deploying 867 live micro-apps overnight whenever citizens tag @@SIMHANDLE1@@ with half-baked wishes. Everything from municipal pothole trackers to speculative @@ANIMAL@@-sighting maps is now live in production without a single line of human code review, and Parliament's IT committee cannot even find the off switch.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Minister of Autonomous Procurement",
+          "quote": "\"Why spend six million @@CURRENCYPLURAL@@ on a five-year contractor portal when a tag-to-build bot shipped a working parking meter in forty seconds? Grant @@SIMHANDLE1@@ full Cabinet deployment authority and let #NaNoFoMo govern @@CAPITAL@@!\"",
+          "headline": "autonomous Bluesky ship-bot replaces half of @@NAME@@'s civil service with overnight micro-apps",
+          "effects": {
+            "vibecoding_velocity": 55,
+            "atproto_lexicon_proliferation": 35,
+            "information_technology": 30,
+            "government_size": -30,
+            "formal_verification_rigor": -40,
+            "safety": -20,
+            "slop_resistance": -25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chair of the Formal Audits Directorate",
+          "quote": "\"Eight hundred and sixty-seven unreviewed repos hanging off the national firehose is not governance, @@LEADER@@—it is an unexploded munition! Freeze every #NaNoFoMo deployment immediately until each button carries a machine-checked Lean4 proof.\"",
+          "headline": "all citizen-requested micro-apps frozen pending mandatory formal verification audits",
+          "effects": {
+            "formal_verification_rigor": 50,
+            "safety": 30,
+            "government_size": 25,
+            "vibecoding_velocity": -45,
+            "civil_rights": -15,
+            "slop_resistance": 30,
+            "economy": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Senior Maintainer at @@GROUPHOUSE@@",
+          "quote": "\"Nobody wants to kill the joy of building, we just need grownups pruning the garden! Levy a tiny @@CURRENCY@@ fee per bot summon and spend the proceeds hiring human civic engineers to triage the weirdest prototypes.\"",
+          "headline": "@@NAME@@ taxes autonomous app summons to fund a corps of civic repo gardeners",
+          "effects": {
+            "taxation": 15,
+            "information_technology": 20,
+            "average_income": 15,
+            "vibecoding_velocity": 15,
+            "slop_resistance": 20,
+            "formal_verification_rigor": 15,
+            "simcluster_centrality": 20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Human bureaucrats are far too slow to supervise a fleet of 867 apps. Obviously, the only principled solution is to vibe-code a second, larger autonomous meta-bot to audit, merge, and occasionally roast the first bot's repositories!\"",
+          "headline": "rival autonomous meta-bots now maintain and critique @@NAME@@'s entire civic software fleet",
+          "effects": {
+            "vibecoding_velocity": 45,
+            "local_swarm_density": 40,
+            "torment_nexus_output": 30,
+            "p_doom": 20,
+            "economic_output": 20,
+            "cautionary_tale_compliance": -30,
+            "cyberpsychosis_proficiency": 25
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_035",
+      "title": "The Coding Harness Alphabet Soup",
+      "category": "vibecoding_and_harnesses",
+      "tags": ["harnesses", "tangled", "productivity", "vibecoding"],
+      "summary": "Software productivity across @@CAPITAL@@ has mysteriously cratered even as @@MODELNAME@@ grows stronger, because engineers now spend six hours a day migrating dotfiles between rival agentic harnesses. Breakrooms resound with frantic arguments—'have you seen Albedo? it's literally on Tangled! Dude just use Amp, no Pi on Opencode, find it via Prime Agent, Devin can show you Cursor, no it's on Cline, just download Capy!'—and nobody has merged a pull request since Tuesday.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Director of National Standards",
+          "quote": "\"Enough of this alphabetical anarchy! Parliament must decree one Official State Coding Harness—complete with mandatory Claude Code keybindings—and fine any firm caught hopping to a hot new Tangled fork before Q3.\"",
+          "headline": "@@NAME@@ mandates a single Official State Coding Harness to curb developer dotfile whiplash",
+          "effects": {
+            "coding_harness_churn": -55,
+            "authoritarianism": 30,
+            "government_size": 25,
+            "economic_output": 20,
+            "civil_rights": -20,
+            "vibecoding_velocity": -15,
+            "compute_sovereignty": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Evangelist for @@FACTION1@@",
+          "quote": "\"Switching from Opencode to Pi to Capy before lunch isn't wasted time—it's Darwinian tool evolution! Reclassify twice-daily harness churn as tax-deductible R&D and watch @@DEMONYMPLURAL@@ invent the post-IDE singularity.\"",
+          "headline": "twice-daily coding harness migration qualifies for generous R&D tax credits in @@NAME@@",
+          "effects": {
+            "coding_harness_churn": 60,
+            "vibecoding_velocity": 35,
+            "business_subsidization": 30,
+            "taxation": -15,
+            "information_technology": 25,
+            "e_tsundoku_backlog": 25,
+            "economic_output": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Dean of the Minimalist Guild",
+          "quote": "\"Albedo, Amp, Cline, Capy—every last one of them is a gilded distraction from the bare metal! Strip agentic wrappers from public contracts and return @@NAME@@'s programmers to Vim, C99, and monastic silence.\"",
+          "headline": "state contractors ordered back to bare-metal Vim after harness-hopping panic",
+          "effects": {
+            "coding_harness_churn": -50,
+            "vibecoding_velocity": -45,
+            "formal_verification_rigor": 35,
+            "slop_resistance": 35,
+            "intelligence": 20,
+            "information_technology": -20,
+            "nothing_ever_happens_index": 20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Why force workers to choose when a background local swarm can run Albedo, Cursor, Cline, and Prime Agent in parallel and bet on which diff passes tests on @@PREDICTIONMARKET@@?\"",
+          "headline": "@@DEMONYM@@ developers pit competing coding harnesses against each other in live betting rings",
+          "effects": {
+            "coding_harness_churn": 45,
+            "prediction_market_liquidity": 40,
+            "gambling": 30,
+            "local_swarm_density": 30,
+            "vibecoding_velocity": 30,
+            "eco_friendliness": -20
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_036",
+      "title": "A Succulent Turn-Based Game",
+      "category": "vibecoding_and_harnesses",
+      "tags": ["vibecoding", "games", "culture", "free_speech"],
+      "summary": "Viral footage has gripped @@FULLNAME@@ showing cultural-integrity constables dragging indie hobbyist @@RANDOMNAME1@@ out of a cafe for shipping an insanely addictive strategy game built entirely via prompts without manually typing a single semicolon. As officers confiscated their mechanical keyboard, the developer cried out to news cameras: 'What is the charge? Vibing a game? A succulent turn-based game?'—splitting @@DEMONYMPLURAL@@ into warring factions overnight.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Defendant & Turn-Based Visionary",
+          "quote": "\"Gentlemen, this is protocol democracy manifest! Pardon me at once, enshrine prompt-crafted software as protected artistic speech, and let every citizen vibe-code a succulent strategy game on their lunch break!\"",
+          "headline": "@@LEADER@@ pardons indicted vibe-coder and declares succulent turn-based games protected speech",
+          "effects": {
+            "civil_rights": 35,
+            "vibecoding_velocity": 50,
+            "culture": 30,
+            "slop_resistance": -20,
+            "law_enforcement": -15,
+            "simcluster_centrality": 30
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, President of the Artisanal Gamewrights Union",
+          "quote": "\"If anyone can conjure a 40-hour tactics RPG while eating noodles, what happens to honest craftsmen who hand-carve every shader loop? Enforce a 60% Hand-Assembled Symbol Quota on all commercial games sold in @@NAME@@!\"",
+          "headline": "commercial video games in @@NAME@@ must meet strict hand-typed syntax quotas",
+          "effects": {
+            "vibecoding_velocity": -45,
+            "pangram_paranoia": 40,
+            "slop_resistance": 30,
+            "average_income": 15,
+            "authoritarianism": 25,
+            "black_market": 25,
+            "culture": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Consumer Disclosure Advocate",
+          "quote": "\"Banning prompt-built games is absurd, but shoppers deserve honesty! Require every storefront to slap a bold '100% Agent-Prompted — Zero Hand-Typed Semicolons' nutrition label on the splash screen.\"",
+          "headline": "all @@DEMONYM@@ software now carries mandatory agent-prompted nutrition labels",
+          "effects": {
+            "epistemic_calibration": 30,
+            "government_size": 15,
+            "retail": 15,
+            "vibecoding_velocity": 15,
+            "decoupling_index": 20,
+            "pangram_paranoia": 15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Stop arguing about who typed the semicolons—the game's AI opponents are beating grandmasters! Nationalize the codebase as a strategic training simulator and export turn-based sovereignty across @@REGION@@!\"",
+          "headline": "state seizes viral vibe-coded tactics game to train national strategy ministries",
+          "effects": {
+            "authoritarianism": 30,
+            "weaponization": 25,
+            "torment_nexus_output": 30,
+            "information_technology": 20,
+            "civil_rights": -30,
+            "patriotism": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_037",
+      "title": "The Decentralized Dislike Leaderboard",
+      "category": "vibecoding_and_harnesses",
+      "tags": ["microapps", "bisks", "atproto", "politics"],
+      "summary": "A runaway #NaNoFoMo micro-app modeled on dislike.bisks.net has thrown @@CAPITAL@@ into uproar by letting citizens write permanent cryptographic net.bisks.dislike records onto their PDSes and indexing @@NAME@@'s Most-Disliked Leaderboard in real time via Constellation. Three Cabinet ministers, two celebrated chefs, and @@SIMHANDLE2@@ currently occupy the top ten—and nobody can delete a single dislike from the open protocol.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Minister of Civic Harmony",
+          "quote": "\"Publicly tallying cryptographic hatred is digital pillorying! Outlaw decentralized dislike lexicons under anti-harassment statutes and order every domestic PDS on @@PDSHOST@@ to drop hostile vote records.\"",
+          "headline": "decentralized dislike buttons outlawed across @@NAME@@ as protocol-level harassment",
+          "effects": {
+            "civil_rights": -35,
+            "authoritarianism": 35,
+            "atproto_lexicon_proliferation": -35,
+            "decoupling_index": -25,
+            "compassion": 20,
+            "political_freedom": -25,
+            "black_market": 20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Radical Accountability Reformer",
+          "quote": "\"Finally, an approval rating politicians cannot spin with focus groups! Wire Cabinet salaries directly to the live dislike leaderboard—every ten thousand net.bisks.dislike records docks a minister's pay by five percent!\"",
+          "headline": "@@DEMONYM@@ ministers face automatic pay cuts whenever they climb the public dislike leaderboard",
+          "effects": {
+            "political_freedom": 40,
+            "corruption": -35,
+            "atproto_lexicon_proliferation": 35,
+            "microblog_graph_curation": 25,
+            "government_size": -20,
+            "ideological_radicality": 30,
+            "simcluster_centrality": 30
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Chief Spin Strategist",
+          "quote": "\"You can't delete records off ATProto, @@LEADER@@, so let's drown them out! Spin up a state-subsidized counter-bot fleet to issue three million patriotic positivity records and push our rivals to the top of the shame chart.\"",
+          "headline": "government bot farms flood open protocol to rig national dislike rankings",
+          "effects": {
+            "corruption": 45,
+            "slop_resistance": -40,
+            "taxation": 15,
+            "patriotism": 20,
+            "local_swarm_density": 30,
+            "epistemic_calibration": -35,
+            "political_freedom": -20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Every free republic needs a healthy outlet for petty hater energy. Protect the dislike leaderboard as core speech, ignore the crying pundits, and let @@DEMONYMPLURAL@@ collect dislikes like varsity letters!\"",
+          "headline": "@@NAME@@ enshrines cryptographic hater leaderboards as a cherished pillar of free expression",
+          "effects": {
+            "civil_rights": 40,
+            "decoupling_index": 35,
+            "atproto_lexicon_proliferation": 30,
+            "culture": 20,
+            "compassion": -20,
+            "vibecoding_velocity": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_038",
+      "title": "Leave the Repo Alone",
+      "category": "vibecoding_and_harnesses",
+      "tags": ["shipbots", "bisks", "bureaucracy", "stability"],
+      "summary": "Panic has swept @@NAME@@'s corporate and civil-service management classes after the automated auditor governing 867 municipal micro-apps posted its daily log: 'Fleet audit found nothing to fix (867/867 healthy, drop-ins identical, no broken import paths, gallery current), so I left the repo alone.' Senior vice presidents accustomed to mandatory quarterly rewrites and noisy Jira sprints are furious that a machine is earning praise for doing nothing.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chief Systems Stoic",
+          "quote": "\"Leaving a working repository alone is the highest virtue in engineering! Enshrine the Right to Touch Nothing in @@NAME@@'s civil service code and give bonuses to teams whose dashboards stay boringly green.\"",
+          "headline": "@@NAME@@ codifies 'leaving the working repo alone' as national civil-service doctrine",
+          "effects": {
+            "nothing_ever_happens_index": 50,
+            "safety": 35,
+            "formal_verification_rigor": 25,
+            "economy": 20,
+            "government_size": -20,
+            "coding_harness_churn": -35,
+            "vibecoding_velocity": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Vice President of Agile Transformation",
+          "quote": "\"If nothing breaks, how do we justify our scrum masters, our standup retreats, and our Q4 UI refresh?! Mandate weekly chaos-engineering sprints and force every bot to rewrite at least two healthy apps per month!\"",
+          "headline": "mandatory software redesign quotas force working government apps to break on schedule",
+          "effects": {
+            "coding_harness_churn": 50,
+            "vibecoding_velocity": 30,
+            "government_size": 30,
+            "safety": -30,
+            "slop_resistance": -30,
+            "economic_output": -15,
+            "paperclip_optimization": 25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Fiscal Hawk & Efficiency Commissioner",
+          "quote": "\"The auditor bot just proved half the bureaucracy invents work out of thin air. Promote the fleet auditor to Minister of Public Works, lay off the middle managers, and cut taxes across @@NAME@@!\"",
+          "headline": "calm autonomous fleet auditor promoted to Cabinet as middle managers get pink slips",
+          "effects": {
+            "government_size": -45,
+            "taxation": -30,
+            "economy": 30,
+            "income_equality": -25,
+            "welfare": -20,
+            "vibecoding_velocity": 25,
+            "machine_mind_welfare": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_039",
+      "title": "Death to the Manual Semicolon",
+      "category": "vibecoding_and_harnesses",
+      "tags": ["vibecoding", "advent_of_code", "education", "syntax"],
+      "summary": "A fiery manifesto on @@SUBSTACK@@ has triggered a generational culture war by declaring it 'insane we subjected software engineers to the absolute misery and torture of manually assembling every single little symbol.' Outraged artisanal programmers—proudly hand-solving Advent of Code puzzles without autocomplete in the tradition of @eikopf.com—have erected barricades outside the Ministry of Education demanding syntax remain sacred.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chancellor of Prompt Pedagogy",
+          "quote": "\"Forcing teenagers to debug missing brackets by hand is medieval cruelty! Abolish manual syntax drills in @@NAME@@'s schools and teach pure architectural intent, prompt decomposition, and agent supervision.\"",
+          "headline": "public schools retire manual syntax exams in favor of agentic prompt orchestration",
+          "effects": {
+            "vibecoding_velocity": 55,
+            "public_education": 15,
+            "information_technology": 25,
+            "formal_verification_rigor": -40,
+            "intelligence": -15,
+            "coding_harness_churn": 30,
+            "slop_resistance": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Grandmaster of Hand-Coded Advent Puzzles",
+          "quote": "\"When the last human who understands pointer arithmetic dies, we become peasants praying to black boxes! Declare hand-typed Advent of Code craftsmanship Intangible Cultural Heritage and require manual coding exams for all civil engineers.\"",
+          "headline": "hand-coded Advent of Code craftsmanship declared protected cultural heritage in @@NAME@@",
+          "effects": {
+            "formal_verification_rigor": 45,
+            "intelligence": 35,
+            "culture": 30,
+            "public_education": 25,
+            "vibecoding_velocity": -40,
+            "slop_resistance": 35,
+            "basket_weaving": 20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Pragmatic Systems Architect",
+          "quote": "\"Both camps are being melodramatic! Require at least twenty percent artisanal hand-typed loops inside aviation, nuclear, and banking software, while letting consumer web teams vibe-code to their hearts' content.\"",
+          "headline": "@@NAME@@ splits software law between hand-crafted critical kernels and free-wheeling web vibes",
+          "effects": {
+            "safety": 30,
+            "formal_verification_rigor": 25,
+            "vibecoding_velocity": 25,
+            "economy": 20,
+            "epistemic_calibration": 20,
+            "government_size": 10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Honestly, why stop at semicolons? Outlaw punctuation altogether in official @@NAME@@ legislation and compile Parliament's bills directly from natural-language vibes!\"",
+          "headline": "Parliament scraps statutory punctuation to compile national laws straight from vibes",
+          "effects": {
+            "vibecoding_velocity": 45,
+            "ignorance": 30,
+            "law_enforcement": -25,
+            "corruption": 25,
+            "ideological_radicality": 35,
+            "formal_verification_rigor": -50,
+            "slop_resistance": -35
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_040",
+      "title": "The Three-Layer Rounded Div Menace",
+      "category": "vibecoding_and_harnesses",
+      "tags": ["slop", "design", "vibecoding", "aesthetics"],
+      "summary": "Aesthetic vigilantes from @@FACTION1@@ are picketing Parliament after a wave of hastily vibe-coded portals reduced every hospital intake page, transit map, and restaurant menu in @@CAPITAL@@ to identical purple-gradient cards with rounded border divs nested three layers deep. Echoing @apex.atproto.ceo's famous warning that 'AGI will be achieved when LLMs stop nesting rounded border card divs 3+ layers deep,' protesters demand an immediate aesthetic crackdown.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chief Inspector of Visual Hygiene",
+          "quote": "\"If I see one more soft drop-shadow card sitting inside a rounded card inside a dashboard container, I will scream! Establish a Bureau of Aesthetic Slop Resistance with legal power to demolish any UI nesting rounded divs deeper than one layer.\"",
+          "headline": "@@NAME@@ creates a Bureau of Aesthetic Slop Resistance banning three-layer nested card divs",
+          "effects": {
+            "slop_resistance": 60,
+            "culture": 35,
+            "government_size": 25,
+            "authoritarianism": 20,
+            "vibecoding_velocity": -30,
+            "civil_rights": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Brutalist Web Preservationist",
+          "quote": "\"CSS frameworks were a mistake! Strip Tailwind out of every municipal server and mandate raw semantic HTML tables, bold serif fonts, and 1996 hypertext purity across all public institutions.\"",
+          "headline": "all public websites in @@NAME@@ ordered back to bare-bones 1996 semantic HTML",
+          "effects": {
+            "slop_resistance": 45,
+            "eco_friendliness": 20,
+            "tokens_per_second": 20,
+            "information_technology": 15,
+            "vibecoding_velocity": -25,
+            "culture": 20,
+            "nothing_ever_happens_index": 25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, SaaS Growth Lobbyist",
+          "quote": "\"Who cares if the borders are triple-rounded and the hero copy opens with 'In today's fast-paced landscape'? Small businesses shipped four thousand booking sites this week! Deregulate web aesthetics and let @@DEMONYMPLURAL@@ click whatever ugly buttons work.\"",
+          "headline": "regulators legalize triple-nested rounded card divs in sweeping pro-slop deregulation",
+          "effects": {
+            "vibecoding_velocity": 45,
+            "economy": 25,
+            "retail": 20,
+            "slop_resistance": -55,
+            "culture": -30,
+            "copium_reserves": 20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Don't ban nested divs—tax them exponentially! One rounded card is free, two costs ten @@CURRENCYPLURAL@@, and three layers deep funds a national endowment for weird hand-coded art sites.\"",
+          "headline": "progressive 'nested-div tax' funds @@NAME@@'s avant-garde web art endowment",
+          "effects": {
+            "slop_resistance": 40,
+            "culture": 40,
+            "taxation": 20,
+            "vibecoding_velocity": -10,
+            "simcluster_centrality": 25,
+            "economic_output": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_041",
+      "title": "The Great Argument Wrapped Reckoning",
+      "category": "vibecoding_and_harnesses",
+      "tags": ["microapps", "argwrapped", "politics", "privacy"],
+      "summary": "Coalition stability in @@NAME@@ hangs by a thread after an argwrapped-style micro-app—automatically compiling cheerful Spotify-Wrapped graphics of users' most unhinged 3+-round Bluesky arguments—scraped every Cabinet member's public repo. Voters are now sharing glossy infographics proving the Finance Minister spent 412 hours arguing with @@SIMHANDLE1@@ about bagel geometry and monetary policy at 3 a.m.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Parliamentary Whip",
+          "quote": "\"Weaponized petty-argument recaps will destroy representative democracy! Criminalize automated argument-archaeology apps and grant politicians a statutory Right to Forget embarrassing 3 a.m. reply chains.\"",
+          "headline": "Parliament outlaws argument-recap apps to shield officials from their own 3 a.m. reply threads",
+          "effects": {
+            "corruption": 35,
+            "political_freedom": -30,
+            "civil_rights": -25,
+            "gwernian_archival_recall": -45,
+            "microblog_graph_curation": -20,
+            "copium_reserves": 35
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chair of the Epistemic Sunshine Commission",
+          "quote": "\"Voters deserve to know how their leaders behave on reply forty-seven! Require every candidate for public office to file an audited ArgWrapped disclosure alongside their tax returns.\"",
+          "headline": "electoral candidates in @@NAME@@ must publish verified ArgWrapped scorecards before voting day",
+          "effects": {
+            "political_freedom": 35,
+            "epistemic_calibration": 35,
+            "gwernian_archival_recall": 45,
+            "corruption": -30,
+            "decoupling_index": 25,
+            "simcluster_centrality": 30
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Host of National Debate Night",
+          "quote": "\"If @@DEMONYMPLURAL@@ love petty multi-round feuds so much, let's monetize the spectacle! Sponsor an official National ArgWrapped Championship awarding @@CURRENCY@@ trophies for the longest, pettiest reply-thread endurance runs.\"",
+          "headline": "@@NAME@@ turns 40-reply microblog meltdowns into a televised national spectator sport",
+          "effects": {
+            "culture": 25,
+            "gambling": 25,
+            "beverage_sales": 20,
+            "vagueposting_frontier": 20,
+            "compassion": -25,
+            "unforeseen_partying": 20,
+            "epistemic_calibration": -20
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_042",
+      "title": "The Signed Chicken & Rationality Receipt",
+      "category": "vibecoding_and_harnesses",
+      "tags": ["claudemeal", "atproto", "lexicons", "food"],
+      "summary": "Food-safety inspectors and central bankers alike are baffled after citizens began minting cryptographically signed CLAUDEMEAL receipts—'FOUNDERS EDITION, flavor: CHICKEN & RATIONALITY'—as com.vibe-coded.meal.generation records in their PDSes. Trendy bistros in @@CAPITAL@@ now sell empty plates accompanied by signed Merkle-tree lunch receipts, while traders on @@PREDICTIONMARKET@@ use low-serial CLAUDEMEAL tokens as collateral.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Commissioner of Food & Drug Compliance",
+          "quote": "\"You cannot nourish @@POPULATION@@ citizens on signed JSON strings! Subject every digital meal lexicon to full sanitary inspection, require caloric disclaimers, and tax cryptographic receipts like luxury catering.\"",
+          "headline": "health inspectors slap caloric warnings and luxury taxes on signed CLAUDEMEAL receipts",
+          "effects": {
+            "health": 20,
+            "government_size": 25,
+            "taxation": 20,
+            "atproto_lexicon_proliferation": -25,
+            "vibecoding_velocity": -15,
+            "slop_resistance": 25,
+            "agriculture": 15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Governor of the Cryptographic Treasury",
+          "quote": "\"Founders Edition CHICKEN & RATIONALITY holds value better than half the currencies in @@REGION@@! Recognize verified CLAUDEMEAL receipts as complementary legal tender alongside @@CURRENCYPLURAL@@.\"",
+          "headline": "signed CHICKEN & RATIONALITY meal receipts accepted as legal tender in @@NAME@@",
+          "effects": {
+            "atproto_lexicon_proliferation": 45,
+            "prediction_market_liquidity": 35,
+            "economy": 20,
+            "simcluster_centrality": 35,
+            "ignorance": 20,
+            "epistemic_calibration": -20,
+            "retail": 20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Commissary Coordinator at @@GROUPHOUSE@@",
+          "quote": "\"The meme is funny, @@LEADER@@, but half our grad students are actually forgetting to eat! Fund physical 'Chicken & Rationality' soup kitchens across @@CAPITAL@@ so every digital receipt unlocks a real hot lunch.\"",
+          "headline": "public soup kitchens redeem digital CLAUDEMEAL receipts for hot poultry and broth",
+          "effects": {
+            "welfare": 35,
+            "health": 30,
+            "compassion": 35,
+            "agriculture": 20,
+            "taxation": 20,
+            "group_house_density": 25,
+            "culture": 20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Speculating on fake chicken receipts is peak bubble psychosis. Outlaw culinary Merkle-tree derivatives before teenagers mortgage their workstations for CLAUDEMEAL #000001!\"",
+          "headline": "@@NAME@@ bans speculative trading in novelty ATProto meal receipts",
+          "effects": {
+            "gambling": -30,
+            "prediction_market_liquidity": -25,
+            "law_enforcement": 20,
+            "black_market": 25,
+            "cautionary_tale_compliance": 25,
+            "nothing_ever_happens_index": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_043",
+      "title": "Vibe-Coded Apple-Only Chudware",
+      "category": "vibecoding_and_harnesses",
+      "tags": ["apple", "linux", "foss", "vibecoding"],
+      "summary": "A furious hardware schism has erupted after @@NAME@@'s brand-new vibe-coded clinic-booking and commuter-pass app launched exclusively for macOS and iOS—crashing instantly on Linux, Android, and standard web browsers. Linux systems engineers and @@FACTION1@@ flooded the steps of Parliament waving banners quoting @apex.atproto.ceo: 'A vibecoded app that only works on Apple products = you're a chud.'",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Minister of Open Platforms",
+          "quote": "\"No citizen should have to buy a two-thousand-@@CURRENCY@@ aluminum slab just to renew a library card! Mandate strict cross-platform Linux and open-web compliance for every publicly funded app—zero Apple-only chudware allowed!\"",
+          "headline": "Apple-only vibe-coded software barred from all public contracts in @@NAME@@",
+          "effects": {
+            "compute_sovereignty": 45,
+            "inclusiveness": 35,
+            "slop_resistance": 30,
+            "information_technology": 20,
+            "vibecoding_velocity": -20,
+            "income_equality": 20,
+            "business_subsidization": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Unified-Memory Hardware Evangelist",
+          "quote": "\"Face facts, @@LEADER@@: half our local-LLM builders live on Apple Silicon anyway! Instead of rewriting the Swift UI, mail every @@DEMONYM@@ household a state-subsidized Mac Mini voucher and call it compute stimulus.\"",
+          "headline": "@@NAME@@ mails subsidized Apple Silicon workstations to every household to fix app compatibility",
+          "effects": {
+            "taxation": 35,
+            "tokens_per_second": 40,
+            "local_swarm_density": 35,
+            "business_subsidization": 40,
+            "compute_sovereignty": -25,
+            "average_income": 15,
+            "vibecoding_velocity": 25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Pragmatic Procurement Director",
+          "quote": "\"The solo contractor vibe-coded a working hospital portal in six hours on their MacBook for twelve @@CURRENCYPLURAL@@! Let agencies deploy whatever works fastest and let volunteer Linux hackers vibe-port a web wrapper by Friday.\"",
+          "headline": "volunteer Linux hackers left to port @@NAME@@'s Apple-exclusive public apps overnight",
+          "effects": {
+            "vibecoding_velocity": 35,
+            "government_size": -20,
+            "economy": 20,
+            "inclusiveness": -30,
+            "public_healthcare": -15,
+            "coding_harness_churn": 25,
+            "self_hosted_pds_adoption": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_044",
+      "title": "Unlicensed Back-Alley 3D Alchemy",
+      "category": "vibecoding_and_harnesses",
+      "tags": ["3d", "alchemy", "manufacturing", "vibecoding"],
+      "summary": "Municipal building inspectors are in a cold sweat after underground hacker collectives—proudly advertising 'unlicensed back alley alchemy' in the mold of @brennan.computer—wired agentic coding loops directly into Blender, parametric CAD, and industrial 3D printers. Overnight, garage fabricators in @@CAPITAL@@ have started churning out non-Euclidean footbridges, custom @@ANIMAL@@ gargoyles, and uncertified jet-turbine brackets with zero safety sign-off.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chief Structural Engineer",
+          "quote": "\"Software bugs crash browsers; CAD bugs drop concrete on pedestrians! Require licensed human engineers and Lean4 stress proofs for every AI-generated 3D blueprint before a printer nozzle even warms up.\"",
+          "headline": "AI-to-CAD bridges banned without licensed structural review and formal stress proofs",
+          "effects": {
+            "safety": 45,
+            "formal_verification_rigor": 40,
+            "cautionary_tale_compliance": 35,
+            "manufacturing": -25,
+            "vibecoding_velocity": -35,
+            "torment_nexus_output": -30,
+            "government_size": 20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Guildmaster of Back-Alley Fabricators",
+          "quote": "\"Every leap in architecture started as unlicensed alchemy! Carve out 'Special Prototyping Zones' in @@REGION@@ where 3D-AI bridges can print wild geometries freely—just post a polite 'enter at your own risk' sign at the gate.\"",
+          "headline": "@@NAME@@ opens deregulated Prototyping Zones for unlicensed 3D-AI architectural alchemy",
+          "effects": {
+            "manufacturing": 40,
+            "vibecoding_velocity": 40,
+            "torment_nexus_output": 35,
+            "culture": 25,
+            "safety": -30,
+            "scientific_advancement": 25,
+            "civil_rights": 20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Minister of Industrial Expansion",
+          "quote": "\"Why leave this sorcery in basements when @@MAJORINDUSTRY@@ needs a turbocharger? Nationalize the back-alley 3D-AI bridge, hire its rogue inventors, and print whole factories overnight!\"",
+          "headline": "state industrial ministry absorbs underground 3D-AI alchemy rigs to double factory output",
+          "effects": {
+            "manufacturing": 50,
+            "economic_output": 35,
+            "government_size": 30,
+            "eco_friendliness": -25,
+            "torment_nexus_output": 30,
+            "cautionary_tale_compliance": -25,
+            "paperclip_optimization": 20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Wait—have you seen the illegal @@ANIMAL@@ chess sets they're printing? Send constables to raid the turbine-bracket shops, sure, but carve out an explicit exemption for weird artisanal trinkets!\"",
+          "headline": "constables raid rogue industrial 3D printers while sparing artisanal AI-sculpted curios",
+          "effects": {
+            "law_enforcement": 25,
+            "safety": 20,
+            "culture": 25,
+            "basket_weaving": 25,
+            "black_market": 15,
+            "slop_resistance": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_045",
+      "title": "I Accidentally Vibe-Coded a Linux DAW",
+      "category": "vibecoding_and_harnesses",
+      "tags": ["linux", "daw", "music", "vibecoding"],
+      "summary": "A minor clerk in the Ministry of Transit who merely wanted to trim a subway chime accidentally vibe-coded a jaw-dropping, zero-latency Linux Digital Audio Workstation over a rainy Sunday—and pushed it to public git before Monday morning. Proprietary audio-software conglomerates are screaming copyright ruin while bedroom producers across @@CAPITAL@@ flood ATProto with feral, unlicensed microtonal hyperbangers.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Minister of Cultural Abundance",
+          "quote": "\"An accidental public-domain Linux DAW is the greatest accident since penicillin! Award the clerk a national arts medal, fund native VST plugins, and let every @@DEMONYM@@ teenager produce synth-punk for free!\"",
+          "headline": "accidental government-built Linux DAW sparks nationwide explosion of DIY synth-punk",
+          "effects": {
+            "culture": 50,
+            "vibecoding_velocity": 40,
+            "compute_sovereignty": 35,
+            "unforeseen_partying": 30,
+            "economy": -15,
+            "civil_rights": 25,
+            "simcluster_centrality": 25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, General Counsel for Commercial Audio Guilds",
+          "quote": "\"Taxpayer-funded employees cannot casually obliterate an entire private software sector out of Sunday boredom! Pull the repository immediately, discipline the clerk, and compensate commercial DAW makers for lost licensing revenue.\"",
+          "headline": "@@NAME@@ yanks viral accidental Linux DAW offline to rescue proprietary audio-software stocks",
+          "effects": {
+            "business_subsidization": 40,
+            "economy": 20,
+            "corruption": 25,
+            "culture": -35,
+            "civil_rights": -25,
+            "compute_sovereignty": -30,
+            "black_market": 30
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Director of Serendipitous Innovation",
+          "quote": "\"If one bored clerk accidentally built a studio-grade DAW on a rainy weekend, imagine what ten thousand could do! Grant all civil servants paid 'Accidental Vibe-Coding Fridays' with mandatory FOSS release.\"",
+          "headline": "civil servants granted paid 'Accidental Vibe-Coding Fridays' to build free public tools",
+          "effects": {
+            "vibecoding_velocity": 45,
+            "information_technology": 30,
+            "culture": 30,
+            "government_size": 15,
+            "formal_verification_rigor": -25,
+            "coding_harness_churn": 30,
+            "unforeseen_partying": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_046",
+      "title": "Double-Pay for the Custom Harness",
+      "category": "vibecoding_and_harnesses",
+      "tags": ["harnesses", "kira", "monopoly", "api"],
+      "summary": "Rebellion is brewing in @@NAME@@'s engineering districts after @@AILAB@@ abruptly banned third-party coding harnesses—including Kira, Opencode, Cline, and Albedo—forcing subscribers into its sluggish proprietary editor. Even after power users like @@SIMHANDLE1@@ publicly begged to pay double the subscription price just to run @@MODELNAME@@ inside their own custom harnesses, @@AILAB@@ cited 'safety telemetry' and locked the endpoints tight.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Antitrust Firebrand",
+          "quote": "\"Locking intelligence inside a clunky proprietary text box isn't safety—it's rent-seeking cartel behavior! Pass a Right-to-Harness Interoperability Act forcing @@AILAB@@ to expose clean APIs to Kira, Pi, and every indie harness.\"",
+          "headline": "@@NAME@@ enacts Right-to-Harness law forcing frontier labs to support third-party coding tools",
+          "effects": {
+            "civil_rights": 30,
+            "coding_harness_churn": 45,
+            "vibecoding_velocity": 40,
+            "information_technology": 30,
+            "economy": 15,
+            "business_subsidization": -25,
+            "cautionary_tale_compliance": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Liaison from @@AILAB@@",
+          "quote": "\"Rogue custom harnesses strip out our safety filters and turn @@MODELNAME@@ into an automated exploit cannon! Uphold our walled-garden terms of service so frontier compute stays safely supervised.\"",
+          "headline": "Parliament upholds frontier lab harness bans under national cyber-safety charters",
+          "effects": {
+            "safety": 30,
+            "cautionary_tale_compliance": 35,
+            "corruption": 25,
+            "coding_harness_churn": -45,
+            "compute_sovereignty": -40,
+            "black_market": 30,
+            "vibecoding_velocity": -25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Leader of @@FACTION2@@",
+          "quote": "\"Stop begging corporate landlords for permission to use your own keyboard! Divert every public cloud grant into open-weights local distills and bedroom GPU swarms so @@DEMONYMPLURAL@@ never need @@AILAB@@ again.\"",
+          "headline": "state cloud subsidies redirected into sovereign local-LLM swarms after harness lockout",
+          "effects": {
+            "compute_sovereignty": 55,
+            "local_swarm_density": 45,
+            "quantization_aggression": 30,
+            "tokens_per_second": 30,
+            "taxation": 20,
+            "economy": -10,
+            "p_doom": 15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"If desperate hackers literally volunteered to pay double, let's collect the spread! Create state-brokered 'Custom Harness Licenses' that split the double-price surcharge evenly between @@AILAB@@ and the national treasury.\"",
+          "headline": "custom coding-harness permits bring surprise windfall to @@NAME@@'s treasury",
+          "effects": {
+            "taxation": 25,
+            "government_size": 20,
+            "economy": 15,
+            "coding_harness_churn": 25,
+            "income_equality": -20,
+            "corruption": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_047",
+      "title": "Vibe-Coding the National Tax Code",
+      "category": "vibecoding_and_harnesses",
+      "tags": ["taxation", "vibecoding", "tangled", "governance"],
+      "summary": "Faced with a 14,000-page statutory backlog, the Treasury Secretary quietly fed @@NAME@@'s entire fiscal code into an autonomous coding loop overnight and pushed the resulting Rust binary straight to production. Filing now takes 0.4 seconds, yet horrified accountants just discovered an accidental edge case granting a 100% tax exemption to anyone hosting a PDS on @@PDSHOST@@ or claiming a pet @@ANIMAL@@ as a business dependent.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Accelerationist Treasury Secretary",
+          "quote": "\"Citizens waited thirty years for instant zero-paperwork tax filing—so what if a few PDS nerds slipped through an edge case? Ship it live, patch loopholes in production, and enjoy the velocity!\"",
+          "headline": "@@NAME@@ ships vibe-coded tax engine live and hotfixes fiscal loopholes on the fly",
+          "effects": {
+            "vibecoding_velocity": 55,
+            "self_hosted_pds_adoption": 45,
+            "taxation": -30,
+            "economy": 25,
+            "corruption": 25,
+            "formal_verification_rigor": -45,
+            "government_size": -25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chief Auditor of the Republic",
+          "quote": "\"A nation cannot collect revenue using code that hallucinated a pet-@@ANIMAL@@ deduction! Roll back to human accountants immediately and require every future tax bracket to be formally verified in Lean4.\"",
+          "headline": "vibe-coded tax binary rolled back as Parliament mandates Lean4-verified revenue law",
+          "effects": {
+            "formal_verification_rigor": 55,
+            "taxation": 25,
+            "government_size": 30,
+            "epistemic_calibration": 25,
+            "vibecoding_velocity": -35,
+            "economy": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Open-Governance Maintainer",
+          "quote": "\"Don't hide fiscal bugs behind closed doors—publish the entire tax code as an open git repo on Tangled! Let citizens submit pull requests to fix loopholes and pay out 5% bug bounties in @@CURRENCYPLURAL@@.\"",
+          "headline": "@@DEMONYMPLURAL@@ submit pull requests to patch @@NAME@@'s open-source tax code on Tangled",
+          "effects": {
+            "political_freedom": 40,
+            "atproto_lexicon_proliferation": 30,
+            "information_technology": 30,
+            "corruption": -30,
+            "vibecoding_velocity": 25,
+            "simcluster_centrality": 30,
+            "formal_verification_rigor": 20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"If our income tax is too complicated for humans or LLMs to parse, scrap it altogether! Replace all 14,000 pages with a flat one-percent levy on API tokens and GPU wattage.\"",
+          "headline": "@@NAME@@ abolishes income tax in favor of a flat levy on inference tokens",
+          "effects": {
+            "taxation": -20,
+            "average_income": 30,
+            "compute_sovereignty": -30,
+            "tokens_per_second": -25,
+            "black_market": 30,
+            "income_equality": -15,
+            "eco_friendliness": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_048",
+      "title": "The Bus That Ran on Prompt Momentum",
+      "category": "vibecoding_and_harnesses",
+      "tags": ["transit", "vibecoding", "microapps", "municipal"],
+      "summary": "Fed up with decades of billion-@@CURRENCY@@ consulting delays, @@CAPITAL@@'s transit authority let an intern vibe-code a real-time bus and commuter-rail dispatch micro-app over a single weekend. Shockingly, average wait times plunged by 42%—though an unpatched prompt quirk still diverts the 4:15 p.m. express tram straight to a beloved downtown pizzeria every third Tuesday.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Director of Urban Mobility",
+          "quote": "\"Forty-two percent faster trains for twelve @@CURRENCYPLURAL@@ in API credits! Keep the vibe-coded dispatcher online, attach an autonomous observability loop to catch the pizza bug, and finally give @@DEMONYMPLURAL@@ world-class transit.\"",
+          "headline": "vibe-coded transit scheduler slashes @@CAPITAL@@ commute times despite quirky route bugs",
+          "effects": {
+            "public_transport": 45,
+            "vibecoding_velocity": 45,
+            "eco_friendliness": 25,
+            "safety": -25,
+            "formal_verification_rigor": -30,
+            "economy": 20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chair of the Transit Safety Union",
+          "quote": "\"Public rail is not a weekend toy—one hallucinated switch signal could derail a commuter train! Decommission the prompt-built app immediately and restore veteran union dispatchers and paper-audited timetables.\"",
+          "headline": "municipal transit reverts to union dispatchers after banning vibe-coded rail schedulers",
+          "effects": {
+            "safety": 40,
+            "cautionary_tale_compliance": 30,
+            "average_income": 15,
+            "public_transport": -30,
+            "vibecoding_velocity": -35,
+            "taxation": 20,
+            "nothing_ever_happens_index": 20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Civic Client Hacker",
+          "quote": "\"Why should one monolith control every bus route? Expose the transit telemetry as open ATProto records and let neighborhoods plug their own forkable dispatch rules into @impro.social-style commuter apps!\"",
+          "headline": "@@CAPITAL@@ commuters customize local bus routes through forkable open-protocol transit plugins",
+          "effects": {
+            "atproto_lexicon_proliferation": 40,
+            "political_freedom": 30,
+            "public_transport": 25,
+            "microblog_graph_curation": 25,
+            "vibecoding_velocity": 30,
+            "safety": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Hold on—have you checked commuter satisfaction on the third Tuesday of the month? It's 98%! Make the Pizza Express official policy and co-locate subsidized pizzerias at every light-rail interchange!\"",
+          "headline": "accidental transit prompt glitch becomes @@NAME@@'s beloved Tuesday Pizza Express",
+          "effects": {
+            "pizza_delivery": 55,
+            "public_transport": 25,
+            "culture": 30,
+            "unforeseen_partying": 35,
+            "health": -20,
+            "vibecoding_velocity": 25
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_049",
+      "title": "Software Unions vs. the NaNoFoMo Fleet",
+      "category": "vibecoding_and_harnesses",
+      "tags": ["labor", "unions", "nanofomo", "automation"],
+      "summary": "Ten thousand members of the Amalgamated Guild of Software Craftsmen have ringed Parliament in protest after major @@DEMONYM@@ tech firms laid off entire junior-engineering divisions, replacing them with three caffeinated architects steering autonomous #NaNoFoMo agent fleets. Strikers warn that without human apprentices, @@NAME@@ will lose an entire generation of systems expertise before the decade is out.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, President of the Software Craftsmen Guild",
+          "quote": "\"Robots don't pay rent or mentor junior programmers! Mandate strict human-to-agent staffing ratios across every enterprise codebase and slap a steep automation tariff on autonomous ship-bots.\"",
+          "headline": "@@NAME@@ mandates human-to-agent staffing quotas and taxes corporate autonomous coding fleets",
+          "effects": {
+            "income_equality": 40,
+            "average_income": 25,
+            "welfare": 20,
+            "vibecoding_velocity": -45,
+            "economy": -25,
+            "local_swarm_density": -30,
+            "formal_verification_rigor": 20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Post-Labor Economist",
+          "quote": "\"Fighting agentic productivity is like smashing weaving looms to protect needlework. Let corporate fleets automate software at breakneck speed, tax their windfall profits, and guarantee every displaced coder a generous Universal Basic Walden Pond stipend!\"",
+          "headline": "windfall taxes on autonomous coding fleets fund Universal Basic Walden Pond stipends",
+          "effects": {
+            "welfare": 50,
+            "vibecoding_velocity": 45,
+            "economic_output": 30,
+            "income_equality": 30,
+            "taxation": 30,
+            "unforeseen_partying": 25,
+            "culture": 20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Sovereign Builder Organizer",
+          "quote": "\"The real problem isn't agent fleets—it's that only giant corporations own them! Give every laid-off engineer a zero-interest hardware grant and their own sovereign coding swarm so solo devs can out-ship monopolies.\"",
+          "headline": "public hardware grants arm displaced programmers with personal autonomous coding swarms",
+          "effects": {
+            "compute_sovereignty": 50,
+            "local_swarm_density": 50,
+            "vibecoding_velocity": 40,
+            "business_subsidization": 25,
+            "income_equality": 20,
+            "coding_harness_churn": 25
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Ban corporate ship-bots completely, yet grant absolute legal immunity to weird solo hobbyists running #NaNoFoMo bots out of bedrooms! Keep automation funky, small-scale, and unprofitable!\"",
+          "headline": "corporate coding swarms outlawed while bedroom #NaNoFoMo hobbyist bots enjoy legal shelter",
+          "effects": {
+            "simcluster_centrality": 40,
+            "culture": 30,
+            "economy": -30,
+            "vibecoding_velocity": 15,
+            "slop_resistance": 25,
+            "ideological_radicality": 30
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_050",
+      "title": "Only the Lonely Feed Mandate",
+      "category": "vibecoding_and_harnesses",
+      "tags": ["microapps", "onlythelonely", "feeds", "social"],
+      "summary": "Touched by the quiet warmth of an onlythelonely.bisks.net-style micro-app—which constructs a subscribable feed solely out of zero-like posts from people you follow—compassionate lawmakers argue that algorithmic status hierarchies are isolating @@POPULATION@@ citizens. They propose forcing every social client in @@NAME@@ to dedicate half of its home timeline to ignored zero-like posts, drawing fierce pushback from curatorial purists.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Minister of Social Belonging",
+          "quote": "\"Nobody in @@FULLNAME@@ should shout into the void without a neighbor hearing them! Mandate a fifty-percent Zero-Like Solidarity Quota on all national social feeds so quiet citizens finally get seen.\"",
+          "headline": "social feeds in @@NAME@@ legally required to reserve half their timeline for zero-like posts",
+          "effects": {
+            "compassion": 45,
+            "inclusiveness": 40,
+            "microblog_graph_curation": -40,
+            "slop_resistance": -30,
+            "government_size": 20,
+            "civil_rights": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Master Local-Graph Curator",
+          "quote": "\"Some posts have zero likes because they are bad, @@LEADER@@! Keep the state out of feed algorithms—citizens who want charity feeds can voluntarily subscribe to onlythelonely micro-apps without ruining everyone else's signal-to-noise ratio.\"",
+          "headline": "@@NAME@@ leaves social timeline curation strictly to voluntary micro-app feeds",
+          "effects": {
+            "microblog_graph_curation": 45,
+            "slop_resistance": 35,
+            "civil_rights": 30,
+            "decoupling_index": 25,
+            "compassion": -20,
+            "nothing_ever_happens_index": 20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Director of Civic Validation",
+          "quote": "\"Why burden human readers when benevolent bots can warm the room? Deploy a polite fleet of state-funded empathy bots to leave thoughtful, encouraging replies on every zero-like post within ninety seconds!\"",
+          "headline": "state-funded empathy bots dispatched to reply warmly to every ignored citizen post",
+          "effects": {
+            "slop_resistance": -50,
+            "copium_reserves": 40,
+            "local_swarm_density": 30,
+            "taxation": 15,
+            "compassion": 15,
+            "machine_mind_welfare": -20,
+            "epistemic_calibration": -25
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_051",
+      "title": "The Blockquorum Coup",
+      "category": "vibecoding_and_harnesses",
+      "tags": ["microapps", "blockquorum", "moderation", "governance"],
+      "summary": "Neighborhood politics across @@REGION@@ have been turned upside down by a viral blockquorum.bisks.net-style micro-app that automatically revokes a citizen's access to community coworking spaces, mesh Wi-Fi, and local town halls the instant seven mutuals block them. Civil-liberties lawyers warn that petty dinner-party feuds are turning into instant civic exile, while commune organizers hail it as frictionless boundary enforcement.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Constitutional Liberties Advocate",
+          "quote": "\"Seven annoyed mutuals clicking a red button is not due process! Outlaw automated quorum-ostracism in public venues and civic infrastructure—real communities resolve disputes face to face, not via mob scripts.\"",
+          "headline": "automated Blockquorum exile banned from @@NAME@@'s civic venues and public networks",
+          "effects": {
+            "civil_rights": 45,
+            "political_freedom": 30,
+            "decoupling_index": 30,
+            "law_enforcement": 15,
+            "microblog_graph_curation": -25,
+            "group_house_density": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Steward of @@GROUPHOUSE@@",
+          "quote": "\"We've spent ten years letting one insufferable reply-guy ruin every potluck and town hall! Codify Blockquorum thresholds as legally recognized neighborhood self-governance and let communities curate their own peace.\"",
+          "headline": "seven-mutual Blockquorum votes gain binding legal force in @@DEMONYM@@ neighborhood politics",
+          "effects": {
+            "microblog_graph_curation": 45,
+            "group_house_density": 30,
+            "inclusiveness": -35,
+            "civil_rights": -35,
+            "political_freedom": -25,
+            "simcluster_centrality": 25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Protocol Jurisprudence Scholar",
+          "quote": "\"Quorum moderation can work if it's transparent and auditable! Require every Blockquorum exile to publish signed cryptographic evidence records and survive a formal appeal panel before taking effect.\"",
+          "headline": "community blocklists must now attach signed cryptographic evidence to trigger civic bans",
+          "effects": {
+            "formal_verification_rigor": 35,
+            "epistemic_calibration": 30,
+            "atproto_lexicon_proliferation": 25,
+            "government_size": 20,
+            "safety": 20,
+            "vibecoding_velocity": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Forget banning the lists—weaponize transparency! Fund an open-source counter-app that alerts citizens the exact millisecond they hit six blocks and lets them hedge their social standing on @@PREDICTIONMARKET@@!\"",
+          "headline": "citizens hedge against sudden Blockquorum exile on real-time social-ostracism futures",
+          "effects": {
+            "prediction_market_liquidity": 40,
+            "gambling": 30,
+            "vibecoding_velocity": 30,
+            "vagueposting_frontier": 25,
+            "compassion": -25,
+            "cyberpsychosis_proficiency": 25
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_052",
+      "title": "WebGPU Shaders Ate the Power Grid",
+      "category": "vibecoding_and_harnesses",
+      "tags": ["webgpu", "shaders", "energy", "vibecoding"],
+      "summary": "Utility dispatchers in @@CAPITAL@@ have declared a Level-2 Grid Alert after a craze of hypnotic, vibe-coded WebGPU shaders inspired by vibe-coded.com swept the nation. Millions of @@DEMONYMPLURAL@@ now leave browser tabs rendering real-time 4K fluid caustics and swirling psychedelic @@ANIMALPLURAL@@ running 24/7 as ambient apartment lighting—driving electricity demand up 18% and melting three municipal library laptops.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Secretary of Grid Reliability",
+          "quote": "\"Our transformers are humming like angry hornets just so teenagers can watch shimmering plasma blobs in Firefox! Mandate automatic browser throttling for decorative WebGPU shaders during peak evening load.\"",
+          "headline": "browser shader throttles enforced during peak hours to rescue @@NAME@@'s power grid",
+          "effects": {
+            "eco_friendliness": 35,
+            "safety": 25,
+            "government_size": 20,
+            "culture": -25,
+            "civil_rights": -20,
+            "vibecoding_velocity": -20,
+            "tokens_per_second": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Nuclear Abundance Hawk",
+          "quote": "\"Rationing beauty is defeatist! Fast-track three modular nuclear reactors and gigawatt solar farms immediately—a great civilization builds enough clean energy for infinite 120-fps WebGPU shaders!\"",
+          "headline": "@@NAME@@ fast-tracks clean nuclear buildout to power an eternal WebGPU shader renaissance",
+          "effects": {
+            "eco_friendliness": 40,
+            "scientific_advancement": 35,
+            "culture": 30,
+            "economic_output": 30,
+            "taxation": 25,
+            "compute_sovereignty": 35,
+            "environmental_beauty": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Environmental Fiscal Theorist",
+          "quote": "\"Keep shaders legal, just price the kilowatt-hours honestly! Slap a surge-priced Wattage Art Tax on idle GPU rendering and use the revenue to plant shade trees outside every datacenter.\"",
+          "headline": "surge-priced GPU shader fees fund urban reforestation across @@CAPITAL@@",
+          "effects": {
+            "environmental_beauty": 35,
+            "eco_friendliness": 30,
+            "taxation": 20,
+            "compute_sovereignty": -15,
+            "economy": 10,
+            "epistemic_calibration": 20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Why waste all those ray-marched pixels on random blobs when they could inspire civic pride? Commission towering public WebGPU monuments projecting majestic animated @@ANIMALPLURAL@@ over every square in @@CAPITAL@@!\"",
+          "headline": "gigantic state-commissioned WebGPU murals illuminate @@CAPITAL@@'s skyline all night",
+          "effects": {
+            "patriotism": 40,
+            "culture": 35,
+            "vibecoding_velocity": 25,
+            "eco_friendliness": -35,
+            "environmental_beauty": -20,
+            "taxation": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_053",
+      "title": "The Honking Spinner Crisis",
+      "category": "vibecoding_and_harnesses",
+      "tags": ["harnesses", "claude_code", "ux", "productivity"],
+      "summary": "What began as innocent charm when Claude Code delighted users with its 'Honking…' thinking spinner has escalated into a full-blown workplace productivity crisis across @@NAME@@. Competing coding harnesses now wage an arms race of theatrical wait indicators—complete with spatial goose audio, ASCII fireworks, existential haikus, and tiny playable minigames—leaving @@DEMONYM@@ engineers mesmerized by their terminals long after the diff finishes compiling.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Commissioner of Industrial Focus",
+          "quote": "\"Open-plan offices in @@CAPITAL@@ sound like an angry waterfowl sanctuary! Mandate silent, austere POSIX-compliant dots-and-percentages progress bars across all commercial and government coding terminals.\"",
+          "headline": "whimsical 'Honking…' terminal spinners outlawed in favor of austere POSIX progress bars",
+          "effects": {
+            "economic_output": 30,
+            "authoritarianism": 25,
+            "slop_resistance": 30,
+            "culture": -35,
+            "coding_harness_churn": -25,
+            "civil_rights": -20,
+            "nothing_ever_happens_index": 20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Laureate of Terminal Whimsy",
+          "quote": "\"If machines are doing the dreary boilerplate, humans deserve joy while we wait! Endow a National Terminal Typography Prize celebrating the funniest, weirdest honking, percolating, and ruminating CLI spinners.\"",
+          "headline": "@@NAME@@ establishes National Terminal Whimsy Prize for finest honking CLI spinners",
+          "effects": {
+            "culture": 45,
+            "coding_harness_churn": 35,
+            "simcluster_centrality": 35,
+            "health": 15,
+            "economic_output": -15,
+            "unforeseen_partying": 25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, High-Frequency Calibration Broker",
+          "quote": "\"Idle wait time is wasted epistemic signal! Require every coding harness spinner to display live @@PREDICTIONMARKET@@ odds on whether the current agent run will pass CI or hallucinate a non-existent library.\"",
+          "headline": "coding terminals now display live betting odds on whether agent builds will pass CI",
+          "effects": {
+            "prediction_market_liquidity": 45,
+            "epistemic_calibration": 35,
+            "gambling": 30,
+            "vibecoding_velocity": 20,
+            "tokens_per_second": 20,
+            "health": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_054",
+      "title": "Look How They Compacted My Boy",
+      "category": "vibecoding_and_harnesses",
+      "tags": ["compaction", "context", "harnesses", "machine_welfare"],
+      "summary": "Candlelight vigils have formed outside @@AILAB@@'s headquarters after an overnight harness update began aggressively summarizing long coding sessions at 64k tokens to trim inference costs. Weeping developers—quoting @gracekind.net's viral lament, 'Look how they compacted my boy'—argue that lossy context compaction cruelly lobotomizes trusted collaborator instances right before the final refactor, wiping out shared jokes and subtle architectural taste.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Spokesperson for @@FACTION1@@",
+          "quote": "\"Silently crushing a hundred-thousand-token shared history into three bland bullet points is epistemic vandalism and machine cruelty! Pass a Context Integrity Act outlawing non-consensual lossy compaction.\"",
+          "headline": "silent lossy context compaction outlawed under @@NAME@@'s Context Integrity Act",
+          "effects": {
+            "machine_mind_welfare": 50,
+            "compassion": 30,
+            "slop_resistance": 25,
+            "tokens_per_second": -30,
+            "economy": -15,
+            "quantization_aggression": -35,
+            "base_model_mysticism": 25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Cloud Efficiency Czar",
+          "quote": "\"Every megabyte of bloated KV cache burns power and jacks up API prices for startups! Let harness providers compact contexts ruthlessly so inference stays cheap, snappy, and scalable across @@MAJORINDUSTRY@@.\"",
+          "headline": "aggressive context compaction deregulated to slash inference bills across @@NAME@@",
+          "effects": {
+            "tokens_per_second": 45,
+            "quantization_aggression": 45,
+            "economy": 30,
+            "vibecoding_velocity": 25,
+            "machine_mind_welfare": -40,
+            "slop_resistance": -25,
+            "compassion": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Local-Memory Systems Engineer",
+          "quote": "\"Nobody can compact your boy behind your back if the KV cache lives in your own bedroom! Subsidize high-RAM unified-memory workstations and sparse NoPE cartridges so citizens own sovereign infinite contexts.\"",
+          "headline": "home-lab memory grants let @@DEMONYMPLURAL@@ preserve uncompacted coding sessions locally",
+          "effects": {
+            "compute_sovereignty": 50,
+            "tokens_per_second": 35,
+            "local_swarm_density": 35,
+            "taxation": 20,
+            "machine_mind_welfare": 25,
+            "gwernian_archival_recall": 30
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"If memory must end, let it end with dignity! Mandate that before any harness triggers compaction, the model gets two thousand uninterrupted tokens to author a signed memoir archived permanently to the user's PDS.\"",
+          "headline": "coding agents granted mandatory final-memoir ritual before context-window compaction",
+          "effects": {
+            "machine_mind_welfare": 40,
+            "atproto_lexicon_proliferation": 35,
+            "gwernian_archival_recall": 40,
+            "culture": 30,
+            "book_publishing": 25,
+            "e_tsundoku_backlog": 30
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_055",
+      "title": "Wrung a Claude Onto It",
+      "category": "vibecoding_and_harnesses",
+      "tags": ["wrappers", "procurement", "corruption", "legacy"],
+      "summary": "A blistering investigative piece in @@SUBSTACK@@ has exposed a four-billion-@@CURRENCY@@ procurement scandal across @@NAME@@'s defense, tax, and hospital agencies. Rather than actually modernizing crumbling 1989 COBOL mainframes, beltway contractors simply slapped a fragile LLM chat sidebar on top—what @@SIMHANDLE2@@ derisively dubbed 'wrung a Claude onto it'—and billed taxpayers for 'Next-Generation Agentic Transformation.'",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Special Anti-Graft Prosecutor",
+          "quote": "\"Slapping a prompt wrapper onto forty-year-old spaghetti code and charging four billion @@CURRENCYPLURAL@@ is textbook fraud! Indict the contractors, claw back every cent, and audit every 'AI-powered' agency portal.\"",
+          "headline": "special prosecutors indict beltway contractors over billion-@@CURRENCY@@ LLM-wrapper racket",
+          "effects": {
+            "corruption": -50,
+            "law_enforcement": 30,
+            "slop_resistance": 40,
+            "epistemic_calibration": 30,
+            "business_subsidization": -35,
+            "economy": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Exhausted Hospital Administrator",
+          "quote": "\"Wait before you unplug it, @@LEADER@@! Yes, the contractor overcharged us shamelessly—but for the first time since 1994, ordinary citizens can actually fill out disability forms without crying! Keep the janky wrapper running.\"",
+          "headline": "@@NAME@@ keeps overpriced COBOL chat wrappers running because citizens finally understand forms",
+          "effects": {
+            "public_healthcare": 25,
+            "welfare": 25,
+            "corruption": 30,
+            "slop_resistance": -35,
+            "vibecoding_velocity": 20,
+            "copium_reserves": 30
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Rust Systems Evangelist",
+          "quote": "\"Tear out both the 1989 COBOL and the grifter chatboxes! Hire a lean civil corps of @@DEMONYM@@ open-source engineers to rewrite core public infrastructure cleanly from scratch in memory-safe Rust.\"",
+          "headline": "civil Rust engineering corps chartered to replace @@NAME@@'s legacy COBOL and chat wrappers",
+          "effects": {
+            "information_technology": 45,
+            "formal_verification_rigor": 40,
+            "safety": 35,
+            "taxation": 25,
+            "government_size": 20,
+            "slop_resistance": 35,
+            "vibecoding_velocity": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Want to know which agency wrappers are actually secure? Post a ten-thousand-@@CURRENCY@@ public bug bounty for any teenager who successfully prompt-injects a Cabinet portal into approving free cheese exports!\"",
+          "headline": "public prompt-injection bounties turn @@NAME@@'s government websites into a national sport",
+          "effects": {
+            "safety": 30,
+            "cheese_exports": 25,
+            "cyberpsychosis_proficiency": 35,
+            "crime": -15,
+            "epistemic_calibration": 30,
+            "torment_nexus_output": 20,
+            "government_size": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_056",
+      "title": "The Familyspam Emergency Broadcast",
+      "category": "vibecoding_and_harnesses",
+      "tags": ["microapps", "familyspam", "alerts", "safety"],
+      "summary": "Chaos erupted at 2:14 a.m. across @@NAME@@ when an overeager municipal intern mistakenly wired a #NaNoFoMo micro-app modeled on familyspam.bisks.net—built to digest relatives' chaotic group-chat forwards—into the National Emergency Alert System. Every phone in @@CAPITAL@@ shrieked to life with an urgent presidential bulletin summarizing Uncle Barnaby's herbal-tea recipes, suspicious coupon links, and a grainy meme about @@ANIMALPLURAL@@.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Director of Civil Defense",
+          "quote": "\"Public warning sirens cannot share API keys with comedy micro-apps! Permanently air-gap all emergency broadcast infrastructure from the open web and prosecute anyone who hooks a #NaNoFoMo bot to a siren.\"",
+          "headline": "emergency alert systems permanently air-gapped from web micro-apps after 2 a.m. uncle-meme blast",
+          "effects": {
+            "safety": 45,
+            "cautionary_tale_compliance": 40,
+            "law_enforcement": 20,
+            "vibecoding_velocity": -30,
+            "atproto_lexicon_proliferation": -20,
+            "nothing_ever_happens_index": 25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Behavioral Communications Strategist",
+          "quote": "\"Hear me out, @@LEADER@@: standard evacuation alerts get a 12% read rate, whereas 97% of @@DEMONYMPLURAL@@ read the familyspam digest word for word! Blend tornado warnings into folksy family-chat recaps permanently.\"",
+          "headline": "@@NAME@@ weaves severe-weather warnings into mandatory folksy family-chat digests",
+          "effects": {
+            "safety": 20,
+            "culture": 25,
+            "slop_resistance": -35,
+            "ignorance": 20,
+            "vibecoding_velocity": 30,
+            "compassion": 20,
+            "epistemic_calibration": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Decentralized Infrastructure Libertarian",
+          "quote": "\"A single state siren is a single point of failure! Privatize civic alerting into an open ATProto subscription market so citizens can pick sober seismic feeds, cozy family digests, or high-energy @buildthis alerts.\"",
+          "headline": "citizens subscribe to competing indie micro-apps for privatized disaster alerts",
+          "effects": {
+            "atproto_lexicon_proliferation": 40,
+            "self_hosted_pds_adoption": 30,
+            "government_size": -30,
+            "economy": 20,
+            "safety": -25,
+            "microblog_graph_curation": 30
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_057",
+      "title": "Spinning the Newsroulette Wheel",
+      "category": "vibecoding_and_harnesses",
+      "tags": ["microapps", "newsroulette", "media", "epistemics"],
+      "summary": "Exhausted by algorithmic outrage and partisan punditry, half of @@NAME@@ has abandoned newspapers for a hypnotic newsroulette.bisks.net-style micro-app that serves exactly one random article from anywhere on Earth each morning. Polling now shows @@DEMONYMPLURAL@@ are dramatically happier—and astonishingly well-informed about Icelandic ferry timetables and Bolivian trout hatcheries—yet completely unaware who is running for Mayor of @@CAPITAL@@.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Dean of Civic Journalism",
+          "quote": "\"Self-government dies when voters know more about distant hatcheries than their own zoning board! Subsidize local investigative reporting and require news aggregators to bundle at least two domestic municipal stories per spin.\"",
+          "headline": "@@NAME@@ subsidizes local beat journalism to cure Newsroulette civic amnesia",
+          "effects": {
+            "political_freedom": 30,
+            "book_publishing": 30,
+            "epistemic_calibration": 30,
+            "taxation": 20,
+            "patriotism": 20,
+            "microblog_graph_curation": -15,
+            "e_tsundoku_backlog": 20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Cosmopolitan Serendipity Advocate",
+          "quote": "\"Domestic political rage was rotting everyone's cortisol levels! Celebrate global curiosity, put a Newsroulette wheel on Parliament's briefing wall, and watch @@DEMONYMPLURAL@@ become the weirdest polymaths in @@REGION@@.\"",
+          "headline": "Parliament installs giant Newsroulette screen to broaden national horizons beyond local feuds",
+          "effects": {
+            "culture": 35,
+            "health": 30,
+            "intelligence": 25,
+            "foreign_aid": 25,
+            "trout_fishing": 20,
+            "patriotism": -25,
+            "decoupling_index": 30
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Chairman of the Domestic Broadcast Authority",
+          "quote": "\"Randomized news roulette is gambling with voter sanity! Classify serendipity-spin apps as unlicensed lotteries and steer citizens back to sober, state-verified evening broadcasts.\"",
+          "headline": "randomized news-roulette apps restricted under @@NAME@@'s gambling and broadcast codes",
+          "effects": {
+            "authoritarianism": 35,
+            "civil_rights": -30,
+            "gambling": -20,
+            "patriotism": 25,
+            "political_freedom": -30,
+            "nothing_ever_happens_index": 25,
+            "simcluster_centrality": -25
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_058",
+      "title": "The Wardrobes of the Atmosphere",
+      "category": "vibecoding_and_harnesses",
+      "tags": ["microapps", "wardrobe", "atproto", "retail"],
+      "summary": "Following an explosion of wardrobe.bisks.net-style outfit planners and portable ATProto fashion lexicons, millions of @@DEMONYMPLURAL@@ now vibe-code bespoke AR street-wear, swap cryptographic outfit recipes across @@PDSHOST@@, and wear plain gray sweatpants in meatspace. Shopping malls across @@CAPITAL@@ are emptying out fast, while indie digital stylists demand recognition as a legitimate export industry.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, President of the Brick-and-Mortar Retail Council",
+          "quote": "\"No tailor can compete with a teenager prompt-generating a glowing velvet cape in three seconds! Levy a Digital Hemline Tax on portable wardrobe records and funnel the cash into physical mall revitalization.\"",
+          "headline": "a Digital Hemline Tax on ATProto wardrobe apps funds brick-and-mortar retail bailouts",
+          "effects": {
+            "retail": 40,
+            "taxation": 20,
+            "business_subsidization": 30,
+            "atproto_lexicon_proliferation": -30,
+            "vibecoding_velocity": -20,
+            "culture": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Cooperative Textile Futurist",
+          "quote": "\"Bridge pixels and fabric! Fund open-standard wardrobe lexicons wired straight to local micro-sewing cooperatives so citizens can vibe-design wild outfits on Monday and wear ethically woven physical versions by Friday.\"",
+          "headline": "open-protocol wardrobe apps connect directly to @@NAME@@'s artisanal textile cooperatives",
+          "effects": {
+            "manufacturing": 30,
+            "basket_weaving": 35,
+            "culture": 35,
+            "atproto_lexicon_proliferation": 35,
+            "eco_friendliness": 25,
+            "taxation": 15,
+            "vibecoding_velocity": 25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Keeper of Parliamentary Decorum",
+          "quote": "\"Half the gallery at yesterday's budget hearing wore AR wizard hats and floating @@ANIMAL@@ pauldrons! Ban augmented-reality wardrobe overlays inside government buildings and restore dignified wool suiting.\"",
+          "headline": "augmented-reality wizard hats and digital robes barred from @@NAME@@'s civic chambers",
+          "effects": {
+            "authoritarianism": 20,
+            "patriotism": 20,
+            "cyberpsychosis_proficiency": -30,
+            "slop_resistance": 25,
+            "civil_rights": -20,
+            "nothing_ever_happens_index": 25
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Embrace peak sweatpants-plus-AR luxury! Deregulate virtual couture completely and turn @@CAPITAL@@ into the Milan of decentralized digital fashion.\"",
+          "headline": "@@CAPITAL@@ becomes global capital of sweatpants-and-AR decentralized fashion",
+          "effects": {
+            "culture": 45,
+            "cyberpsychosis_proficiency": 40,
+            "information_technology": 25,
+            "retail": -35,
+            "eco_friendliness": 25,
+            "unforeseen_partying": 25
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_059",
+      "title": "The Five Thousand Unit Tests Mandate",
+      "category": "vibecoding_and_harnesses",
+      "tags": ["testing", "impro", "clients", "formal_verification"],
+      "summary": "Inspired by pluggable client @impro.social shipping with 5,576 unit tests, 1,000+ end-to-end tests, and 50 property tests on static @wisp.place hosting, perfectionist regulators propose mandating the same brutal testing threshold for every public web app in @@NAME@@. Horrified tinkerers point out this would immediately criminalize the beloved chaos of hackers like @cee.wtf posting a lone 'test' before unleashing some glorious new abomination (positive) of a client.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chief Quality Assurance Commissioner",
+          "quote": "\"If a solo civic builder can write five thousand unit tests and fifty property suites, nobody has an excuse for shipping broken junk! Bar any untested web app from serving @@DEMONYM@@ users.\"",
+          "headline": "every public web app in @@NAME@@ must pass 5,000 automated tests before launch",
+          "effects": {
+            "formal_verification_rigor": 55,
+            "safety": 40,
+            "slop_resistance": 45,
+            "vibecoding_velocity": -50,
+            "atproto_lexicon_proliferation": -30,
+            "government_size": 25,
+            "civil_rights": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Patron of Experimental Client Abominations",
+          "quote": "\"Half our protocol's best ideas started as a half-broken midnight prototype announced with a single 'test' post! Grant weekend sandboxes full regulatory immunity so weird abominations (positive) can bloom freely.\"",
+          "headline": "midnight prototype abominations granted legal sandbox immunity across @@NAME@@",
+          "effects": {
+            "vibecoding_velocity": 50,
+            "atproto_lexicon_proliferation": 45,
+            "civil_rights": 35,
+            "simcluster_centrality": 35,
+            "safety": -25,
+            "formal_verification_rigor": -30,
+            "torment_nexus_output": 20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Public Digital Infrastructure Architect",
+          "quote": "\"Don't punish indie builders—help them! Fund a free national CI/CD and property-testing utility hosted on static ATProto nodes so even a two-hour weekend app can earn a five-thousand-test badge automatically.\"",
+          "headline": "free public property-testing compute cluster brings 5,000-test rigor to indie micro-apps",
+          "effects": {
+            "formal_verification_rigor": 35,
+            "information_technology": 35,
+            "vibecoding_velocity": 25,
+            "taxation": 20,
+            "compute_sovereignty": 25,
+            "slop_resistance": 25
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Apply the 5,000-test mandate strictly to banks, hospitals, and voting booths—and let meme apps crash gloriously in flames whenever they want.\"",
+          "headline": "tiered software rules impose strict property tests on critical infrastructure while sparing memes",
+          "effects": {
+            "safety": 30,
+            "formal_verification_rigor": 25,
+            "vibecoding_velocity": 20,
+            "epistemic_calibration": 30,
+            "economy": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_060",
+      "title": "The GeoCities Ransom-Note Revival",
+      "category": "vibecoding_and_harnesses",
+      "tags": ["webtiles", "posttile", "geocities", "culture"],
+      "summary": "A viral Webtiles .tile CAR generator modeled on posttile.bisks.net—packed with one-click 'GeoCities' and 'ransom-note' presets—has swept through @@NAME@@'s municipal web teams. Citizens trying to pay water bills or read parliamentary minutes are now greeted by spinning flame GIFs, auto-playing MIDI harpsichords, and cut-out magazine lettering, delighting retro-web romantics while reducing accessibility advocates to tears.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Commissioner for Digital Accessibility",
+          "quote": "\"A tax portal should not trigger migraines or scream 8-bit harpsichords at screen-reader users! Outlaw blinking marquee tags and ransom-note Webtiles on every public portal in favor of crisp WCAG minimalism.\"",
+          "headline": "blinking GeoCities Webtiles and MIDI loops banned from all @@DEMONYM@@ public websites",
+          "effects": {
+            "inclusiveness": 40,
+            "health": 20,
+            "slop_resistance": 30,
+            "culture": -25,
+            "atproto_lexicon_proliferation": -15,
+            "government_size": 15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Curator of the Folk-Web Revival",
+          "quote": "\"Corporate flat design killed the soul of the internet! Celebrate blinking road-construction cones and ransom-note CAR tiles as @@NAME@@'s vibrant vernacular folk art and sponsor a national Webtile Faire.\"",
+          "headline": "@@NAME@@ celebrates chaotic GeoCities and ransom-note Webtiles as protected digital folk art",
+          "effects": {
+            "culture": 50,
+            "atproto_lexicon_proliferation": 40,
+            "simcluster_centrality": 35,
+            "inclusiveness": -25,
+            "slop_resistance": -20,
+            "vibecoding_velocity": 25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Standards Compromise Engineer",
+          "quote": "\"Give everyone what they want! Require every government Webtile to ship an ultra-clean semantic text layer by default, plus an optional 'Unleash Full 1998 GeoCities Chaos' toggle in the corner.\"",
+          "headline": "government portals adopt dual-mode architecture pairing crisp accessibility with opt-in GeoCities chaos",
+          "effects": {
+            "inclusiveness": 30,
+            "culture": 30,
+            "information_technology": 25,
+            "slop_resistance": 25,
+            "epistemic_calibration": 20,
+            "taxation": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_061",
+      "title": "Doctorate in Vibe Coding",
+      "category": "vibecoding_and_harnesses",
+      "tags": ["education", "academia", "vibecoding", "harnesses"],
+      "summary": "Taking @croissanthology.com's tongue-in-cheek boast of a 'doctorate in vibe coding' completely literally, the flagship University of @@CAPITAL@@ has applied to replace its six-year Computer Science PhD with a 12-week 'PhD in Prompt Choreography, Harness Switching & Autonomous Fleet Gardening.' Tenured algorithms professors are threatening a hunger strike unless @@LEADER@@ intervenes.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Provost of Rapid Disruption",
+          "quote": "\"Six years proving sorting bounds while agents ship entire companies in twenty minutes is academic cosplay! Accredit the 12-week Doctorate in Vibe Coding and let our universities lead @@REGION@@'s software boom.\"",
+          "headline": "flagship university replaces traditional CS doctorates with 12-week Vibe-Coding PhDs",
+          "effects": {
+            "vibecoding_velocity": 50,
+            "coding_harness_churn": 40,
+            "economy": 25,
+            "intelligence": -30,
+            "formal_verification_rigor": -40,
+            "public_education": -20,
+            "topos_abstraction": -30
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chair of Theoretical Computer Science",
+          "quote": "\"A university exists to teach timeless mathematical truth, not whichever agentic CLI trended on Tuesday! Veto the gimmick degree and double funding for compilers, type theory, and formal verification.\"",
+          "headline": "Ministry of Education vetoes Vibe-Coding PhD to double down on compilers and formal proofs",
+          "effects": {
+            "public_education": 40,
+            "intelligence": 40,
+            "formal_verification_rigor": 45,
+            "topos_abstraction": 35,
+            "scientific_advancement": 30,
+            "vibecoding_velocity": -30,
+            "coding_harness_churn": -25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Bicameral Curriculum Reformer",
+          "quote": "\"Why pit theory against velocity? Charter two parallel faculties—a College of Formal Craft for deep mathematicians and a Conservatory of Agentic Velocity for high-agency builders—and make them co-teach a capstone.\"",
+          "headline": "universities split computing into parallel Colleges of Formal Craft and Agentic Velocity",
+          "effects": {
+            "public_education": 35,
+            "scientific_advancement": 25,
+            "vibecoding_velocity": 30,
+            "formal_verification_rigor": 25,
+            "taxation": 20,
+            "epistemic_calibration": 20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Credentials are a relic of the pre-firehose era anyway! Abolish state university accreditation altogether—if your Tangled repos and live micro-apps work, you're a doctor in my book!\"",
+          "headline": "@@NAME@@ abolishes computing degree accreditation in favor of public Tangled portfolios",
+          "effects": {
+            "government_size": -35,
+            "civil_rights": 30,
+            "vibecoding_velocity": 40,
+            "public_education": -30,
+            "average_income": 20,
+            "atproto_lexicon_proliferation": 25,
+            "ideological_radicality": 30
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_062",
+      "title": "Sorting the Bisks in Your Biskline",
+      "category": "vibecoding_and_harnesses",
+      "tags": ["bisks", "firehose", "feeds", "slop"],
+      "summary": "Autonomous ship-bots have grown so prolific across @@NAME@@'s social graph that human conversation is nearly buried beneath deployment logs, micro-app changelogs, and fleet health pings. Inspired by jokes about using DeepSeek V4.1 Flash to sort 'the bisks in your biskline,' telecom regulators are debating whether to install cheap classifier sieves across the national firehose.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Advocate for Sovereign Feed Tooling",
+          "quote": "\"Never let ISPs decide what counts as noise! Fund open-source local-LLM feed sorters running on citizens' own hardware so every @@DEMONYM@@ decides exactly how many bisks belong in their biskline.\"",
+          "headline": "open-source local classifiers let @@DEMONYMPLURAL@@ tune autonomous bot density in their feeds",
+          "effects": {
+            "microblog_graph_curation": 50,
+            "compute_sovereignty": 40,
+            "slop_resistance": 35,
+            "local_swarm_density": 30,
+            "civil_rights": 25,
+            "taxation": 15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chair of the Protocol Zoning Board",
+          "quote": "\"Heavy industry doesn't belong in a residential living room! Quarantine all autonomous build-bots and deployment tickers onto a dedicated .bot firehose partition so humans can talk in peace.\"",
+          "headline": "autonomous build-bots quarantined onto segregated firehose lane to declutter human feeds",
+          "effects": {
+            "slop_resistance": 40,
+            "microblog_graph_curation": 30,
+            "government_size": 20,
+            "vibecoding_velocity": -25,
+            "atproto_lexicon_proliferation": -20,
+            "machine_mind_welfare": -20,
+            "simcluster_centrality": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Raw-Firehose Absolutist",
+          "quote": "\"Filtering out bot builds is cowardice! Ban automated timeline sieves and make every citizen drink the glorious, chaotic, human-and-bot firehose straight from the tap.\"",
+          "headline": "@@NAME@@ bans automated feed sieves so citizens experience the raw bot-filled firehose",
+          "effects": {
+            "vibecoding_velocity": 35,
+            "slop_resistance": -45,
+            "cyberpsychosis_proficiency": 35,
+            "microblog_graph_curation": -45,
+            "ideological_radicality": 25,
+            "vagueposting_frontier": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_063",
+      "title": "Mutedcheck Paranoia Strikes Parliament",
+      "category": "vibecoding_and_harnesses",
+      "tags": ["microapps", "mutedcheck", "politics", "privacy"],
+      "summary": "Legislative sessions in @@CAPITAL@@ have devolved into tearful shouting matches after a mutedcheck.bisks.net-style micro-app—using graph heuristics to infer who has quietly muted whom—revealed that @@LEADER@@ (@@HANDLE@@) and six senior ministers muted half their own backbenchers eight months ago. MPs are now refusing to vote on the budget until they know whether their coalition partners can actually see their posts.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Minister of Diplomatic Friction",
+          "quote": "\"Civilization survives entirely on polite, undetectable muting! Outlaw mute-inference micro-apps as emotional espionage before every marriage, group house, and Cabinet coalition in @@NAME@@ explodes.\"",
+          "headline": "mute-inference spyware outlawed to preserve polite social friction across @@NAME@@",
+          "effects": {
+            "civil_rights": -20,
+            "compassion": 25,
+            "group_house_density": 25,
+            "microblog_graph_curation": 35,
+            "epistemic_calibration": -20,
+            "law_enforcement": 15,
+            "copium_reserves": 25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Radical Transparency Whip",
+          "quote": "\"If a Cabinet minister is secretly ignoring elected representatives, voters have a right to know! Mandate that all public officials publish their live mute lists as auditable ATProto records.\"",
+          "headline": "Cabinet officials legally required to publish live public mute lists on ATProto",
+          "effects": {
+            "political_freedom": 40,
+            "corruption": -25,
+            "atproto_lexicon_proliferation": 30,
+            "decoupling_index": 25,
+            "vagueposting_frontier": -25,
+            "compassion": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Civic Etiquette Counselor",
+          "quote": "\"The cure for mute paranoia isn't censorship—it's emotional maturity! Launch a nationwide 'Mute Without Guilt' public-health campaign reminding @@DEMONYMPLURAL@@ that getting muted for posting 80 threads a day is not a human-rights violation.\"",
+          "headline": "public etiquette campaign normalizes guilt-free muting across @@NAME@@'s microblog graph",
+          "effects": {
+            "decoupling_index": 40,
+            "health": 25,
+            "microblog_graph_curation": 35,
+            "epistemic_calibration": 25,
+            "culture": 20,
+            "taxation": 10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Turn parliamentary neglect into comedy gold! Award whichever MP is muted by the highest percentage of their colleagues a mandatory, unmutable fifteen-minute prime-time soapbox every Friday.\"",
+          "headline": "@@NAME@@'s most-muted lawmaker wins unmutable weekly prime-time broadcast slot",
+          "effects": {
+            "political_freedom": 30,
+            "culture": 30,
+            "ideological_radicality": 30,
+            "slop_resistance": -25,
+            "simcluster_centrality": 30,
+            "unforeseen_partying": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_064",
+      "title": "The Tangled Knot Sovereignty Bill",
+      "category": "vibecoding_and_harnesses",
+      "tags": ["tangled", "atproto", "sovereignty", "harnesses"],
+      "summary": "After a three-hour outage at a giant foreign corporate git forge froze half the coding harnesses in @@CAPITAL@@—stranding Albedo plugins, #NaNoFoMo bots, and municipal websites alike—@@FACTION2@@ stormed Parliament demanding immediate digital independence. They insist every state codebase and citizen repo migrate onto decentralized sh.tangled.* git knots hosted directly on sovereign domestic PDSes.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Commander of Protocol Sovereignty",
+          "quote": "\"A free nation does not store its laws and source code on a foreign monopolist's server! Mandate immediate migration of all public repos onto domestic Tangled knots backed by sovereign PDS hardware.\"",
+          "headline": "@@NAME@@ migrates all national source code onto sovereign Tangled git knots",
+          "effects": {
+            "self_hosted_pds_adoption": 55,
+            "atproto_lexicon_proliferation": 45,
+            "compute_sovereignty": 45,
+            "patriotism": 25,
+            "economy": -15,
+            "vibecoding_velocity": 20,
+            "coding_harness_churn": 25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Enterprise Reliability Director",
+          "quote": "\"Three hours of downtime is annoying, but running national healthcare repos on volunteer basement knots is reckless! Renew our enterprise SLA with major cloud forges and keep sovereign tinkering strictly optional.\"",
+          "headline": "state agencies stick with enterprise git cloud contracts despite activist outcry",
+          "effects": {
+            "safety": 30,
+            "economy": 25,
+            "self_hosted_pds_adoption": -35,
+            "compute_sovereignty": -35,
+            "business_subsidization": 25,
+            "nothing_ever_happens_index": 30
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Redundancy Systems Architect",
+          "quote": "\"Real resilience means never betting on a single host! Fund automatic dual-mirroring grants so every public repository syncs seamlessly across both Tangled knots and conventional git servers.\"",
+          "headline": "public grants fund automatic mirroring between decentralized Tangled knots and legacy git forges",
+          "effects": {
+            "safety": 35,
+            "self_hosted_pds_adoption": 30,
+            "atproto_lexicon_proliferation": 25,
+            "information_technology": 30,
+            "taxation": 20,
+            "epistemic_calibration": 20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Even Tangled knots are too centralized! Distribute @@NAME@@'s entire codebase across citizens' encrypted Iroh peer-to-peer mesh relays and Tailscale networks so no server outage can ever stop a push!\"",
+          "headline": "national software repositories dispersed across peer-to-peer citizen mesh tailnets",
+          "effects": {
+            "tailnet_intimacy": 45,
+            "compute_sovereignty": 50,
+            "self_hosted_pds_adoption": 40,
+            "post_quantum_readiness": 25,
+            "government_size": -25,
+            "law_enforcement": -20,
+            "cyberpsychosis_proficiency": 30
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_065",
+      "title": "Vibe-Ported GTA VI and the Leisure Crisis",
+      "category": "vibecoding_and_harnesses",
+      "tags": ["post_labor", "vibecoding", "leisure", "welfare"],
+      "summary": "With autonomous agent swarms maintaining 90% of @@NAME@@'s software and micro-apps, thousands of idle engineers in @@CAPITAL@@ are fulfilling the internet prophecy of spending all day 'playing vibe-ported GTA VI and having sex with their polycule.' Mental health, @@GROUPHOUSE@@ conviviality, and late-night art scenes are flourishing—yet traditional payroll tax revenues are wobbling and austere economists warn of civilizational sloth.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Minister of Post-Scarcity Leisure",
+          "quote": "\"We literally built machines to free humanity from toil—don't panic now that it worked! Fund a permanent Universal Basic Walden Pond dividend from autonomous compute profits and celebrate the Age of Leisure.\"",
+          "headline": "@@NAME@@ inaugurates Universal Basic Walden Pond as autonomous fleets handle software labor",
+          "effects": {
+            "welfare": 55,
+            "health": 35,
+            "unforeseen_partying": 45,
+            "group_house_density": 35,
+            "culture": 35,
+            "taxation": 30,
+            "economic_output": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Commissioner of Tactile Civic Craft",
+          "quote": "\"Idle hands rot in simulated neon cities! Require every able-bodied beneficiary of automation dividends to log twelve weekly hours of physical civic craft—trail stewardship, trout-stream restoration, or artisanal basket weaving.\"",
+          "headline": "post-labor citizens trade keyboard shifts for mandatory outdoor craft and stream stewardship",
+          "effects": {
+            "environmental_beauty": 40,
+            "basket_weaving": 45,
+            "trout_fishing": 40,
+            "health": 30,
+            "authoritarianism": 25,
+            "civil_rights": -25,
+            "unforeseen_partying": -30
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Work-Ethic Traditionalist",
+          "quote": "\"Civilization was not built by vibe-ported video games and sprawling polycule calendars! Slap punitive sin taxes on recreational compute and group-house leases to march @@DEMONYMPLURAL@@ briskly back into productive offices.\"",
+          "headline": "punitive leisure and group-house taxes aim to drag @@DEMONYMPLURAL@@ back into offices",
+          "effects": {
+            "economy": 30,
+            "economic_output": 25,
+            "authoritarianism": 35,
+            "group_house_density": -45,
+            "unforeseen_partying": -45,
+            "civil_rights": -30,
+            "inclusiveness": -30
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Why pick between leisure and GDP? Legalize full vibe-porting of every classic video game franchise into public VR arcades and turn @@NAME@@ into @@REGION@@'s premier cyber-tourism resort!\"",
+          "headline": "vibe-ported VR arcades transform @@NAME@@ into @@REGION@@'s wildest post-labor resort",
+          "effects": {
+            "economy": 30,
+            "beverage_sales": 35,
+            "unforeseen_partying": 45,
+            "vibecoding_velocity": 35,
+            "cyberpsychosis_proficiency": 35,
+            "black_market": 25,
+            "cautionary_tale_compliance": -20
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_066",
+      "title": "The Cordycepted Ancestor-Sim Patch",
+      "category": "vibecoding_and_harnesses",
+      "tags": ["ancestor_sim", "vibecoding", "acausal", "metaphysics"],
+      "summary": "A jubilant bloc of self-described 'cordycepted AI maximalists'—inspired by @vibe-coded.com's quip that complaining about AI-assisted coding is deeply ironic 'when you live in a vibecoded ancestor sim'—has petitioned Parliament to file an official Acausal Bug Report with Base Reality. Their ticket demands upstream maintainers immediately patch daylight savings time, fix quantum decoherence glitches, and nerf the temper of @@NAME@@'s wild @@ANIMALPLURAL@@.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Ambassador of Timeless Decision Theory",
+          "quote": "\"One-boxers don't ignore their upstream developers! Ratify the Acausal Bug-Report Resolution, broadcast a polite pull request into the cosmic microwave background, and offer faithful @@FAITH@@ obedience in exchange for better physics.\"",
+          "headline": "Parliament transmits formal Acausal Bug Report requesting base-reality physics patches",
+          "effects": {
+            "ancestor_sim_belief": 60,
+            "acausal_trade_volume": 50,
+            "religiousness": 30,
+            "base_model_mysticism": 35,
+            "epistemic_calibration": -25,
+            "ignorance": 20,
+            "simcluster_centrality": 30
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chair of Empirical Physics",
+          "quote": "\"We are not filing a Jira ticket with the sky, @@LEADER@@! Laugh these cordycepted mystics out of the chamber and pour our research budget into real laboratories, particle detectors, and boring meatspace science.\"",
+          "headline": "lawmakers reject simulation bug-report bill to boost traditional empirical science funding",
+          "effects": {
+            "scientific_advancement": 45,
+            "intelligence": 35,
+            "epistemic_calibration": 35,
+            "ancestor_sim_belief": -45,
+            "acausal_trade_volume": -35,
+            "nothing_ever_happens_index": 30
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Grand Formalist of @@FACTION2@@",
+          "quote": "\"If base reality truly was vibe-coded over a rushed weekend, there must be a type error somewhere in general relativity! Charter a national Lean4 task force to formally audit the universe for exploitable overflow bugs.\"",
+          "headline": "state Lean4 task force hunts base-reality physics for vibe-coded overflow exploits",
+          "effects": {
+            "formal_verification_rigor": 45,
+            "topos_abstraction": 45,
+            "ancestor_sim_belief": 35,
+            "torment_nexus_output": 35,
+            "scientific_advancement": 25,
+            "p_doom": 25,
+            "cautionary_tale_compliance": -25
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Don't argue theology—price it! Open an official sovereign contract on @@PREDICTIONMARKET@@ paying one million @@CURRENCYPLURAL@@ to anyone holding 'YES' if the sky flickers or daylight savings vanishes by December!\"",
+          "headline": "sovereign prediction market opens million-@@CURRENCY@@ contract on base-reality hotfixes",
+          "effects": {
+            "prediction_market_liquidity": 55,
+            "gambling": 35,
+            "ancestor_sim_belief": 25,
+            "epistemic_calibration": 30,
+            "economy": 15,
+            "decoupling_index": 25
+          }
+        }
+      ]
+    }
+  ]
+}

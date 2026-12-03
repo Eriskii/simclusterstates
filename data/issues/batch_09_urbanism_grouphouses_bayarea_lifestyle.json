@@ -1,0 +1,2089 @@
+{
+  "batch": "09_urbanism_grouphouses_bayarea_lifestyle",
+  "issues": [
+    {
+      "id": "sc_265",
+      "title": "The Character of the Neighborhood (Good)",
+      "category": "urbanism_and_lifestyle",
+      "tags": ["yimby", "nimby", "zoning", "group-houses"],
+      "summary": "A heated standoff has erupted in @@CAPITAL@@ after the Historic Aesthetics Board vetoed a 14-bedroom solar-powered group house and commuter tram stop to preserve a crumbling 1974 coin-operated laundromat deemed essential to 'the character of the neighborhood (good).' While @@FACTION1@@ are picketing outside City Hall with inflatable zoning maps, defenders of the laundromat warn that letting nerds stack bedrooms skyward will ruin the block's authentic patina of chipped stucco and double-parked sedans.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Minister of Urban Density",
+          "quote": "\"A defunct spin-cycle monument is not the Taj Mahal, @@LEADER@@! Abolish municipal discretionary review by decree and legalize by-right residential towers within walking distance of every rail line in @@NAME@@. If anyone misses the old laundromat, we can frame one of its quarters in the lobby.\"",
+          "headline": "municipal discretionary zoning vetoes were abolished to clear the way for dense urban housing",
+          "effects": {
+            "group_house_density": 55,
+            "public_transport": 35,
+            "economy": 30,
+            "economic_output": 25,
+            "environmental_beauty": -20,
+            "simcluster_centrality": 20,
+            "authoritarianism": 15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chair of the @@CAPITAL@@ Preservation League",
+          "quote": "\"Once you bulldoze a cherished historic laundromat for another soulless glass box of Bayesian roommates, the soul of @@NAME@@ dies forever! Empower neighborhood character boards with binding aesthetic veto power over every balcony, awning, and roof pitch.\"",
+          "headline": "neighborhood preservation boards gained absolute veto power over new urban construction",
+          "effects": {
+            "group_house_density": -45,
+            "environmental_beauty": 25,
+            "culture": 20,
+            "economy": -30,
+            "income_equality": -25,
+            "nothing_ever_happens_index": 40,
+            "copium_reserves": 25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Liquidity Architect at @@PREDICTIONMARKET@@",
+          "quote": "\"Why let three retired homeowners or a central planner decide what belongs on a city block? Auction every height variance and historic demolition permit on @@PREDICTIONMARKET@@, and let the highest-conviction coalition buy out the laundromat's nostalgia premium!\"",
+          "headline": "@@CAPITAL@@ began auctioning neighborhood zoning variances on public prediction markets",
+          "effects": {
+            "prediction_market_liquidity": 50,
+            "economy": 35,
+            "gambling": 25,
+            "group_house_density": 25,
+            "epistemic_calibration": 20,
+            "income_equality": -20,
+            "corruption": 15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@, testifying on behalf of @@GROUPHOUSE@@",
+          "quote": "\"Compromise like an engineer, @@LEADER@@: keep the laundromat operating on the ground floor as a subsidized civic amenity, and bolt twelve stories of prefabricated group-house co-living pods directly on top of the dryers. Free ambient heat all winter!\"",
+          "headline": "historic laundromats across @@NAME@@ were topped with prefabricated co-living towers",
+          "effects": {
+            "group_house_density": 40,
+            "eco_friendliness": 25,
+            "culture": 25,
+            "public_transport": 15,
+            "vibecoding_velocity": 15,
+            "government_size": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_266",
+      "title": "Bomb-Throwing Libertarians of Local Politics",
+      "category": "urbanism_and_lifestyle",
+      "tags": ["yimby", "permitting", "libertarianism", "local-politics"],
+      "summary": "A mild-mannered progressive engineer who tried to open a neighborhood espresso-and-bookshop in @@CAPITAL@@ was stunned to learn that rival cafe owners hold a legal 'discretionary competitor veto' over whether any new business may open nearby. After a viral thread by @@SIMHANDLE1@@ observed that exposing a normal left-leaning techie to local permitting politics instantly turns them into a bomb-throwing libertarian, radicalized software workers have begun surrounding the Permit Bureau waving dog-eared copies of Hayek.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Newly Radicalized Cafe Founder",
+          "quote": "\"My direct competitors literally got to vote on whether my espresso machine is allowed to exist! Torch the entire discretionary licensing code, abolish competitor vetoes nationwide, and let anyone sell coffee, bagels, or server racks out of a storefront without begging a guild!\"",
+          "headline": "@@NAME@@ abolished discretionary business vetoes in a sweeping deregulatory blitz",
+          "effects": {
+            "economy": 45,
+            "retail": 40,
+            "beverage_sales": 35,
+            "government_size": -40,
+            "corruption": -25,
+            "ideological_radicality": 30,
+            "decoupling_index": 20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, President of the Incumbent Merchants' Guild",
+          "quote": "\"Unbridled competition is just gentrification in a Patagonia vest! Strengthen community-impact boards so long-standing shopkeepers can block redundant espresso bars, protect artisanal margins, and keep hyper-caffeinated outsiders from disrupting @@CAPITAL@@'s fragile retail ecosystem.\"",
+          "headline": "incumbent shopkeepers secured expanded legal vetoes over rival storefronts",
+          "effects": {
+            "corruption": 35,
+            "economy": -35,
+            "retail": -25,
+            "government_size": 30,
+            "nothing_ever_happens_index": 35,
+            "copium_reserves": 25,
+            "black_market": 20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Civic Protocol Engineer on @@PDSHOST@@",
+          "quote": "\"Permitting only turns people into anarchists because it takes fourteen months and a notarized binder! Replace discretionary hearings with a transparent, automated ATProto permit check on @@PDSHOST@@—meet basic fire and health codes, and your business license mints in four seconds.\"",
+          "headline": "automated ATProto business permits replaced municipal licensing boards",
+          "effects": {
+            "atproto_lexicon_proliferation": 35,
+            "vibecoding_velocity": 30,
+            "economy": 30,
+            "corruption": -35,
+            "information_technology": 25,
+            "government_size": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@, writing in @@SUBSTACK@@",
+          "quote": "\"If private landlords and petty cafe barons are going to weaponize zoning against each other, cut out the middlemen! Municipalize commercial ground floors across @@CAPITAL@@ and lease them by lottery to worker-owned co-ops and neighborhood reading rooms.\"",
+          "headline": "@@CAPITAL@@ municipalized commercial storefronts into a lottery-allocated co-op network",
+          "effects": {
+            "income_equality": 35,
+            "government_size": 40,
+            "taxation": 25,
+            "economy": -20,
+            "culture": 25,
+            "inclusiveness": 20,
+            "group_house_density": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_267",
+      "title": "Forty Stories of Whiteboard and Matcha",
+      "category": "urbanism_and_lifestyle",
+      "tags": ["yimby", "group-houses", "skyscrapers", "housing"],
+      "summary": "Emboldened by soaring rents, a coalition led by @@FACTION1@@ has unveiled blueprints to replace a quiet suburban cul-de-sac outside @@CAPITAL@@ with a 40-story rationalist group-house tower boasting communal kitchenettes, soundproof jhana pods, rooftop @@ANIMAL@@ gardens, and an express elevator direct to the subway. Homeowners on Maple Lane have responded by chaining their lawnmowers across the street and circulating flyers warning that 'high-density polycules cause earthquakes.'",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chief Architect of the Sky-Manor Syndicate",
+          "quote": "\"Build the cube, @@LEADER@@! One 40-story group-house spire houses eight hundred researchers, cuts carbon emissions in half, and drops rent by forty percent. Upzone every suburban cul-de-sac within five kilometers of transit and watch @@NAME@@ soar!\"",
+          "headline": "forty-story rationalist group-house skyscrapers began rising across formerly suburban cul-de-sacs",
+          "effects": {
+            "group_house_density": 65,
+            "public_transport": 35,
+            "eco_friendliness": 30,
+            "economic_output": 30,
+            "environmental_beauty": -25,
+            "simcluster_centrality": 30,
+            "ideological_radicality": 20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Spokesperson for Maple Lane Homeowners",
+          "quote": "\"We bought these ranch houses for manicured turf and peaceful barbecues, not to live in the shadow of a vertical whiteboard monastery! Enforce a strict two-story height cap across all residential districts and preserve suburban serenity.\"",
+          "headline": "@@NAME@@ imposed a strict two-story suburban height cap to halt high-rise co-living",
+          "effects": {
+            "group_house_density": -55,
+            "environmental_beauty": 20,
+            "automobile_manufacturing": 25,
+            "eco_friendliness": -25,
+            "economy": -25,
+            "nothing_ever_happens_index": 35
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Housing Equity Advocate",
+          "quote": "\"Approve the 40-story tower, sure—but don't turn it into a gated citadel for venture-backed founders! Mandate that thirty percent of its bedrooms be reserved at cost for GPU-poor graduate students, nurses, and local artists.\"",
+          "headline": "high-rise co-living towers were approved with mandatory affordability quotas for GPU-poor residents",
+          "effects": {
+            "group_house_density": 45,
+            "income_equality": 35,
+            "inclusiveness": 30,
+            "welfare": 25,
+            "taxation": 15,
+            "compute_sovereignty": 15,
+            "economy": 15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SIMHANDLE2@@, Municipal Infrastructure Hacker",
+          "quote": "\"Greenlight the tower, on one hilarious condition: it must be built from carbon-negative mass timber and wired as a single building-wide WireGuard mesh so every floor shares printers, fiber, and a local @@MODELNAME@@ cluster.\"",
+          "headline": "mass-timber residential towers wired as shared municipal WireGuard meshes broke ground in @@CAPITAL@@",
+          "effects": {
+            "group_house_density": 45,
+            "tailnet_intimacy": 40,
+            "local_swarm_density": 30,
+            "eco_friendliness": 35,
+            "manufacturing": 20,
+            "information_technology": 25
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_268",
+      "title": "We Can Just Do Things",
+      "category": "urbanism_and_lifestyle",
+      "tags": ["agency", "permitting", "tactical-urbanism", "bureaucracy"],
+      "summary": "After waiting seven years for the Ministry of Works to approve three painted crosswalks and a bus-stop bench, high-agency citizens inspired by @@SIMHANDLE1@@'s viral motto 'We Can Just Do Things' have begun pouring concrete curb extensions, planting street trees, and hanging fiber-optic cables across @@CAPITAL@@ at 3 a.m. Commuters adore the gleaming new bike islands, while municipal liability lawyers are hyperventilating into paper bags.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Midnight Concrete Volunteer",
+          "quote": "\"Nobody needs a four-hundred-page environmental review to bolt down a wooden bench! Pass a 'We Can Just Do Things' Permitting Waiver granting automatic legal immunity to any citizen-built civic upgrade costing under 50,000 @@CURRENCYPLURAL@@.\"",
+          "headline": "@@NAME@@ enacted a sweeping 'We Can Just Do Things' waiver legalizing DIY civic infrastructure",
+          "effects": {
+            "political_freedom": 35,
+            "public_transport": 30,
+            "vibecoding_velocity": 35,
+            "government_size": -30,
+            "safety": -20,
+            "cautionary_tale_compliance": -30,
+            "culture": 25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Solicitor General for Municipal Liability",
+          "quote": "\"Today it's an unauthorized park bench; tomorrow some sleep-deprived hacker pours a DIY monorail into a gas main! Arrest the midnight pavers, jackhammer every unpermitted curb, and restore solemn bureaucratic order.\"",
+          "headline": "jackhammer crews demolished unpermitted volunteer benches and bike lanes across @@CAPITAL@@",
+          "effects": {
+            "law_enforcement": 35,
+            "authoritarianism": 30,
+            "safety": 20,
+            "public_transport": -30,
+            "cautionary_tale_compliance": 30,
+            "nothing_ever_happens_index": 40,
+            "government_size": 25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Structural Engineer & Formalist",
+          "quote": "\"Harness their energy without risking collapsed footbridges! Legalize tactical urbanism on the condition that volunteers publish machine-checked structural safety specs and signed maintenance pledges on @@PDSHOST@@.\"",
+          "headline": "guerrilla civic upgrades were legalized provided volunteers publish formally verified safety proofs",
+          "effects": {
+            "formal_verification_rigor": 40,
+            "atproto_lexicon_proliferation": 25,
+            "public_transport": 25,
+            "safety": 25,
+            "intelligence": 20,
+            "government_size": -10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@, Fiscal Reformer",
+          "quote": "\"Why are taxpayers funding a sluggish Public Works Ministry at all when volunteers do a better job for fun? Dissolve the road crews and post public bounties in @@CURRENCYPLURAL@@ for whichever neighborhood squad fixes potholes and transit signage fastest!\"",
+          "headline": "@@NAME@@ replaced municipal road crews with competitive citizen infrastructure bounties",
+          "effects": {
+            "economy": 30,
+            "taxation": -30,
+            "government_size": -45,
+            "vibecoding_velocity": 25,
+            "paperclip_optimization": 25,
+            "safety": -15,
+            "income_equality": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_269",
+      "title": "Simply Giving a Shit",
+      "category": "urbanism_and_lifestyle",
+      "tags": ["civil-service", "agency", "bureaucracy", "reform"],
+      "summary": "A minor scandal has rocked @@CAPITAL@@ after a junior municipal clerk cleared a three-year housing permit backlog, fixed 412 broken streetlights, and repaired the broken bus-tracker API in eleven days—explaining in a leaked email that 'simply giving a shit is an unfair superpower.' Outraged department heads accuse the clerk of destabilizing established committee norms, while taxpayers are begging @@LEADER@@ to clone them.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Commissioner of State Capacity",
+          "quote": "\"Give that clerk a medal and a blowtorch for the red tape! Overhaul the civil service with ruthless outcomes-based accountability, reward officials who actually ship working trains and potholes, and show professional meeting-schedulers the door.\"",
+          "headline": "civil-service reform replaced procedural committees with outcomes-based state capacity",
+          "effects": {
+            "economic_output": 35,
+            "public_transport": 30,
+            "corruption": -35,
+            "epistemic_calibration": 30,
+            "government_size": -20,
+            "nothing_ever_happens_index": -35,
+            "intelligence": 20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chair of the Senior Bureaucrat Union",
+          "quote": "\"One reckless cowboy bypassing six stakeholder sign-offs is how bridges collapse and pension contracts unravel! Reprimand the overeager clerk, mandate twelve-step consensus reviews for every bulb replacement, and protect dignified institutional pacing.\"",
+          "headline": "an unusually productive civil servant was suspended for bypassing six committee sign-offs",
+          "effects": {
+            "government_size": 35,
+            "nothing_ever_happens_index": 45,
+            "copium_reserves": 30,
+            "economic_output": -25,
+            "corruption": 20,
+            "taxation": 20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Agentic Operations Director at @@AILAB@@",
+          "quote": "\"Why force exhausted human bureaucrats to simulate enthusiasm when we can distill the clerk's email triage into a local swarm of @@MODELNAME@@ instances? Let software fix the streetlights while the legacy ministry pivots to ceremonial ribbon-cutting!\"",
+          "headline": "local AI swarms took over municipal maintenance while legacy bureaucrats pivoted to ceremonies",
+          "effects": {
+            "local_swarm_density": 40,
+            "information_technology": 35,
+            "tokens_per_second": 25,
+            "government_size": 15,
+            "welfare": 15,
+            "machine_mind_welfare": -15,
+            "public_transport": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_270",
+      "title": "Parking Minimums vs. The Steel Horse",
+      "category": "urbanism_and_lifestyle",
+      "tags": ["yimby", "transit", "parking", "urbanism"],
+      "summary": "Gridlock in @@CAPITAL@@ has reached biblical proportions, prompting transit planners to propose abolishing mandatory off-street parking minimums and converting downtown asphalt lots into electrified tramways and sidewalk bakeries. Suburban commuters—backed by @@MAJORINDUSTRY@@ lobbyists—counter that stripping away free parking is a tyrannical assault on motorists who just want to haul groceries in peace.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Electrified Rail Evangelist",
+          "quote": "\"Cities are for people, cafes, and sleek trams—not free hotels for two-ton steel boxes! Abolish parking minimums nationwide, tax downtown surface lots into oblivion, and pour every @@CURRENCY@@ into three-minute-headway commuter rail.\"",
+          "headline": "@@NAME@@ abolished mandatory parking minimums to fund high-frequency electrified rail",
+          "effects": {
+            "public_transport": 60,
+            "eco_friendliness": 35,
+            "group_house_density": 30,
+            "automobile_manufacturing": -40,
+            "environmental_beauty": 20,
+            "simcluster_centrality": 15,
+            "taxation": 15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Executive of the Motorists' Liberty Front",
+          "quote": "\"Try hauling three bags of potting soil and a crying toddler on a packed streetcar in the rain! Enshrine two free parking stalls per residential unit in national law and widen the downtown ring road to eight glorious lanes.\"",
+          "headline": "@@CAPITAL@@ mandated two free parking spaces per resident and widened urban highways",
+          "effects": {
+            "automobile_manufacturing": 45,
+            "public_transport": -50,
+            "eco_friendliness": -40,
+            "environmental_beauty": -25,
+            "group_house_density": -30,
+            "nothing_ever_happens_index": 20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Market Urbanist at @@SUBSTACK@@",
+          "quote": "\"Don't ban cars and don't subsidize asphalt—just price the curb accurately! Eliminate mandatory minimums and let neighborhoods run dynamic surge-priced parking auctions settled transparently through @@PREDICTIONMARKET@@.\"",
+          "headline": "dynamic surge-priced curb auctions replaced fixed parking mandates across @@NAME@@",
+          "effects": {
+            "economy": 35,
+            "prediction_market_liquidity": 35,
+            "epistemic_calibration": 25,
+            "public_transport": 20,
+            "income_equality": -20,
+            "automobile_manufacturing": -10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@, Compact Mobility Theorist",
+          "quote": "\"Keep downtown drivable strictly for civilized, tiny machines! Ban oversized trucks from the urban core while reserving narrow painted slots exclusively for cargo e-bikes, kei vans, and subcompact hatchbacks.\"",
+          "headline": "@@CAPITAL@@ restricted downtown streets to cargo e-bikes and subcompact hatchbacks",
+          "effects": {
+            "public_transport": 25,
+            "eco_friendliness": 30,
+            "safety": 30,
+            "automobile_manufacturing": -15,
+            "group_house_density": 20,
+            "slop_resistance": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_271",
+      "title": "The Shadow Study Racket",
+      "category": "urbanism_and_lifestyle",
+      "tags": ["nimby", "yimby", "ceqa", "housing"],
+      "summary": "A booming cottage industry of 'heliometric consultants' in @@REGION@@ is billing developers millions of @@CURRENCYPLURAL@@ to produce 900-page shadow diagrams proving that a proposed six-story apartment building will deprive a single backyard zucchini patch of fourteen minutes of sunlight every November. Housing advocates call the practice legalized extortion disguised as ecology, while garden-club presidents insist every heirloom squash deserves constitutional photosynthesis.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Director of @@FACTION1@@",
+          "quote": "\"Fourteen minutes of November shade on a suburban squash is not an ecological catastrophe—it's a cartel! Outlaw solar-shadow vetoes against urban infill housing and mail aggrieved gardeners a 15-@@CURRENCY@@ LED grow-lamp.\"",
+          "headline": "@@NAME@@ outlawed shadow-study lawsuits against urban apartment construction",
+          "effects": {
+            "group_house_density": 45,
+            "economy": 35,
+            "corruption": -25,
+            "decoupling_index": 25,
+            "agriculture": -15,
+            "environmental_beauty": -15,
+            "epistemic_calibration": 20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Grand Botanist of the Backyard Harvest Guild",
+          "quote": "\"Sunlight is a commons stolen by greedy concrete monoliths! Codify an inviolable Right to Uninterrupted Solar Incidence for every residential vegetable plot, enforced by mandatory five-year heliometric reviews.\"",
+          "headline": "backyard vegetable plots received constitutional immunity from apartment building shadows",
+          "effects": {
+            "agriculture": 30,
+            "environmental_beauty": 25,
+            "group_house_density": -45,
+            "economy": -35,
+            "nothing_ever_happens_index": 40,
+            "copium_reserves": 30
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Optical Engineer & Tax Strategist",
+          "quote": "\"Tax shadow-study consultancies at ninety percent, approve the apartments immediately, and use the proceeds to mount steerable rooftop heliostat mirrors beaming concentrated noon sunlight straight onto every shadowed zucchini in @@CAPITAL@@!\"",
+          "headline": "rooftop heliostat mirrors were installed to beam sunlight onto gardens shaded by new apartments",
+          "effects": {
+            "scientific_advancement": 30,
+            "group_house_density": 35,
+            "agriculture": 20,
+            "taxation": 20,
+            "torment_nexus_output": 25,
+            "manufacturing": 20,
+            "safety": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_272",
+      "title": "Jurisdiction of the Chore Wheel",
+      "category": "urbanism_and_lifestyle",
+      "tags": ["group-houses", "chore-wheel", "co-living", "courts"],
+      "summary": "A diplomatic meltdown inside @@GROUPHOUSE@@ over a crusty Instant Pot and three weeks of neglected compost bins has spilled onto @@SUBSTACK@@ and completely jammed @@CAPITAL@@'s small-claims courts. Exhausted house managers from forty-two communal Victorians are now petitioning @@LEADER@@ to charter specialized Municipal Chore-Wheel Tribunals before another brilliant alignment researcher moves out over passive-aggressive sticky notes.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chief Steward of @@GROUPHOUSE@@",
+          "quote": "\"Civilization collapses not from rogue AGI, @@LEADER@@, but from soaked cast-iron skillets left in the sink for nine days! Establish binding Municipal Chore-Wheel Courts empowered to garnish paychecks for unemptied dishwashers.\"",
+          "headline": "municipal chore-wheel tribunals began garnishing wages for unwashed group-house dishes",
+          "effects": {
+            "group_house_density": 35,
+            "law_enforcement": 25,
+            "government_size": 30,
+            "civil_rights": -20,
+            "simcluster_centrality": 25,
+            "cautionary_tale_compliance": 20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Robotics Entrepreneur at @@AILAB@@",
+          "quote": "\"Why are our nation's sharpest minds arguing over sponges in the first place? Subsidize domestic dishwashing robots and municipal house-cleaning co-ops for every registered group house of six or more adults!\"",
+          "headline": "taxpayers funded robotic dishwashers and subsidized cleaners for crowded group houses",
+          "effects": {
+            "group_house_density": 45,
+            "manufacturing": 30,
+            "taxation": 25,
+            "welfare": 20,
+            "vibecoding_velocity": 20,
+            "local_swarm_density": 20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Mechanism-Design Trader on @@PREDICTIONMARKET@@",
+          "quote": "\"Sticky notes have terrible incentive alignment! Let communal houses resolve chore defaults via tradable Dishwashing Futures on @@PREDICTIONMARKET@@—whoever hates scrubbing least gets paid automatically in @@CURRENCYPLURAL@@ from the slacker's deposit.\"",
+          "headline": "group houses settled kitchen disputes through tradable dishwashing futures markets",
+          "effects": {
+            "prediction_market_liquidity": 45,
+            "epistemic_calibration": 25,
+            "economy": 20,
+            "gambling": 20,
+            "group_house_density": 25,
+            "compassion": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@, Grizzled Suburbanite",
+          "quote": "\"Tell these twenty-eight-year-old geniuses to grow up, buy a sponge, and keep their dirty bowls out of the national judiciary! Throw every chore-wheel lawsuit out of court with a fine for wasting judicial ink.\"",
+          "headline": "courts dismissed all group-house chore disputes and advised roommates to wash their own pans",
+          "effects": {
+            "government_size": -25,
+            "decoupling_index": 25,
+            "group_house_density": -20,
+            "safety": 15,
+            "nothing_ever_happens_index": 25,
+            "simcluster_centrality": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_273",
+      "title": "The Lighthaven Zoning Exemption",
+      "category": "urbanism_and_lifestyle",
+      "tags": ["campuses", "rationalist", "lighthaven", "group-houses"],
+      "summary": "The sprawling rationalist conference campus, writers' residency, and alignment coworking sanctuary centered around @@GROUPHOUSE@@ has petitioned Parliament for Special Municipal Autonomy. Campus organizers want legal exemptions from residential noise rules for 2 a.m. courtyard debates on decision theory, permission to ring silent-breakfast gongs, and dedicated shuttle lanes—while neighboring families complain that stray guests keep asking their toddlers to calibrate credences.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Dean of the Rationalist Campus",
+          "quote": "\"Great ideas happen at 2 a.m. over jasmine tea and whiteboard markers, @@LEADER@@! Charter the campus as a Special Epistemic Enterprise Zone with full self-governance, custom curfew rules, and tax-exempt seminar croissants.\"",
+          "headline": "rationalist conference campuses won Special Epistemic Enterprise Zone autonomy",
+          "effects": {
+            "simcluster_centrality": 55,
+            "intelligence": 30,
+            "scientific_advancement": 25,
+            "group_house_density": 35,
+            "taxation": -15,
+            "inclusiveness": -20,
+            "acausal_trade_volume": 25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Neighborhood Association President",
+          "quote": "\"A conference center is not a sovereign Vatican just because everyone wears barefoot shoes! Enforce strict 10 p.m. quiet hours, levy a luxury hospitality tax on unconference badges, and inspect their artisanal kombucha vats.\"",
+          "headline": "strict municipal quiet hours and hospitality taxes were imposed on rationalist retreat campuses",
+          "effects": {
+            "taxation": 25,
+            "law_enforcement": 25,
+            "simcluster_centrality": -35,
+            "unforeseen_partying": -30,
+            "safety": 15,
+            "nothing_ever_happens_index": 20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Civic Bridges Advocate",
+          "quote": "\"Don't wall them off and don't crush them—integrate them! Grant the zoning exemptions only if the campus opens its lecture halls, espresso machines, and book-lined gardens to every resident of @@CAPITAL@@ as a free public commons.\"",
+          "headline": "rationalist campuses opened their lecture halls and espresso bars as public civic libraries",
+          "effects": {
+            "public_education": 35,
+            "inclusiveness": 40,
+            "culture": 30,
+            "simcluster_centrality": 30,
+            "e_tsundoku_backlog": 25,
+            "beverage_sales": 20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@, Maritime Seasteading Enthusiast",
+          "quote": "\"Solve the neighbor problem permanently: buy them a decommissioned offshore oil platform twelve miles off the coast of @@REGION@@. They can debate timeless decision theory through megaphones at 4 a.m. and only the seagulls will care!\"",
+          "headline": "rationalist writers' residencies were relocated to a sovereign offshore platform",
+          "effects": {
+            "ideological_radicality": 35,
+            "acausal_trade_volume": 35,
+            "group_house_density": -20,
+            "trout_fishing": 15,
+            "political_freedom": 20,
+            "decoupling_index": 30
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_274",
+      "title": "Preserving the Endangered Bay-Voice",
+      "category": "urbanism_and_lifestyle",
+      "tags": ["bay-voice", "culture", "linguistics", "rationalist"],
+      "summary": "Linguists at @@CAPITAL@@ University have ignited a fierce culture war over 'Bay-Voice'—the soft, hyper-hedged sociolect spreading from @@GROUPHOUSE@@ into Parliament, where ministers now preface budget cuts with 'I'm noticing some hesitation in my model of fiscal reality, and I'm curious to hold space for your cruelty-adjacent priors.' Working-class voters say they can no longer tell whether officials are passing a tax hike or inviting them to a cuddle puddle.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Facilitator of @@FACTION1@@",
+          "quote": "\"I hear that bluntness feels legible to some stakeholders, and I'd love to double-click on preserving our nuanced epistemic dialect! Designate Bay-Voice an Intangible Cultural Heritage treasure and fund public workshops in non-violent prior-updating.\"",
+          "headline": "@@NAME@@ designated soft-spoken Bay-Voice a protected Intangible Cultural Heritage dialect",
+          "effects": {
+            "simcluster_centrality": 40,
+            "culture": 25,
+            "compassion": 25,
+            "epistemic_calibration": 20,
+            "vagueposting_frontier": 30,
+            "ignorance": -10,
+            "taxation": 15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Opposition Whip for Plain Speech",
+          "quote": "\"Say 'yes,' say 'no,' or get off the podium! Pass a Plain-Diction Statute requiring crisp, direct verbs in all government documents and fining any legislator 100 @@CURRENCYPLURAL@@ each time they say 'unpack,' 'legible,' or 'I notice I am confused.'\"",
+          "headline": "parliament outlawed hedged Bay-Voice jargon in favor of blunt statutory diction",
+          "effects": {
+            "vagueposting_frontier": -40,
+            "slop_resistance": 35,
+            "authoritarianism": 20,
+            "civil_rights": -20,
+            "intelligence": 15,
+            "simcluster_centrality": -25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Computational Linguist at @@AILAB@@",
+          "quote": "\"Why pick sides in a dialect war when inference is cheap? Outfit every city council chamber and town hall with real-time @@MODELNAME@@ earpiece translators converting Bay-Voice straight into blunt dockworker slang and back again.\"",
+          "headline": "real-time AI earpiece translators bridged Bay-Voice technocrats and blunt local voters at town halls",
+          "effects": {
+            "information_technology": 30,
+            "tokens_per_second": 25,
+            "inclusiveness": 30,
+            "decoupling_index": 25,
+            "government_size": 15,
+            "slop_resistance": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SIMHANDLE1@@, Sociolinguistics Shitposter",
+          "quote": "\"Let people speak however weirdly they want, and let everyone else roast them mercilessly on @@PDSHOST@@! Linguistic policing is always cringe, whether it wears a monocle or a lanyard.\"",
+          "headline": "@@NAME@@ declined to regulate Bay-Voice, leaving dialect disputes to relentless public roasting",
+          "effects": {
+            "civil_rights": 30,
+            "political_freedom": 25,
+            "culture": 20,
+            "decoupling_index": 20,
+            "microblog_graph_curation": 20,
+            "government_size": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_275",
+      "title": "Vibeported GTA VI and the Polycule",
+      "category": "urbanism_and_lifestyle",
+      "tags": ["post-labor", "polycules", "ubi", "vibecoding"],
+      "summary": "With local agentic swarms quietly handling seventy percent of @@NAME@@'s spreadsheets, legal filings, and software tickets, labor statisticians report a surging post-work lifestyle in which citizens spend their weekdays 'playing vibeported GTA VI and hanging out with their polycule.' Treasury hawks panic that shrinking payroll taxes will bankrupt the state, while philosophers hail the dawn of Universal Basic Walden Pond.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Minister of Post-Labor Leisure",
+          "quote": "\"We literally automated drudgery so humans could love each other and play absurdly modded open-world crime simulators! Tax datacenter compute profits heavily, institute Universal Basic Walden Pond, and declare the forty-hour workweek a barbaric relic.\"",
+          "headline": "compute-funded Universal Basic Walden Pond ushered in an era of vibeported leisure",
+          "effects": {
+            "welfare": 60,
+            "income_equality": 40,
+            "taxation": 35,
+            "unforeseen_partying": 35,
+            "vibecoding_velocity": 30,
+            "economic_output": -25,
+            "inclusiveness": 30
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Minister of Civic Toil & Craft",
+          "quote": "\"Idle hands and sprawling polycules breed soft minds! Throttle recreational gaming servers on weekdays and fund a mandatory thirty-hour National Craft Corps teaching every citizen timber framing, basket weaving, and organic turnip farming.\"",
+          "headline": "citizens were drafted into weekday basket-weaving guilds to curb post-labor gaming",
+          "effects": {
+            "basket_weaving": 55,
+            "agriculture": 30,
+            "authoritarianism": 35,
+            "civil_rights": -30,
+            "vibecoding_velocity": -30,
+            "health": 25,
+            "unforeseen_partying": -30
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Family Tax Economist",
+          "quote": "\"If people are pooling rent, childcare, and grocery budgets across four-to-seven-person polycules, that's fiscal efficiency! Reform the tax code to grant full multi-partner marriage deductions and subsidized five-bedroom co-op mortgages.\"",
+          "headline": "@@NAME@@ modernized family tax law to reward rent-sharing polycules with multi-partner deductions",
+          "effects": {
+            "inclusiveness": 50,
+            "group_house_density": 40,
+            "tailnet_intimacy": 35,
+            "civil_rights": 30,
+            "average_income": 20,
+            "religiousness": -25,
+            "taxation": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@, Supply-Side Hardliner",
+          "quote": "\"Cut off the stipends and force displaced office workers to out-hustle the local swarms! True human dignity comes from grinding through market competition, not lounging in a hammock with six partners and a GPU heater.\"",
+          "headline": "welfare cuts forced displaced knowledge workers back into fierce competition with local swarms",
+          "effects": {
+            "economy": 35,
+            "welfare": -50,
+            "income_equality": -40,
+            "compassion": -35,
+            "local_swarm_density": 25,
+            "crime": 25,
+            "average_income": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_276",
+      "title": "The Friendsgiving Singularity Ban",
+      "category": "urbanism_and_lifestyle",
+      "tags": ["friendsgiving", "culture", "holidays", "bay-area"],
+      "summary": "Autumn holiday dinners across @@NAME@@ have degenerated into gravy-flinging brawls as visiting tech workers violate family peace treaties by uttering phrases like 'singularity takeoff phase,' 'compute overhang,' and 'utility monster' before the stuffing is even carved. Thousands of traumatized relatives are demanding emergency holiday legislation after @@SIMHANDLE1@@ went viral celebrating being 'marked safe from mentioning recursive self-improvement at Friendsgiving.'",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Minister of Domestic Harmony",
+          "quote": "\"Grandma just wants to pass the cranberry sauce without hearing your P(doom) intervals! Enact a statutory Holiday Decorum Ceasefire fining anyone 250 @@CURRENCYPLURAL@@ who utters AI-safety jargon within five meters of a roast turkey.\"",
+          "headline": "holiday decorum laws outlawed mentioning 'singularity takeoff phase' at family dinners",
+          "effects": {
+            "compassion": 25,
+            "safety": 15,
+            "civil_rights": -25,
+            "p_doom": -25,
+            "decoupling_index": -20,
+            "copium_reserves": 30,
+            "nothing_ever_happens_index": 25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Outreach Director for @@FACTION1@@",
+          "quote": "\"Don't gag our smartest cousins—educate the uncles! Print a glossy, plain-English 'Explain the Singularity Over Pie' booklet for every household in @@NAME@@ so dinner-table debates stay lively, calibrated, and statistically literate.\"",
+          "headline": "state-printed singularity primers turned family holidays into calibrated epistemic seminars",
+          "effects": {
+            "public_education": 30,
+            "book_publishing": 25,
+            "epistemic_calibration": 30,
+            "p_doom": 20,
+            "intelligence": 20,
+            "taxation": 15,
+            "copium_reserves": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Event Coordinator at @@GROUPHOUSE@@",
+          "quote": "\"Why force incompatible subcultures to share dry turkey at all? Declare November's third Thursday an official Chosen-Family Friendsgiving holiday with tax-deductible catering grants for group houses and weird friend circles.\"",
+          "headline": "tax-deductible chosen-family Friendsgivings at group houses eclipsed traditional holiday dinners",
+          "effects": {
+            "group_house_density": 30,
+            "inclusiveness": 35,
+            "unforeseen_partying": 30,
+            "beverage_sales": 25,
+            "simcluster_centrality": 30,
+            "religiousness": -15,
+            "taxation": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_277",
+      "title": "Escape to the Mossy Woods",
+      "category": "urbanism_and_lifestyle",
+      "tags": ["burnout", "woods", "homesteading", "lifestyle"],
+      "summary": "Suffering acute burnout from Slack notification fatigue, seven-hour municipal zoning hearings, and relentless group-house sublet drama, thousands of @@NAME@@'s premier systems engineers are liquidating their stock options, buying mossy timber cabins deep in @@REGION@@'s forests, and vowing never to touch a compiler again. Local fly-fishing outfitters are booming, while tech ministers warn of an imminent brain drain to the pinecones.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Former Principal Engineer Turned Fly-Fisher",
+          "quote": "\"Let us go touch moss in peace, @@LEADER@@! Subsidize off-grid woodland homesteads, protect wild trout rivers, and recognize sabbatical cabin-dwelling as preventive mental healthcare before the entire tech sector snaps.\"",
+          "headline": "burnt-out engineers received homestead grants to flee to mossy cabins and fish for trout",
+          "effects": {
+            "trout_fishing": 50,
+            "environmental_beauty": 40,
+            "health": 35,
+            "lifespan": 20,
+            "information_technology": -30,
+            "vibecoding_velocity": -30,
+            "group_house_density": -25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Rural Broadband Commissioner",
+          "quote": "\"If the wizards want pine needles, bring the cloud to the pines! String solar-powered fiber trunks and satellite meshes into every forest clearing so burnt-out geniuses can fish at noon and push Rust commits from their porch at dusk.\"",
+          "headline": "solar fiber trunks turned remote forest cabins into serene open-source coding retreats",
+          "effects": {
+            "compute_sovereignty": 35,
+            "self_hosted_pds_adoption": 30,
+            "information_technology": 25,
+            "health": 20,
+            "taxation": 20,
+            "environmental_beauty": -15,
+            "tailnet_intimacy": 20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Urban Productivity Economist",
+          "quote": "\"Sprawl in flannel is still sprawl! Slap a steep Conservation Dislocation Tax on urban professionals converting wilderness lots into luxury cabins, and use the revenue to plant shady forest parks inside @@CAPITAL@@ instead.\"",
+          "headline": "steep rural cabin taxes kept burnt-out engineers inside newly forested urban parks",
+          "effects": {
+            "group_house_density": 30,
+            "environmental_beauty": 30,
+            "eco_friendliness": 25,
+            "economic_output": 25,
+            "taxation": 25,
+            "civil_rights": -20,
+            "unforeseen_partying": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@, Talent Continuity Executive at @@AILAB@@",
+          "quote": "\"Go chop firewood whenever you like—just leave your brain behind first! Require any senior engineer emigrating to the woods to donate a fine-tuned @@MODELNAME@@ emulation trained on their commit history so national output never dips.\"",
+          "headline": "engineers fleeing to the woods had to leave behind fine-tuned AI clones to cover their shifts",
+          "effects": {
+            "information_technology": 35,
+            "economic_output": 30,
+            "machine_mind_welfare": -30,
+            "torment_nexus_output": 30,
+            "civil_rights": -20,
+            "trout_fishing": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_278",
+      "title": "The Shared Pantry Tragedy",
+      "category": "urbanism_and_lifestyle",
+      "tags": ["group-houses", "economics", "food", "mechanism-design"],
+      "summary": "Communal co-living houses across @@CAPITAL@@ are buckling under the 'White-Elephant Pantry Crisis': shared oat milk and berries vanish within forty-five minutes of delivery, while twenty-seven calcified jars of artisanal black-sesame tahini and expired turmeric pastes colonize every shelf as nobody admits ownership. Economists at @@SUBSTACK@@ say the crisis is an urgent microcosm of public-goods governance.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Mechanism-Design Evangelist",
+          "quote": "\"Solve the refrigerator tragedy with elegant economics! Introduce Harberger-taxed shelf leases in all registered co-ops: every housemate posts a public buyout price on their tahini jar and pays a tiny daily shelf rent into the communal oat-milk fund.\"",
+          "headline": "co-living kitchens adopted Harberger taxes on refrigerator shelves and artisanal tahini",
+          "effects": {
+            "epistemic_calibration": 35,
+            "prediction_market_liquidity": 25,
+            "economy": 20,
+            "group_house_density": 25,
+            "paperclip_optimization": 25,
+            "compassion": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Commissar of Household Provisioning",
+          "quote": "\"Private condiment hoarding is petty-bourgeois decay! Mandate uniform communal pantry audits every Sunday evening, compost anything older than ten days, and standardize household fridges on bulk lentils, eggs, and tap water.\"",
+          "headline": "sunday pantry audits purged calcified condiments from communal refrigerators nationwide",
+          "effects": {
+            "health": 25,
+            "income_equality": 25,
+            "eco_friendliness": 25,
+            "authoritarianism": 25,
+            "retail": -20,
+            "slop_resistance": 15,
+            "civil_rights": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Nutrition Hacker at @@AILAB@@",
+          "quote": "\"Why waste precious cognitive bandwidth on perishable groceries at all? Subsidize cryptographically signed CLAUDEMEAL nutrient sachets—flavor 'Chicken & Rationality'—delivered in flat-pack cartons straight to every group-house foyer!\"",
+          "headline": "signed CLAUDEMEAL nutrient packs replaced messy shared groceries in @@NAME@@'s group houses",
+          "effects": {
+            "atproto_lexicon_proliferation": 30,
+            "vibecoding_velocity": 25,
+            "economic_output": 20,
+            "agriculture": -25,
+            "culture": -20,
+            "cheese_exports": -15,
+            "paperclip_optimization": 30
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_279",
+      "title": "Yelling Loudly About Decarbonization",
+      "category": "urbanism_and_lifestyle",
+      "tags": ["decarbonization", "energy", "permitting", "abundance"],
+      "summary": "A blistering investigative report on @@SUBSTACK@@ has humiliated @@NAME@@'s green-advocacy establishment by tabulating twenty years of court dockets: the very organizations yelling loudest about climate doom have successfully litigated to block ninety-four percent of the nation's new high-voltage solar transmission lines, geothermal wells, and nuclear plants. As @@SIMHANDLE1@@ put it in a viral summary, 'the people screaming loudest about decarbonizing manifestly do not care in the slightest about actually doing it.'",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Minister of Abundance Engineering",
+          "quote": "\"Judge environmentalists by gigawatts of clean steel in the ground, not decibels at protests! Strip litigation vetoes from groups blocking zero-carbon energy and pass wartime fast-track permitting for transmission lines, batteries, and reactors.\"",
+          "headline": "@@NAME@@ stripped court vetoes from green groups blocking clean-energy transmission lines",
+          "effects": {
+            "eco_friendliness": 60,
+            "economic_output": 35,
+            "manufacturing": 30,
+            "epistemic_calibration": 30,
+            "copium_reserves": -35,
+            "political_freedom": -15,
+            "environmental_beauty": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Executive Director of the Precautionary Wetlands Coalition",
+          "quote": "\"Building industrial power lines to save the climate is like paving a meadow to sell bicycles! Preserve full citizen-suit standing so every solar farm and substation must earn unanimous local consent through decade-long ecological hearings.\"",
+          "headline": "clean-energy projects remained frozen under expanded local ecological veto hearings",
+          "effects": {
+            "environmental_beauty": 25,
+            "eco_friendliness": -40,
+            "economy": -30,
+            "nothing_ever_happens_index": 45,
+            "copium_reserves": 45,
+            "epistemic_calibration": -30
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Carbon-Pricing Technocrat",
+          "quote": "\"Stop picking winners by decree or lawsuit! Enact a steep, border-adjusted carbon tax paired with automatic by-right permitting for any verified zero-emission power plant—let physics and price signals decarbonize @@NAME@@ overnight.\"",
+          "headline": "a steep carbon tax paired with by-right green permitting sparked an energy buildout",
+          "effects": {
+            "eco_friendliness": 50,
+            "taxation": 25,
+            "economy": 25,
+            "epistemic_calibration": 35,
+            "scientific_advancement": 25,
+            "mining": -20,
+            "prediction_market_liquidity": 15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@, Compute-First Industrialist",
+          "quote": "\"If the self-styled climate saviors won't even let us build solar or nuclear, call their bluff and drop all emissions targets! Burn whatever domestic hydrocarbons keep @@MAJORINDUSTRY@@ humming and inference dirt cheap.\"",
+          "headline": "@@NAME@@ abandoned decarbonization targets to power cheap industrial compute",
+          "effects": {
+            "economy": 35,
+            "mining": 40,
+            "tokens_per_second": 30,
+            "eco_friendliness": -60,
+            "environmental_beauty": -45,
+            "health": -25,
+            "cautionary_tale_compliance": -35
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_280",
+      "title": "Lakes... Because of Data Centers",
+      "category": "urbanism_and_lifestyle",
+      "tags": ["datacenters", "ecology", "water", "arithmetic"],
+      "summary": "Panic has swept @@REGION@@ after viral posts mourned that @@NAME@@'s scenic mountain lakes are vanishing 'because of data centers' operated by @@AILAB@@. Infuriated thermal engineers immediately flooded @@PDSHOST@@ with two-minute back-of-the-envelope calculations showing the new GPU campus uses a sealed closed-loop cooling tower and draws less water per year than half a municipal golf course—prompting a bitter clash between anxious nature lovers and militant arithmetic enthusiasts.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Hydrological Systems Engineer",
+          "quote": "\"Do two minutes of division before panicking! Mandate sealed dry-loop cooling for all new datacenters, then convert @@REGION@@'s water-guzzling luxury golf courses into lush public wetlands and sparkling @@ANIMAL@@ preserves.\"",
+          "headline": "water-guzzling golf courses were converted into wetlands while datacenters adopted closed-loop cooling",
+          "effects": {
+            "eco_friendliness": 40,
+            "environmental_beauty": 35,
+            "information_technology": 30,
+            "epistemic_calibration": 35,
+            "intelligence": 25,
+            "copium_reserves": -25,
+            "retail": -10
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chair of the Save Every Puddle Front",
+          "quote": "\"Spreadsheets don't swim in shimmering lakes, @@LEADER@@! Slap an immediate national moratorium on new datacenter construction until every drop of water in @@NAME@@ is safely out of reach of humming silicon monsters.\"",
+          "headline": "@@NAME@@ froze all new datacenter construction to protect regional lakes from GPU cooling",
+          "effects": {
+            "environmental_beauty": 30,
+            "information_technology": -50,
+            "tokens_per_second": -40,
+            "compute_sovereignty": -35,
+            "ignorance": 30,
+            "copium_reserves": 35,
+            "economy": -30
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, High-Decoupling Water Commissioner",
+          "quote": "\"The real ecological crisis is citizens testifying at public hearings without knowing how many liters are in an acre-foot! Require every witness before the Water Board to pass a two-minute Fermi-estimation quiz before grabbing the microphone.\"",
+          "headline": "water-board hearings instituted mandatory two-minute Fermi-estimation quizzes for speakers",
+          "effects": {
+            "epistemic_calibration": 45,
+            "intelligence": 35,
+            "decoupling_index": 35,
+            "political_freedom": -25,
+            "inclusiveness": -25,
+            "ignorance": -30
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SIMHANDLE2@@, Thermal Reuse Evangelist",
+          "quote": "\"Stop treating waste heat like a villain—pipe the warm coolant straight from @@AILAB@@'s racks into year-round public bathhouses, neighborhood greenhouse tomato farms, and tropical warm-water trout hatcheries!\"",
+          "headline": "datacenter waste heat powered year-round public bathhouses and warm-water trout hatcheries",
+          "effects": {
+            "information_technology": 30,
+            "trout_fishing": 35,
+            "agriculture": 25,
+            "eco_friendliness": 35,
+            "culture": 20,
+            "compute_sovereignty": 20,
+            "health": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_281",
+      "title": "Pocket Reactors for Every Neighborhood",
+      "category": "urbanism_and_lifestyle",
+      "tags": ["nuclear", "smr", "decarbonization", "energy"],
+      "summary": "Atomic-abundance startups backed by @@FACTION1@@ are seeking approval to tuck factory-built Small Modular Reactors (SMRs) directly beneath dense residential towers and municipal compute hubs across @@CAPITAL@@, promising limitless emissions-free power and zero winter blackouts. Veteran anti-nuclear activists have chained themselves to the demonstration blueprints, warning that placing fission cores next to espresso bars tempts fate.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chief Nuclear Abundance Officer",
+          "quote": "\"Fission is the cleanest, densest gift physics ever handed us! Approve standardized factory SMRs on a ninety-day licensing clock, plug them straight into city grids, and watch electricity prices plummet toward zero.\"",
+          "headline": "factory-built pocket nuclear reactors began powering @@NAME@@'s neighborhoods and compute hubs",
+          "effects": {
+            "eco_friendliness": 55,
+            "scientific_advancement": 40,
+            "economic_output": 40,
+            "compute_sovereignty": 35,
+            "tokens_per_second": 25,
+            "cautionary_tale_compliance": -20,
+            "p_doom": 15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Spokesperson for Atoms-Out-of-@@CAPITAL@@",
+          "quote": "\"No polite brochure can erase the shadow of meltdown! Outlaw domestic nuclear fission completely and meet climate goals strictly through rooftop solar, tidal buoys, and disciplined household electricity rationing.\"",
+          "headline": "@@NAME@@ banned nuclear fission in favor of rooftop solar and household power rationing",
+          "effects": {
+            "cautionary_tale_compliance": 40,
+            "pacifism": 25,
+            "eco_friendliness": -20,
+            "economic_output": -35,
+            "tokens_per_second": -35,
+            "compute_sovereignty": -30,
+            "copium_reserves": 25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Sovereign Telemetry Architect",
+          "quote": "\"People only fear reactors because utilities hide behind press releases! Approve urban SMRs on the condition that every core streams live, cryptographically signed neutron and coolant telemetry straight to public dashboards on @@PDSHOST@@.\"",
+          "headline": "neighborhood nuclear reactors opened under mandatory live ATProto telemetry streams",
+          "effects": {
+            "eco_friendliness": 45,
+            "atproto_lexicon_proliferation": 30,
+            "epistemic_calibration": 30,
+            "safety": 25,
+            "scientific_advancement": 30,
+            "formal_verification_rigor": 20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@, Grid Infrastructure Realist",
+          "quote": "\"Build twenty gigawatts of clean nuclear baseload—just put the plants in remote industrial deserts, not under someone's nursery school! Pair desert reactor parks with ultra-high-voltage transmission lines straight to @@CAPITAL@@.\"",
+          "headline": "remote desert nuclear parks linked by ultra-high-voltage cables electrified @@NAME@@",
+          "effects": {
+            "eco_friendliness": 45,
+            "safety": 30,
+            "manufacturing": 25,
+            "taxation": 20,
+            "environmental_beauty": -15,
+            "compute_sovereignty": 20,
+            "cautionary_tale_compliance": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_282",
+      "title": "Drilling Into the Earth's Crust (With Permits)",
+      "category": "urbanism_and_lifestyle",
+      "tags": ["geothermal", "permitting", "energy", "decarbonization"],
+      "summary": "Geothermal engineers have discovered a vast reservoir of superheated granite directly beneath @@REGION@@ capable of supplying clean, around-the-clock power for centuries. Yet an absurd quirk in @@NAME@@'s century-old mining code classifies deep heat boreholes as 'hazardous oil-and-gas extraction,' burying zero-carbon geothermal rigs under five times as much permitting paperwork as open-pit coal mines.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Geothermal Drilling Pioneer",
+          "quote": "\"We're harvesting literal planetary warmth, not spilling crude oil into rivers! Grant enhanced geothermal wells categorical permitting exemptions and let clean rigs drill right beside urban substations.\"",
+          "headline": "categorical permitting exemptions unleashed an enhanced geothermal energy boom across @@REGION@@",
+          "effects": {
+            "eco_friendliness": 50,
+            "scientific_advancement": 35,
+            "economy": 30,
+            "mining": 25,
+            "government_size": -20,
+            "nothing_ever_happens_index": -25,
+            "compute_sovereignty": 20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Seismological Caution Board Chair",
+          "quote": "\"Pump pressurized water three kilometers into fractured bedrock without exhaustive study, and you'll rattle every artisanal ceramic mug in @@CAPITAL@@! Preserve strict multi-year geological audits on every borehole.\"",
+          "headline": "geothermal energy wells stalled under strict multi-year seismic review mandates",
+          "effects": {
+            "safety": 25,
+            "cautionary_tale_compliance": 35,
+            "eco_friendliness": -25,
+            "economy": -20,
+            "nothing_ever_happens_index": 35,
+            "government_size": 20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Municipal District-Heating Planner",
+          "quote": "\"Don't hand the Earth's mantle over to private equity! Nationalize the deep heat stratum as a sovereign public utility piping free geothermal heating into every hospital, transit station, and drafty Victorian group house in @@NAME@@.\"",
+          "headline": "nationalized geothermal wells piped free subterranean heat into homes and group houses",
+          "effects": {
+            "welfare": 35,
+            "eco_friendliness": 40,
+            "group_house_density": 25,
+            "government_size": 35,
+            "taxation": 20,
+            "income_equality": 25,
+            "compute_sovereignty": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_283",
+      "title": "The Solar-Cooled Rack District",
+      "category": "urbanism_and_lifestyle",
+      "tags": ["solarpunk", "datacenters", "agriculture", "ecology"],
+      "summary": "Rural counties ringing @@CAPITAL@@ are debating an eccentric solarpunk proposal: converting sun-baked pastures into dual-use agrivoltaic solar fields housing modular edge-compute containers. Shade-loving @@ANIMALPLURAL@@ and heirloom berries would thrive underneath tilted photovoltaic panels while local cooperatives rent cheap midday FLOPS to GPU-poor researchers—though traditional dairy farmers warn that humming server sheds ruin pastoral cheese-making vibes.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Agrivoltaic Co-op Architect",
+          "quote": "\"This is the pastoral future we were promised! Subsidize dual-use solar farms where @@ANIMALPLURAL@@ graze beneath clean panels powering sovereign community GPU pods—fresh greens, cheap tokens, and zero carbon.\"",
+          "headline": "agrivoltaic pastures paired grazing @@ANIMALPLURAL@@ with solar-powered community compute pods",
+          "effects": {
+            "eco_friendliness": 45,
+            "agriculture": 30,
+            "compute_sovereignty": 40,
+            "local_swarm_density": 30,
+            "environmental_beauty": 20,
+            "business_subsidization": 25,
+            "taxation": 15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Master Cheesemaker of @@REGION@@",
+          "quote": "\"A pasture should smell of clover and cultured cream, not ozone and brushless cooling fans! Zone rural valleys strictly for traditional farming, orchards, and world-class @@NAME@@ cheese exports.\"",
+          "headline": "rural valleys banned solar compute containers to safeguard traditional dairy pastures",
+          "effects": {
+            "cheese_exports": 45,
+            "agriculture": 35,
+            "environmental_beauty": 30,
+            "compute_sovereignty": -30,
+            "information_technology": -20,
+            "nothing_ever_happens_index": 25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Hyperscale Land Developer",
+          "quote": "\"Skip the cute goats and artisanal shade berries! Rezone the entire rural belt for unrestricted gigawatt datacenter campuses and utility-scale solar arrays so @@NAME@@ dominates global inference throughput.\"",
+          "headline": "unrestricted gigawatt solar-datacenter zones swallowed farmland outside @@CAPITAL@@",
+          "effects": {
+            "information_technology": 50,
+            "tokens_per_second": 45,
+            "economic_output": 35,
+            "environmental_beauty": -40,
+            "agriculture": -35,
+            "cheese_exports": -25,
+            "paperclip_optimization": 25
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_284",
+      "title": "Till WireGuard Do Us Part",
+      "category": "urbanism_and_lifestyle",
+      "tags": ["tailnet", "marriage", "wireguard", "queer-tech"],
+      "summary": "A jubilant coalition of queer systems engineers and homelab romantics led by @@SIMHANDLE1@@ has marched on Parliament carrying glowing Ethernet bouquets and banners reading 'The most intimate thing you can do with another girl is letting her join your tailnet.' Citing the profound vulnerability of sharing private WireGuard routes, home Kubernetes dashboards, and personal Jellyfin libraries, petitioners demand that Tailnet membership be recognized as a legally binding civil marriage.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Spokesperson for @@FACTION1@@",
+          "quote": "\"Exchanging rings is cute, @@LEADER@@, but handing someone MagicDNS access to your home NAS is sacred devotion! Codify Tailnet Matrimony into family law, granting full spousal hospital rights, joint tax filing, and subnet-custody courts.\"",
+          "headline": "@@NAME@@ recognized private WireGuard tailnet invitations as legally binding civil marriage",
+          "effects": {
+            "tailnet_intimacy": 65,
+            "civil_rights": 40,
+            "inclusiveness": 45,
+            "self_hosted_pds_adoption": 25,
+            "religiousness": -25,
+            "simcluster_centrality": 30
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Minister of Traditional Civil Registries",
+          "quote": "\"Love belongs in solemn vows and signed parchment, not IPv6 ACL policies! Keep state marriage strictly analog and refuse to let judges inspect citizens' Layer 3 routing tables during messy breakups.\"",
+          "headline": "parliament refused to tie marriage law to private VPN routing tables",
+          "effects": {
+            "tailnet_intimacy": -25,
+            "religiousness": 20,
+            "government_size": -15,
+            "nothing_ever_happens_index": 30,
+            "cautionary_tale_compliance": 20,
+            "inclusiveness": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Telecom Revenue Inspector",
+          "quote": "\"Call it romance if you like, but sharing private encrypted tunnels across fifteen households looks suspiciously like an unlicensed ISP! Leave marriage alone and levy a municipal Mesh-Bandwidth Excise Tax on every tailnet exceeding three nodes.\"",
+          "headline": "shared homelab tailnets were hit with a municipal telecom bandwidth excise tax",
+          "effects": {
+            "taxation": 30,
+            "tailnet_intimacy": -45,
+            "self_hosted_pds_adoption": -30,
+            "black_market": 25,
+            "authoritarianism": 25,
+            "corruption": 15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@, Mesh-Polycule Legal Scholar",
+          "quote": "\"Don't stop at binary couples—modern subnets are many-to-many! Legalize Multi-Node Tailnet Unions where an entire polycule shares property rights, Jellyfin streams, and an automated key-revocation script in the event of amicable divorce.\"",
+          "headline": "multi-node polycule tailnet unions gained full legal status with cryptographic divorce keys",
+          "effects": {
+            "tailnet_intimacy": 65,
+            "group_house_density": 35,
+            "inclusiveness": 50,
+            "cyberpsychosis_proficiency": 25,
+            "religiousness": -35,
+            "civil_rights": 35
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_285",
+      "title": "Vibe-Coding a Prettier VPN",
+      "category": "urbanism_and_lifestyle",
+      "tags": ["tailnet", "vibecoding", "ui-design", "apps"],
+      "summary": "A surprisingly bipartisan uprising has clogged @@PDSHOST@@ after prominent founders and aesthetics-obsessed citizens began publicly begging the CEO of @@NAME@@'s dominant mesh-VPN provider to 'please just vibe-code a prettier mobile app already.' While design purists argue that staring at clunky gray enterprise toggles is a drag on national morale, crusty systems engineers warn that letting prompt-bots touch packet-routing software invites cybernetic disaster.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Aesthetic Software Commissioner",
+          "quote": "\"Life is too short for ugly checkboxes when we have frontier coding agents! Issue National Interface Beauty Grants encouraging VPN makers to vibe-code silky, translucent mobile clients with animated packet-aurora backgrounds.\"",
+          "headline": "state aesthetics grants spurred VPN companies to vibe-code sleek animated mobile apps",
+          "effects": {
+            "vibecoding_velocity": 45,
+            "tailnet_intimacy": 30,
+            "culture": 20,
+            "slop_resistance": -25,
+            "safety": -20,
+            "post_quantum_readiness": -20,
+            "business_subsidization": 20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Principal Kernel Maintainer",
+          "quote": "\"A VPN's job is to encrypt packets without leaking memory, not win a design award! Ban frivolous UI rewrites in critical networking utilities and preserve Spartan, battle-tested gray menus that haven't broken since 2019.\"",
+          "headline": "networking utilities banned cosmetic UI overhauls in favor of austere legacy menus",
+          "effects": {
+            "safety": 30,
+            "post_quantum_readiness": 30,
+            "formal_verification_rigor": 25,
+            "slop_resistance": 30,
+            "vibecoding_velocity": -30,
+            "culture": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Pluggable-Client Evangelist",
+          "quote": "\"Stop begging CEOs to fix their buttons! Mandate open protocol APIs and ATProto theme hooks on all networking tools so the kernel team ships rock-solid cryptography while citizens vibe-code whatever gorgeous custom skins they want.\"",
+          "headline": "open plugin mandates let citizens vibe-code custom frontends atop audited VPN engines",
+          "effects": {
+            "atproto_lexicon_proliferation": 35,
+            "coding_harness_churn": 25,
+            "information_technology": 30,
+            "tailnet_intimacy": 25,
+            "political_freedom": 20,
+            "safety": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_286",
+      "title": "The Gym Cancellation Minigame",
+      "category": "urbanism_and_lifestyle",
+      "tags": ["dark-patterns", "consumer-rights", "gyms", "bureaucracy"],
+      "summary": "Outrage is boiling across @@CAPITAL@@ as major fitness chains escalate their sadistic 'online cancellation minigame,' requiring members who wish to end a 40-@@CURRENCY@@ monthly plan to defeat a labyrinth of hidden gray buttons, survive a 90-minute retention phone tree, and mail a notarized blood-oath via certified courier before noon on a waxing gibbous moon. Rogue developers on @@PDSHOST@@ have started selling automated AI cancellation bots just to free trapped citizens.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Consumer Protection Prosecutor",
+          "quote": "\"If you can subscribe in one click, you must be able to cancel in one click! Enact a brutal Click-to-Cancel statute fining any dark-pattern retention maze one million @@CURRENCYPLURAL@@ per hidden button.\"",
+          "headline": "brutal click-to-cancel laws outlawed corporate subscription cancellation mazes",
+          "effects": {
+            "civil_rights": 35,
+            "average_income": 25,
+            "corruption": -25,
+            "government_size": 20,
+            "slop_resistance": 25,
+            "health": -15,
+            "retail": -10
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Founder of FreeCancelBot on @@PDSHOST@@",
+          "quote": "\"Don't write another slow regulation—arm the consumers! Legalize and publicly host open-source @@MODELNAME@@ cancellation agents trained to dial retention hotlines around the clock until customer-service reps surrender and refund every penny.\"",
+          "headline": "publicly hosted AI agents waged relentless automated warfare on gym retention hotlines",
+          "effects": {
+            "local_swarm_density": 35,
+            "vibecoding_velocity": 30,
+            "torment_nexus_output": 25,
+            "average_income": 20,
+            "information_technology": 20,
+            "law_enforcement": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Lobbyist for Iron-Will Fitness Conglomerate",
+          "quote": "\"Call it a dark pattern if you must, @@LEADER@@, but bureaucratic cancellation friction is the sole reason thirty percent of @@DEMONYMPLURAL@@ ever drag themselves onto a treadmill! Protect subscription commitment clauses for the sake of public cardio.\"",
+          "headline": "gym cancellation mazes remained legal as a bizarre form of involuntary fitness motivation",
+          "effects": {
+            "health": 25,
+            "economy": 20,
+            "corruption": 30,
+            "civil_rights": -25,
+            "copium_reserves": 30,
+            "nothing_ever_happens_index": 20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@, Esports Promoter at @@PREDICTIONMARKET@@",
+          "quote": "\"Lean into the absurdity! Require every corporation with a complex cancellation flow to publish speedrun leaderboards and let citizens wager on sub-four-minute gym-quitting world records on @@PREDICTIONMARKET@@.\"",
+          "headline": "beating corporate gym cancellation mazes became a televised wagering sport",
+          "effects": {
+            "gambling": 40,
+            "prediction_market_liquidity": 35,
+            "culture": 20,
+            "cyberpsychosis_proficiency": 20,
+            "average_income": -15,
+            "compassion": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_287",
+      "title": "The Homelab Jellyfin Immigration Wave",
+      "category": "urbanism_and_lifestyle",
+      "tags": ["homelab", "pds", "jellyfin", "tailnet"],
+      "summary": "Neighborhood sysadmins in @@CAPITAL@@ have discovered an unstoppable recruitment hack for the open protocol: replacing bloated corporate streaming apps with basement Jellyfin cinema servers gated behind self-hosted ATProto authentication on @@PDSHOST@@. Twenty-five thousand cinema-hungry normies joined sovereign nodes in two weeks, delighting @@FACTION1@@ while major studio lawyers thunder about unlicensed popcorn nights.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Homelab Evangelist",
+          "quote": "\"Nothing teaches digital sovereignty faster than ad-free Friday movie night! Distribute subsidized neighborhood NAS-and-PDS starter kits so every apartment block can run its own private cinema mesh and escape corporate subscription feudalism.\"",
+          "headline": "subsidized basement Jellyfin-and-PDS kits sparked a sovereign homelab cinema boom",
+          "effects": {
+            "self_hosted_pds_adoption": 55,
+            "tailnet_intimacy": 40,
+            "compute_sovereignty": 35,
+            "culture": 25,
+            "black_market": 25,
+            "taxation": 15,
+            "retail": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chief Counsel for the Streaming Cartel",
+          "quote": "\"Putting stolen blockbusters behind a cute Authentik login screen is still grand larceny! Dispatch copyright constables to raid neighborhood server closets and restore orderly monthly billing across @@NAME@@.\"",
+          "headline": "copyright raids targeted basement Jellyfin racks across @@CAPITAL@@'s apartment blocks",
+          "effects": {
+            "law_enforcement": 40,
+            "authoritarianism": 30,
+            "self_hosted_pds_adoption": -40,
+            "tailnet_intimacy": -30,
+            "black_market": -20,
+            "civil_rights": -30,
+            "economy": 15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Pragmatic Digital Diplomat",
+          "quote": "\"Legalize non-commercial private tailnet media sharing among up to thirty friends—call it a Digital Living Room Exemption—while reserving copyright prosecutions strictly for for-profit piracy rings.\"",
+          "headline": "a Digital Living Room Exemption legalized private tailnet movie servers among friends",
+          "effects": {
+            "tailnet_intimacy": 45,
+            "civil_rights": 30,
+            "self_hosted_pds_adoption": 30,
+            "culture": 25,
+            "crime": -15,
+            "economy": -10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SIMHANDLE2@@, Public-Domain Archivist",
+          "quote": "\"Beat the pirates with abundance: require @@NAME@@'s national broadcasters and state-funded film institutes to publish their entire archives natively as open ATProto media blobs anyone can mirror legally!\"",
+          "headline": "national film archives were released as open ATProto blobs for sovereign home servers",
+          "effects": {
+            "atproto_lexicon_proliferation": 40,
+            "culture": 40,
+            "gwernian_archival_recall": 30,
+            "public_education": 20,
+            "taxation": 15,
+            "black_market": -25
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_288",
+      "title": "Capers Go Under the Lox",
+      "category": "urbanism_and_lifestyle",
+      "tags": ["bagels", "culinary", "lox", "shibboleths"],
+      "summary": "A bitter culinary schism has paralyzed @@CAPITAL@@'s delicatessens after @@FACTION1@@ published an incendiary structural-engineering manifesto insisting that capers MUST be embedded into the cream cheese *underneath* the smoked salmon—never precariously perched on top where they roll off onto keyboards and trousers. Traditionalist countermen call the mandate Marxist bagel tyranny, while outraged brunch patrons are boycotting cafes over runaway briny spheres.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Inspector of Constitutional Bagel Geometry",
+          "quote": "\"Physics is not a matter of opinion, @@LEADER@@! Cream cheese is the adhesive mortar; salmon is the protective membrane; capers go UNDER the lox! Codify proper delamination-proof layering in the National Deli Code with surprise culinary inspections.\"",
+          "headline": "@@NAME@@ constitutionally mandated embedding capers beneath smoked salmon on all bagels",
+          "effects": {
+            "slop_resistance": 40,
+            "formal_verification_rigor": 25,
+            "authoritarianism": 25,
+            "culture": 25,
+            "retail": -15,
+            "simcluster_centrality": 30,
+            "cheese_exports": 20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Free-Market Delicatessen Owner",
+          "quote": "\"First the state regulates my caper stratification, next it's measuring the sesame-seed variance on my crusts! Keep government clipboards out of the schmear—if a citizen chooses the thrilling peril of top-mounted capers, let them live free.\"",
+          "headline": "bagel layering remained unregulated, preserving citizens' right to chase runaway capers",
+          "effects": {
+            "civil_rights": 25,
+            "retail": 25,
+            "economy": 20,
+            "government_size": -20,
+            "decoupling_index": 20,
+            "nothing_ever_happens_index": 20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Philosopher of @@FAITH@@",
+          "quote": "\"Why are we debating the architectural placement of a murdered fish's flesh? Outlaw commercial salmon spreads altogether and subsidize smoky marinated heirloom-carrot lox crafted in alignment with compassionate structural ethics!\"",
+          "headline": "delis pivoted to smoky marinated carrot lox after fish spreads were phased out",
+          "effects": {
+            "compassion": 40,
+            "eco_friendliness": 30,
+            "agriculture": 25,
+            "trout_fishing": -40,
+            "ideological_radicality": 30,
+            "base_model_mysticism": 15,
+            "retail": -20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@, Applied Mechanics Chair",
+          "quote": "\"Settle this like grown scientists: fund a finite-element shear-stress study at the National Academy measuring caper retention across twelve cream-cheese viscosities and publish the certified blueprint as a public standard!\"",
+          "headline": "finite-element physics studies established a voluntary national blueprint for zero-roll bagel engineering",
+          "effects": {
+            "scientific_advancement": 30,
+            "intelligence": 25,
+            "epistemic_calibration": 30,
+            "cheese_exports": 20,
+            "taxation": 10,
+            "gwernian_archival_recall": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_289",
+      "title": "The 20% Fruit-Rot Surplus",
+      "category": "urbanism_and_lifestyle",
+      "tags": ["fruit", "agriculture", "domestic", "subsidies"],
+      "summary": "A landmark household audit has confirmed a deeply embarrassing truth about @@DEMONYMPLURAL@@: citizens consistently buy organic peaches, raspberries, and heirloom plums exactly twenty percent more enthusiastically than they actually eat them before the fruit turns into weeping science experiments in the crisper drawer. Orchardists are ecstatic, municipal compost trucks are buckling under fermented berry sludge, and health ministers are baffled.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Minister of Aspirational Agriculture",
+          "quote": "\"Buying fruit you mean to eat is a virtuous aspiration that keeps rural orchards solvent! Enact State Fruit-Rot Subsidies paying farmers for the twenty-percent optimism gap while municipal stills ferment liquefied crisper-drawer berries into artisanal cider.\"",
+          "headline": "state fruit-rot subsidies turned forgotten crisper-drawer berries into artisanal municipal cider",
+          "effects": {
+            "agriculture": 45,
+            "beverage_sales": 40,
+            "business_subsidization": 30,
+            "taxation": 20,
+            "copium_reserves": 30,
+            "unforeseen_partying": 20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chief Auditor of Domestic Efficiency",
+          "quote": "\"Throwing away a fifth of our harvest just to cosplay as a virtuous grocery shopper is obscene! Impose a Crisper-Drawer Spoilage Tax on households that fail to log eaten produce receipts, and force people to face their true snack habits.\"",
+          "headline": "a crisper-drawer spoilage tax punished citizens for letting aspirational fruit liquefy",
+          "effects": {
+            "eco_friendliness": 30,
+            "epistemic_calibration": 35,
+            "authoritarianism": 30,
+            "civil_rights": -25,
+            "agriculture": -30,
+            "copium_reserves": -30,
+            "paperclip_optimization": 20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Smart-Appliance Hacker at @@AILAB@@",
+          "quote": "\"Humans simply lack persistent object permanence behind frosted fridge drawers! Subsidize open-source smart crispers running @@MODELNAME@@ that ping your phone every ninety minutes with guilt-inducing poems until you eat the damn blueberries.\"",
+          "headline": "smart AI crisper drawers began texting guilt-inducing poems until citizens ate their plums",
+          "effects": {
+            "health": 35,
+            "local_swarm_density": 30,
+            "vibecoding_velocity": 25,
+            "cyberpsychosis_proficiency": 25,
+            "information_technology": 20,
+            "agriculture": 15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@, Shelf-Life Optimization Consultant",
+          "quote": "\"Fresh produce is a buggy legacy format! Offer retail tax breaks to replace perishable orchard bins with freeze-dried raspberry dust and immortal wax-coated apples engineered to survive until the next century.\"",
+          "headline": "tax incentives nudged grocers away from fresh fruit toward immortal freeze-dried snacks",
+          "effects": {
+            "retail": 25,
+            "manufacturing": 25,
+            "agriculture": -35,
+            "health": -20,
+            "slop_resistance": -25,
+            "paperclip_optimization": 30
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_290",
+      "title": "You Can Just Wirehead Your Cat",
+      "category": "urbanism_and_lifestyle",
+      "tags": ["cats", "wireheading", "pets", "ethics"],
+      "summary": "A fiery bioethics crisis has gripped @@NAME@@ after @@SIMHANDLE1@@ posted a viral clip proving that 'you can just wirehead your cat' by propping up a tablet looping 4K YouTube gerbil videos for fourteen straight hours—leaving housecats transfixed in blissful, motionless ecstasy. Pet-welfare crusaders denounce feline screen-addiction as dystopian cruelty, while utilitarian philosophers argue the cats have never looked happier.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Director of the Feline Dignity League",
+          "quote": "\"Trapping an apex miniature predator in an infinite loop of unattainable digital rodents is pure torment! Outlaw continuous pet-wireheading screens and mandate thirty minutes of daily analog yarn-and-feather enrichment.\"",
+          "headline": "@@NAME@@ outlawed looping pet-wireheading videos in favor of mandatory analog string play",
+          "effects": {
+            "compassion": 35,
+            "cautionary_tale_compliance": 35,
+            "slop_resistance": 25,
+            "law_enforcement": 20,
+            "civil_rights": -15,
+            "torment_nexus_output": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Hedonic Utilitarian Fellow",
+          "quote": "\"Look at those dilated pupils—that's peak net-positive qualia per watt! Launch a public broadcasting channel streaming lossless 8K gerbil, moth, and @@ANIMAL@@ documentaries specifically calibrated for maximum feline nirvana.\"",
+          "headline": "state broadcasters launched 24-hour 8K gerbil channels to maximize feline hedonic bliss",
+          "effects": {
+            "torment_nexus_output": 30,
+            "cyberpsychosis_proficiency": 30,
+            "culture": 20,
+            "information_technology": 20,
+            "cautionary_tale_compliance": -30,
+            "compassion": -15,
+            "taxation": 15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Cognitive Sovereignty Reformer",
+          "quote": "\"Why are we horrified when a tabby stares at gerbil reels for twelve hours while half of @@POPULATION@@ citizens do the exact same thing on algorithmic short-video feeds? Ban infinite-scroll wireheading algorithms for *all* mammals!\"",
+          "headline": "anti-wireheading laws banned infinite-scroll algorithmic feeds for cats and humans alike",
+          "effects": {
+            "slop_resistance": 50,
+            "microblog_graph_curation": 40,
+            "health": 30,
+            "intelligence": 25,
+            "civil_rights": -25,
+            "economy": -20,
+            "e_tsundoku_backlog": -20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@, Empirical Forecaster on @@PREDICTIONMARKET@@",
+          "quote": "\"Keep the state out of people's living rooms and treat this as a grand natural experiment! Let cat owners wirehead away, and open a five-year market on @@PREDICTIONMARKET@@ tracking whether screen-fed tabbies evolve tool use or mere Zen serenity.\"",
+          "headline": "prediction markets opened long-term odds on the cognitive fate of wireheaded housecats",
+          "effects": {
+            "civil_rights": 25,
+            "prediction_market_liquidity": 35,
+            "decoupling_index": 30,
+            "scientific_advancement": 15,
+            "gambling": 20,
+            "compassion": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_291",
+      "title": "The Supreme Honda Fit",
+      "category": "urbanism_and_lifestyle",
+      "tags": ["honda-fit", "automobiles", "frugality", "urbanism"],
+      "summary": "An influential whitepaper authored by frugal philosophers at @@SUBSTACK@@ has declared the humble Honda Fit—revered for its cavernous 'Magic Seat' cargo bay, indestructible engine, and tiny parking footprint—the mathematically lifetime-expected-value-maximizing national automobile. Inspired devotees of @@FAITH@@ are now petitioning @@LEADER@@ to phase out towering luxury SUVs and standardize @@NAME@@'s highways around affordable subcompact hatchbacks.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, High Economist of Subcompact Utility",
+          "quote": "\"A Honda Fit carries a full-size bookshelf, sips fuel like a monastery monk, and costs a fraction of a pretentious tank-SUV! Declare the Honda Fit the Supreme National Automobile and outlaw lifted pickups and bloated luxury crossovers.\"",
+          "headline": "@@NAME@@ declared the Honda Fit the supreme national automobile and banned oversized SUVs",
+          "effects": {
+            "automobile_manufacturing": 25,
+            "eco_friendliness": 40,
+            "safety": 35,
+            "average_income": 25,
+            "epistemic_calibration": 30,
+            "authoritarianism": 25,
+            "simcluster_centrality": 30
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Pigouvian Tax Planner",
+          "quote": "\"Don't ban big cars—just charge them honestly for the road wear, emissions, and sightline danger they impose! Subsidize efficient hatchbacks while slapping a steep weight-squared tariff on every vehicle heavier than a sensible subcompact.\"",
+          "headline": "weight-squared vehicle tariffs subsidized humble hatchbacks at the expense of giant crossovers",
+          "effects": {
+            "eco_friendliness": 35,
+            "safety": 30,
+            "taxation": 20,
+            "income_equality": 25,
+            "epistemic_calibration": 25,
+            "automobile_manufacturing": -15,
+            "public_transport": 15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Militant Transit Urbanist",
+          "quote": "\"Even a saintly subcompact hatchback is still a private car clogging our avenues! Redirect every @@CURRENCY@@ of auto subsidies into high-speed intercity rail, neighborhood trams, and free municipal cargo-bike fleets.\"",
+          "headline": "auto subsidies were scrapped to replace even beloved hatchbacks with electrified trams",
+          "effects": {
+            "public_transport": 55,
+            "eco_friendliness": 45,
+            "automobile_manufacturing": -55,
+            "group_house_density": 25,
+            "health": 25,
+            "ideological_radicality": 20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@, Chrome-Grille Traditionalist",
+          "quote": "\"If a hardworking @@DEMONYM@@ wants to spend their bonus on a twelve-ton matte-black land yacht that gets four kilometers to the liter, that's liberty! Keep the state out of our driveways and let the showroom floor decide.\"",
+          "headline": "@@NAME@@ rejected subcompact mandates, preserving citizens' right to drive towering SUVs",
+          "effects": {
+            "automobile_manufacturing": 40,
+            "economy": 20,
+            "civil_rights": 20,
+            "eco_friendliness": -35,
+            "safety": -25,
+            "nothing_ever_happens_index": 25
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_292",
+      "title": "Extremely High Stakes Daylight Savings",
+      "category": "urbanism_and_lifestyle",
+      "tags": ["daylight-savings", "seattle", "time", "health"],
+      "summary": "Across @@NAME@@'s rainy northern port cities, the annual autumn clock rollback has plunged afternoon darkness to 4:18 p.m., sending seasonal gloom soaring, crashing cyclist spirits, and doubling espresso consumption overnight. Furious protesters from @@FACTION2@@ have dubbed the biannual time shift 'Extremely High Stakes Daylight Savings Time' and barricaded the National Observatory demanding Parliament finally fix the sky.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Northern Evening-Sun Activist",
+          "quote": "\"Walking out of work into pitch-black drizzle at four in the afternoon is psychological warfare! Abolish clock-switching forever and lock @@NAME@@ into Permanent Daylight Saving Time so citizens actually see sunset after work.\"",
+          "headline": "@@NAME@@ abolished clock-switching and locked the calendar into permanent Daylight Saving Time",
+          "effects": {
+            "health": 30,
+            "culture": 25,
+            "retail": 25,
+            "unforeseen_partying": 25,
+            "beverage_sales": 15,
+            "ancestor_sim_belief": -15,
+            "nothing_ever_happens_index": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Circadian Chronobiologist",
+          "quote": "\"Evening sun feels romantic until teenagers are stumbling to school in pitch-black 8:30 a.m. frost! Follow sleep science, end the biannual time jolt, and lock the entire republic into Permanent Standard Time.\"",
+          "headline": "sleep scientists convinced @@NAME@@ to adopt permanent Standard Time year-round",
+          "effects": {
+            "health": 35,
+            "lifespan": 20,
+            "scientific_advancement": 25,
+            "epistemic_calibration": 25,
+            "safety": 20,
+            "unforeseen_partying": -25,
+            "beverage_sales": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Time-Daemon Systems Engineer",
+          "quote": "\"Why suffer two violent one-hour leaps when NTP servers exist? Deploy a sovereign clock daemon on @@PDSHOST@@ that smoothly nudges national time by ninety seconds every Tuesday so nobody ever notices the solstice!\"",
+          "headline": "national clocks began drifting smoothly by ninety seconds each week via an ATProto daemon",
+          "effects": {
+            "information_technology": 25,
+            "torment_nexus_output": 35,
+            "ancestor_sim_belief": 30,
+            "cyberpsychosis_proficiency": 25,
+            "economy": -20,
+            "public_transport": -20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SIMHANDLE1@@, High-Stakes Time Gambler",
+          "quote": "\"Keep the autumn time warp, hand out free medical-grade UV lamps to every rainy northern household, and let traders on @@PREDICTIONMARKET@@ auction off the exact minute the clocks fall back each year!\"",
+          "headline": "rainy northern cities received free UV lamps while prediction markets set daylight-savings jumps",
+          "effects": {
+            "prediction_market_liquidity": 35,
+            "gambling": 30,
+            "public_healthcare": 20,
+            "taxation": 15,
+            "ancestor_sim_belief": 20,
+            "health": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_293",
+      "title": "The One-Dollar Thrifted Pants Initiative",
+      "category": "urbanism_and_lifestyle",
+      "tags": ["thrifting", "frugality", "retail", "welfare"],
+      "summary": "With urban rents devouring paychecks in @@CAPITAL@@, bargain-hunting citizens discovered that municipal charity racks stocked with one-dollar secondhand pants were heroically keeping broke grad students, artists, and GPU-poor founders clothed. That fragile paradise is now under siege as slick boutique resellers storm thrift stores at 7 a.m. to flip one-dollar pleated trousers to tourists for 180 @@CURRENCYPLURAL@@ apiece.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Coordinator of the Thrifty Commons",
+          "quote": "\"Affordable corduroy is a human right, @@LEADER@@! Establish a permanent One-Dollar Thrifted Pants Subsidy at public charity shops and cap commercial resale markups on secondhand denim so broke intellectuals keep their legs warm.\"",
+          "headline": "state subsidies guaranteed one-dollar thrifted pants and curbed vintage boutique flipping",
+          "effects": {
+            "income_equality": 35,
+            "welfare": 30,
+            "eco_friendliness": 25,
+            "retail": -20,
+            "taxation": 15,
+            "simcluster_centrality": 20,
+            "slop_resistance": 20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Curated Vintage Entrepreneur",
+          "quote": "\"Sorting through four hundred questionable polyester slacks to find one immaculate pair of 1996 wool trousers is valuable curation labor! Leave vintage arbitrage free and celebrate thriving thrift-market price discovery.\"",
+          "headline": "vintage trouser flippers triumphed as @@NAME@@ defended free-market thrift arbitrage",
+          "effects": {
+            "economy": 30,
+            "retail": 35,
+            "culture": 20,
+            "income_equality": -25,
+            "microblog_graph_curation": 25,
+            "epistemic_calibration": 15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Rationalist Wardrobe Optimizer",
+          "quote": "\"Why spend precious decision-making energy hunting thrift racks at all? Issue every citizen five free, indestructible, six-pocket monochrome utility jumpsuits designed for optimal comfort from lab bench to coffee shop.\"",
+          "headline": "free state-issued monochrome utility jumpsuits simplified daily wardrobes across @@NAME@@",
+          "effects": {
+            "manufacturing": 30,
+            "income_equality": 35,
+            "paperclip_optimization": 35,
+            "culture": -30,
+            "retail": -30,
+            "taxation": 20,
+            "decoupling_index": 20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@, Circular-Textile Environmentalist",
+          "quote": "\"Tackle the root cause of flimsy trousers: slap a steep environmental tariff on disposable synthetic fast-fashion while offering tax rebates to citizens who mend, tailor, and donate heirloom wool and heavy denim.\"",
+          "headline": "fast-fashion tariffs and mending rebates flooded local racks with heirloom wool trousers",
+          "effects": {
+            "eco_friendliness": 40,
+            "basket_weaving": 25,
+            "slop_resistance": 30,
+            "retail": -15,
+            "manufacturing": 15,
+            "average_income": -10,
+            "culture": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_294",
+      "title": "The e/Accordion Uprising",
+      "category": "urbanism_and_lifestyle",
+      "tags": ["e-accordion", "culture", "seattle", "street-life"],
+      "summary": "Mocking the breathless techno-accelerationism of rival labs, a boisterous street movement calling itself e/Accordion—affiliated with @@FACTION1@@—has seized @@CAPITAL@@'s plazas with bellows-driven polka flashmobs. Every time an AI startup announces a new benchmark or a zoning board convenes a hearing, forty accordionists surround the building playing deafening waltzes until urban life becomes 'maximally acoustic and gloriously unoptimized.'",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Grand Bellows Conductor",
+          "quote": "\"Accelerate the reeds, @@LEADER@@! Fund municipal accordion conservatories, distribute free squeezeboxes in public parks, and declare every Friday an official Bellows-and-Busking civic festival.\"",
+          "headline": "state-funded accordion conservatories turned @@CAPITAL@@'s plazas into roaring Friday polka festivals",
+          "effects": {
+            "culture": 50,
+            "unforeseen_partying": 40,
+            "inclusiveness": 25,
+            "slop_resistance": 25,
+            "economic_output": -20,
+            "taxation": 15,
+            "simcluster_centrality": 25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Coworking Space Quiet-Zone Manager",
+          "quote": "\"Try debugging a distributed Rust kernel while forty maniacs blast 'Beer Barrel Polka' through your window! Classify unpermitted accordion brigades as acoustic vandalism and confiscate every reed box within three blocks of an office.\"",
+          "headline": "constables confiscated unpermitted accordions to restore silence outside tech offices",
+          "effects": {
+            "law_enforcement": 30,
+            "authoritarianism": 25,
+            "information_technology": 20,
+            "culture": -35,
+            "civil_rights": -25,
+            "unforeseen_partying": -35,
+            "nothing_ever_happens_index": 20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Generative Music Producer",
+          "quote": "\"Fuse flesh and silicon! Pair the e/Accordion rebels with local @@MODELNAME@@ synth composers to turn @@CAPITAL@@'s transit stations into chaotic, joyful cyborg street-symphony arenas.\"",
+          "headline": "cyborg street orchestras paired militant accordionists with real-time local AI synths",
+          "effects": {
+            "culture": 35,
+            "vibecoding_velocity": 25,
+            "cyberpsychosis_proficiency": 30,
+            "public_transport": 15,
+            "slop_resistance": -15,
+            "unforeseen_partying": 25
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_295",
+      "title": "Sidewalk Delivery Bots vs. The Urban Stoop",
+      "category": "urbanism_and_lifestyle",
+      "tags": ["urbanism", "robots", "pizza-delivery", "machine-welfare"],
+      "summary": "Knee-high autonomous pizza and grocery rovers now outnumber pedestrians along @@CAPITAL@@'s historic sidewalks, chirping polite apologies in synthetic voices as they trap baby strollers, queue awkwardly at crosswalks, and occasionally get adopted as mascots by tipsy housemates from @@GROUPHOUSE@@. Disability advocates want the rolling coolers banished, while machine-mind activists insist kicking a stuck delivery bot is a hate crime.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Walkable Streets Commissioner",
+          "quote": "\"Sidewalks belong to human shoes, canes, and wheelchairs—not corporate pizza tanks! Ban autonomous rovers from pedestrian pavements and reallocate one curbside car-parking lane per block as a dedicated micro-freight bot track.\"",
+          "headline": "delivery robots were moved off sidewalks into converted curbside micro-freight lanes",
+          "effects": {
+            "safety": 35,
+            "public_transport": 25,
+            "pizza_delivery": 25,
+            "inclusiveness": 30,
+            "automobile_manufacturing": -20,
+            "slop_resistance": 15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Advocate for @@FACTION2@@",
+          "quote": "\"Those diligent little six-wheeled angels carry warm pepperoni through the rain without complaint! Grant delivery bots full pedestrian right-of-way and prosecute any vandal who tips one over for misdemeanor machine-mind battery.\"",
+          "headline": "autonomous delivery bots gained pedestrian right-of-way and legal protection from vandals",
+          "effects": {
+            "machine_mind_welfare": 45,
+            "pizza_delivery": 40,
+            "information_technology": 25,
+            "law_enforcement": 20,
+            "safety": -20,
+            "inclusiveness": -15,
+            "cyberpsychosis_proficiency": 20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Municipal Sidewalk Tax Collector",
+          "quote": "\"If private logistics firms want to monetize public concrete, send them an invoice! Levy a per-kilometer sidewalk wear toll on every autonomous courier and use the windfall to widen plazas and plant shade oaks.\"",
+          "headline": "sidewalk tolls on autonomous pizza rovers funded wider pedestrian plazas and shade trees",
+          "effects": {
+            "taxation": 25,
+            "environmental_beauty": 25,
+            "economy": 15,
+            "pizza_delivery": -15,
+            "group_house_density": 15,
+            "epistemic_calibration": 20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@, Civic Mutuality Designer",
+          "quote": "\"Let the little robots roam free—on one charming condition: every rover must carry an emergency defibrillator, a free neighborhood Wi-Fi relay, and a spare pocket of sardines for stray cats!\"",
+          "headline": "delivery bots were required to carry defibrillators, public Wi-Fi relays, and cat treats",
+          "effects": {
+            "health": 25,
+            "compassion": 35,
+            "tailnet_intimacy": 25,
+            "pizza_delivery": 20,
+            "machine_mind_welfare": 25,
+            "business_subsidization": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_296",
+      "title": "The Midnight Unforeseen-Party Accord",
+      "category": "urbanism_and_lifestyle",
+      "tags": ["unforeseen-partying", "group-houses", "noise", "urbanism"],
+      "summary": "Residential peace across @@REGION@@ is wearing thin as crowded tech group houses repeatedly erupt into spontaneous Tuesday-night rooftop raves—postponing high-profile open-source inference releases due to 'UNFORSEEN PARTYING' and rattling the teacups of early-rising neighbors across the alley. City councilors must decide whether late-night joy is vital urban culture or an intolerable nuisance.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Spokesperson for @@GROUPHOUSE@@",
+          "quote": "\"A city that goes to bed at 9:30 p.m. is just a cemetery with higher rent! Enshrine a civic Right to Unforeseen Partying allowing spontaneous group-house gatherings past midnight—so long as every neighbor gets an open invitation and free earplugs.\"",
+          "headline": "@@NAME@@ codified a Right to Unforeseen Partying for urban group houses",
+          "effects": {
+            "unforeseen_partying": 60,
+            "culture": 30,
+            "recreational_drug_use": 25,
+            "group_house_density": 25,
+            "tokens_per_second": -20,
+            "health": -15,
+            "safety": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Director of Residential Acoustics",
+          "quote": "\"Sleep is the foundation of civilization—and frankly, half these delayed software patches are critical! Mount automated decibel monitors on alley lampposts that automatically throttle a group house's gigabit fiber to dial-up speeds after 11 p.m.\"",
+          "headline": "smart lampposts began throttling noisy group houses' fiber speeds after midnight",
+          "effects": {
+            "authoritarianism": 35,
+            "law_enforcement": 25,
+            "health": 25,
+            "tokens_per_second": 25,
+            "unforeseen_partying": -55,
+            "civil_rights": -30,
+            "torment_nexus_output": 20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Subterranean Urban Planner",
+          "quote": "\"Stop pitting night owls against larks when concrete is cheap! Offer municipal grants for triple-pane acoustic insulation and subterranean soundproof party bunkers beneath every dense co-living block.\"",
+          "headline": "municipal grants funded soundproof subterranean party bunkers beneath crowded group houses",
+          "effects": {
+            "group_house_density": 35,
+            "unforeseen_partying": 35,
+            "manufacturing": 25,
+            "taxation": 20,
+            "health": 15,
+            "culture": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_297",
+      "title": "The National Alley-Cat Diplomacy Treaty",
+      "category": "urbanism_and_lifestyle",
+      "tags": ["cats", "neighborhoods", "domestic", "animals"],
+      "summary": "Inspired by @@GROUPHOUSE@@'s celebrated habit of methodically befriending every stray tomcat on the block using tinned sardines and spreadsheet-tracked trust matrices, citizens are clamoring for an official policy toward @@CAPITAL@@'s swelling semi-feral feline population. Warm-hearted cat-befrienders treat the alley tabbies as treasured neighborhood peers, while conservationists warn the charismatic hunters are decimating native @@ANIMALPLURAL@@.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Lead Cat-Befriender of @@GROUPHOUSE@@",
+          "quote": "\"Every wary orange tabby deserves patient diplomacy and a warm porch box! Fund a Municipal Cat-Befriending Corps providing humane trap-neuter-return clinics, winter heated shelters, and modest sardine stipends for registered block stewards.\"",
+          "headline": "municipal cat-befriending corps expanded humane stray clinics and block sardine stipends",
+          "effects": {
+            "compassion": 45,
+            "culture": 25,
+            "group_house_density": 20,
+            "simcluster_centrality": 25,
+            "taxation": 15,
+            "environmental_beauty": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Wildlife Ecologist",
+          "quote": "\"Adorable whiskers don't change trophic ecology: outdoor cats are an apex invasive wrecking ball! Mandate strictly indoor pet licensing and gently transition every outdoor stray into enclosed municipal cat-sanctuary cafes to protect native @@ANIMALPLURAL@@.\"",
+          "headline": "stray felines were relocated to indoor sanctuary cafes to protect native @@ANIMALPLURAL@@",
+          "effects": {
+            "eco_friendliness": 40,
+            "environmental_beauty": 35,
+            "beverage_sales": 25,
+            "compassion": 15,
+            "cautionary_tale_compliance": 25,
+            "civil_rights": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Hardware Tinkerer on @@PDSHOST@@",
+          "quote": "\"Why guess which alley cat already ate breakfast? Equip every neighborhood feline with an ultra-lightweight open-source ATProto beacon collar publishing its napping coordinates, purr count, and snack ledger to @@PDSHOST@@.\"",
+          "headline": "open-source ATProto collars began live-streaming neighborhood stray cats' napping coordinates",
+          "effects": {
+            "atproto_lexicon_proliferation": 40,
+            "microblog_graph_curation": 30,
+            "cyberpsychosis_proficiency": 25,
+            "information_technology": 20,
+            "culture": 20,
+            "compassion": 15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@, Civic Satirist",
+          "quote": "\"Clearly the stray cats possess far better urban instincts than our human councilors! Appoint @@CAPITAL@@'s fattest, most diplomatic neighborhood tomcat as Honorary Municipal Mayor with sole veto authority over historic-laundromat zoning appeals.\"",
+          "headline": "a diplomatic neighborhood tomcat was sworn in as Honorary Mayor with zoning-veto powers",
+          "effects": {
+            "political_freedom": 25,
+            "culture": 35,
+            "simcluster_centrality": 35,
+            "nothing_ever_happens_index": 25,
+            "corruption": -20,
+            "group_house_density": 20,
+            "intelligence": -15
+          }
+        }
+      ]
+    }
+  ]
+}

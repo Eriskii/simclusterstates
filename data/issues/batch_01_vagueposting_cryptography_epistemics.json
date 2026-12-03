@@ -1,0 +1,2024 @@
+{
+  "batch": "01_vagueposting_cryptography_epistemics",
+  "issues": [
+    {
+      "id": "sc_001",
+      "title": "Don't Go to Yellowstone Tomorrow",
+      "category": "cryptography_and_epistemics",
+      "tags": ["cryptography", "vagueposting", "post-quantum", "cirg"],
+      "summary": "Panic has gripped @@NAME@@ after prominent cryptographers began posting cryptic smiley faces asking the public to 'guess what :D' while geologists compared them to colleagues whispering 'don't go to Yellowstone tomorrow.' Meanwhile, the newly minted Cryptography Incident Review Group at cirg.org has published nothing except an empty page reading 'Forthcoming Statement' as markets tumble across @@CAPITAL@@.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Minister of Cryptographic Decorum",
+          "quote": "\"Something terrible is about to happen to vagueposters! Criminalize ominous public hinting about critical infrastructure breaks—if you have a lattice exploit, file Form 25519-B in triplicate or face ten years in a plaintext-only prison.\"",
+          "headline": "ominous cryptographic vagueposting is declared a felony punishable by plaintext confinement",
+          "effects": {
+            "vagueposting_frontier": -55,
+            "authoritarianism": 35,
+            "civil_rights": -40,
+            "law_enforcement": 25,
+            "safety": 20,
+            "post_quantum_readiness": 15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Who reviews the Cryptography Incident Review Group? Obviously we must charter an official Cryptography Incident Review Group Review Group at cirgrg.org to issue its own forthcoming statements reviewing the original forthcoming statements!\"",
+          "headline": "@@NAME@@ establishes a Cryptography Incident Review Group Review Group to review forthcoming statements",
+          "effects": {
+            "government_size": 45,
+            "vagueposting_frontier": 35,
+            "epistemic_calibration": -15,
+            "taxation": 20,
+            "culture": 20,
+            "nothing_ever_happens_index": 25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME2@@, Radical Transparency Activist",
+          "quote": "\"Security by obscurity is just theatrical smugness with worse documentation. Force every researcher, agency, and lab in @@NAME@@ to dump the exact math onto the public wire immediately so engineers can actually patch the routers!\"",
+          "headline": "state mandates immediate plaintext publication of all rumored cryptographic breaks",
+          "effects": {
+            "post_quantum_readiness": 45,
+            "vagueposting_frontier": -45,
+            "crime": 30,
+            "safety": -20,
+            "information_technology": 30,
+            "epistemic_calibration": 25
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@RANDOMNAME3@@, spokesperson for @@FACTION1@@",
+          "quote": "\"Leave them alone! Pacing the vagueposting frontier is a proud @@DEMONYM@@ art form, and frankly the suspense has driven trading volume on @@PREDICTIONMARKET@@ to glorious all-time highs.\"",
+          "headline": "citizens freely pace the vagueposting frontier while traders wager on rumored cryptocalypse",
+          "effects": {
+            "vagueposting_frontier": 50,
+            "civil_rights": 25,
+            "prediction_market_liquidity": 35,
+            "gambling": 20,
+            "post_quantum_readiness": -20,
+            "safety": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_002",
+      "title": "Should've Used a Salt; Lmao",
+      "category": "cryptography_and_epistemics",
+      "tags": ["cryptography", "sha256", "post-quantum", "leaks"],
+      "summary": "An embargoed paper on quasi-polynomial quantum algorithms for integral lattices has leaked across @@NAME@@ after officials tried to stake priority by posting an unsalted SHA-256 hash of its title. High schoolers in @@CAPITAL@@ brute-forced the commitment in seventeen minutes using spare gaming rigs, leaving @@SIMHANDLE1@@ and the academic establishment red-faced.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chief Cryptographic Auditor",
+          "quote": "\"This humiliation ends today. Require every state agency and university to pass a mandatory Lean4 audit and append 256 bits of fresh entropy to every hash commitment—no more bare digests written on the back of a cocktail napkin!\"",
+          "headline": "mandatory salt quotas and formal verification audits are imposed on all state cryptographic hashes",
+          "effects": {
+            "formal_verification_rigor": 40,
+            "post_quantum_readiness": 35,
+            "government_size": 20,
+            "scientific_advancement": 20,
+            "vagueposting_frontier": -25,
+            "intelligence": 15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Director of Cyber-Policing",
+          "quote": "\"Those teenagers committed reckless preimage theft! Seize their GPUs, outlaw domestic rainbow tables, and classify brute-forcing a government tweet as espionage against @@FULLNAME@@.\"",
+          "headline": "police raid teenage bedrooms over unauthorized brute-forcing of unsalted government hashes",
+          "effects": {
+            "law_enforcement": 40,
+            "authoritarianism": 35,
+            "civil_rights": -35,
+            "compute_sovereignty": -30,
+            "black_market": 25,
+            "copium_reserves": 25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Open-Science Envoy",
+          "quote": "\"Honestly, good on the kids! Embargoed priority hashing is prestige theater for insecure professors. Abolish publication embargoes for publicly funded research and award the teenagers a grant in @@CURRENCYPLURAL@@.\"",
+          "headline": "@@NAME@@ abolishes science embargoes and awards medals to teenage hash-crackers",
+          "effects": {
+            "scientific_advancement": 35,
+            "public_education": 25,
+            "epistemic_calibration": 30,
+            "vagueposting_frontier": -35,
+            "economy": 15,
+            "safety": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"If people insist on guessing our hashes, drown them in chaff! Deploy an automated botnet that publishes ten million fake unsalted SHA-256 titles a day—including 'Quantum Algorithms for Optimal @@ANIMAL@@ Husbandry.'\"",
+          "headline": "government floods social feeds with millions of decoy SHA-256 paper titles",
+          "effects": {
+            "vagueposting_frontier": 45,
+            "slop_resistance": -30,
+            "information_technology": 15,
+            "epistemic_calibration": -25,
+            "culture": 20,
+            "nothing_ever_happens_index": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_003",
+      "title": "The 10 P.M. 'Frontier SI' Memo",
+      "category": "cryptography_and_epistemics",
+      "tags": ["post-quantum", "bureaucracy", "intelligence", "advisory"],
+      "summary": "At 10:00 p.m. on a Tuesday, @@NAME@@'s Signals Intelligence Directorate dropped an emergency post-quantum migration bulletin co-signed by @@AILAB@@—only to undermine its own credibility by repeatedly referring to AI labs as 'Frontier SI companies.' Citizens on @@PDSHOST@@ are laughing too hard to upgrade their TLS certificates.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Director of Public Communications",
+          "quote": "\"Nobody obeys a national emergency alert that reads like a typo-ridden intern slide deck! Fire the intelligence copywriters immediately and recruit sharp-tongued simcluster posters to rewrite our cyber advisories.\"",
+          "headline": "signals intelligence fires bureaucrats and hires online shitposters to draft cyber alerts",
+          "effects": {
+            "post_quantum_readiness": 35,
+            "simcluster_centrality": 40,
+            "epistemic_calibration": 20,
+            "government_size": -15,
+            "culture": 25,
+            "authoritarianism": -10
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Supreme Cyber-Marshal",
+          "quote": "\"Mock the acronyms all you like—when the firewall cuts off your bank account at dawn, you'll migrate to ML-KEM-768! Enforce the 10 p.m. directive by martial packet inspection across every ISP in @@NAME@@.\"",
+          "headline": "martial firewall disconnects @@DEMONYMPLURAL@@ who fail to obey late-night post-quantum decree",
+          "effects": {
+            "post_quantum_readiness": 55,
+            "authoritarianism": 45,
+            "civil_rights": -40,
+            "economy": -25,
+            "safety": 30,
+            "self_hosted_pds_adoption": 20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Minister of Semantic Orthodoxy",
+          "quote": "\"Never admit a typo in a state document! Issue a midnight executive order legally renaming Artificial Intelligence to 'Synthetic Intelligence (SI)' in all textbooks, patents, and @@MAJORINDUSTRY@@ filings.\"",
+          "headline": "@@NAME@@ legally renames AI to 'Frontier SI' to cover up an intelligence agency typo",
+          "effects": {
+            "copium_reserves": 55,
+            "ignorance": 25,
+            "government_size": 20,
+            "authoritarianism": 20,
+            "epistemic_calibration": -30,
+            "book_publishing": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_004",
+      "title": "The Soft-Key Lottery",
+      "category": "cryptography_and_epistemics",
+      "tags": ["cryptography", "yubikey", "post-quantum", "markets"],
+      "summary": "A startling preprint has revealed that integer factoring is tractable only for a bizarre mathematical sliver of primes—meaning roughly 1 in 100 @@DEMONYM@@ private keys are quietly 'soft.' Pawnshops across @@CAPITAL@@ are overflowing with panic-sold YubiKeys as frantic residents wonder whether their digital fortunes are guarded by wet tissue paper.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Minister of Digital Infrastructure",
+          "quote": "\"No citizen should gamble their life savings on prime-factor roulette! Launch a taxpayer-funded YubiKey buyback and ship pre-hardened post-quantum tokens to every household in @@NAME@@.\"",
+          "headline": "government launches nationwide YubiKey buyback and post-quantum hardware swap",
+          "effects": {
+            "post_quantum_readiness": 50,
+            "taxation": 25,
+            "safety": 30,
+            "manufacturing": 20,
+            "government_size": 25,
+            "black_market": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chairman of @@PREDICTIONMARKET@@",
+          "quote": "\"This is a pricing problem, not a panic problem! Let citizens buy Soft-Key Insurance Derivatives and trade public odds on whether @@LEADER@@'s signing key will crack before Friday.\"",
+          "headline": "traders price individual citizens' odds of holding 'soft' private keys on open exchanges",
+          "effects": {
+            "prediction_market_liquidity": 45,
+            "gambling": 30,
+            "economy": 20,
+            "crime": 20,
+            "safety": -20,
+            "epistemic_calibration": 15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Governor of the Central Bank",
+          "quote": "\"Burn the boats! Declare classical RSA signatures legally void at midnight—until banks re-key onto lattice schemes, all mortgages and @@MAJORINDUSTRY@@ invoices must be settled in wax-sealed paper checks.\"",
+          "headline": "classical RSA is outlawed overnight as @@CAPITAL@@ reverts to wax-sealed paper checks",
+          "effects": {
+            "post_quantum_readiness": 40,
+            "economic_output": -40,
+            "economy": -35,
+            "safety": 25,
+            "book_publishing": 20,
+            "cautionary_tale_compliance": 35
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"A 1-in-100 risk? Please—my keys have survived twelve rumored cryptocalypses since 2018! Do nothing, buy the panic-sold YubiKeys at ten cents on the @@CURRENCY@@, and enjoy the free hardware.\"",
+          "headline": "state shrugs off soft-key panic while bargain hunters scoop up discounted YubiKeys",
+          "effects": {
+            "nothing_ever_happens_index": 50,
+            "post_quantum_readiness": -35,
+            "retail": 20,
+            "crime": 25,
+            "economy": 15,
+            "copium_reserves": 25
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_005",
+      "title": "Hot-Swapping engine-25519 at Midnight",
+      "category": "cryptography_and_epistemics",
+      "tags": ["fpga", "post-quantum", "hardware", "homelab"],
+      "summary": "Unable to wait for sluggish procurement committees, squads of caffeinated hardware hackers across @@NAME@@ have been prying open municipal fiber cabinets at 2 a.m. to hot-swap FPGA engine-25519 cores for post-quantum keccak bitstreams. Three traffic intersections now flash cryptographic proofs instead of yellow lights.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Commander of the Irregular Signals Corps",
+          "quote": "\"These kids shipped in six hours what our defense contractors quoted five billion @@CURRENCYPLURAL@@ to study! Deputize the midnight FPGA hackers as an official Post-Quantum National Guard and hand them the master cabinet keys.\"",
+          "headline": "midnight FPGA hackers are deputized as @@NAME@@'s official Post-Quantum Militia",
+          "effects": {
+            "post_quantum_readiness": 50,
+            "compute_sovereignty": 40,
+            "vibecoding_velocity": 25,
+            "safety": -20,
+            "law_enforcement": -15,
+            "information_technology": 35
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Minister of Public Works",
+          "quote": "\"A commuter bus nearly collided with a pedestrian walking two @@ANIMALPLURAL@@ because someone reflashed a traffic controller with experimental Rust! Arrest the vigilante solderers and bolt every telecom cabinet shut with steel padlocks.\"",
+          "headline": "police crack down on vigilante hardware hackers tampering with municipal fiber routers",
+          "effects": {
+            "law_enforcement": 35,
+            "safety": 30,
+            "post_quantum_readiness": -25,
+            "compute_sovereignty": -25,
+            "public_transport": 20,
+            "civil_rights": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Industrial Modernization Secretary",
+          "quote": "\"Keep them out of the street cabinets by giving them legitimate hardware! Subsidize domestic FPGA fabrication so every school, clinic, and homelab gets certified Classic McEliece and Keccak boards.\"",
+          "headline": "state subsidizes domestic post-quantum FPGA fabs for schools and homelabs",
+          "effects": {
+            "post_quantum_readiness": 45,
+            "manufacturing": 35,
+            "business_subsidization": 30,
+            "taxation": 20,
+            "compute_sovereignty": 30,
+            "scientific_advancement": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_006",
+      "title": "Satoshiwatch Flips to 'O Fug'",
+      "category": "cryptography_and_epistemics",
+      "tags": ["cryptocalypse", "satoshiwatch", "markets", "vagueposting"],
+      "summary": "Autonomous doomsday dashboards cryptocalypse and satoshiwatch—built by a hyperactive bot on @@PDSHOST@@ to poll ancient genesis wallets every ten minutes and flash giant red 'o fug' if a single coin moves—suffered a 3 a.m. API parser hiccup. Within twelve minutes, terrified traders wiped 18% off @@NAME@@'s stock exchange before realizing nobody had moved a single coin.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Treasury Crisis Director",
+          "quote": "\"We cannot let an unreviewed weekend micro-app trigger a bank run with two lowercase words! Nationalize satoshiwatch and cryptocalypse under the Central Bank with strict triple-redundant alert verification.\"",
+          "headline": "the Central Bank nationalizes genesis-wallet doomsday monitors after false 'o fug' market crash",
+          "effects": {
+            "government_size": 30,
+            "economy": 20,
+            "vibecoding_velocity": -25,
+            "epistemic_calibration": 25,
+            "safety": 20,
+            "political_freedom": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chairman of the Securities Commission",
+          "quote": "\"Shouting 'o fug' in a crowded orderbook is financial arson! Ban autonomous crisis dashboards from publishing unverified cryptographic alarms and fine their operators ten million @@CURRENCYPLURAL@@ per false alarm.\"",
+          "headline": "regulators outlaw unverified doomsday-clock dashboards following overnight flash crash",
+          "effects": {
+            "civil_rights": -30,
+            "law_enforcement": 25,
+            "vagueposting_frontier": -30,
+            "economy": 25,
+            "black_market": 20,
+            "cautionary_tale_compliance": 15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Chief Post-Quantum Economist",
+          "quote": "\"Treat that glitch as a free fire drill! Clearly our financial plumbing is terrified of broken signatures—convert the sovereign treasury into quantum-resistant bearer bonds and thank the bot for waking us up.\"",
+          "headline": "@@NAME@@ migrates its sovereign treasury to post-quantum bonds after dashboard scare",
+          "effects": {
+            "post_quantum_readiness": 45,
+            "economic_output": -15,
+            "safety": 25,
+            "epistemic_calibration": 20,
+            "information_technology": 25,
+            "nothing_ever_happens_index": -25
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"The cure for fragile markets is exposure therapy! Fund fifty competing alarmist dashboards flashing 'o fug' at random intervals until traders finally learn to check the actual blockchain before hitting sell.\"",
+          "headline": "state funds dozens of competing doomsday bots to inoculate traders against panic",
+          "effects": {
+            "nothing_ever_happens_index": 40,
+            "vibecoding_velocity": 30,
+            "gambling": 25,
+            "epistemic_calibration": 15,
+            "economy": -15,
+            "culture": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_007",
+      "title": "Thanksgiving One-Time Pads",
+      "category": "cryptography_and_epistemics",
+      "tags": ["post-quantum", "preppers", "cryptography", "culture"],
+      "summary": "Convinced that every digital cipher is already compromised, members of @@FACTION1@@ have spent the holiday week printing thousands of pages of random hexadecimal one-time pads to exchange with relatives over dinner, then ceremonially burning each page in the gravy boat. Forestry officials warn paper mills are running out of pulp.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Postmaster General",
+          "quote": "\"Information-theoretic security never goes out of fashion! Have the National Postal Service print pocket-sized, soy-ink one-time pad booklets for every family—reusable at holidays and completely immune to quantum computers.\"",
+          "headline": "post offices distribute free soy-ink one-time pad booklets for holiday family diplomacy",
+          "effects": {
+            "post_quantum_readiness": 35,
+            "book_publishing": 30,
+            "government_size": 20,
+            "civil_rights": 25,
+            "eco_friendliness": -15,
+            "culture": 20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Minister of Environment",
+          "quote": "\"Clear-cutting ancient @@REGION@@ forests just so paranoid uncles can encrypt casserole recipes is ecological madness! Levy a punitive Paper Entropy Tax on home-printed cipher pads and invest in digital post-quantum standards.\"",
+          "headline": "@@NAME@@ taxes home-printed one-time pads to protect forests from prepper paranoia",
+          "effects": {
+            "eco_friendliness": 35,
+            "environmental_beauty": 25,
+            "taxation": 20,
+            "post_quantum_readiness": 15,
+            "civil_rights": -20,
+            "compute_sovereignty": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Counterintelligence Chief",
+          "quote": "\"Unbreakable household ciphers are a dream come true for smugglers and tax cheats! Outlaw private one-time pads exceeding 128 bytes and require citizens to use state-escrowed messaging apps for family gossip.\"",
+          "headline": "private paper one-time pads are banned as intelligence agencies demand escrowed family chats",
+          "effects": {
+            "authoritarianism": 45,
+            "civil_rights": -45,
+            "law_enforcement": 35,
+            "black_market": 35,
+            "post_quantum_readiness": -30,
+            "safety": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_008",
+      "title": "Attempt No Landing in Cryptography",
+      "category": "cryptography_and_epistemics",
+      "tags": ["cryptography", "vibecoding", "security", "formal-verification"],
+      "summary": "Despite stern warnings plastered across @@SUBSTACK@@ reading 'ALL THESE WORLDS ARE YOURS, EXCEPT CRYPTOGRAPHY. ATTEMPT NO LANDING THERE,' eager vibe-coders keep rolling bespoke elliptic curves and homemade lattice ciphers for municipal voting apps and @@MAJORINDUSTRY@@ payrolls. Three town budgets vanished this morning via a padding-oracle bug.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Dean of Formal Methods",
+          "quote": "\"Amateurs inventing ciphers is like toddlers juggling plutonium! Make 'rolling your own crypto in production' a statutory misdemeanor punishable by 200 hours of mandatory Lean4 proof-assistant community service.\"",
+          "headline": "rolling your own cryptography becomes a crime punishable by mandatory Lean4 community service",
+          "effects": {
+            "formal_verification_rigor": 45,
+            "post_quantum_readiness": 35,
+            "vibecoding_velocity": -30,
+            "safety": 30,
+            "civil_rights": -20,
+            "law_enforcement": 20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Minister of Competitive Security",
+          "quote": "\"Don't ban experimentation—weaponize greed against bad math! Establish an official National Bug-Bounty Colosseum where any citizen who breaks a state or corporate cipher legally keeps 10% of the protected vault.\"",
+          "headline": "state opens legal Bug-Bounty Colosseum rewarding citizens for cracking shoddy domestic ciphers",
+          "effects": {
+            "post_quantum_readiness": 40,
+            "information_technology": 35,
+            "crime": -20,
+            "economy": 20,
+            "epistemic_calibration": 25,
+            "cautionary_tale_compliance": 15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, High Abbot of the Mathematical Guild",
+          "quote": "\"Seal cryptography inside an austere State Monastery of tenured number theorists! Only state-blessed algorithms blessed by three gray-bearded cryptographers may touch @@NAME@@'s fiber lines.\"",
+          "headline": "cryptography is quarantined inside an exclusive state monastery of tenured mathematicians",
+          "effects": {
+            "government_size": 30,
+            "post_quantum_readiness": 25,
+            "formal_verification_rigor": 35,
+            "information_technology": -20,
+            "business_subsidization": -15,
+            "religiousness": 15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"How else will our youth learn why ECB mode is hilarious? Keep custom ciphers legal—if a municipality trusts a vibe-coded XOR loop with its sewer budget, natural selection will teach the next mayor faster than any statute!\"",
+          "headline": "government refuses to regulate homemade ciphers as municipal budgets vanish in cryptographic carnage",
+          "effects": {
+            "vibecoding_velocity": 40,
+            "political_freedom": 20,
+            "crime": 35,
+            "safety": -35,
+            "post_quantum_readiness": -30,
+            "torment_nexus_output": 25
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_009",
+      "title": "The Forthcoming Statement Tax",
+      "category": "cryptography_and_epistemics",
+      "tags": ["vagueposting", "cirg", "bureaucracy", "epistemics"],
+      "summary": "Inspired by CIRG's legendary placeholder page, every ministry, tech startup, and neighborhood HOA in @@NAME@@ now publishes solemn web pages reading 'Forthcoming Statement: This statement has not been published yet.' Parliament itself adjourned early after posting a 'Forthcoming Budget' containing zero numbers and one winking emoji.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Comptroller of the Treasury",
+          "quote": "\"Turn this epidemic of theatrical stalling into sweet revenue! Impose a compounding daily 'Forthcoming Tax' of 10,000 @@CURRENCYPLURAL@@ on any organization that posts an empty announcement without shipping details within 72 hours.\"",
+          "headline": "treasury levies punishing daily tax on empty 'forthcoming statement' announcements",
+          "effects": {
+            "vagueposting_frontier": -45,
+            "taxation": 25,
+            "epistemic_calibration": 30,
+            "economy": 15,
+            "government_size": 15,
+            "nothing_ever_happens_index": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Ambassador from @@PREDICTIONMARKET@@",
+          "quote": "\"Make teasers put skin in the game! Require any entity publishing a 'forthcoming' teaser to lock up an escrow bond that automatically pays out to short-sellers if the final announcement turns out to be a nothingburger.\"",
+          "headline": "organizations must stake escrow bonds on prediction markets before posting teaser announcements",
+          "effects": {
+            "prediction_market_liquidity": 45,
+            "epistemic_calibration": 35,
+            "vagueposting_frontier": -35,
+            "gambling": 20,
+            "economy": 20,
+            "corruption": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Apophatic Governance Theorist",
+          "quote": "\"Brilliant! A 'Forthcoming Budget' never alienates voters, never sparks riots, and costs zero @@CURRENCYPLURAL@@ to administer. Officially transition @@FULLNAME@@ to suspense-based governance!\"",
+          "headline": "Parliament adopts apophatic governance by replacing laws with eternal 'forthcoming' placeholders",
+          "effects": {
+            "vagueposting_frontier": 55,
+            "nothing_ever_happens_index": 40,
+            "government_size": -30,
+            "taxation": -25,
+            "corruption": 30,
+            "public_education": -20
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_010",
+      "title": "Harvest Now, Decrypt Whenever",
+      "category": "cryptography_and_epistemics",
+      "tags": ["post-quantum", "privacy", "espionage", "encryption"],
+      "summary": "Whistleblowers have confirmed that rival powers across @@REGION@@ have been vacuuming up every encrypted @@DEMONYM@@ group chat, tax return, and late-night @@GROUPHOUSE@@ confession since 2014, waiting patiently for fault-tolerant quantum rigs to crack them open.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Director of Asymmetric Chaff",
+          "quote": "\"Bankrupt their storage centers! Deploy @@MODELNAME@@ across the national fiber backbone to generate five trillion petabytes of hyper-plausible fake diary entries and bogus state secrets—let foreign spies choke on infinite synthetic gossip.\"",
+          "headline": "@@NAME@@ floods its fiber network with trillions of synthetic decoy secrets to drown foreign spies",
+          "effects": {
+            "post_quantum_readiness": 35,
+            "information_technology": 30,
+            "slop_resistance": -35,
+            "eco_friendliness": -20,
+            "safety": 25,
+            "torment_nexus_output": 30
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Radical Transparency Evangelist",
+          "quote": "\"You cannot blackmail a nation that already aired its own dirty laundry! Declare a National Radical Honesty Jubilee—publish all pre-2026 archives voluntarily and grant blanket social amnesty for cringe posts.\"",
+          "headline": "citizens voluntarily publish decade-old private chats to render quantum blackmail worthless",
+          "effects": {
+            "civil_rights": -25,
+            "decoupling_index": 45,
+            "epistemic_calibration": 25,
+            "culture": 30,
+            "post_quantum_readiness": 20,
+            "inclusiveness": 20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Minister of Cyber-Offense",
+          "quote": "\"Defense is for cowards! Contract @@AILAB@@ to build offensive quantum-crypto breakers and melt the rival intelligence servers before they can read a single @@DEMONYM@@ love letter!\"",
+          "headline": "@@NAME@@ funds preemptive cyber-offense raids to destroy foreign quantum decryption vaults",
+          "effects": {
+            "weaponization": 45,
+            "pacifism": -45,
+            "arms_manufacturing": 30,
+            "post_quantum_readiness": 25,
+            "p_doom": 25,
+            "patriotism": 25
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Retroactive privacy is gone, so protect tomorrow's traffic. Mandate hybrid ML-KEM plus Classic McEliece encryption on every consumer router and subsidize sovereign self-hosted servers on @@PDSHOST@@.\"",
+          "headline": "hybrid post-quantum encryption becomes mandatory on all consumer routers and personal servers",
+          "effects": {
+            "post_quantum_readiness": 55,
+            "self_hosted_pds_adoption": 35,
+            "civil_rights": 25,
+            "taxation": 15,
+            "safety": 25,
+            "economy": -10
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_011",
+      "title": "The Great YubiKey Smuggling Ring",
+      "category": "cryptography_and_epistemics",
+      "tags": ["yubikey", "black-market", "hardware", "security"],
+      "summary": "After panic-sellers crashed secondhand hardware-key prices to pennies on the @@CURRENCY@@, shadowy cartels bought up crates of surplus tokens and began hawking firmware-trojaned USB keys disguised as lucky @@ANIMAL@@ keychains outside @@CAPITAL@@ subway stations.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Director of the National Hardware Mint",
+          "quote": "\"Security tokens belong in cleanrooms, not trench coats! Open a public Open-Hardware Mint producing auditable, transparent-case post-quantum keys stamped with the seal of @@FULLNAME@@.\"",
+          "headline": "the National Hardware Mint opens to manufacture transparent, open-source post-quantum USB tokens",
+          "effects": {
+            "post_quantum_readiness": 40,
+            "manufacturing": 30,
+            "compute_sovereignty": 35,
+            "black_market": -30,
+            "government_size": 20,
+            "safety": 25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Minister of Biometric Harmony",
+          "quote": "\"Hardware dongles are obsolete trinkets! Retire USB keys altogether and enroll every citizen in a seamless national iris-and-gait recognition mesh tied directly to their bank accounts.\"",
+          "headline": "state phases out USB keys in favor of mandatory nationwide iris-and-gait scanning",
+          "effects": {
+            "authoritarianism": 50,
+            "civil_rights": -50,
+            "safety": 30,
+            "crime": -25,
+            "self_hosted_pds_adoption": -30,
+            "torment_nexus_output": 35
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Education Reformer",
+          "quote": "\"Don't nanny the market—upgrade the citizens! Leave street-corner hardware unregulated, but teach every third-grader how to desolder an MCU, dump its ROM, and verify reproducible SHA-512 builds.\"",
+          "headline": "elementary schools add firmware reverse-engineering to combat trojaned street-corner USB keys",
+          "effects": {
+            "public_education": 35,
+            "intelligence": 30,
+            "compute_sovereignty": 40,
+            "black_market": 15,
+            "cyberpsychosis_proficiency": 25,
+            "economy": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_012",
+      "title": "Pacing the Vagueposting Frontier",
+      "category": "cryptography_and_epistemics",
+      "tags": ["vagueposting", "markets", "finance", "regulation"],
+      "summary": "A lucrative new guild of 'Frontier Vaguepost Consultants' now charges @@MAJORINDUSTRY@@ executives hundreds of thousands of @@CURRENCYPLURAL@@ to post exquisitely ominous half-sentences—like 'wild week in @@CAPITAL@@, can't say more yet 👀'—that swing stock prices without technically revealing material facts.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Financial Fraud Prosecutor",
+          "quote": "\"A wink and an eyes emoji moving three billion @@CURRENCYPLURAL@@ is still market manipulation! Expand securities fraud statutes to prosecute intentional corporate vagueposting with the full wrath of the exchange police.\"",
+          "headline": "regulators classify corporate eyes-emoji teasers as felony securities manipulation",
+          "effects": {
+            "vagueposting_frontier": -40,
+            "law_enforcement": 30,
+            "corruption": -30,
+            "civil_rights": -20,
+            "economy": 15,
+            "epistemic_calibration": 25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chairman of the Stabilization Board",
+          "quote": "\"Fight vibes with bigger vibes! Fund a State Counter-Vagueposting Desk whose sole duty is posting even more serene, cryptic reassurances whenever corporate consultants try to spook the indexes.\"",
+          "headline": "government launches Counter-Vagueposting Desk to calm markets with soothingly cryptic riddles",
+          "effects": {
+            "vagueposting_frontier": 45,
+            "government_size": 25,
+            "copium_reserves": 35,
+            "nothing_ever_happens_index": 30,
+            "economy": 10,
+            "corruption": 15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Senior Economist from @@GROUPHOUSE@@",
+          "quote": "\"Require every licensed vagueposter to deposit a cryptographically salted envelope with the Ministry proving an actual event exists behind their hint—opened in 30 days so liars are publicly shamed on the evening news!\"",
+          "headline": "vaguepost consultants must file salted proof envelopes or face public shaming for nothingburgers",
+          "effects": {
+            "epistemic_calibration": 40,
+            "vagueposting_frontier": -20,
+            "formal_verification_rigor": 20,
+            "corruption": -25,
+            "culture": 20,
+            "prediction_market_liquidity": 20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"If investors are foolish enough to buy or sell on a single eyeball emoji, they deserve to lose their shirts! Keep vaguepost consulting completely legal as a vital wealth transfer from gullible funds to clever writers.\"",
+          "headline": "vaguepost consulting thrives legally as gullible funds hemorrhage cash to cryptic emoji traders",
+          "effects": {
+            "vagueposting_frontier": 40,
+            "economy": 15,
+            "gambling": 30,
+            "ignorance": 20,
+            "income_equality": -25,
+            "civil_rights": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_013",
+      "title": "Book Move, Your Honor",
+      "category": "cryptography_and_epistemics",
+      "tags": ["gwernian-angel", "archives", "law", "epistemics"],
+      "summary": "Parliamentary debates and courtroom trials in @@NAME@@ have ground to a halt as citizens deploy personal 'Gwernian Angels'—autonomous AI exobrains trained on their entire posting history. Whenever an opponent raises an objection, users merely utter 'book move' and their angel blasts the chamber with hyper-footnoted 2018 blog receipts.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Parliamentary Archivist",
+          "quote": "\"Hypocrisy dies in sunlight! Issue every lawmaker and cabinet minister a mandatory Gwernian Angel plugged directly into the parliamentary PA system so no politician can ever pretend they didn't reverse their stance in 2021.\"",
+          "headline": "parliamentary debates feature mandatory Gwernian Angels auto-citing ministers' old contradictions",
+          "effects": {
+            "gwernian_archival_recall": 55,
+            "corruption": -35,
+            "epistemic_calibration": 30,
+            "political_freedom": 20,
+            "e_tsundoku_backlog": 25,
+            "government_size": 15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chief Justice of @@CAPITAL@@",
+          "quote": "\"A courtroom is not a reply thread! Outlaw automated 'book move' citation daemons in legal and civic proceedings—citizens must argue with their actual meat brains instead of burying juries in 900-footnote ambushes.\"",
+          "headline": "automated 'book move' archival daemons are banned from @@DEMONYM@@ courtrooms and legislature",
+          "effects": {
+            "gwernian_archival_recall": -40,
+            "law_enforcement": 20,
+            "civil_rights": -20,
+            "culture": 15,
+            "slop_resistance": 25,
+            "intelligence": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Minister of Personal Growth",
+          "quote": "\"People are allowed to change their minds without a robot haunting them forever! Enact a constitutional 'Right to Contradict Your 2019 Self'—automatically nullifying any archival receipt older than 36 months.\"",
+          "headline": "@@NAME@@ enshrines a statutory Right to Contradict Your Past Self after three years",
+          "effects": {
+            "gwernian_archival_recall": -25,
+            "civil_rights": 35,
+            "compassion": 30,
+            "epistemic_calibration": -15,
+            "decoupling_index": 20,
+            "inclusiveness": 20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Why stop at individuals? Merge every public archive into a single Sovereign National Gwernian Angel hosted on @@PDSHOST@@ so all @@POPULATION@@ citizens can summon collective footnotes in milliseconds!\"",
+          "headline": "state launches a shared National Gwernian Angel indexing every footnote in @@NAME@@",
+          "effects": {
+            "gwernian_archival_recall": 60,
+            "scientific_advancement": 30,
+            "intelligence": 25,
+            "taxation": 20,
+            "e_tsundoku_backlog": 30,
+            "atproto_lexicon_proliferation": 25
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_014",
+      "title": "Two Thousand Items Too Early",
+      "category": "cryptography_and_epistemics",
+      "tags": ["graph-curation", "feeds", "productivity", "microblog"],
+      "summary": "Following a viral essay in @@SUBSTACK@@ warning that 'most people quit their microblog local graph curation project about 2,000 items too early,' tens of thousands of @@DEMONYMPLURAL@@ have taken unpaid leave from @@MAJORINDUSTRY@@ to spend fourteen hours a day hand-pruning mute rules, starter packs, and custom feeds.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Minister of Cultural Gardening",
+          "quote": "\"Clean information ecosystems are public infrastructure! Recognize artisanal local graph curation as paid civic labor and grant tax deductions to any citizen maintaining a custom feed with over 2,000 hand-audited nodes.\"",
+          "headline": "artisanal microblog graph curation is subsidized as vital civic infrastructure",
+          "effects": {
+            "microblog_graph_curation": 55,
+            "simcluster_centrality": 35,
+            "culture": 30,
+            "taxation": 20,
+            "economic_output": -20,
+            "slop_resistance": 30
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chairman of the Industrial Chamber",
+          "quote": "\"Factories in @@CAPITAL@@ are sitting idle while engineers argue over whether to mute @@SIMHANDLE2@@! Require employers to block social graph editors during business hours before our GDP collapses into a starter pack.\"",
+          "headline": "employers block feed-curation dashboards during work hours to stem GDP slump",
+          "effects": {
+            "economic_output": 35,
+            "economy": 25,
+            "microblog_graph_curation": -40,
+            "civil_rights": -25,
+            "average_income": 15,
+            "simcluster_centrality": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Chief Algorithmic Planner",
+          "quote": "\"Why make @@POPULATION@@ citizens garden their own feeds when the Ministry can do it once? Deploy a mandatory, soothing State Discover Algorithm engineered to deliver universally agreeable @@ANIMAL@@ videos and zero drama.\"",
+          "headline": "state imposes unified algorithmic Discover feed to end obsessive manual graph curation",
+          "effects": {
+            "microblog_graph_curation": -55,
+            "slop_resistance": -40,
+            "authoritarianism": 30,
+            "government_size": 25,
+            "copium_reserves": 30,
+            "safety": 15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Automate the grunt work! Fund open-source graph-clustering libraries and pluggable clients so citizens can reach item 2,000 in twenty minutes and still make their afternoon shift.\"",
+          "headline": "open-source local-graph tools automate feed curation without sacrificing productivity",
+          "effects": {
+            "microblog_graph_curation": 40,
+            "information_technology": 30,
+            "atproto_lexicon_proliferation": 30,
+            "vibecoding_velocity": 20,
+            "economy": 15,
+            "business_subsidization": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_015",
+      "title": "The Weaponized Mute-List Treaty",
+      "category": "cryptography_and_epistemics",
+      "tags": ["moderation", "blocklists", "diplomacy", "atproto"],
+      "summary": "Civic harmony in @@NAME@@ has fractured after rival chapters of @@FACTION1@@ and @@FACTION2@@ weaponized shared public blocklists—mass-subscribing thousands of users to lists accusing ordinary bakers and mathematicians of being 'Undisclosed Bots,' 'Known Two-Boxers,' and 'Cautionary Tale Ignore-ers.'",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Civil Libel Commissioner",
+          "quote": "\"Slapping a citizen onto a public slander list is defamation with a subscribe button! Make malicious inclusion on a shared blocklist actionable civil libel unless backed by verifiable evidence.\"",
+          "headline": "defamatory public blocklists are ruled actionable civil libel by @@NAME@@ courts",
+          "effects": {
+            "civil_rights": 25,
+            "law_enforcement": 25,
+            "microblog_graph_curation": -20,
+            "decoupling_index": 25,
+            "epistemic_calibration": 25,
+            "political_freedom": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Free-Association Purist",
+          "quote": "\"Nobody owes anyone their timeline! Defend absolute mute-list sovereignty—if @@SIMHANDLE1@@ wants to maintain a list titled 'People Whose Vibes Annoy Me,' that is sacred political speech.\"",
+          "headline": "@@NAME@@ affirms absolute freedom to publish arbitrary public blocklists and mute packs",
+          "effects": {
+            "political_freedom": 35,
+            "civil_rights": 25,
+            "microblog_graph_curation": 35,
+            "inclusiveness": -30,
+            "decoupling_index": -20,
+            "ideological_radicality": 20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Civic Protocol Ombudsman",
+          "quote": "\"Power requires due process. Mandate that any public labeler or mute list exceeding 500 subscribers maintain an open appeals queue, cryptographic audit logs, and transparent inclusion criteria.\"",
+          "headline": "large public mute lists and labelers must maintain open appeals boards and audit logs",
+          "effects": {
+            "atproto_lexicon_proliferation": 30,
+            "epistemic_calibration": 30,
+            "government_size": 25,
+            "inclusiveness": 25,
+            "microblog_graph_curation": 20,
+            "corruption": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Echo chambers are rotting the republic! Outlaw shared blocklists altogether and force every resident of @@CAPITAL@@ into one gloriously chaotic chronological firehose where everyone must look their neighbors in the eye.\"",
+          "headline": "shared blocklists are abolished as citizens are forced into a single chronological public square",
+          "effects": {
+            "microblog_graph_curation": -50,
+            "authoritarianism": 30,
+            "ideological_radicality": 35,
+            "decoupling_index": -30,
+            "crime": 15,
+            "culture": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_016",
+      "title": "The Firehose Subtweet Surveillance Daemon",
+      "category": "cryptography_and_epistemics",
+      "tags": ["atproto", "firehose", "surveillance", "subtweets"],
+      "summary": "A tinkerer operating under the hashtag #darkatproideasio has wired @@MODELNAME@@ directly to the national ATProto firehose, launching a real-time daemon that pings @@HANDLE@@ and fellow citizens whenever anyone obliquely subtweets them without mentioning their handle. Fistfights have already broken out across three @@CAPITAL@@ espresso bars.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Minister of Mental Hygiene",
+          "quote": "\"Human civilization rests on not knowing what acquaintances mutter behind your back! Shut down the subtweet daemon immediately and classify automated indirect-gossip detection as illegal harassment.\"",
+          "headline": "state unplugs firehose subtweet-detection daemon to preserve public sanity",
+          "effects": {
+            "health": 25,
+            "safety": 25,
+            "cautionary_tale_compliance": 30,
+            "torment_nexus_output": -30,
+            "civil_rights": -20,
+            "vagueposting_frontier": 20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Director of Domestic Intelligence",
+          "quote": "\"Brilliant engineering—why leave it to hobbyists? Acquire the daemon for the Interior Ministry so our analysts receive instant alerts whenever dissidents obliquely shade @@LEADER@@!\"",
+          "headline": "the Interior Ministry absorbs firehose subtweet daemon to monitor oblique political shade",
+          "effects": {
+            "authoritarianism": 50,
+            "law_enforcement": 40,
+            "civil_rights": -45,
+            "torment_nexus_output": 45,
+            "political_freedom": -35,
+            "vagueposting_frontier": -25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Radical Candor Philosopher",
+          "quote": "\"Passive-aggressive indirectness is epistemic cowardice! Keep the daemon legal and open-source—if you're going to insult @@SIMHANDLE2@@'s epistemology, do it with your chest out and tag them properly.\"",
+          "headline": "subtweet-tracking bots remain legal as @@DEMONYMPLURAL@@ abandon indirect shade for open feuds",
+          "effects": {
+            "epistemic_calibration": 20,
+            "vagueposting_frontier": -35,
+            "decoupling_index": 25,
+            "crime": 15,
+            "ideological_radicality": 25,
+            "torment_nexus_output": 25
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Defend the ancient art of subtle shade with adversarial machine learning! Distribute free prompt-injection browser plugins that scramble subtweets just enough to blind the firehose daemon.\"",
+          "headline": "state distributes adversarial browser tools so citizens may subtweet in peace",
+          "effects": {
+            "vagueposting_frontier": 40,
+            "civil_rights": 30,
+            "information_technology": 25,
+            "cyberpsychosis_proficiency": 25,
+            "microblog_graph_curation": 20,
+            "safety": -10
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_017",
+      "title": "The Museum Tour of Dead Links",
+      "category": "cryptography_and_epistemics",
+      "tags": ["archives", "museum-tour", "epistemics", "culture"],
+      "summary": "As @@SUBSTACK@@ publishes its 67th 'Simcluster Museum Tour,' alarmed curators warn that 40% of @@NAME@@'s formative digital heritage—legendary reply chains, expired blog essays, and early @@GROUPHOUSE@@ manifestos—has rotted into 404 errors on abandoned servers.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, National Archivist-General",
+          "quote": "\"A civilization without receipts is just rumors in a trench coat! Establish a taxpayer-funded Gwernian Preservation Archive mirroring every public post, zine, and personal repository in @@NAME@@ in perpetuity.\"",
+          "headline": "the National Gwernian Preservation Archive begins mirroring every public post and blog forever",
+          "effects": {
+            "gwernian_archival_recall": 55,
+            "culture": 35,
+            "book_publishing": 25,
+            "taxation": 20,
+            "government_size": 25,
+            "e_tsundoku_backlog": 30
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Privacy & Ephemerality Advocate",
+          "quote": "\"Let dead links rest in peace! Humanity thrived for millennia because embarrassing tavern boasts evaporated by Tuesday. Mandate automatic seven-year expiration on non-governmental web archives.\"",
+          "headline": "mandatory digital decay laws purge seven-year-old internet posts to protect citizen dignity",
+          "effects": {
+            "gwernian_archival_recall": -50,
+            "civil_rights": 35,
+            "compassion": 25,
+            "e_tsundoku_backlog": -35,
+            "culture": -20,
+            "epistemic_calibration": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Executive at @@AILAB@@",
+          "quote": "\"Skip the dusty government servers—sell us exclusive ingestion rights to the dead-link ruins! We'll distill all of @@NAME@@'s lost lore into @@MODELNAME@@ and license a friendly museum chatbot back to schools for a modest fee.\"",
+          "headline": "@@AILAB@@ privatizes national internet ruins and rents historical summaries back to citizens",
+          "effects": {
+            "economy": 25,
+            "business_subsidization": 30,
+            "compute_sovereignty": -35,
+            "gwernian_archival_recall": 20,
+            "corruption": 25,
+            "slop_resistance": -20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Cloud servers rot, but quartz lasts a million years! Pay local craftspeople and sovereign PDS operators bounties to mirror cultural archives onto decentralized nodes and laser-etched granite plaques.\"",
+          "headline": "citizen archivists earn bounties backing up dead blogs onto sovereign nodes and granite slabs",
+          "effects": {
+            "self_hosted_pds_adoption": 40,
+            "gwernian_archival_recall": 35,
+            "basket_weaving": 20,
+            "culture": 25,
+            "taxation": 15,
+            "simcluster_centrality": 30
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_018",
+      "title": "Negative Results or Bust",
+      "category": "cryptography_and_epistemics",
+      "tags": ["science", "epistemics", "splean", "archives"],
+      "summary": "Frustrated by academic journals hiding dead ends to chase splashy headlines, reformers note that AI research agents are patient enough to write up every failed experiment without ego. They are demanding @@NAME@@ force every publicly funded lab to publish its null results, botched assays, and humiliating typos.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Minister of Scientific Integrity",
+          "quote": "\"Half of science is knowing which corridors end in brick walls! Require every grant recipient to deploy automated lab-notebook agents publishing complete negative-result logs into a public national repository.\"",
+          "headline": "publicly funded labs must publish all failed experiments via automated negative-result archives",
+          "effects": {
+            "scientific_advancement": 45,
+            "epistemic_calibration": 40,
+            "gwernian_archival_recall": 30,
+            "government_size": 20,
+            "intelligence": 25,
+            "e_tsundoku_backlog": 25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Architect of the Splean Protocol",
+          "quote": "\"Text writeups aren't enough—biomedical science needs to become formally verifiable! Launch the mandatory 'Splean' Verification Registry docking grant funds from any lab whose p-values fail machine-checked audits.\"",
+          "headline": "@@NAME@@ deploys Splean formal-verification registry to audit biomedical and lab claims",
+          "effects": {
+            "formal_verification_rigor": 50,
+            "scientific_advancement": 35,
+            "health": 25,
+            "lifespan": 20,
+            "business_subsidization": -20,
+            "epistemic_calibration": 35
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Editor-in-Chief of the Royal Journal",
+          "quote": "\"If you flood the literature with ten million boring null results, nobody will ever read anything again! Preserve selective, human-edited prestige journals and trust peer reviewers to separate breakthroughs from clutter.\"",
+          "headline": "prestige journals retain gatekeeping power as negative-result mandate is rejected",
+          "effects": {
+            "book_publishing": 25,
+            "slop_resistance": 20,
+            "scientific_advancement": -20,
+            "epistemic_calibration": -25,
+            "copium_reserves": 25,
+            "corruption": 15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Make failure glorious! Sponsor a state-backed 'Journal of Magnificent Dead Ends' awarding a 100,000-@@CURRENCY@@ prize each month to the funniest, most thoroughly documented hypothesis that face-planted in the lab.\"",
+          "headline": "state funds 'Journal of Magnificent Dead Ends' awarding cash prizes for hilarious null results",
+          "effects": {
+            "scientific_advancement": 30,
+            "culture": 30,
+            "epistemic_calibration": 30,
+            "taxation": 10,
+            "decoupling_index": 20,
+            "public_education": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_019",
+      "title": "The Four-Thousand-Tab Health Crisis",
+      "category": "cryptography_and_epistemics",
+      "tags": ["e-tsundoku", "archives", "energy", "academia"],
+      "summary": "Grid engineers in @@CAPITAL@@ have declared a brownout emergency caused by an epidemic of severe e-tsundoku: scholars, mathematicians, and @@MAJORINDUSTRY@@ analysts are keeping upwards of 4,000 unread arXiv PDFs and nLab wiki tabs open simultaneously 'just in case I read them this weekend.'",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Minister of Grid Efficiency",
+          "quote": "\"Nobody in history has ever gone back to tab #2,847! Order ISPs and browser vendors to enforce a hard 15-tab constitutional ceiling—any older tab is mercy-killed to save our municipal transformers.\"",
+          "headline": "mandatory 15-tab browser limit slashes power consumption and shatters scholars' dreams",
+          "effects": {
+            "e_tsundoku_backlog": -60,
+            "eco_friendliness": 30,
+            "authoritarianism": 30,
+            "civil_rights": -25,
+            "gwernian_archival_recall": -25,
+            "economy": 15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Director of Cognitive Triage",
+          "quote": "\"Don't delete their treasures—digest them! Open free municipal 'Tab Detox Clinics' powered by local quantized swarms that summarize citizens' 4,000 open PDFs into brisk ten-page morning briefs.\"",
+          "headline": "municipal Tab Detox Clinics deploy local AI swarms to summarize citizens' unread PDF hoards",
+          "effects": {
+            "e_tsundoku_backlog": -35,
+            "local_swarm_density": 35,
+            "gwernian_archival_recall": 30,
+            "public_education": 25,
+            "taxation": 15,
+            "slop_resistance": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, spokesperson for @@FACTION2@@",
+          "quote": "\"Four thousand unread tabs is not a disorder—it is an aspirational library of the soul! Declare e-tsundoku a protected scholarly lifestyle and fast-track two new nuclear plants so RAM never sleeps.\"",
+          "headline": "@@NAME@@ builds dedicated power plants to sustain citizens' sacred right to 4,000 open tabs",
+          "effects": {
+            "e_tsundoku_backlog": 50,
+            "intelligence": 20,
+            "compute_sovereignty": 30,
+            "environmental_beauty": -20,
+            "economic_output": 20,
+            "topos_abstraction": 25
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_020",
+      "title": "Default-Feed Gerrymandering",
+      "category": "cryptography_and_epistemics",
+      "tags": ["algorithms", "feeds", "graph-curation", "politics"],
+      "summary": "Leaked server logs suggest @@NAME@@'s dominant social network quietly tweaked its default 'Discover' feed before parliamentary elections, suppressing policy threads from @@FACTION1@@ while boosting outrage videos of @@ANIMALPLURAL@@ knocking over trash cans. Lawmakers are clamoring to rewrite the algorithm.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Protocol Decentralization Architect",
+          "quote": "\"A single default feed is a monarchy in JSON clothing! Abolish default algorithmic feeds entirely—every new user must choose from competing open-source community feeds or build their own local graph from scratch.\"",
+          "headline": "default social feeds are abolished in favor of mandatory algorithmic self-determination",
+          "effects": {
+            "microblog_graph_curation": 55,
+            "political_freedom": 35,
+            "atproto_lexicon_proliferation": 35,
+            "slop_resistance": 30,
+            "retail": -15,
+            "simcluster_centrality": 30
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chairman of the Fairness Commission",
+          "quote": "\"Algorithms are the new town square, so regulate them like water pipes! Require every major social feed to publish open-source ranking weights and submit to quarterly epistemic bias audits.\"",
+          "headline": "major social feed algorithms are regulated as open-source public utilities",
+          "effects": {
+            "government_size": 30,
+            "epistemic_calibration": 30,
+            "political_freedom": 20,
+            "information_technology": 20,
+            "corruption": -25,
+            "microblog_graph_curation": 20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Minister of Compulsory Empathy",
+          "quote": "\"Force citizens out of their bubbles! Mandate that every social timeline in @@NAME@@ inject 20% opposing-viewpoint essays and 10% dry municipal zoning notices between memes.\"",
+          "headline": "law requires social feeds to inject 20% opposing viewpoints and municipal zoning notices",
+          "effects": {
+            "decoupling_index": 25,
+            "authoritarianism": 30,
+            "microblog_graph_curation": -35,
+            "inclusiveness": 20,
+            "ideological_radicality": -20,
+            "civil_rights": -20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Stop pretending feeds are neutral and monetize the bias honestly! Auction off the top ten slots of the national Discover feed every morning to the highest bidder and use the windfall to slash income taxes.\"",
+          "headline": "government auctions top social feed slots daily to cut taxes",
+          "effects": {
+            "taxation": -35,
+            "corruption": 40,
+            "slop_resistance": -40,
+            "economy": 25,
+            "microblog_graph_curation": -25,
+            "ignorance": 25
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_021",
+      "title": "Licensed to Opine",
+      "category": "cryptography_and_epistemics",
+      "tags": ["prediction-markets", "brier-score", "media", "epistemics"],
+      "summary": "After celebrity television pundits confidently predicted the exact opposite outcome of six consecutive crises in @@NAME@@, epistemic reformers have marched on Parliament demanding that every journalist, op-ed writer, and cabinet official maintain a public Brier score on @@PREDICTIONMARKET@@ or forfeit their microphone.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chief Calibration Examiner",
+          "quote": "\"Doctors need licenses so they don't prescribe leeches; pundits should need Brier scores so they don't prescribe wars! Revoke the press pass of any commentator whose 90% confidence claims come true less than half the time.\"",
+          "headline": "journalists and cabinet ministers must maintain passing Brier scores to keep broadcasting licenses",
+          "effects": {
+            "epistemic_calibration": 55,
+            "prediction_market_liquidity": 35,
+            "civil_rights": -35,
+            "political_freedom": -30,
+            "ignorance": -35,
+            "government_size": 25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Free-Press Constitutionalist",
+          "quote": "\"Being gloriously, catastrophically wrong in print is the bedrock of democracy! Reject Brier licensing outright—if citizens want calibrated forecasts, they can read @@SUBSTACK@@ instead of yelling at the television.\"",
+          "headline": "@@NAME@@ defends pundits' constitutional right to be loudly and repeatedly wrong on television",
+          "effects": {
+            "civil_rights": 35,
+            "political_freedom": 30,
+            "epistemic_calibration": -20,
+            "copium_reserves": 30,
+            "book_publishing": 20,
+            "ignorance": 20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Executive Producer of State Broadcasting",
+          "quote": "\"Why license human pundits when we can fire them? Replace every Sunday political talk show with a crisp real-time probability chart from @@PREDICTIONMARKET@@ accompanied by soothing ambient synth music.\"",
+          "headline": "state television replaces political talk shows with live prediction-market ticker charts",
+          "effects": {
+            "prediction_market_liquidity": 45,
+            "epistemic_calibration": 35,
+            "culture": -20,
+            "intelligence": 25,
+            "average_income": -10,
+            "slop_resistance": 25
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Keep the blowhards on air, but add a legally binding 'Bet Against This Take' QR code beneath their chin! Viewers win @@CURRENCYPLURAL@@ straight from the pundit's salary whenever a hot take ages like warm milk.\"",
+          "headline": "viewers legally wager against TV pundits' predictions with payouts docked from hosts' salaries",
+          "effects": {
+            "gambling": 40,
+            "prediction_market_liquidity": 45,
+            "epistemic_calibration": 30,
+            "culture": 25,
+            "civil_rights": 15,
+            "copium_reserves": -25
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_022",
+      "title": "Insider Trading on State Secrets",
+      "category": "cryptography_and_epistemics",
+      "tags": ["prediction-markets", "insider-trading", "secrets", "corruption"],
+      "summary": "An anonymous account named 'totally_not_a_clerk' on @@PREDICTIONMARKET@@ has turned 500 @@CURRENCYPLURAL@@ into a lakeside mansion by nailing the exact minute of three cabinet resignations, two central bank rate hikes, and a classified submarine launch. Parliament is torn between arresting the mole and hiring them as National Forecaster.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Market-Efficiency Evangelist",
+          "quote": "\"Stop clutching your pearls—insider trading is how prediction markets actually discover truth! Explicitly legalize trading on non-lethal state information so @@NAME@@ enjoys the sharpest real-time prices on Earth.\"",
+          "headline": "@@NAME@@ legalizes insider trading on prediction markets to maximize informational efficiency",
+          "effects": {
+            "prediction_market_liquidity": 55,
+            "epistemic_calibration": 40,
+            "corruption": 45,
+            "economy": 20,
+            "safety": -25,
+            "gambling": 30
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Inspector General",
+          "quote": "\"A clerk selling classified cabinet votes for beer money is treason with a sleek UI! Launch aggressive wiretaps, freeze all anonymous exchange wallets, and imprison anyone trading on state secrets.\"",
+          "headline": "wiretap sweep hunts down civil servants profiting from state secrets on prediction markets",
+          "effects": {
+            "law_enforcement": 40,
+            "corruption": -35,
+            "prediction_market_liquidity": -35,
+            "civil_rights": -30,
+            "safety": 25,
+            "black_market": 25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Ethics Reformer",
+          "quote": "\"Fix the incentives cleanly without smashing the markets. Prohibit all civil servants and ministers from holding accounts on forecasting exchanges and require blind index-fund trusts for every public official.\"",
+          "headline": "civil servants are barred from prediction markets and placed in blind financial trusts",
+          "effects": {
+            "corruption": -35,
+            "political_freedom": 20,
+            "epistemic_calibration": 20,
+            "prediction_market_liquidity": -15,
+            "government_size": 15,
+            "income_equality": 15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Play chess, not checkers! Feed deliberately bogus state secrets to suspected leakers, let them bet their mansions on @@PREDICTIONMARKET@@, and watch the Treasury short their bad intel into bankruptcy.\"",
+          "headline": "the Treasury bankrupts government leakers by feeding them fake secrets and shorting their trades",
+          "effects": {
+            "vagueposting_frontier": 35,
+            "prediction_market_liquidity": 25,
+            "corruption": 20,
+            "taxation": -15,
+            "epistemic_calibration": -25,
+            "torment_nexus_output": 30
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_023",
+      "title": "The Ambiguous Market Schism",
+      "category": "cryptography_and_epistemics",
+      "tags": ["prediction-markets", "semantics", "law", "epistemics"],
+      "summary": "Riots have erupted outside the courthouse in @@CAPITAL@@ after a ten-million-@@CURRENCY@@ contract on @@PREDICTIONMARKET@@—asking 'Will @@AILAB@@ achieve genuine AGI before Tuesday?'—resolved YES on a hotly disputed technicality. Armed bands of pedantic YES-holders and literalist NO-holders are pelting each other with printouts of the fine print.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Dean of Analytical Jurisprudence",
+          "quote": "\"Markets need an iron gavel! Charter a Supreme Court of Market Resolution staffed by formal logicians and Lean4 proof checkers whose semantic rulings are final, binding, and appealable to nobody.\"",
+          "headline": "@@NAME@@ charters a Supreme Court of Market Resolution staffed by formal logicians",
+          "effects": {
+            "formal_verification_rigor": 40,
+            "prediction_market_liquidity": 35,
+            "government_size": 30,
+            "law_enforcement": 20,
+            "decoupling_index": 25,
+            "safety": 20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Director of Statistical Standards",
+          "quote": "\"Vague philosophy belongs in coffeehouses, not financial clearinghouses! Ban subjective buzzword contracts and restrict legal prediction markets strictly to unambiguous numerical census, weather, and election metrics.\"",
+          "headline": "subjective prediction markets are banned in favor of strictly numerical verifiable contracts",
+          "effects": {
+            "epistemic_calibration": 35,
+            "prediction_market_liquidity": -25,
+            "safety": 25,
+            "gambling": -20,
+            "vagueposting_frontier": -25,
+            "economy": 15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Populist Morality Crusader",
+          "quote": "\"Look at these grown adults throwing chairs over nerd roulette! Drop the 'epistemic calibration' euphemism—classify every prediction market as an unlicensed street casino and padlock the servers tonight.\"",
+          "headline": "government outlaws prediction markets as unlicensed street casinos following resolution riots",
+          "effects": {
+            "prediction_market_liquidity": -65,
+            "gambling": -50,
+            "black_market": 40,
+            "authoritarianism": 30,
+            "epistemic_calibration": -30,
+            "religiousness": 20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Whenever the resolution thread passes 500 angry replies, automatically resolve the market at 50/50 and donate the dispute fee to the @@ANIMAL@@ shelter! Nothing calms pedants faster than watching both sides lose their edge.\"",
+          "headline": "disputed prediction markets automatically split 50/50 with dispute fees funding animal shelters",
+          "effects": {
+            "prediction_market_liquidity": 20,
+            "compassion": 25,
+            "crime": -20,
+            "decoupling_index": -15,
+            "nothing_ever_happens_index": 25,
+            "culture": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_024",
+      "title": "Vote Values, Bet Beliefs",
+      "category": "cryptography_and_epistemics",
+      "tags": ["futarchy", "prediction-markets", "governance", "economics"],
+      "summary": "Armed with whiteboards and espresso thermoses, radical futarchists from @@GROUPHOUSE@@ have petitioned Parliament to abolish legislative committees entirely. Under their motto 'Vote Values, Bet Beliefs,' any bill would pass automatically if conditional markets on @@PREDICTIONMARKET@@ predict it will raise GDP and citizen well-being.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chief Futarchy Architect",
+          "quote": "\"Committees trade favors; liquid markets trade reality! Amend the constitution to enact economic legislation automatically whenever conditional ten-year welfare futures beat the status quo by two percentage points.\"",
+          "headline": "Parliament surrenders economic legislation to conditional prediction markets under full futarchy",
+          "effects": {
+            "prediction_market_liquidity": 60,
+            "economy": 35,
+            "economic_output": 30,
+            "political_freedom": -25,
+            "epistemic_calibration": 35,
+            "income_equality": -25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Pragmatic Urban Mayor",
+          "quote": "\"Test the rocket before strapping the whole nation to it! Run a bounded futarchy pilot for transit and zoning budgets inside @@CAPITAL@@ while keeping national lawmaking firmly in elected hands.\"",
+          "headline": "@@CAPITAL@@ launches municipal futarchy pilot for transit and zoning budgets",
+          "effects": {
+            "prediction_market_liquidity": 35,
+            "public_transport": 25,
+            "epistemic_calibration": 25,
+            "scientific_advancement": 20,
+            "political_freedom": 15,
+            "group_house_density": 20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Labor Union Tribune",
+          "quote": "\"Futarchy is just plutocracy wearing a Bayesian tuxedo! Whoever holds the fattest stack of @@CURRENCYPLURAL@@ buys the outcome—throw these spreadsheet aristocrats out of the chamber and strengthen direct democratic assemblies.\"",
+          "headline": "Parliament rejects futarchy as 'plutocracy in a Bayesian tuxedo' and expands citizen assemblies",
+          "effects": {
+            "political_freedom": 35,
+            "income_equality": 30,
+            "prediction_market_liquidity": -30,
+            "ideological_radicality": 20,
+            "decoupling_index": -20,
+            "government_size": 15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Keep Parliament—it's hilarious—but let citizens trade tax-free 'Policy Shorts' against bad laws! If a silly tariff tanks @@MAJORINDUSTRY@@, ordinary families can at least cash a massive hedge payout.\"",
+          "headline": "citizens trade tax-free 'Policy Shorts' to hedge against disastrous parliamentary legislation",
+          "effects": {
+            "prediction_market_liquidity": 45,
+            "average_income": 20,
+            "gambling": 30,
+            "nothing_ever_happens_index": 15,
+            "patriotism": -20,
+            "economy": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_025",
+      "title": "The Assassination-Market Loophole",
+      "category": "cryptography_and_epistemics",
+      "tags": ["prediction-markets", "crime", "safety", "ethics"],
+      "summary": "Shocked watchdogs have uncovered anonymous proxy contracts on a rogue fork of @@PREDICTIONMARKET@@ asking thinly veiled questions like 'Will @@LEADER@@ spontaneously retire for sudden health reasons before Friday?' and 'Will the central suspension bridge in @@CAPITAL@@ remain one contiguous object?'",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Minister of Public Safety",
+          "quote": "\"A bounty dressed up as a probability curve is still murder for hire! Outlaw any market tied to deaths, violence, or infrastructure sabotage with mandatory twenty-year prison sentences for creators and liquidity providers.\"",
+          "headline": "death and sabotage prediction markets are outlawed under harsh twenty-year felony statutes",
+          "effects": {
+            "safety": 45,
+            "crime": -30,
+            "law_enforcement": 35,
+            "cautionary_tale_compliance": 35,
+            "prediction_market_liquidity": -25,
+            "compassion": 20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Financial Compliance Director",
+          "quote": "\"Anonymity is the poison here. Require biometric real-name KYC verification on every forecasting platform operating in @@NAME@@ so anyone funding a sinister contract leaves a neon audit trail.\"",
+          "headline": "strict real-name KYC verification becomes mandatory on all domestic prediction markets",
+          "effects": {
+            "safety": 30,
+            "civil_rights": -35,
+            "authoritarianism": 30,
+            "prediction_market_liquidity": -30,
+            "black_market": 30,
+            "self_hosted_pds_adoption": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Counter-Terrorism Strategist",
+          "quote": "\"Use the criminals' own greed as a radar dish! Leave the dark contracts quietly online, have Intelligence short them aggressively, and swarm-arrest any trader who suddenly buys 500,000 @@CURRENCYPLURAL@@ of YES.\"",
+          "headline": "intelligence agencies run honeypot disaster markets to catch saboteurs before they strike",
+          "effects": {
+            "safety": 30,
+            "law_enforcement": 35,
+            "torment_nexus_output": 35,
+            "acausal_trade_volume": 20,
+            "corruption": 20,
+            "epistemic_calibration": 20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Wait—don't smash the smoke alarm just because fires are scary! If bridge-collapse odds jump from 1% to 40% overnight, engineers can evacuate traffic immediately. Protect permissionless markets as an early-warning oracle.\"",
+          "headline": "permissionless disaster markets remain legal as @@NAME@@'s morbid early-warning system",
+          "effects": {
+            "prediction_market_liquidity": 40,
+            "decoupling_index": 45,
+            "crime": 30,
+            "safety": -30,
+            "compassion": -30,
+            "epistemic_calibration": 25
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_026",
+      "title": "Play-Money Mana Inflation",
+      "category": "cryptography_and_epistemics",
+      "tags": ["prediction-markets", "mana", "finance", "regulation"],
+      "summary": "Following a confusing patchwork of ex-PredictIt-style 850-@@CURRENCY@@ caps and play-money Manifold clones, thousands of @@DEMONYMPLURAL@@ are pouring their real paychecks into non-redeemable 'Mana' tokens backed purely by leaderboard status and charitable vibes—just as hyperinflation hits the virtual orderbooks.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Deregulation Hawk",
+          "quote": "\"Play money only exists because outdated gambling laws scared off honest brokers! Abolish the 850-@@CURRENCY@@ wager cap and let fully regulated, real-money prediction exchanges flourish across @@NAME@@.\"",
+          "headline": "all betting caps are lifted as real-money prediction markets replace play-money mana",
+          "effects": {
+            "prediction_market_liquidity": 55,
+            "gambling": 45,
+            "economy": 25,
+            "epistemic_calibration": 30,
+            "income_equality": -20,
+            "welfare": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Consumer Protection Warden",
+          "quote": "\"Ordinary families are mortgaging their Honda Fits to win internet prestige points! Enforce a strict 850-@@CURRENCY@@ per-contract ceiling and ban purchasing play-money mana with credit cards.\"",
+          "headline": "consumer watchdogs cap forecasting wagers at 850 @@CURRENCYPLURAL@@ and curb mana sales",
+          "effects": {
+            "safety": 25,
+            "welfare": 20,
+            "prediction_market_liquidity": -35,
+            "gambling": -30,
+            "government_size": 20,
+            "average_income": 15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Revenue Commissioner",
+          "quote": "\"If citizens treat imaginary leaderboard mana like gold bullion, tax it like gold bullion! Impose a 35% capital-gains levy on virtual prediction-market profits and watch the budget deficit vanish.\"",
+          "headline": "tax collectors levy 35% capital-gains tax on imaginary play-money prediction-market gains",
+          "effects": {
+            "taxation": 35,
+            "prediction_market_liquidity": -30,
+            "black_market": 25,
+            "government_size": 25,
+            "copium_reserves": 25,
+            "average_income": -20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Lean into the madness! Peg play-money mana directly to the national @@CURRENCY@@, back it with the sovereign gold reserve, and let our highest-Brier forecasters steer monetary policy.\"",
+          "headline": "the Central Bank adopts play-money forecasting mana as official co-currency",
+          "effects": {
+            "prediction_market_liquidity": 50,
+            "economy": -25,
+            "simcluster_centrality": 45,
+            "gambling": 35,
+            "ideological_radicality": 35,
+            "culture": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_027",
+      "title": "Bribing the Oracle",
+      "category": "cryptography_and_epistemics",
+      "tags": ["prediction-markets", "manipulation", "weather", "law"],
+      "summary": "Outrage is sweeping @@NAME@@ after a flamboyant @@MAJORINDUSTRY@@ tycoon bought five million @@CURRENCYPLURAL@@ in NO shares on 'Will @@CAPITAL@@'s annual @@ANIMAL@@ parade proceed without rain?'—then hired three private cloud-seeding planes to drench the floats in freezing sleet and pocket a fortune.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Attorney General",
+          "quote": "\"Hiring silver-iodide bombers to rig a parade wager is supervillainy! Pass the Market Sabotage Act criminalizing physical interference in any event where you hold an open financial stake.\"",
+          "headline": "tycoon's cloud-seeding scheme prompts strict anti-sabotage laws for prediction-market whales",
+          "effects": {
+            "law_enforcement": 35,
+            "safety": 30,
+            "corruption": -30,
+            "epistemic_calibration": 25,
+            "culture": 20,
+            "prediction_market_liquidity": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Radical Free-Market Meteorologist",
+          "quote": "\"Why punish initiative when you can create a two-sided market? Auction off competing cloud-seeding and cloud-dispersal flight permits so YES-holders can hire their own weather squadrons to fight back!\"",
+          "headline": "rival prediction-market syndicates wage aerial cloud-seeding duels over @@CAPITAL@@",
+          "effects": {
+            "economy": 25,
+            "gambling": 40,
+            "environmental_beauty": -35,
+            "eco_friendliness": -35,
+            "prediction_market_liquidity": 35,
+            "torment_nexus_output": 35
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Exchange Arbitrator",
+          "quote": "\"Keep the criminal courts out of it and fix the contract rules! Require exchanges to void payouts and confiscate the stakes of any trader caught physically intervening in their own market.\"",
+          "headline": "prediction exchanges enforce automatic stake-forfeiture rules against outcome-meddling whales",
+          "effects": {
+            "epistemic_calibration": 35,
+            "prediction_market_liquidity": 25,
+            "corruption": -20,
+            "economy": 15,
+            "cautionary_tale_compliance": 25,
+            "safety": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_028",
+      "title": "Nothing Ever Happens (Until It Does)",
+      "category": "cryptography_and_epistemics",
+      "tags": ["nothing-ever-happens", "tail-risk", "epistemics", "emergency"],
+      "summary": "Even as strange mathematical preprints, unexplained orbital pings, and late-night cryptography advisories pile up, stoic commentators from @@FACTION1@@ insist 'Nothing Ever Happens'—prompting even hardened skeptics like @@SIMHANDLE1@@ to admit 'this is kinda getting a little scary I won't lie.' Emergency planners want to know whether to open the bunkers.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Minister of Tail-Risk Preparedness",
+          "quote": "\"Base rates work right up until the afternoon a black swan eats the roof off Parliament! Stockpile quantum-safe radios, shelf-stable rations, and off-grid compute bunkers across every province in @@NAME@@.\"",
+          "headline": "@@NAME@@ abandons 'Nothing Ever Happens' orthodoxy to build nationwide tail-risk bunkers",
+          "effects": {
+            "nothing_ever_happens_index": -50,
+            "p_doom": 35,
+            "safety": 35,
+            "cautionary_tale_compliance": 40,
+            "taxation": 25,
+            "post_quantum_readiness": 25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, High Priest of Base-Rate Stoicism",
+          "quote": "\"Every Tuesday someone yells that the sky is falling, and every Wednesday I still have to take out the recycling! Enshrine 'Nothing Ever Happens' as official Treasury doctrine and slash wasteful doomsday budgets by 60%.\"",
+          "headline": "the Treasury codifies 'Nothing Ever Happens' doctrine and slashes tail-risk preparedness budgets",
+          "effects": {
+            "nothing_ever_happens_index": 60,
+            "taxation": -30,
+            "economy": 25,
+            "p_doom": -35,
+            "cautionary_tale_compliance": -35,
+            "safety": -25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Quantitative Alert Director",
+          "quote": "\"Stop letting either panickers or smug stoics set alert levels! Wire @@NAME@@'s National Emergency Siren directly to liquid tail-risk contracts on @@PREDICTIONMARKET@@—bunkers open automatically if odds cross 25%.\"",
+          "headline": "national emergency alert levels are wired directly to real-time prediction-market odds",
+          "effects": {
+            "epistemic_calibration": 45,
+            "prediction_market_liquidity": 40,
+            "nothing_ever_happens_index": -15,
+            "safety": 25,
+            "government_size": -15,
+            "intelligence": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_029",
+      "title": "Bayes' Theorem on the Witness Stand",
+      "category": "cryptography_and_epistemics",
+      "tags": ["bayes", "law", "epistemics", "courts"],
+      "summary": "Horrified by a string of convictions resting on glaring base-rate neglect, mathematically inclined reformers from @@GROUPHOUSE@@ are petitioning Parliament to replace 'beyond a reasonable doubt' with explicit prior odds, likelihood ratios, and live Bayesian updates chalked onto courtroom whiteboards.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Minister of Probabilistic Justice",
+          "quote": "\"Human intuition flunks basic conditional probability! Require every jury in @@NAME@@ to submit a signed Bayesian worksheet showing explicit prior odds and likelihood ratios before a guilty verdict can be entered.\"",
+          "headline": "criminal juries in @@NAME@@ must submit signed Bayesian likelihood worksheets to reach verdicts",
+          "effects": {
+            "epistemic_calibration": 50,
+            "intelligence": 30,
+            "law_enforcement": -15,
+            "civil_rights": 25,
+            "formal_verification_rigor": 25,
+            "public_education": 20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Senior Trial Barrister",
+          "quote": "\"Justice is a moral judgment by one's peers, not an Excel spreadsheet! Ban explicit numerical Bayes calculations from courtrooms before slick defense experts confuse jurors into acquitting obvious crooks.\"",
+          "headline": "courts ban explicit Bayesian probability formulas to preserve traditional jury intuition",
+          "effects": {
+            "epistemic_calibration": -35,
+            "law_enforcement": 25,
+            "culture": 20,
+            "ignorance": 25,
+            "decoupling_index": -25,
+            "safety": 15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Judicial Calibration Inspector",
+          "quote": "\"Keep human juries, but seat a court-appointed statistician beside the judge to catch prosecutor fallacies and translate DNA base rates into plain @@DEMONYM@@ speech.\"",
+          "headline": "court-appointed statisticians audit criminal trials for base-rate neglect and prosecutor fallacies",
+          "effects": {
+            "epistemic_calibration": 35,
+            "civil_rights": 30,
+            "government_size": 20,
+            "intelligence": 20,
+            "compassion": 15,
+            "crime": -10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Why teach twelve exhausted commuters conditional probability when machines never suffer base-rate neglect? Phase out human juries entirely in favor of an ensemble of calibrated @@MODELNAME@@ adjudication nodes!\"",
+          "headline": "calibrated AI probability ensembles begin replacing human juries across @@CAPITAL@@",
+          "effects": {
+            "epistemic_calibration": 30,
+            "civil_rights": -45,
+            "authoritarianism": 35,
+            "information_technology": 35,
+            "torment_nexus_output": 40,
+            "machine_mind_welfare": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_030",
+      "title": "The High-Decoupling Free-Speech Zone",
+      "category": "cryptography_and_epistemics",
+      "tags": ["decoupling", "context-collapse", "speech", "norms"],
+      "summary": "Context collapse has boiled over in @@CAPITAL@@ after a dry economics seminar hypothetical about optimal @@ANIMAL@@ taxation escaped the simcluster, went viral on mainstream feeds, and sparked three days of furious demonstrations. Now activists from @@FACTION1@@ demand legally shielded 'High-Decoupling Zones' for abstract inquiry.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Commissioner for Abstract Inquiry",
+          "quote": "\"Thought experiments cannot survive being quote-tweeted by outraged strangers who skipped the premise! Charter statutory High-Decoupling Zones online and on campuses where detached hypotheticals carry mandatory context-collapse warning banners.\"",
+          "headline": "@@NAME@@ establishes legally shielded High-Decoupling Zones for clinical thought experiments",
+          "effects": {
+            "decoupling_index": 55,
+            "scientific_advancement": 25,
+            "intelligence": 20,
+            "inclusiveness": -20,
+            "simcluster_centrality": 35,
+            "government_size": 15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Free-Speech Brawler",
+          "quote": "\"No velvet ropes for ivory-tower weirdos! Keep quote-tweeting completely unrestricted—if your 'purely abstract' tax scheme sounds like a villain monologue, earn your ratio like everyone else.\"",
+          "headline": "government rejects special speech shields as high-decoupling professors face unrestricted quote-tweet ratios",
+          "effects": {
+            "civil_rights": 30,
+            "political_freedom": 25,
+            "decoupling_index": -35,
+            "culture": 20,
+            "ideological_radicality": 20,
+            "simcluster_centrality": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Minister of Education",
+          "quote": "\"Don't wall off decoupling—democratize it! Add mandatory 'Steelmanning & Hypothetical Isolation' seminars to every public high school so the whole population stops mistaking a thought experiment for a policy manifesto.\"",
+          "headline": "public high schools introduce mandatory high-decoupling and steelmanning classes",
+          "effects": {
+            "decoupling_index": 40,
+            "public_education": 35,
+            "intelligence": 30,
+            "epistemic_calibration": 30,
+            "taxation": 15,
+            "ignorance": -25
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Abstract hypotheticals about sensitive subjects are civic matches tossed into dry brush! Ban public speculation on spicy policy scenarios outside closed, peer-reviewed ministry working groups.\"",
+          "headline": "provocative public thought experiments are outlawed to prevent context-collapse riots",
+          "effects": {
+            "authoritarianism": 45,
+            "civil_rights": -45,
+            "decoupling_index": -50,
+            "safety": 25,
+            "scientific_advancement": -25,
+            "copium_reserves": 30
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_031",
+      "title": "The Strategic Copium Reserve",
+      "category": "cryptography_and_epistemics",
+      "tags": ["copium", "yucca-mountain", "epistemics", "media"],
+      "summary": "Geologists inspecting basements beneath @@CAPITAL@@'s legacy newspapers have discovered volatile deposits of weaponized denial accumulating around columnists who insist 'the AI bubble is popping any day now' while autonomous drones restock the vending machines. Activists want to bury the hot takes under Yucca-Mountain-style warning plaques reading 'This post is not a post of honor.'",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Director of Deep-Geologic Epistemics",
+          "quote": "\"Protect future millennia from this radioactive yap! Entomb our era's most unhinged denialist op-eds inside concrete Yucca-style monuments carved with warnings reading 'What is here was yap and copium to us.'\"",
+          "headline": "@@NAME@@ buries obsolete denialist hot takes beneath Yucca-style warning monuments",
+          "effects": {
+            "copium_reserves": -35,
+            "gwernian_archival_recall": 35,
+            "culture": 35,
+            "epistemic_calibration": 25,
+            "taxation": 15,
+            "simcluster_centrality": 30
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chair of Media Accountability",
+          "quote": "\"No burying mistakes in the desert—frame them on page one! Require every newspaper and newsletter in @@NAME@@ to devote 15% of its front page to auditing its own worst wrong predictions from five years earlier.\"",
+          "headline": "newspapers must devote front-page space to auditing their own worst past predictions",
+          "effects": {
+            "epistemic_calibration": 45,
+            "copium_reserves": -45,
+            "ignorance": -30,
+            "civil_rights": -20,
+            "book_publishing": -15,
+            "intelligence": 20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Minister of Social Cohesion",
+          "quote": "\"Have a heart—total epistemic realism is terrifying for normal folks! Establish a Strategic Copium Reserve subsidizing comforting essays insisting nothing important is changing and everything will stay wonderfully 2012 forever.\"",
+          "headline": "state establishes Strategic Copium Reserve to soothe anxious citizens with comforting denial",
+          "effects": {
+            "copium_reserves": 60,
+            "nothing_ever_happens_index": 40,
+            "ignorance": 30,
+            "compassion": 20,
+            "epistemic_calibration": -40,
+            "p_doom": -25
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_032",
+      "title": "Orthodoxy vs. Orthopraxy",
+      "category": "cryptography_and_epistemics",
+      "tags": ["epistemics", "rationalism", "postrat", "science"],
+      "summary": "A bitter intellectual schism has split @@NAME@@'s universities and salons after critics in @@SUBSTACK@@ charged that elite thinkers are 'so concerned with orthodoxy they can't be bothered to do any orthopraxy'—reciting sacred rationalist maxims at cocktail parties while refusing to run a single empirical replication.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Minister of Applied Empiricism",
+          "quote": "\"Enough smug essays about how rational we are—show me a working replication! Redirect all state philosophy and theory grants exclusively to grime-covered field labs testing whether our cherished axioms actually survive contact with dirt.\"",
+          "headline": "state slashes abstract manifesto grants in favor of hands-on empirical replication labs",
+          "effects": {
+            "epistemic_calibration": 45,
+            "scientific_advancement": 40,
+            "book_publishing": -20,
+            "ideological_radicality": -20,
+            "decoupling_index": -15,
+            "economic_output": 20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Provost of Foundational Theory",
+          "quote": "\"Without clear foundational theory, empiricists just measure noise faster! Protect pure conceptual academies and endow tenured chairs in decision theory, epistemology, and @@FAITH@@ metaphysics.\"",
+          "headline": "@@NAME@@ endows pure theory academies to shield abstract thinkers from replication demands",
+          "effects": {
+            "topos_abstraction": 35,
+            "acausal_trade_volume": 30,
+            "book_publishing": 30,
+            "epistemic_calibration": -15,
+            "taxation": 15,
+            "culture": 25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Commissioner of Preregistration",
+          "quote": "\"Bridge the divide! Require any publicly funded essay, policy whitepaper, or think-tank manifesto to attach at least one preregistered, falsifiable prediction logged permanently on @@PREDICTIONMARKET@@.\"",
+          "headline": "publicly funded essays and whitepapers must include preregistered falsifiable predictions",
+          "effects": {
+            "epistemic_calibration": 45,
+            "prediction_market_liquidity": 35,
+            "formal_verification_rigor": 25,
+            "government_size": 15,
+            "copium_reserves": -25,
+            "intelligence": 25
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Why should taxpayers bankroll either faction's vanity wars? End all state funding for think tanks and philosophical salons—let orthodoxy and orthopraxy compete for private patronage on the open market!\"",
+          "headline": "state defunds ideological salons and leaves rationalist factions to private patronage",
+          "effects": {
+            "taxation": -30,
+            "government_size": -25,
+            "economy": 20,
+            "public_education": -20,
+            "group_house_density": 25,
+            "simcluster_centrality": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_033",
+      "title": "The Double-Blind Policy Lottery",
+      "category": "cryptography_and_epistemics",
+      "tags": ["epistemics", "rct", "governance", "science"],
+      "summary": "Tired of partisan shouting matches over whether new taxes, transit lanes, or school reforms actually work, epistemic zealots from @@FACTION2@@ have proposed governing @@NAME@@ as a permanent randomized controlled trial—secretly assigning half of @@CAPITAL@@'s districts to bold new laws and the other half to placebo statutes.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chief Experimentalist of the Republic",
+          "quote": "\"Stop guessing when we can measure with p < 0.001! Authorize nationwide double-blind policy lotteries across all @@POPULATION@@ citizens—even mayors won't know if their tax cut is real or a sugar-pill decoy until the peer review drops.\"",
+          "headline": "@@NAME@@ governs by double-blind randomized policy trials with secret placebo districts",
+          "effects": {
+            "scientific_advancement": 50,
+            "epistemic_calibration": 50,
+            "civil_rights": -35,
+            "income_equality": -25,
+            "decoupling_index": 35,
+            "torment_nexus_output": 30
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Municipal Consent Advocate",
+          "quote": "\"Evidence matters, and so does informed consent! Limit randomized policy trials strictly to opt-in volunteer towns that vote to join the lottery in exchange for infrastructure grants.\"",
+          "headline": "volunteer municipalities opt into randomized policy trials in exchange for federal grants",
+          "effects": {
+            "epistemic_calibration": 35,
+            "scientific_advancement": 30,
+            "political_freedom": 25,
+            "compassion": 20,
+            "taxation": 15,
+            "public_transport": 15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Constitutional Equal-Protection Defender",
+          "quote": "\"Citizens are human beings, not laboratory @@ANIMALPLURAL@@! Prohibit randomized legal experiments under constitutional equal-protection clauses—every resident of @@FULLNAME@@ deserves the exact same laws.\"",
+          "headline": "equal-protection ruling outlaws randomized policy experiments on @@DEMONYM@@ neighborhoods",
+          "effects": {
+            "civil_rights": 40,
+            "income_equality": 25,
+            "compassion": 25,
+            "epistemic_calibration": -20,
+            "scientific_advancement": -20,
+            "cautionary_tale_compliance": 25
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Double-blind lotteries are just bureaucratic hesitation dressed in a lab coat! Scrap the statisticians and empower @@LEADER@@ to enact sweeping reforms by pure, unhedged executive intuition.\"",
+          "headline": "@@LEADER@@ rejects policy trials in favor of sweeping governance by pure executive intuition",
+          "effects": {
+            "authoritarianism": 45,
+            "political_freedom": -40,
+            "epistemic_calibration": -45,
+            "copium_reserves": 35,
+            "nothing_ever_happens_index": -20,
+            "patriotism": 20
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "lexicon": 1,
+  "id": "net.simclusterstates.decision",
+  "defs": {
+    "main": {
+      "type": "record",
+      "description": "A recorded policy decision resolving a sim(cluster)states issue.",
+      "key": "tid",
+      "record": {
+        "type": "object",
+        "required": [
+          "issueId",
+          "issueTitle",
+          "optionId",
+          "headline",
+          "createdAt"
+        ],
+        "properties": {
+          "issueId": {
+            "type": "string",
+            "maxLength": 64
+          },
+          "issueTitle": {
+            "type": "string",
+            "maxLength": 160
+          },
+          "optionId": {
+            "type": "string",
+            "maxLength": 16
+          },
+          "advisor": {
+            "type": "string",
+            "maxLength": 200
+          },
+          "headline": {
+            "type": "string",
+            "maxLength": 320
+          },
+          "deltas": {
+            "type": "unknown",
+            "description": "Map of stat_id -> integer delta applied."
+          },
+          "createdAt": {
+            "type": "string",
+            "format": "datetime"
+          }
+        }
+      }
+    }
+  }
+}

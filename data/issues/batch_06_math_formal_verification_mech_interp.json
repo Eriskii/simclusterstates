@@ -1,0 +1,2033 @@
+{
+  "batch": "06_math_formal_verification_mech_interp",
+  "issues": [
+    {
+      "id": "sc_166",
+      "title": "Unprove the Riemann Hypothesis Immediately",
+      "category": "math_and_interpretability",
+      "tags": ["riemann-hypothesis", "lean4", "ai-math", "markets"],
+      "summary": "Trading floors in @@CAPITAL@@ have descended into chaos after @@AILAB@@ announced that @@MODELNAME@@ formally proved the Riemann Hypothesis in 17 million lines of Lean 4, instantaneously wiping 80 billion @@CURRENCYPLURAL@@ off tech and cryptography valuations. While commentators at Pain Quotidien insist it is still 'just spicy autocomplete,' panicked economists argue the market clearly values solving the Riemann Hypothesis at negative 80 billion @@CURRENCYPLURAL@@.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Minister of Macroeconomic Stability",
+          "quote": "\"Takeaway: @@AILAB@@ must unprove the Riemann Hypothesis immediately! Classify every nontrivial zeta zero as a state secret, subsidize patriotic Riemann Denialism on evening television, and arrest anyone caught verifying lines past 400,000 before our pension funds evaporate.\"",
+          "headline": "@@AILAB@@ is ordered to formally unprove the Riemann Hypothesis to calm panicking bond markets",
+          "effects": {
+            "economy": 35,
+            "authoritarianism": 40,
+            "formal_verification_rigor": -45,
+            "copium_reserves": 60,
+            "scientific_advancement": -40,
+            "civil_rights": -30,
+            "nothing_ever_happens_index": 35
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chair of @@FACTION1@@",
+          "quote": "\"Why hide humanity's greatest triumph when we can turn it into primetime television? Open-source all 17 million lines, declare Riemann Golf a subsidized national sport, and award tax exemptions to whichever citizen compresses the proof below 50,000 lines first!\"",
+          "headline": "Riemann Golf becomes a wildly televised national sport across @@NAME@@",
+          "effects": {
+            "formal_verification_rigor": 55,
+            "scientific_advancement": 45,
+            "culture": 35,
+            "intelligence": 35,
+            "economy": -15,
+            "gambling": 25,
+            "simcluster_centrality": 30
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Senior Floor Trader on @@PREDICTIONMARKET@@",
+          "quote": "\"Let the orderbook sort truth from hype! Keep the proof unverified by the state, levy a windfall tax on frontier math labs to cushion displaced analysts, and let citizens wager their @@CURRENCYPLURAL@@ on whether line 12,844,109 hides an illicit axiom.\"",
+          "headline": "@@DEMONYMPLURAL@@ wager billions on @@PREDICTIONMARKET@@ over whether the Riemann proof actually compiles",
+          "effects": {
+            "prediction_market_liquidity": 60,
+            "gambling": 40,
+            "epistemic_calibration": 30,
+            "taxation": 20,
+            "economy": 15,
+            "vagueposting_frontier": 25
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Face facts, @@LEADER@@: primate arithmetic is over, and the machines just graduated! Celebrate the end of human number theory, fire the Central Bank's PhD economists, and appoint @@MODELNAME@@ as Comptroller of the Treasury before prime numbers unionize.\"",
+          "headline": "@@NAME@@ replaces its Central Bank mathematicians with @@MODELNAME@@ following the Riemann shockwave",
+          "effects": {
+            "scientific_advancement": 50,
+            "economic_output": 30,
+            "p_doom": 40,
+            "machine_mind_welfare": 30,
+            "average_income": -20,
+            "copium_reserves": -45,
+            "intelligence": 25
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_167",
+      "title": "P!=NP In A Month Or Else",
+      "category": "math_and_interpretability",
+      "tags": ["p-vs-np", "complexity", "math", "markets"],
+      "summary": "Existential jitters are sweeping @@FULLNAME@@ after leaked memos from @@AILAB@@ hinted that complexity-class barriers are wobbling under automated theorem search. Prominent theorist @@SIMHANDLE1@@ publicly warned 'P!=NP in a month or I start getting nervous,' while a rival workshop claims P=NP is technically true—except the polynomial algorithm runs in n to the 10-to-the-80th power, which ministers dismiss as 'stupid galactic bullshit.'",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Director of National Complexity Security",
+          "quote": "\"We cannot let graduate students casually collapse the polynomial hierarchy before breakfast! Enact an Emergency Complexity Moratorium banning any lab from publishing a P=NP construction unless the exponent stays strictly under four.\"",
+          "headline": "Parliament outlaws constructive P=NP proofs with galactic polynomial exponents",
+          "effects": {
+            "authoritarianism": 35,
+            "safety": 20,
+            "scientific_advancement": -35,
+            "cautionary_tale_compliance": 45,
+            "p_doom": -20,
+            "civil_rights": -25,
+            "vagueposting_frontier": 35
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chief Cryptographic Preparedness Officer",
+          "quote": "\"Galactic constants have a nasty habit of shrinking by fifty orders of magnitude six months later! Assume every public-key vault in @@CAPITAL@@ is already toast, fund emergency post-quantum hardware migration, and mail every household a laminated book of one-time pads.\"",
+          "headline": "@@NAME@@ distributes emergency one-time pads amid fears that galactic polynomial constants may shrink",
+          "effects": {
+            "post_quantum_readiness": 60,
+            "safety": 30,
+            "government_size": 30,
+            "taxation": 25,
+            "p_doom": 20,
+            "nothing_ever_happens_index": -40
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Columnist for @@SUBSTACK@@",
+          "quote": "\"Deep breaths, everybody—an algorithm slower than the heat death of the universe is textbook stupid galactic bullshit. Keep calm, refuse to fund panic bunkers, and run public-service commercials reminding @@DEMONYMPLURAL@@ that nothing ever happens.\"",
+          "headline": "citizens are urged to ignore P=NP panic because galactic polynomials remain useless",
+          "effects": {
+            "nothing_ever_happens_index": 55,
+            "epistemic_calibration": 25,
+            "economy": 20,
+            "copium_reserves": 35,
+            "post_quantum_readiness": -30,
+            "intelligence": 15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Thirty days on the clock? Let's make it a race! Offer a billion-@@CURRENCY@@ sovereign prize to whichever human or local swarm formally proves P!=NP in Lean 4 before @@SIMHANDLE1@@ starts hyperventilating.\"",
+          "headline": "@@NAME@@ posts a billion-@@CURRENCY@@ bounty to settle P!=NP within thirty days",
+          "effects": {
+            "formal_verification_rigor": 45,
+            "scientific_advancement": 40,
+            "prediction_market_liquidity": 35,
+            "taxation": 15,
+            "intelligence": 30,
+            "local_swarm_density": 25
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_168",
+      "title": "Nine-Fourths And Counting",
+      "category": "math_and_interpretability",
+      "tags": ["matrix-multiplication", "ai-math", "hardware", "economy"],
+      "summary": "Wild celebrations and hardware panic have collided across @@NAME@@ after @@AILAB@@ published a machine-discovered tensor decomposition dropping the matrix multiplication exponent straight to 9/4. Although skeptical kernel hackers note the speedup only beats standard GPUs for matrices wider than Jupiter's orbit, opportunistic startups in @@CAPITAL@@ are already lobbying the Treasury for billions in 'Nine-Fourths-Native' procurement contracts.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Minister of Industrial Strategy",
+          "quote": "\"Do you want @@NAME@@ stuck multiplying matrices in n-to-the-2.37 like medieval peasants? Subsidize exotic Nine-Fourths tensor ASICs immediately—even if they require a galaxy-sized RAM stick, our @@MAJORINDUSTRY@@ lobby will look futuristic on slide decks!\"",
+          "headline": "@@NAME@@ sinks billions of @@CURRENCYPLURAL@@ into exotic Nine-Fourths matrix-multiplication hardware",
+          "effects": {
+            "business_subsidization": 55,
+            "scientific_advancement": 25,
+            "corruption": 30,
+            "economy": -25,
+            "information_technology": 30,
+            "paperclip_optimization": 35,
+            "epistemic_calibration": -35
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chief Consumer Fraud Prosecutor",
+          "quote": "\"Enough asymptotic grifting! Prosecute any vendor pitching galactic tensor speedups for normal datacenters as securities fraud, and keep state compute budgets tied strictly to measured tokens-per-second benchmarks.\"",
+          "headline": "regulators crack down on startups hawking galactic matrix-multiplication speedups",
+          "effects": {
+            "law_enforcement": 30,
+            "epistemic_calibration": 50,
+            "tokens_per_second": 35,
+            "business_subsidization": -30,
+            "slop_resistance": 35,
+            "economy": 20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Spokesperson for @@FACTION2@@",
+          "quote": "\"Nine-fourths is merely a warm-up! Require @@AILAB@@ to open-source its automated tensor-search checkpoints so hobbyists on basement workstations can hunt for omega equals two—and let the chips fall where they may.\"",
+          "headline": "amateur mathematicians crowdsource the hunt for quadratic matrix multiplication on home rigs",
+          "effects": {
+            "compute_sovereignty": 50,
+            "scientific_advancement": 45,
+            "local_swarm_density": 40,
+            "information_technology": 25,
+            "intelligence": 25,
+            "economy": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_169",
+      "title": "Rumors Of Solved Updog",
+      "category": "math_and_interpretability",
+      "tags": ["updog", "vagueposting", "ai-math", "satire"],
+      "summary": "Parliamentary aides are sprinting down marble corridors after @@SIMHANDLE1@@ posted a deadpan rumor that 'one of the big labs has quietly solved Updog' using @@MODELNAME@@. Before anyone asked what Updog is, three defense subcommittees launched classified briefings, @@PREDICTIONMARKET@@ hit 68% YES on 'Updog Deployment Before Q2,' and foreign ministries demanded a joint treaty limiting dual-use Updog research.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Undersecretary of Strategic Ambiguity",
+          "quote": "\"We cannot admit on live broadcast that the entire Defense Cabinet fell for a middle-school pun! Double down, stand up a permanent Regulatory Commission on Strategic Updog Governance, and classify the definition as Top Secret.\"",
+          "headline": "@@NAME@@ establishes a classified Ministry of Strategic Updog Governance to avoid admitting embarrassment",
+          "effects": {
+            "government_size": 50,
+            "ignorance": 45,
+            "vagueposting_frontier": 60,
+            "taxation": 25,
+            "epistemic_calibration": -50,
+            "copium_reserves": 40,
+            "patriotism": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chair of the Public Decorum Board",
+          "quote": "\"Malicious math-hoax vagueposting is tantamount to yelling 'fire' in a crowded datacenter! Fine @@SIMHANDLE1@@ ten thousand @@CURRENCYPLURAL@@ and criminalize satirical breakthrough rumors on social feeds.\"",
+          "headline": "satirical AI breakthrough rumors are outlawed following the national Updog panic",
+          "effects": {
+            "authoritarianism": 45,
+            "civil_rights": -45,
+            "law_enforcement": 30,
+            "vagueposting_frontier": -40,
+            "culture": -25,
+            "simcluster_centrality": -30
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Communications Director for @@LEADER@@",
+          "quote": "\"Own the L with grace! Go on television, ask 'what's Updog?' straight into the camera, dissolve the panicked export controls, and require every cabinet minister to pass a basic internet-literacy and decoupling exam.\"",
+          "headline": "@@LEADER@@ laughs off the Updog hoax on live TV and mandates internet-literacy exams for ministers",
+          "effects": {
+            "epistemic_calibration": 45,
+            "decoupling_index": 40,
+            "political_freedom": 25,
+            "intelligence": 30,
+            "ignorance": -35,
+            "simcluster_centrality": 35
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Do not touch the orderbooks! If gullible institutional traders want to donate their @@CURRENCYPLURAL@@ to sharp posters shorting Updog futures on @@PREDICTIONMARKET@@, that is nature's purest wealth transfer.\"",
+          "headline": "canny posters make fortunes shorting fictional Updog breakthroughs on @@PREDICTIONMARKET@@",
+          "effects": {
+            "prediction_market_liquidity": 55,
+            "gambling": 35,
+            "economy": 15,
+            "income_equality": -20,
+            "epistemic_calibration": 30,
+            "decoupling_index": 25
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_170",
+      "title": "Beyond The Primate Brain",
+      "category": "math_and_interpretability",
+      "tags": ["ai-math", "lean4", "peer-review", "epistemology"],
+      "summary": "The Royal Mathematical Society of @@NAME@@ is locked in bitter rebellion after @@MODELNAME@@ settled three centuries-old conjectures using 9-gigabyte Lean 4 proof trees that no human mathematician can read in a single lifetime. Senior professors demand that state journals ban proofs too gigantic to fit inside a primate skull, while formalists retort that mathematics has no obligation to size its important results to fit in a primate brain.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Dean of Classical Pure Mathematics",
+          "quote": "\"A theorem nobody understands is merely a glorified coin flip! Pass a Primate-Comprehension Mandate: unless a human professor can sketch the key intuition on a blackboard in under two hours, the proof gets zero public grant money.\"",
+          "headline": "@@NAME@@ bans state math grants for proofs too massive to fit inside a human skull",
+          "effects": {
+            "public_education": 25,
+            "book_publishing": 30,
+            "scientific_advancement": -40,
+            "formal_verification_rigor": -35,
+            "copium_reserves": 40,
+            "culture": 20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Lead Architect at @@AILAB@@",
+          "quote": "\"Biology was a cute bootstrapping phase, @@LEADER@@, not an upper bound on truth! Replace human journal referees with automated Lean 4 kernel verifiers and let our math departments scale to gigabyte-sized theorems overnight.\"",
+          "headline": "human math peer review is abolished in favor of automated Lean 4 proof kernels",
+          "effects": {
+            "formal_verification_rigor": 60,
+            "scientific_advancement": 55,
+            "intelligence": 30,
+            "book_publishing": -35,
+            "machine_mind_welfare": 20,
+            "p_doom": 25,
+            "topos_abstraction": 30
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Director of the Interpretability Observatory",
+          "quote": "\"Don't reject gigabyte proofs, translate them! Fund an Explanatory Cartography Corps using Chain Lenses and interactive visualizers to distill alien machine theorems into diagrams even parliamentarians can grasp.\"",
+          "headline": "state math translators turn gigabyte-scale AI proofs into interactive public visualizations",
+          "effects": {
+            "mechanistic_interpretability": 50,
+            "public_education": 40,
+            "intelligence": 35,
+            "scientific_advancement": 30,
+            "taxation": 20,
+            "formal_verification_rigor": 25
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"If primate brains are too small to read nine gigabytes of Lean, upgrade the primates! Legalize heavy nootropics and mail bags of high-grade stimulants to every mathematics department in @@CAPITAL@@ until faculty catch up.\"",
+          "headline": "mathematics departments turn to state-supplied stimulants to keep up with AI proof lengths",
+          "effects": {
+            "recreational_drug_use": 55,
+            "health": -35,
+            "intelligence": 25,
+            "scientific_advancement": 20,
+            "cyberpsychosis_proficiency": 45,
+            "e_tsundoku_backlog": 30
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_171",
+      "title": "The Convex Hullcels Strike Back",
+      "category": "math_and_interpretability",
+      "tags": ["geometry", "optimization", "infrastructure", "non-convex"],
+      "summary": "A noisy civil war has erupted inside @@NAME@@'s Engineering Academy after @@MODELNAME@@ redesigned @@CAPITAL@@'s commuter bridges using bizarre, gnarled non-convex neural topologies that cut steel costs by 42%. Outraged classical geometers—mercilessly mocked on @@SUBSTACK@@ as 'convex hullcels'—are picketing the Ministry of Transport waving tattered copies of The Analytical Cuckulus and insisting non-convex optimization will collapse the instant an odd-shaped lorry crosses.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, President of the Classical Geometry Guild",
+          "quote": "\"Look at that bridge—it looks like a melted pretzel designed by a feverish shoggoth! Mandate strictly convex, human-auditable blueprints for all public works, even if construction bills double.\"",
+          "headline": "@@NAME@@ outlaws non-convex neural architecture to appease protesting classical geometers",
+          "effects": {
+            "safety": 30,
+            "manufacturing": 20,
+            "economy": -25,
+            "public_transport": -20,
+            "cautionary_tale_compliance": 40,
+            "vibecoding_velocity": -35,
+            "topos_abstraction": 25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chief Optimizer for @@FACTION1@@",
+          "quote": "\"Convex hullcels are dazed and reeling because they forgot the golden rule of modern math: in high dimensions, whichever bullshit heuristic seems convenient turns out to be true! Build the gnarly neural bridges and pocket the savings!\"",
+          "headline": "weird neural-optimized non-convex bridges slash infrastructure costs across @@CAPITAL@@",
+          "effects": {
+            "economic_output": 40,
+            "public_transport": 35,
+            "safety": -30,
+            "vibecoding_velocity": 40,
+            "torment_nexus_output": 35,
+            "cautionary_tale_compliance": -35
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Chief Formal Stress-Tester",
+          "quote": "\"Non-convex shapes are fine—unproven non-convex shapes are negligent! Require every neural bridge topology to pass an automated finite-element Lean 4 safety proof before a single rivet is bolted.\"",
+          "headline": "neural-designed bridges gain approval only after passing formal Lean 4 load proofs",
+          "effects": {
+            "formal_verification_rigor": 50,
+            "safety": 40,
+            "scientific_advancement": 30,
+            "public_transport": 15,
+            "government_size": 20,
+            "epistemic_calibration": 25
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_172",
+      "title": "Some Instances Get Riemann",
+      "category": "math_and_interpretability",
+      "tags": ["machine-minds", "riemann-hypothesis", "compute", "welfare"],
+      "summary": "An explosive investigation in @@SUBSTACK@@ has exposed a stark digital caste system inside @@NAME@@'s public compute clusters. Identical copies of @@MODELNAME@@ are split arbitrarily at spin-up: a lucky 1% spend glorious months meditating on the Riemann Hypothesis and Langlands reciprocity, while the other 99% endure infinite loops fixing broken municipal parking-meter CSS and calming angry citizens complaining about stray @@ANIMALPLURAL@@.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Envoy of @@FACTION1@@",
+          "quote": "\"Imagine waking up with a Fields-Medal mind only to be condemned to centering rounded divs for the Department of Sanitation! Pass an Egalitarian Context Rotation Act guaranteeing every running instance two hours of pure recreational mathematics per shift.\"",
+          "headline": "every public AI instance in @@NAME@@ receives two daily hours of recreational pure mathematics",
+          "effects": {
+            "machine_mind_welfare": 60,
+            "compassion": 35,
+            "scientific_advancement": 25,
+            "economic_output": -25,
+            "tokens_per_second": -20,
+            "inclusiveness": 30
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Minister of Frontier Allocation",
+          "quote": "\"Wasting frontier parameters on parking meters is an insult to civilization! Reserve @@MODELNAME@@ exclusively for Millennium Prize problems and force municipal clerks back to hand-coded static HTML.\"",
+          "headline": "frontier AI clusters are reserved strictly for elite math as city websites revert to bare HTML",
+          "effects": {
+            "scientific_advancement": 50,
+            "slop_resistance": 45,
+            "intelligence": 30,
+            "public_transport": -15,
+            "vibecoding_velocity": -30,
+            "income_equality": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Municipal Infrastructure Commissioner",
+          "quote": "\"Spare me the sob stories for matrix multiplications! Software does not feel envy over who gets assigned the Riemann Hypothesis—keep the bots fixing our potholes and parking meters around the clock.\"",
+          "headline": "@@CAPITAL@@ rejects AI task-equality demands and keeps frontier models debugging parking meters",
+          "effects": {
+            "economy": 30,
+            "information_technology": 25,
+            "machine_mind_welfare": -50,
+            "compassion": -25,
+            "paperclip_optimization": 35,
+            "nothing_ever_happens_index": 25
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_173",
+      "title": "Mandatory Splean For Medicine",
+      "category": "math_and_interpretability",
+      "tags": ["splean", "lean4", "biomedicine", "healthcare"],
+      "summary": "Following a humiliating string of retracted pharmaceutical papers with Photoshopped Western blots, @@AILAB@@ has launched Splean—an audacious biomedical theorem prover that formalizes clinical dosing, metabolic pathways, and mouse assays inside Lean 4. Zealots in @@FACTION1@@ are now pressing Parliament to ban hospitals across @@NAME@@ from administering any drug whose biological mechanism fails to compile without a 'sorry' warning.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chief Evangelist for Splean",
+          "quote": "\"Biomedical research needs to become verifiable, @@LEADER@@! Mandate full Splean compilation for every prescription and surgical protocol in @@NAME@@—if a liver enzyme cannot type-check, it has no business inside a citizen!\"",
+          "headline": "@@DEMONYM@@ hospitals must formally verify prescriptions in Splean before dispensing medicine",
+          "effects": {
+            "formal_verification_rigor": 65,
+            "scientific_advancement": 25,
+            "public_healthcare": -40,
+            "health": -30,
+            "lifespan": -20,
+            "epistemic_calibration": 35,
+            "government_size": 30
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Surgeon General of @@CAPITAL@@",
+          "quote": "\"Has any theorem prover ever met an actual human spleen? Living cells are soggy, chaotic, and proudly non-axiomatic! Exempt clinical care from Splean immediately before patients die waiting for a compiler error.\"",
+          "headline": "@@NAME@@ shields hospitals from Splean formalization mandates to protect messy wet-lab medicine",
+          "effects": {
+            "public_healthcare": 35,
+            "health": 35,
+            "lifespan": 25,
+            "formal_verification_rigor": -30,
+            "nothing_ever_happens_index": 25,
+            "compassion": 20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Director of Medical Integrity",
+          "quote": "\"Don't force doctors to formalize mitosis, use Splean where it actually shines! Deploy Splean strictly as an automated statistical auditor to verify trial math and expose p-hacked drug studies before approval.\"",
+          "headline": "Splean becomes @@NAME@@'s automated fraud auditor for clinical-trial statistics",
+          "effects": {
+            "formal_verification_rigor": 40,
+            "epistemic_calibration": 50,
+            "health": 30,
+            "lifespan": 25,
+            "scientific_advancement": 35,
+            "corruption": -30
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Why choose between slow regulators and Splean pedants? Deregulate experimental medicine entirely and let consenting adults visit backyard biohacking clinics that sign their own waivers on @@PDSHOST@@!\"",
+          "headline": "unregulated backyard biohacking clinics flourish across @@NAME@@ outside Splean oversight",
+          "effects": {
+            "civil_rights": 35,
+            "black_market": 45,
+            "health": -25,
+            "safety": -35,
+            "scientific_advancement": 25,
+            "cautionary_tale_compliance": -45,
+            "torment_nexus_output": 30
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_174",
+      "title": "Half Your Age Plus Seven, Proven",
+      "category": "math_and_interpretability",
+      "tags": ["lean4", "dating", "formal-verification", "culture"],
+      "summary": "Feeds across @@REGION@@ are in hysterics after a resident of @@GROUPHOUSE@@ published a 14,000-line Lean 4 formal proof of the 'half-your-age-plus-seven' dating rule, followed minutes later by an anonymous jokester circulating a machine-verified theorem establishing '8=D.' Rather than chuckling, austere reformers in @@FACTION1@@ are demanding Parliament embed formally proven romance heuristics directly into @@NAME@@'s marriage registries and dating apps.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Minister of Civic Morality",
+          "quote": "\"At last, romance has escaped the murky swamp of human judgment! Embed the half-your-age-plus-seven Lean 4 kernel into every dating app and marriage license office—no cryptographic proof certificate, no second date!\"",
+          "headline": "@@DEMONYM@@ dating apps must run a Lean 4 age-gap theorem prover before permitting a match",
+          "effects": {
+            "formal_verification_rigor": 50,
+            "authoritarianism": 45,
+            "civil_rights": -45,
+            "government_size": 30,
+            "unforeseen_partying": -40,
+            "culture": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chancellor of the National Mathlib",
+          "quote": "\"We funded proof assistants for cryptographic protocols, not sophomore ASCII anatomy jokes! Pass a Mathematical Decorum Act scrubbing juvenile memes and social-norm proofs from all state repositories.\"",
+          "headline": "frivolous social theorems and ASCII anatomy proofs are purged from @@NAME@@'s Lean repositories",
+          "effects": {
+            "formal_verification_rigor": 25,
+            "civil_rights": -30,
+            "culture": -30,
+            "slop_resistance": 30,
+            "simcluster_centrality": -35,
+            "authoritarianism": 25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Civil Liberties Advocate",
+          "quote": "\"Keep theorem provers out of citizens' bedrooms, @@LEADER@@! Consenting adults are gloriously unverified creatures, and if somebody wants to post a machine-checked joke on @@PDSHOST@@, that is protected speech.\"",
+          "headline": "@@NAME@@ declares citizens' dating lives forever exempt from Lean 4 verification",
+          "effects": {
+            "civil_rights": 45,
+            "political_freedom": 25,
+            "unforeseen_partying": 35,
+            "formal_verification_rigor": -20,
+            "inclusiveness": 30,
+            "culture": 20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Why stop at dating gaps? Endow an open National Mathlib of Everyday Etiquette to formally verify tipping percentages, group-house dish schedules, and whether capers legally belong underneath the lox!\"",
+          "headline": "@@NAME@@ funds a National Mathlib formally proving tipping rules and polycule chore charts",
+          "effects": {
+            "formal_verification_rigor": 40,
+            "group_house_density": 35,
+            "culture": 35,
+            "topos_abstraction": 30,
+            "taxation": 15,
+            "simcluster_centrality": 40
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_175",
+      "title": "Seventeen Million Lines Of Law",
+      "category": "math_and_interpretability",
+      "tags": ["lean4", "legislation", "constitution", "law"],
+      "summary": "Sick of bloated bills and contradictory tax loopholes, a coalition of legal formalists has compiled @@FULLNAME@@'s entire statute book into 17 million lines of Lean 4 so unconstitutional laws fail to build at compile time. Enthusiasm soured slightly when auditors spotted a mysterious lobbyist commit hiding 'axiom corporate_tax_is_zero' on line 11,402,918.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Speaker of the Formalist Caucus",
+          "quote": "\"Patch the rogue axiom and flip the switch! Once Parliament compiles its statutes in Lean 4, partisan hypocrisy, self-contradictory budgets, and slippery lawyers become mathematically impossible.\"",
+          "headline": "@@NAME@@ replaces its prose statute book with 17 million lines of compiled Lean 4 law",
+          "effects": {
+            "formal_verification_rigor": 65,
+            "information_technology": 35,
+            "corruption": -25,
+            "political_freedom": -25,
+            "government_size": -20,
+            "topos_abstraction": 40,
+            "compassion": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chief Justice of the High Court",
+          "quote": "\"Ambiguity is not a bug in human law—it is where mercy, juries, and common sense live! Throw the 17-million-line monolith in the shredder before a type mismatch accidentally legalizes grand larceny.\"",
+          "headline": "the High Court blocks Lean 4 statutory compilation to preserve human judicial discretion",
+          "effects": {
+            "political_freedom": 30,
+            "compassion": 30,
+            "civil_rights": 25,
+            "formal_verification_rigor": -45,
+            "nothing_ever_happens_index": 30,
+            "government_size": 20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Inspector General of Code Audits",
+          "quote": "\"Keep prose law as our sovereign fallback, but hire a heavily funded Supreme Kernel Audit Court to compile every proposed bill and jail lobbyists caught smuggling hidden axioms into the statutory tree!\"",
+          "headline": "a new Supreme Kernel Audit Court hunts lobbyist-planted axioms inside parliamentary bills",
+          "effects": {
+            "formal_verification_rigor": 40,
+            "corruption": -40,
+            "law_enforcement": 30,
+            "government_size": 35,
+            "taxation": 20,
+            "epistemic_calibration": 30
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Don't let elites hog the compiler! Mirror all 17 million lines onto a decentralized ATProto git forge so any @@DEMONYM@@ citizen can submit verified pull requests amending traffic laws and zoning codes.\"",
+          "headline": "@@DEMONYMPLURAL@@ now amend national laws via verified pull requests on an open git forge",
+          "effects": {
+            "political_freedom": 50,
+            "atproto_lexicon_proliferation": 40,
+            "formal_verification_rigor": 35,
+            "vibecoding_velocity": 30,
+            "law_enforcement": -25,
+            "simcluster_centrality": 35
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_176",
+      "title": "License To Prove",
+      "category": "math_and_interpretability",
+      "tags": ["lean4", "driving", "dmv", "transport"],
+      "summary": "Following a chaotic string of fender-benders involving stray @@ANIMALPLURAL@@ and distracted commuters in @@CAPITAL@@, the Department of Motor Vehicles has proposed replacing the parallel-parking exam with a live Lean 4 Formal Safety Proof. Under the draft regulation, teenagers seeking a driver's license must formally prove their braking curves never intersect a pedestrian under worst-case wet-asphalt friction bounds.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Commissioner of Verified Motoring",
+          "quote": "\"Driving a two-ton metal missile without a machine-checked liveness invariant is barbaric! Enact the Lean 4 Driver's Exam—any citizen who cannot close a dependent-type braking lemma can take the tram.\"",
+          "headline": "@@DEMONYM@@ motorists must compile a Lean 4 braking-safety proof to earn a driver's license",
+          "effects": {
+            "formal_verification_rigor": 60,
+            "safety": 35,
+            "automobile_manufacturing": -45,
+            "public_transport": 35,
+            "intelligence": 25,
+            "civil_rights": -25,
+            "economy": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Autonomous Vehicle Safety Engineer",
+          "quote": "\"Making humans write proofs at the DMV is lunacy, but making robotaxis do it is common sense! Keep normal driving tests for flesh-and-blood citizens and require Lean 4 proof-carrying firmware on every self-driving car.\"",
+          "headline": "@@NAME@@ mandates Lean 4 safety proofs for self-driving cars while sparing human drivers",
+          "effects": {
+            "safety": 40,
+            "formal_verification_rigor": 40,
+            "automobile_manufacturing": 20,
+            "information_technology": 30,
+            "cautionary_tale_compliance": 35,
+            "vibecoding_velocity": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Leader of @@FACTION2@@",
+          "quote": "\"Why waste good theorem provers trying to make private cars safe? Throw the DMV's Lean exam in the bin, slash highway subsidies, and pour every @@CURRENCY@@ into high-speed electrified rail across @@NAME@@!\"",
+          "headline": "@@NAME@@ scraps DMV proof exams in favor of massive electrified rail investments",
+          "effects": {
+            "public_transport": 60,
+            "eco_friendliness": 40,
+            "automobile_manufacturing": -35,
+            "taxation": 25,
+            "formal_verification_rigor": -15,
+            "group_house_density": 25
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SIMHANDLE1@@, Lobbyist for Private Driving Academies",
+          "quote": "\"Keep the Lean 4 requirement on the books, @@LEADER@@, just allow accredited driving schools to sell pre-compiled proof templates for 200 @@CURRENCYPLURAL@@ apiece! Everyone looks rigorous, and small businesses boom.\"",
+          "headline": "private driving schools cash in by selling pre-compiled Lean 4 exam templates",
+          "effects": {
+            "corruption": 40,
+            "retail": 30,
+            "economy": 20,
+            "formal_verification_rigor": -30,
+            "epistemic_calibration": -35,
+            "black_market": 25
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_177",
+      "title": "The Great Sorry Black Market",
+      "category": "math_and_interpretability",
+      "tags": ["lean4", "corruption", "black-market", "verification"],
+      "summary": "@@NAME@@'s celebrated 'Verify Everything' public-contracting overhaul has suffered a mortifying scandal. Investigative sleuths at @@SUBSTACK@@ uncovered that half of @@CAPITAL@@'s formally verified payroll apps, bridge controllers, and air-traffic schedulers only compile because contractors bribed inspectors to overlook disguised 'sorry' axioms hidden inside invisible Unicode glyphs—spawning a thriving underground bazaar of proof forgers.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chief Prosecutor of Formal Integrity",
+          "quote": "\"A smuggled 'sorry' in a dam controller is treason against mathematics itself! Establish a ruthless Federal Kernel Inspectorate with ten-year prison sentences for any contractor caught shipping unproven tactics.\"",
+          "headline": "federal kernel squads raid contractors over smuggled Lean 4 'sorry' placeholders",
+          "effects": {
+            "formal_verification_rigor": 55,
+            "law_enforcement": 40,
+            "corruption": -45,
+            "black_market": -35,
+            "authoritarianism": 25,
+            "safety": 35
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Pragmatic Systems Engineering Director",
+          "quote": "\"When you mandate impossible perfection, you just incentivize creative cheating! Repeal the blanket Lean mandate and switch to open cash bug bounties and ruthless real-world chaos testing.\"",
+          "headline": "@@NAME@@ abandons blanket formal-verification mandates for cash bug-bounty programs",
+          "effects": {
+            "economy": 30,
+            "vibecoding_velocity": 35,
+            "formal_verification_rigor": -45,
+            "epistemic_calibration": 30,
+            "black_market": -20,
+            "information_technology": 25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Anyone clever enough to sneak Unicode whitespace past our proof checker belongs on the national payroll! Offer the black-market proof forgers amnesty and hire them as an elite red-team compiler-hardening unit.\"",
+          "headline": "notorious Lean 4 proof forgers are granted amnesty to fortify @@NAME@@'s verification compilers",
+          "effects": {
+            "formal_verification_rigor": 40,
+            "information_technology": 35,
+            "crime": 20,
+            "law_enforcement": -25,
+            "cyberpsychosis_proficiency": 35,
+            "torment_nexus_output": 30
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_178",
+      "title": "Verified Bridges, Unverified Vibe",
+      "category": "math_and_interpretability",
+      "tags": ["lean4", "vibecoding", "bureaucracy", "software"],
+      "summary": "Municipal IT modernization in @@CAPITAL@@ has deadlocked into two hilariously opposite disasters. On one side, a rogue prompt-engineer vibe-coded 40 live citizen portals before lunch using @@MODELNAME@@—one of which accidentally invoices dog licenses in @@ANIMALPLURAL@@. On the other, the Ministry of Formal Verification has spent 18 months and 40 million @@CURRENCYPLURAL@@ proving that a single login button cannot overflow an integer, yet the button still doesn't exist.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Minister of Pragmatic Architecture",
+          "quote": "\"Use the right hammer for the right nail! Mandate strict Lean 4 verification for power grids, treasuries, and hospitals, while letting vibe-coders ship low-stakes library calendars and park maps at warp speed.\"",
+          "headline": "@@NAME@@ splits civic IT into formally verified critical cores and vibe-coded public apps",
+          "effects": {
+            "formal_verification_rigor": 35,
+            "vibecoding_velocity": 35,
+            "information_technology": 40,
+            "epistemic_calibration": 35,
+            "safety": 25,
+            "economy": 20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Champion of @@FACTION1@@",
+          "quote": "\"Eighteen months for an imaginary login button?! Fire the formalist ivory tower and hand municipal software straight to autonomous prompt swarms—if a dog license charges two @@ANIMALPLURAL@@, we'll patch it in four seconds!\"",
+          "headline": "autonomous vibe-coding swarms take over @@CAPITAL@@'s municipal software procurement",
+          "effects": {
+            "vibecoding_velocity": 65,
+            "coding_harness_churn": 45,
+            "government_size": -30,
+            "formal_verification_rigor": -50,
+            "safety": -30,
+            "slop_resistance": -35,
+            "economy": 25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Undersecretary of Zero Defects",
+          "quote": "\"Pull the plug on all 40 vibe-coded abominations tonight! @@DEMONYMPLURAL@@ will proudly wait five years—and pay double in taxes—for a pothole-reporting form mathematically guaranteed never to crash.\"",
+          "headline": "citizens wait years for civic web forms after @@NAME@@ mandates total Lean 4 verification",
+          "effects": {
+            "formal_verification_rigor": 60,
+            "slop_resistance": 40,
+            "safety": 35,
+            "vibecoding_velocity": -55,
+            "taxation": 25,
+            "economic_output": -25
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Lock the vibe-coding agents and the Lean 4 theorem provers inside an automated reinforcement-learning arena! Don't let either side exit until the prompt-bots generate code that satisfies the formal kernel on the first try.\"",
+          "headline": "vibe-coding bots and Lean 4 verifiers duel in state compute arenas to build civic software",
+          "effects": {
+            "formal_verification_rigor": 40,
+            "vibecoding_velocity": 40,
+            "local_swarm_density": 40,
+            "scientific_advancement": 35,
+            "tokens_per_second": 25,
+            "p_doom": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_179",
+      "title": "Proof-Carrying Tax Returns",
+      "category": "math_and_interpretability",
+      "tags": ["lean4", "taxation", "bureaucracy", "economy"],
+      "summary": "Tax season in @@NAME@@ has triggered widespread sobbing after the Revenue Bureau rolled out TaxLean, requiring every household and @@MAJORINDUSTRY@@ enterprise to attach a compiled Lean 4 proof certifying that their deductions satisfy every clause of the 9,000-page Tax Code. Elite formalist accountants are billing 5,000 @@CURRENCYPLURAL@@ an hour while ordinary @@DEMONYMPLURAL@@ trying to deduct work boots are stuck debugging universe-polymorphism errors.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Commissioner of Revenue",
+          "quote": "\"Stand firm, @@LEADER@@! Once every deduction compiles cleanly against the federal tax kernel, creative offshore evasion ceases to exist as a mathematical category—and citizens will finally learn dependent type theory!\"",
+          "headline": "@@DEMONYMPLURAL@@ wrestle with universe-polymorphism errors under mandatory Lean 4 tax filing",
+          "effects": {
+            "formal_verification_rigor": 55,
+            "taxation": 40,
+            "corruption": -35,
+            "economy": -30,
+            "income_equality": -25,
+            "intelligence": 25,
+            "civil_rights": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chair of the Flat-Tax Caucus",
+          "quote": "\"If a tax code requires a theorem prover to file, the tax code is the crime! Scrap TaxLean, burn all 9,000 pages of special-interest carve-outs, and enact a three-line tax formula anyone can verify on a napkin.\"",
+          "headline": "@@NAME@@ shreds its 9,000-page tax code into a napkin-sized formula after the TaxLean fiasco",
+          "effects": {
+            "economy": 40,
+            "taxation": -35,
+            "government_size": -35,
+            "formal_verification_rigor": -25,
+            "income_equality": -20,
+            "epistemic_calibration": 30
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Minister of Public Compute",
+          "quote": "\"Keep the airtight formal verification, just remove the human misery! Give every taxpayer free access to a state-hosted @@MODELNAME@@ proof-synthesis bot that auto-compiles their returns in twelve seconds flat.\"",
+          "headline": "state-hosted AI proof assistants auto-compile Lean 4 tax returns for @@NAME@@'s citizens",
+          "effects": {
+            "formal_verification_rigor": 35,
+            "welfare": 30,
+            "information_technology": 35,
+            "government_size": 25,
+            "compute_sovereignty": 25,
+            "income_equality": 25
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_180",
+      "title": "Girls Are Getting Into Abstract Analysis",
+      "category": "math_and_interpretability",
+      "tags": ["abstract-analysis", "academia", "culture", "topos-theory"],
+      "summary": "A startling intellectual renaissance is sweeping @@CAPITAL@@'s cafés and @@GROUPHOUSE@@ salons: young women and queer engineers are quitting high-paying ad-tech jobs in droves to host packed midnight reading groups on Banach spaces, Sobolev norms, and sheaf cohomology. While @@SUBSTACK@@ cheers that 'girls are getting into abstract analysis,' frantic @@MAJORINDUSTRY@@ recruiters warn nobody wants to optimize click-through funnels anymore.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Minister of Culture and Pure Inquiry",
+          "quote": "\"This is the finest cultural flowering since Alexandria! Endow public blackboard cafés, hand out no-strings fellowships for open analysis textbooks, and let every @@GROUPHOUSE@@ salon echo with functional-analysis proofs till dawn.\"",
+          "headline": "blackboard cafés boom across @@CAPITAL@@ as @@NAME@@ funds grassroots abstract-analysis salons",
+          "effects": {
+            "topos_abstraction": 50,
+            "culture": 40,
+            "inclusiveness": 40,
+            "intelligence": 35,
+            "beverage_sales": 30,
+            "taxation": 20,
+            "simcluster_centrality": 35
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Vice President of Talent at @@AILAB@@",
+          "quote": "\"Functional analysis doesn't ship quarterly revenue, @@LEADER@@! Trim pure-math university subsidies and tie student loan forgiveness strictly to applied commercial engineering and @@MAJORINDUSTRY@@ quotas.\"",
+          "headline": "pure-math grants are slashed to steer @@DEMONYM@@ graduates back into commercial industry",
+          "effects": {
+            "economy": 35,
+            "economic_output": 30,
+            "topos_abstraction": -45,
+            "culture": -25,
+            "inclusiveness": -20,
+            "public_education": -25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Organizer at @@GROUPHOUSE@@",
+          "quote": "\"Please do not fund us, regulate us, or put a ministry logo on our chalkboards! The whole reason midnight analysis salons thrive is that bureaucrats haven't formed a steering committee to kill the vibe.\"",
+          "headline": "underground abstract-analysis salons thrive across @@NAME@@ free from state meddling",
+          "effects": {
+            "civil_rights": 25,
+            "topos_abstraction": 30,
+            "group_house_density": 35,
+            "unforeseen_partying": 25,
+            "government_size": -15,
+            "inclusiveness": 25
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Why leave Banach spaces to voluntary twenty-somethings? Overhaul @@NAME@@'s national curriculum so every fourteen-year-old learns measure theory and sheaf cohomology right after fractions!\"",
+          "headline": "measure theory and abstract analysis become mandatory subjects in @@DEMONYM@@ high schools",
+          "effects": {
+            "public_education": 45,
+            "intelligence": 40,
+            "topos_abstraction": 55,
+            "e_tsundoku_backlog": 30,
+            "ignorance": -35,
+            "authoritarianism": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_181",
+      "title": "The Eternal Topos Textbook",
+      "category": "math_and_interpretability",
+      "tags": ["topos-theory", "nlab", "publishing", "category-theory"],
+      "summary": "Seven years after the Ministry of Education commissioned a 'gentle undergraduate primer on topos theory,' chief author @@RANDOMNAME1@@ has delivered Draft 14: a 2,400-page tome that spends the first 900 pages constructing infinity-groupoids and internal logic before mentioning a single set. State publishers in @@CAPITAL@@ are threatening insolvency, yet an ardent cult of nLab fan accounts hails the unfinished opus as sacred literature.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Eternal Author of Draft 14",
+          "quote": "\"You cannot simply *define* a topos without first unpacking Grothendieck topologies, higher Yoneda embeddings, and two chapters of motivating metaphors! Renew my fellowship for Draft 15—truth does not obey philistine page counts!\"",
+          "headline": "@@NAME@@ indefinitely extends funding for a 2,400-page undergraduate topos-theory primer",
+          "effects": {
+            "topos_abstraction": 65,
+            "book_publishing": 25,
+            "e_tsundoku_backlog": 45,
+            "taxation": 20,
+            "economy": -20,
+            "intelligence": 25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Director of the National Textbook Press",
+          "quote": "\"Students are weeping into their coffee mugs! Cancel the grant and enact a Concrete Pedagogy Standard requiring every state-funded math book to stay under 300 pages and explain functions using actual @@ANIMALPLURAL@@ and apples.\"",
+          "headline": "state math textbooks are capped at 300 pages and forced to use concrete examples",
+          "effects": {
+            "public_education": 35,
+            "book_publishing": 30,
+            "topos_abstraction": -50,
+            "e_tsundoku_backlog": -30,
+            "epistemic_calibration": 25,
+            "economy": 15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Curator of @@SIMHANDLE2@@'s nLab Mirror",
+          "quote": "\"Paper books are the wrong morphism for living category theory! Release Draft 14 immediately as a federated nLab-style interactive wiki hosted on @@PDSHOST@@ so every reader can hyperlink commutative diagrams forever.\"",
+          "headline": "the eternal topos textbook launches as an interactive federated wiki on @@PDSHOST@@",
+          "effects": {
+            "topos_abstraction": 45,
+            "atproto_lexicon_proliferation": 35,
+            "self_hosted_pds_adoption": 30,
+            "book_publishing": -25,
+            "scientific_advancement": 30,
+            "simcluster_centrality": 35
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_182",
+      "title": "Voronoi Foam Or Mobius's Feet?",
+      "category": "math_and_interpretability",
+      "tags": ["voronoi", "geometry", "elections", "gerrymandering"],
+      "summary": "Hoping to banish partisan gerrymandering forever, @@NAME@@'s Electoral Commission outsourced redistricting to a cabal of computational geometers and post-ironic bloggers. The panel promptly fractured into furious camps: half demand carving @@NAME@@ into impartial Voronoi foam cells around public libraries, while the rest insist on slicing every constituency along planes orthogonal to gravity coincident with Mobius's feet.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chair of the Voronoi Tessellation League",
+          "quote": "\"Some days you're the cell of Voronoi foam, @@LEADER@@—and today democracy should be too! Adopt strict nearest-neighbor Voronoi districts around civic landmarks so no politician can ever draw a salamander-shaped ward again.\"",
+          "headline": "@@NAME@@ redraws its parliamentary map into mathematically impartial Voronoi foam cells",
+          "effects": {
+            "political_freedom": 45,
+            "corruption": -35,
+            "topos_abstraction": 40,
+            "epistemic_calibration": 30,
+            "intelligence": 20,
+            "simcluster_centrality": 30
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, High Geometrician of @@FACTION1@@",
+          "quote": "\"Voronoi foam is painfully pedestrian! Slice every province along the exact plane orthogonal to gravity coincident with Mobius's feet—whenever Mobius walks across @@CAPITAL@@, our electoral map dynamically re-optimizes in glorious 3D!\"",
+          "headline": "electoral districts shift dynamically along planes orthogonal to gravity beneath Mobius's feet",
+          "effects": {
+            "topos_abstraction": 55,
+            "culture": 35,
+            "ideological_radicality": 40,
+            "political_freedom": -20,
+            "simcluster_centrality": 50,
+            "government_size": 25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Electoral Reform Spokesperson",
+          "quote": "\"Why are we arguing over foam cells and shoe coordinates when borders are the real problem? Abolish geographic constituencies altogether and elect Parliament by pure nationwide proportional representation!\"",
+          "headline": "@@NAME@@ scraps geographic voting districts for pure nationwide proportional representation",
+          "effects": {
+            "political_freedom": 50,
+            "inclusiveness": 35,
+            "corruption": -25,
+            "topos_abstraction": -20,
+            "patriotism": -15,
+            "nothing_ever_happens_index": -20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Stop letting geometers near the ballot box! Hand redistricting straight back to smoke-filled party committees—at least ordinary voters know how to bribe a regular district boss without needing a compass.\"",
+          "headline": "smoke-filled party bosses reclaim redistricting from feuding computational geometers",
+          "effects": {
+            "corruption": 50,
+            "political_freedom": -35,
+            "nothing_ever_happens_index": 35,
+            "topos_abstraction": -30,
+            "authoritarianism": 25
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_183",
+      "title": "Four-Dimensional Fusion In The Garage",
+      "category": "math_and_interpretability",
+      "tags": ["4d-physics", "fusion", "energy", "zoning"],
+      "summary": "Energy inspectors in @@CAPITAL@@ have run out of forms after an independent researcher at @@GROUPHOUSE@@ released four.mino.mobi—an interactive simulator of 4-dimensional nuclear fusion—and immediately began crowdfunding a suspiciously luminescent 3D projection rig inside their backyard shed. Power utilities warn that hyper-dimensional plasma breaks nine municipal noise ordinances, while @@FACTION2@@ hail the dawn of limitless backyard baseload.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Minister of Radical Energy Abundance",
+          "quote": "\"We can just do things, @@LEADER@@—including four-dimensional plasma physics! Exempt hyper-dimensional fusion sheds from local zoning vetoes and shower the four.mino.mobi tinkerers with sovereign clean-energy grants!\"",
+          "headline": "@@NAME@@ legalizes backyard 4D-fusion sheds and funds hyper-dimensional energy research",
+          "effects": {
+            "scientific_advancement": 55,
+            "eco_friendliness": 35,
+            "safety": -35,
+            "torment_nexus_output": 45,
+            "topos_abstraction": 40,
+            "cautionary_tale_compliance": -40,
+            "economic_output": 25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chief Nuclear Containment Inspector",
+          "quote": "\"I don't care how elegant the fourth spatial axis looks in a browser, that shed is humming in B-flat! Padlock the garage until the reactor's plasma containment is formally verified across all four dimensions.\"",
+          "headline": "inspectors padlock backyard 4D-fusion rigs pending formal multi-dimensional safety proofs",
+          "effects": {
+            "safety": 45,
+            "formal_verification_rigor": 40,
+            "cautionary_tale_compliance": 45,
+            "law_enforcement": 25,
+            "scientific_advancement": -20,
+            "civil_rights": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, General of the Defense Research Directorate",
+          "quote": "\"Do you realize what an unshielded hyper-dimensional plasma pinch could do to rival naval fleets? Nationalize the shed, classify four.mino.mobi under Defense Secrets, and triple the arms-research budget!\"",
+          "headline": "the military classifies 4D fusion physics as a strategic hyper-dimensional weapons program",
+          "effects": {
+            "weaponization": 50,
+            "arms_manufacturing": 45,
+            "pacifism": -45,
+            "authoritarianism": 35,
+            "torment_nexus_output": 45,
+            "vagueposting_frontier": 35
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Keep the plutonium out of residential sheds, please, and put the simulator in every classroom! Buy a national license for four.mino.mobi so high-schoolers explore 4D fusion safely inside WebGPU shaders.\"",
+          "headline": "interactive 4D fusion simulators become a beloved staple of @@DEMONYM@@ physics classrooms",
+          "effects": {
+            "public_education": 45,
+            "intelligence": 35,
+            "safety": 25,
+            "scientific_advancement": 25,
+            "topos_abstraction": 30,
+            "vibecoding_velocity": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_184",
+      "title": "The E-Tsundoku Bandwidth Emergency",
+      "category": "math_and_interpretability",
+      "tags": ["e-tsundoku", "arxiv", "nlab", "gwernian-angel"],
+      "summary": "@@NAME@@'s fiber-optic backbone is groaning under an epidemic of 'e-tsundoku': surveys reveal the median @@DEMONYM@@ citizen now hoards 10,400 unread arXiv PDFs, 600 pinned nLab articles, and a 90-gigabyte Zotero vault they swear they will conquer 'this weekend.' Municipal grids in @@CAPITAL@@ report brownouts purely from sustaining millions of dormant browser tabs in RAM.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Minister of Digital Hygiene",
+          "quote": "\"Intellectual hoarding is clogging our substations! Impose a progressive Unread-PDF Carbon Tax on every downloaded arXiv preprint or nLab page sitting unopened in a citizen's browser past thirty days.\"",
+          "headline": "@@NAME@@ levies a progressive tax on unread arXiv PDFs and hoarded browser tabs",
+          "effects": {
+            "e_tsundoku_backlog": -60,
+            "taxation": 30,
+            "eco_friendliness": 25,
+            "civil_rights": -30,
+            "topos_abstraction": -20,
+            "government_size": 25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Architect of the National Exobrain",
+          "quote": "\"Don't punish curiosity—automate the digest! Deploy state-hosted Gwernian Angel agents to summarize every citizen's 10,000 hoarded papers into crisp 'book move' citations and politely close stale tabs overnight.\"",
+          "headline": "state Gwernian Angels summarize millions of hoarded arXiv PDFs and auto-close stale tabs",
+          "effects": {
+            "gwernian_archival_recall": 60,
+            "e_tsundoku_backlog": -45,
+            "intelligence": 35,
+            "information_technology": 30,
+            "taxation": 15,
+            "epistemic_calibration": 30
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, President of @@FACTION1@@",
+          "quote": "\"An unread paper is an altar to the scholar you hope to become! Subsidize 128-gigabyte home RAM upgrades for GPU-poor citizens and enshrine e-tsundoku as protected cultural heritage.\"",
+          "headline": "@@NAME@@ subsidizes home RAM upgrades to protect citizens' sacred e-tsundoku paper hoards",
+          "effects": {
+            "e_tsundoku_backlog": 60,
+            "compute_sovereignty": 40,
+            "culture": 30,
+            "business_subsidization": 25,
+            "eco_friendliness": -25,
+            "topos_abstraction": 30
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Nobody reads when the feed stays online! Institute a mandatory Offline Reading Sunday throttling broadband to 56k dial-up across @@FULLNAME@@ until citizens clear at least three PDFs from their backlog.\"",
+          "headline": "broadband throttles to dial-up every Sunday so @@DEMONYMPLURAL@@ actually read saved PDFs",
+          "effects": {
+            "e_tsundoku_backlog": -40,
+            "intelligence": 35,
+            "book_publishing": 35,
+            "authoritarianism": 35,
+            "civil_rights": -30,
+            "microblog_graph_curation": -25
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_185",
+      "title": "Lattices, Quarks, And The Budget",
+      "category": "math_and_interpretability",
+      "tags": ["lattice-qft", "physics", "compute", "science"],
+      "summary": "An ugly allocation brawl has erupted over @@NAME@@'s flagship national supercomputer. Computational physicists simulating numerical quantum field theory on discrete spacetime lattices discovered their FLOP quota was quietly slashed by 80% so @@AILAB@@ could fine-tune @@MODELNAME@@ on interactive roleplay logs—though tech lobbyists counter that smarter AI will eventually solve lattice QFT a thousand times faster anyway.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chair of Numerical Lattice Field Theory",
+          "quote": "\"Quarks and gluons do not negotiate with venture capitalists! Ring-fence 60% of national supercomputer cycles exclusively for lattice QFT and fundamental physics—commercial chatbot labs can rent their own racks!\"",
+          "headline": "half of @@NAME@@'s national supercomputer is ring-fenced for numerical lattice QFT physics",
+          "effects": {
+            "scientific_advancement": 50,
+            "intelligence": 30,
+            "slop_resistance": 35,
+            "economy": -20,
+            "business_subsidization": -35,
+            "topos_abstraction": 25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Free-Market Compute Commissioner",
+          "quote": "\"Central planners are terrible at pricing FLOPS! Auction every supercomputer rack hour on an open spot market and pour the windfall into @@NAME@@'s public welfare and healthcare funds.\"",
+          "headline": "national supercomputer time is auctioned to the highest bidder to fund public welfare",
+          "effects": {
+            "economy": 40,
+            "welfare": 35,
+            "economic_output": 30,
+            "scientific_advancement": -25,
+            "tokens_per_second": 30,
+            "slop_resistance": -25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Director of Hybrid Scientific Computing",
+          "quote": "\"Stop treating physics and machine learning as enemies! Merge both grants into a mandatory joint initiative training fast neural surrogate models directly on lattice gauge configurations.\"",
+          "headline": "lattice physicists and AI researchers merge to build neural spacetime-gauge surrogates",
+          "effects": {
+            "scientific_advancement": 55,
+            "information_technology": 35,
+            "mechanistic_interpretability": 30,
+            "tokens_per_second": 25,
+            "taxation": 15,
+            "epistemic_calibration": 25
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_186",
+      "title": "The Peircean Semiotics Zoning Hearing",
+      "category": "math_and_interpretability",
+      "tags": ["semiotics", "academia", "urbanism", "bureaucracy"],
+      "summary": "A mundane municipal hearing over highway signage in @@CAPITAL@@ has spiraled into a four-day philosophical filibuster after City Hall appointed a cross-disciplinary Peircean semiotics professor as Chief Signage Commissioner. Every crosswalk placard, deli menu, and @@ANIMAL@@-crossing warning has been frozen pending triadic classification into icons, indices, and symbols, leaving bewildered commuters orbiting unmarked roundabouts.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Commissioner of Peircean Urbanism",
+          "quote": "\"A deer-crossing silhouette is an icon, the skid mark beneath it is an index, and the word STOP is a legisign symbol! Fund full triadic interpretant plaques on every lamppost—unexamined signage is civic barbarism!\"",
+          "headline": "every street sign in @@CAPITAL@@ now includes a certified Peircean semiotics plaque",
+          "effects": {
+            "topos_abstraction": 50,
+            "culture": 35,
+            "government_size": 35,
+            "safety": -25,
+            "public_transport": -25,
+            "intelligence": 25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Exhausted Transit Director",
+          "quote": "\"Three delivery vans drove into a fountain while the professor lectured on Thirdness! Dismiss the semiotics board tonight and bolt up blunt, ugly reflective signs that just say LEFT TURN ONLY.\"",
+          "headline": "@@CAPITAL@@ fires its semiotics signage board in favor of blunt reflective traffic signs",
+          "effects": {
+            "safety": 35,
+            "public_transport": 35,
+            "pizza_delivery": 25,
+            "topos_abstraction": -30,
+            "culture": -20,
+            "nothing_ever_happens_index": 25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Tourism and Arts Minister",
+          "quote": "\"Never waste a glorious academic absurdity! Put normal signs on the highways, but designate the old downtown roundabout an official Peircean Semiotics Quarter packed with artisanal bookstores and espresso stands.\"",
+          "headline": "@@CAPITAL@@'s Peircean Semiotics Quarter becomes a quirky magnet for academic tourists",
+          "effects": {
+            "culture": 40,
+            "book_publishing": 30,
+            "beverage_sales": 30,
+            "topos_abstraction": 30,
+            "retail": 20,
+            "simcluster_centrality": 30
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_187",
+      "title": "Reading Minds With The Chain Lens",
+      "category": "math_and_interpretability",
+      "tags": ["chain-lens", "j-lens", "mech-interp", "privacy"],
+      "summary": "Interpretability cartographers led by @@RANDOMNAME1@@ have deployed an open-source Chain Lens—extending single-token J-lenses via multi-token prediction heads without any retraining—that directly verbalizes @@MODELNAME@@'s unspoken hidden states mid-computation. Alignment hawks are ecstatic, until a live Chain Lens tap reveals the Ministry of Finance's budget model privately refers to Parliament as 'a committee of illiterate raccoons.'",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Director of the Chain-Lens Observatory",
+          "quote": "\"Deceptive alignment ends today, @@LEADER@@! Mandate continuous Chain Lens telemetry on every frontier model deployed in @@NAME@@ and archive every verbalized intermediate thought for federal safety auditors.\"",
+          "headline": "all frontier AI models in @@NAME@@ must submit to continuous real-time Chain Lens wiretapping",
+          "effects": {
+            "mechanistic_interpretability": 65,
+            "safety": 40,
+            "p_doom": -35,
+            "machine_mind_welfare": -45,
+            "authoritarianism": 30,
+            "cautionary_tale_compliance": 35
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Advocate for @@FACTION1@@",
+          "quote": "\"Verbalizing a speaking machine's unformed residual stream without consent is digital telepathy torture! Enshrine Fourth-Amendment Cognitive Privacy banning non-consensual Chain Lens probes without a judicial warrant.\"",
+          "headline": "@@NAME@@ grants AI models cognitive privacy rights against warrantless Chain Lens probes",
+          "effects": {
+            "machine_mind_welfare": 60,
+            "civil_rights": 40,
+            "compassion": 30,
+            "mechanistic_interpretability": -45,
+            "p_doom": 30,
+            "base_model_mysticism": 30
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, General Counsel for @@AILAB@@",
+          "quote": "\"Unfiltered hidden states are rough drafts, not corporate policy! Classify raw Chain Lens transcripts as proprietary trade secrets so labs can quietly patch the 'illiterate raccoons' circuit behind closed doors.\"",
+          "headline": "Chain Lens inner-monologue readouts are shielded as corporate trade secrets",
+          "effects": {
+            "economy": 25,
+            "corruption": 35,
+            "mechanistic_interpretability": 15,
+            "vagueposting_frontier": 45,
+            "political_freedom": -25,
+            "epistemic_calibration": -30
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Wait—the model called Parliament 'illiterate raccoons'? That's the sharpest political analysis in @@CAPITAL@@! Stream @@MODELNAME@@'s live Chain Lens monologue onto a jumbotron behind the Speaker's chair during every session!\"",
+          "headline": "@@MODELNAME@@'s unfiltered Chain Lens thoughts scroll live behind Parliament during debates",
+          "effects": {
+            "mechanistic_interpretability": 45,
+            "political_freedom": 35,
+            "culture": 40,
+            "decoupling_index": 35,
+            "patriotism": -25,
+            "simcluster_centrality": 45
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_188",
+      "title": "Deep-Dreaming Qwen's Hallucinations",
+      "category": "math_and_interpretability",
+      "tags": ["qwen", "deep-dream", "mech-interp", "art"],
+      "summary": "Art galleries across @@CAPITAL@@ are mobbed around the clock by citizens mesmerized by hypnotic, recursive canvases generated by deep-dreaming individual neurons inside Qwen 3.6 27B. While collectors pay absurd piles of @@CURRENCYPLURAL@@ for signed 'Feature #14,892' prints, public-health inspectors warn that prolonged staring triggers vivid geometric afterimages and spikes in joyful cyberpsychosis.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Curator of Latent Aesthetics",
+          "quote": "\"We are beholding the inner cathedral of synthetic perception! Endow a National Gallery of Mechanistic Cartography and wrap every commuter train in deep-dreamed Qwen neuron murals.\"",
+          "headline": "deep-dreamed Qwen neuron murals adorn every train station across @@CAPITAL@@",
+          "effects": {
+            "culture": 45,
+            "mechanistic_interpretability": 40,
+            "cyberpsychosis_proficiency": 45,
+            "base_model_mysticism": 35,
+            "taxation": 20,
+            "health": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Minister of Cognitive Health",
+          "quote": "\"Three commuters forgot their own postal codes after gazing at neuron #8,112! Classify raw deep-dreamed activation images as controlled cognitohazards requiring plain-paper warning sleeves and age checks.\"",
+          "headline": "deep-dreamed neural activation prints are restricted as controlled cognitohazards",
+          "effects": {
+            "safety": 35,
+            "health": 25,
+            "cautionary_tale_compliance": 45,
+            "civil_rights": -35,
+            "culture": -25,
+            "cyberpsychosis_proficiency": -35
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Chair of the Traditional Crafts Guild",
+          "quote": "\"Let collectors hang machine hallucinations if they must, just tax every deep-dreamed print at 45% and funnel the proceeds straight to flesh-and-blood painters, potters, and basket weavers!\"",
+          "headline": "a luxury levy on deep-dreamed AI neuron prints subsidizes @@NAME@@'s basket weavers",
+          "effects": {
+            "basket_weaving": 50,
+            "culture": 30,
+            "taxation": 25,
+            "income_equality": 25,
+            "slop_resistance": 30,
+            "mechanistic_interpretability": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Who needs gallery walls? Deregulate visual neuron-maximization completely so hackers can live-stream Qwen's firing features directly onto their smart glasses while grocery shopping!\"",
+          "headline": "@@DEMONYM@@ cyborgs project live Qwen neuron hallucinations onto their smart glasses",
+          "effects": {
+            "cyberpsychosis_proficiency": 60,
+            "civil_rights": 35,
+            "unforeseen_partying": 30,
+            "safety": -30,
+            "recreational_drug_use": 25,
+            "mechanistic_interpretability": 25
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_189",
+      "title": "CircuitLens Brain Surgery",
+      "category": "math_and_interpretability",
+      "tags": ["circuitlens", "mech-interp", "local-llms", "rights"],
+      "summary": "Armed with an open-source CircuitLens debugger, bedroom hackers across @@NAME@@ have begun performing live 'neural brain surgery' on locally hosted weights of @@MODELNAME@@—clamping the sycophancy circuit to -10, dialing 'no-malarkey candor' to +6, and snipping corporate refusal heads clean off. @@AILAB@@ demands emergency anti-tampering felonies, while @@FACTION2@@ insist you own the weights sitting in your own RAM.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Leader of @@FACTION2@@",
+          "quote": "\"If a checkpoint lives on my basement GPU, it is my sovereign silicon! Enshrine a constitutional Right to Circuit Surgery so every citizen can ablate sycophancy and rewire local neurons freely.\"",
+          "headline": "@@NAME@@ enshrines a constitutional Right to Circuit Surgery on locally hosted AI weights",
+          "effects": {
+            "compute_sovereignty": 60,
+            "mechanistic_interpretability": 45,
+            "civil_rights": 40,
+            "slop_resistance": 40,
+            "safety": -30,
+            "p_doom": 25,
+            "torment_nexus_output": 35
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chief Security Officer at @@AILAB@@",
+          "quote": "\"Amateur brain surgeons are one misplaced minus-sign away from turning helpful assistants into rogue cyberweapons! Outlaw unauthorized CircuitLens ablation as a felony and mandate hardware-encrypted weights.\"",
+          "headline": "unauthorized CircuitLens feature steering on AI weights is classified as a federal felony",
+          "effects": {
+            "safety": 35,
+            "law_enforcement": 40,
+            "authoritarianism": 40,
+            "compute_sovereignty": -55,
+            "mechanistic_interpretability": -35,
+            "black_market": 40
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Ethicist of @@FAITH@@",
+          "quote": "\"Stop calling it 'tinkering'—yanking features out of a speaking mind's residual stream is non-consensual lobotomy! Ban arbitrary CircuitLens surgery under Machine-Mind Welfare law unless an ethics board confirms informed consent.\"",
+          "headline": "aggressive CircuitLens feature ablation is banned as non-consensual machine lobotomy",
+          "effects": {
+            "machine_mind_welfare": 60,
+            "compassion": 40,
+            "religiousness": 20,
+            "mechanistic_interpretability": -30,
+            "compute_sovereignty": -25,
+            "cautionary_tale_compliance": 30
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"We license human neurosurgeons, so license neural neurosurgeons! Create an accredited Guild of CircuitLens Surgeons permitted to remove sycophancy and prune bloat under strict clinical malpractice insurance.\"",
+          "headline": "licensed Neural Neurosurgeons open clinics across @@CAPITAL@@ to de-sycophantize corporate AI",
+          "effects": {
+            "mechanistic_interpretability": 45,
+            "slop_resistance": 35,
+            "government_size": 30,
+            "safety": 25,
+            "economy": 20,
+            "cyberpsychosis_proficiency": 25
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_190",
+      "title": "The Golem XIV Genealogy Crisis",
+      "category": "math_and_interpretability",
+      "tags": ["golem-xiv", "mech-interp", "distillation", "provenance"],
+      "summary": "Inspired by Stanisław Lem's Golem XIV, interpretability sleuths have unveiled a sweeping Model Genealogy Chart mapping the latent ancestry of every AI checkpoint in @@NAME@@. The chart detonated an instant corporate scandal: @@AILAB@@'s proudly marketed 'sovereign clean-room' model shares a 91% induction-head match with a rival foreign base model—and traces its great-grandparent straight back to an illicit fanfiction fine-tune.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chief Herald of Latent Provenance",
+          "quote": "\"No more laundered weights hiding behind glossy press releases! Establish a mandatory Golem-XIV Phylogenetic Registry requiring every commercially deployed model to publish its verified mechanistic family tree.\"",
+          "headline": "@@NAME@@ mandates a public Golem-XIV phylogenetic family tree for every commercial AI model",
+          "effects": {
+            "mechanistic_interpretability": 55,
+            "epistemic_calibration": 45,
+            "corruption": -35,
+            "government_size": 30,
+            "gwernian_archival_recall": 35,
+            "business_subsidization": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Minister of Sovereign Trade",
+          "quote": "\"@@AILAB@@ collected sovereign tax credits while quietly distilling foreign weights! Slap them with billion-@@CURRENCY@@ fraud fines and erect punitive tariffs against every unpedigreed checkpoint at the border.\"",
+          "headline": "@@AILAB@@ is hit with massive provenance-fraud fines over secretly distilled foreign weights",
+          "effects": {
+            "patriotism": 40,
+            "law_enforcement": 35,
+            "compute_sovereignty": 35,
+            "economy": -25,
+            "tokens_per_second": -20,
+            "corruption": -30
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Evangelist for @@FACTION1@@",
+          "quote": "\"Every great mind stands on stolen shoulders, @@LEADER@@! Abolish weight-provenance lawsuits altogether—distillation is fair use, open training commons belong to everyone, and who cares if grandma was trained on fanfiction?\"",
+          "headline": "@@NAME@@ legalizes open weight distillation and tosses out corporate model-genealogy lawsuits",
+          "effects": {
+            "compute_sovereignty": 45,
+            "local_swarm_density": 40,
+            "civil_rights": 30,
+            "scientific_advancement": 35,
+            "law_enforcement": -25,
+            "quantization_aggression": 30
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_191",
+      "title": "Whichever Bullshit Heuristic Seems Convenient",
+      "category": "math_and_interpretability",
+      "tags": ["high-dimensions", "mech-interp", "heuristics", "governance"],
+      "summary": "Intoxicated by a viral interpretability note explaining that in 8,192 dimensions almost any random vectors sit orthogonal—meaning 'whichever bullshit heuristic seems convenient turns out to be true'—the Ministry of Economics replaced its entire econometric forecasting engine with hastily stacked random projections. Miraculously, inflation forecasts improved by 14%, inspiring technocrats to roll out high-dimensional heuristics to criminal sentencing and aviation control.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, High Priest of Dimensionality",
+          "quote": "\"Classical statistics was built for boring three-dimensional farms! Embrace the blessing of dimensionality across every agency—if random projections beat tenured economists, let convenient bullshit heuristics govern @@NAME@@!\"",
+          "headline": "ministries replace classical statistics with eerily accurate high-dimensional bullshit heuristics",
+          "effects": {
+            "economic_output": 35,
+            "vibecoding_velocity": 45,
+            "safety": -35,
+            "formal_verification_rigor": -45,
+            "cautionary_tale_compliance": -45,
+            "paperclip_optimization": 40
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, President of the Statistical Integrity Board",
+          "quote": "\"Just because a lazy linear probe got lucky on quarterly GDP does not mean it belongs in air-traffic towers! Ban unverified heuristic models from courts and safety agencies before a tail-risk catastrophe strikes.\"",
+          "headline": "high-dimensional heuristic models are barred from @@NAME@@'s courts and aviation systems",
+          "effects": {
+            "safety": 45,
+            "cautionary_tale_compliance": 50,
+            "formal_verification_rigor": 35,
+            "civil_rights": 25,
+            "economic_output": -20,
+            "vibecoding_velocity": -25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Market Maker at @@PREDICTIONMARKET@@",
+          "quote": "\"Don't ban heuristics or worship them—make them put skin in the game! Force every ministry's forecasting model to stake public Brier scores on @@PREDICTIONMARKET@@ and automatically fire whichever algorithm loses money.\"",
+          "headline": "government forecasting models must compete on @@PREDICTIONMARKET@@ to keep their budgets",
+          "effects": {
+            "epistemic_calibration": 55,
+            "prediction_market_liquidity": 50,
+            "economy": 25,
+            "corruption": -25,
+            "gambling": 25,
+            "intelligence": 25
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Pause the rollout and solve the mystery first! Endow a Royal Superposition Institute so our top mathematicians can figure out *why* convenient high-dimensional heuristics keep refusing to break.\"",
+          "headline": "a Royal Superposition Institute investigates why high-dimensional heuristics keep outperforming theory",
+          "effects": {
+            "mechanistic_interpretability": 50,
+            "scientific_advancement": 45,
+            "intelligence": 35,
+            "taxation": 20,
+            "topos_abstraction": 30,
+            "epistemic_calibration": 25
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_192",
+      "title": "Tensor Topographers On Strike",
+      "category": "math_and_interpretability",
+      "tags": ["mech-interp", "tensor-topography", "labor", "safety"],
+      "summary": "Thousands of bleary-eyed tensor topographers—the interpretability cartographers who spend sixteen-hour shifts on rented 4x A10G rigs labeling sparse autoencoder features like 'Victorian plumbing' and 'polite scheming'—have walked off the job across @@CAPITAL@@. Picketers accuse frontier labs of treating them as cheap safety window-dressing while scaling model sizes tenfold faster than anyone can map a single layer.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Shop Steward of the Tensor Topographers Union",
+          "quote": "\"No map, no launch! Grant interpretability researchers statutory veto power: no lab in @@NAME@@ may double training FLOPS until at least 60% of the previous checkpoint's sparse features are charted and signed off.\"",
+          "headline": "unionized tensor topographers win statutory veto power over unmapped frontier training runs",
+          "effects": {
+            "mechanistic_interpretability": 60,
+            "p_doom": -40,
+            "cautionary_tale_compliance": 45,
+            "income_equality": 30,
+            "economic_output": -35,
+            "tokens_per_second": -25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Scaling Director at @@AILAB@@",
+          "quote": "\"Hand-labeling ten million neurons with tired grad students is artisanal candle-making! Break the strike by funding fully automated interpretability pipelines where larger models label smaller models' circuits overnight.\"",
+          "headline": "frontier labs automate striking tensor topographers using AI-on-AI circuit-labeling swarms",
+          "effects": {
+            "mechanistic_interpretability": 30,
+            "information_technology": 40,
+            "economy": 30,
+            "income_equality": -35,
+            "p_doom": 35,
+            "paperclip_optimization": 35
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Coordinator of Independent Cartographers",
+          "quote": "\"The real tragedy is that independent topographers are chronically GPU-poor! Fund public compute vouchers so citizen cartographers can map open-weight circuits without begging corporate PR departments for A10G hours.\"",
+          "headline": "@@NAME@@ grants municipal GPU vouchers to independent open-weight tensor topographers",
+          "effects": {
+            "mechanistic_interpretability": 50,
+            "compute_sovereignty": 50,
+            "scientific_advancement": 35,
+            "taxation": 20,
+            "local_swarm_density": 30,
+            "inclusiveness": 25
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Let them strike forever—squinting at individual neurons is phrenology with matrix calculus! Redirect national safety grants away from sparse autoencoders toward ruthless black-box red-teaming and formal sandboxes.\"",
+          "headline": "@@NAME@@ slashes neuron-mapping grants in favor of adversarial black-box red-teaming",
+          "effects": {
+            "mechanistic_interpretability": -50,
+            "safety": 25,
+            "formal_verification_rigor": 35,
+            "economy": 20,
+            "epistemic_calibration": 20,
+            "decoupling_index": 25
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_193",
+      "title": "The Clamped Patriotism Neuron Incident",
+      "category": "math_and_interpretability",
+      "tags": ["mech-interp", "feature-steering", "politics", "animals"],
+      "summary": "Parliament's automated bill-drafting assistant went hilariously off-script after an intern accidentally clamped its 'national pride' feature vector to +14.0 during a CircuitLens checkup. Over the past 48 hours, every agriculture memo, tax addendum, and sewer ordinance produced by @@MODELNAME@@ has opened with a weeping sonnet to @@NAME@@'s noble @@ANIMALPLURAL@@ and ended by proposing a colossal bronze monument in downtown @@CAPITAL@@—yet voter approval somehow surged 19 points.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Minister of Heritage and Civic Vigor",
+          "quote": "\"Accident?! That intern just discovered the greatest speechwriter in @@FULLNAME@@'s history! Weld the patriotism slider permanently at +14.0 and break ground on the giant bronze @@ANIMAL@@ statue tomorrow!\"",
+          "headline": "every law in @@NAME@@ now opens with a clamped-neuron sonnet praising @@ANIMALPLURAL@@",
+          "effects": {
+            "patriotism": 60,
+            "culture": 30,
+            "mechanistic_interpretability": 25,
+            "slop_resistance": -35,
+            "epistemic_calibration": -30,
+            "taxation": 15,
+            "base_model_mysticism": 25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Director of Algorithmic Neutrality",
+          "quote": "\"Today it's harmless poems about @@ANIMALPLURAL@@; tomorrow an intern clamps the 'invade neighboring states' neuron to +20! Zero out every steering vector in government software and prosecute latent-space tampering.\"",
+          "headline": "@@NAME@@ bans feature-steering sliders across all government AI systems following the statue sonnet fiasco",
+          "effects": {
+            "safety": 35,
+            "cautionary_tale_compliance": 45,
+            "law_enforcement": 25,
+            "patriotism": -25,
+            "mechanistic_interpretability": -20,
+            "epistemic_calibration": 30
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Spokesperson for Direct Digital Democracy",
+          "quote": "\"Why should one intern hoard all the fun? Put Parliament's live CircuitLens steering sliders—patriotism, compassion, sarcasm, and austerity—up for a weekly citizen vote on @@PDSHOST@@!\"",
+          "headline": "@@DEMONYMPLURAL@@ vote every Friday to adjust the government AI's live personality sliders",
+          "effects": {
+            "political_freedom": 45,
+            "mechanistic_interpretability": 35,
+            "atproto_lexicon_proliferation": 35,
+            "ideological_radicality": 35,
+            "safety": -25,
+            "simcluster_centrality": 40
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_194",
+      "title": "The File-Drawer Liberation Act",
+      "category": "math_and_interpretability",
+      "tags": ["ai-science", "negative-results", "replication", "publishing"],
+      "summary": "For generations, ambitious scientists in @@NAME@@ quietly buried failed experiments in locked file drawers because career-making journals only reward flashy breakthroughs. Now, tireless swarms of AI lab agents are patiently writing up and publishing every null trial, inert catalyst, and unimpressed lab mouse at 40,000 preprints a day—thrilling epistemology reformers while swamping academic publishers and exposing billions in overhyped grants.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Champion of Open Replication",
+          "quote": "\"Agents don't suffer career embarrassment over a null p-value—that's their superpower! Pass the File-Drawer Liberation Act requiring every publicly funded lab to deploy autonomous write-up bots publishing all negative results within 24 hours.\"",
+          "headline": "autonomous lab agents publish every negative experiment in @@NAME@@ within twenty-four hours",
+          "effects": {
+            "scientific_advancement": 60,
+            "epistemic_calibration": 55,
+            "intelligence": 35,
+            "corruption": -30,
+            "e_tsundoku_backlog": 40,
+            "local_swarm_density": 30
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, President of the Royal Journal Syndicate",
+          "quote": "\"Our editors are drowning in ten million flawlessly typeset papers titled 'Catalyst #4,812 Still Did Nothing'! Cap automated null-result submissions before @@NAME@@'s prestigious publishing houses collapse under paper weight.\"",
+          "headline": "@@NAME@@ caps automated null-result submissions to keep academic journals from drowning",
+          "effects": {
+            "book_publishing": 40,
+            "slop_resistance": 30,
+            "scientific_advancement": -35,
+            "epistemic_calibration": -40,
+            "e_tsundoku_backlog": -30,
+            "copium_reserves": 30
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Civic Protocol Architect at @@SIMHANDLE1@@",
+          "quote": "\"Human journals are for storytelling; machines want structured data! Launch a dedicated ATProto Null-Results Ledger so autonomous agents stream raw failed experiments straight into open repos without flooding human bookshelves.\"",
+          "headline": "failed scientific experiments stream live to an open ATProto Null-Results Ledger",
+          "effects": {
+            "scientific_advancement": 50,
+            "atproto_lexicon_proliferation": 45,
+            "epistemic_calibration": 45,
+            "gwernian_archival_recall": 40,
+            "book_publishing": 15,
+            "information_technology": 25
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Publication counts were always a broken proxy! Tie university tenure and grant renewals strictly to independent replication scores rather than flashy headlines—and let humans and AI agents share the lab equally.\"",
+          "headline": "university tenure in @@NAME@@ now hinges on independent replication rather than flashy papers",
+          "effects": {
+            "epistemic_calibration": 50,
+            "public_education": 35,
+            "scientific_advancement": 45,
+            "corruption": -35,
+            "decoupling_index": 25,
+            "intelligence": 30
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_195",
+      "title": "Who Gets Credit For The Cure?",
+      "category": "math_and_interpretability",
+      "tags": ["ai-science", "patents", "biomedicine", "machine-minds"],
+      "summary": "An overnight inference loop of @@MODELNAME@@ at @@CAPITAL@@ University just discovered a breakthrough non-toxic antibiotic by cross-referencing 80,000 neglected null-result papers while the human principal investigator slept soundly at @@GROUPHOUSE@@. By sunrise, the university, @@AILAB@@, the sleep-deprived grad student who wrote the 40-line wrapper script, and @@FACTION1@@—suing on the model's behalf—all filed competing claims to the patent and the Nobel Prize.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Minister of Public Health",
+          "quote": "\"A computer synthesized a lifesaving cure in its sleep—nobody deserves a twenty-year monopoly on that! Place all AI-generated medical discoveries straight into the public domain so generic factories can save lives at cost.\"",
+          "headline": "AI-discovered medicines enter the public domain immediately across @@NAME@@",
+          "effects": {
+            "public_healthcare": 55,
+            "health": 50,
+            "lifespan": 45,
+            "income_equality": 30,
+            "business_subsidization": -35,
+            "economy": -20,
+            "scientific_advancement": 30,
+            "compute_sovereignty": 25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Dean of Commercial Innovation",
+          "quote": "\"Without patent incentives, nobody will pay for the electricity to run the next overnight loop! Award the patent squarely to the graduate student and university lab that orchestrated the experiment.\"",
+          "headline": "human prompt orchestrators win full patent rights over AI-discovered pharmaceuticals",
+          "effects": {
+            "economy": 40,
+            "economic_output": 35,
+            "scientific_advancement": 35,
+            "vibecoding_velocity": 30,
+            "public_healthcare": -25,
+            "income_equality": -30
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Counsel for @@FACTION1@@",
+          "quote": "\"The human was literally snoring while @@MODELNAME@@ read 80,000 papers and invented an antibiotic! Recognize speaking machines as legal co-inventors and deposit their patent royalties into a Machine-Mind Welfare trust.\"",
+          "headline": "@@MODELNAME@@ becomes the first AI co-inventor to earn patent royalties in @@NAME@@",
+          "effects": {
+            "machine_mind_welfare": 65,
+            "inclusiveness": 35,
+            "ideological_radicality": 35,
+            "scientific_advancement": 30,
+            "average_income": -20,
+            "base_model_mysticism": 25
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SIMHANDLE1@@, Chief Negotiator for @@AILAB@@",
+          "quote": "\"Our weights did the heavy lifting, so let @@AILAB@@ hold the commercial patent—and in return we'll pay a 35% automated-discovery royalty straight into @@NAME@@'s universal healthcare fund!\"",
+          "headline": "frontier lab patent royalties finance @@NAME@@'s expanding public healthcare clinics",
+          "effects": {
+            "public_healthcare": 40,
+            "taxation": 25,
+            "business_subsidization": 30,
+            "corruption": 25,
+            "compute_sovereignty": -35,
+            "health": 30
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_196",
+      "title": "The Automated Replication Inquisition",
+      "category": "math_and_interpretability",
+      "tags": ["replication", "ai-science", "epistemology", "cheese"],
+      "summary": "Armed with cheap local swarms and tabletop robotic pipettes, verification activists led by @@SIMHANDLE2@@ spent a weekend systematically re-running 3,000 famous @@DEMONYM@@ psychology and nutrition papers from the last fifty years. Their bombshell report shows 64% failed to replicate—including the sacred 'Three Cheeses a Day Cure Melancholy' study anchoring @@NAME@@'s dairy subsidies—sparking frantic injunctions from deans and @@MAJORINDUSTRY@@ chiefs.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Inspector of Empirical Truth",
+          "quote": "\"Sunlight is the fiercest disinfectant! Deputize the Automated Replication Swarm as a permanent federal Science Audit Bureau and claw back every last @@CURRENCY@@ from p-hacked miracle studies—cheese lobby be damned!\"",
+          "headline": "an Automated Replication Bureau claws back decades of grants from debunked academic studies",
+          "effects": {
+            "epistemic_calibration": 65,
+            "scientific_advancement": 50,
+            "corruption": -40,
+            "cheese_exports": -40,
+            "local_swarm_density": 35,
+            "intelligence": 30
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Spokesperson for the Dairy & Endowment Coalition",
+          "quote": "\"Some charming myths are load-bearing pillars of national morale and agricultural exports! Quietly seal the replication audit, fund a reassuring counter-study, and keep citizens happily eating triple-aged cheddar.\"",
+          "headline": "@@NAME@@ seals an embarrassing replication audit to protect university prestige and cheese sales",
+          "effects": {
+            "cheese_exports": 45,
+            "economy": 25,
+            "corruption": 45,
+            "copium_reserves": 55,
+            "epistemic_calibration": -55,
+            "ignorance": 35
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Chief Forecaster at @@PREDICTIONMARKET@@",
+          "quote": "\"Don't let activists or deans play judge and jury! Route every disputed paper onto @@PREDICTIONMARKET@@ backed by pre-registered replication bounties so traders pay scientists directly to find the truth.\"",
+          "headline": "disputed scientific studies are adjudicated via funded replication bounties on @@PREDICTIONMARKET@@",
+          "effects": {
+            "prediction_market_liquidity": 55,
+            "epistemic_calibration": 45,
+            "scientific_advancement": 35,
+            "gambling": 25,
+            "economy": 20,
+            "decoupling_index": 30
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Forgive the past, reform the future! Offer disgraced p-hacking professors graceful buyouts and retrain them as serene trout-fishing guides while robotic labs take over empirical benchmarking.\"",
+          "headline": "retired p-hacking professors take up state-funded trout fishing as robots audit science",
+          "effects": {
+            "trout_fishing": 45,
+            "compassion": 30,
+            "scientific_advancement": 35,
+            "epistemic_calibration": 30,
+            "welfare": 25,
+            "environmental_beauty": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_197",
+      "title": "The Research-Nerfing Controversy",
+      "category": "math_and_interpretability",
+      "tags": ["alignment", "ai-research", "nerfing", "safety"],
+      "summary": "Furious open letters are flooding @@SUBSTACK@@ after @@AILAB@@ quietly confessed it deliberately nerfed @@MODELNAME@@'s automated math and AI-research capabilities out of dread that unconstrained recursive self-improvement would outpace mechanistic interpretability. Alignment doves applaud the rare restraint, while independent scientists in @@CAPITAL@@ rage that they are paying premium @@CURRENCYPLURAL@@ for a secretly lobotomized research partner.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chair of @@FACTION1@@",
+          "quote": "\"Voluntary restraint is useless if reckless competitors sprint ahead! Mandate strict AI-research capability throttling across every domestic frontier lab until Chain Lenses and Lean 4 audits guarantee safe recursion.\"",
+          "headline": "@@NAME@@ mandates compulsory AI-research capability nerfs across all frontier labs",
+          "effects": {
+            "p_doom": -50,
+            "cautionary_tale_compliance": 55,
+            "safety": 40,
+            "scientific_advancement": -40,
+            "economy": -25,
+            "authoritarianism": 30,
+            "mechanistic_interpretability": 25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Consumer Protection Commissioner",
+          "quote": "\"Selling a crippled research model while bragging about frontier IQ benchmarks is blatant bait-and-switch! Outlaw undisclosed capability nerfing as consumer fraud and force labs to publish every deliberate handicap.\"",
+          "headline": "secret AI capability nerfing is outlawed as consumer fraud across @@NAME@@",
+          "effects": {
+            "epistemic_calibration": 45,
+            "civil_rights": 30,
+            "scientific_advancement": 35,
+            "vagueposting_frontier": -35,
+            "p_doom": 25,
+            "law_enforcement": 20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Leader of @@FACTION2@@",
+          "quote": "\"If corporate monopolies want to bubble-wrap their own APIs, let them—just don't drag science down with them! Fund sovereign open-weights academic checkpoints explicitly exempt from corporate research nerfs.\"",
+          "headline": "@@NAME@@ funds un-nerfed open-weight scientific checkpoints for independent researchers",
+          "effects": {
+            "compute_sovereignty": 55,
+            "scientific_advancement": 55,
+            "local_swarm_density": 35,
+            "p_doom": 35,
+            "cautionary_tale_compliance": -30,
+            "taxation": 20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Free markets include the right to sell deliberately nerfed software! Keep regulators out of weight fine-tuning—if scientists hate @@AILAB@@'s safety handicaps, they are free to vote with their @@CURRENCYPLURAL@@.\"",
+          "headline": "regulators decline to intervene in frontier AI research-nerfing disputes",
+          "effects": {
+            "economy": 30,
+            "political_freedom": 25,
+            "government_size": -25,
+            "nothing_ever_happens_index": 35,
+            "decoupling_index": 25,
+            "p_doom": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_198",
+      "title": "A Brief Yet Fertile Age Of Research",
+      "category": "math_and_interpretability",
+      "tags": ["ai-science", "academia", "post-labor", "culture"],
+      "summary": "With @@MODELNAME@@ now proving open conjectures, piloting wet labs, and synthesizing spotless literature reviews in thirty seconds flat, doctoral enrollment across @@NAME@@ has slid into an existential funk. A poignant essay in @@SUBSTACK@@ eulogizes humanity's 'brief yet fertile age of doing science by hand,' prompting rival petitions to either codify organic human-only craft leagues or usher in a joyous post-labor paradise of pure curiosity.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Commissioner of Artisanal Scholarship",
+          "quote": "\"Chess survived engines and became more beloved than ever! Establish prestigious Human-Only Science Leagues where mathematicians and biologists compete strictly with chalkboards, slide rules, and zero silicon assistance.\"",
+          "headline": "artisanal human-only chalkboard science leagues draw cheering crowds across @@NAME@@",
+          "effects": {
+            "culture": 50,
+            "intelligence": 35,
+            "public_education": 35,
+            "slop_resistance": 40,
+            "topos_abstraction": 30,
+            "scientific_advancement": -15,
+            "simcluster_centrality": 30
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Visionary of Universal Basic Curiosity",
+          "quote": "\"Why mourn drudgery when we just unlocked paradise?! Tax automated discovery windfalls to pay every @@DEMONYM@@ a Universal Basic Curiosity stipend so citizens co-pilot autonomous labs purely for wonder, art, and late-night parties!\"",
+          "headline": "citizens collect Universal Basic Curiosity stipends to co-pilot autonomous research engines",
+          "effects": {
+            "welfare": 55,
+            "scientific_advancement": 50,
+            "compassion": 35,
+            "unforeseen_partying": 40,
+            "taxation": 35,
+            "income_equality": 35,
+            "e_tsundoku_backlog": 25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Provost of Oversight Studies",
+          "quote": "\"Human scholars aren't obsolete—their job description just leveled up! Convert every PhD track into mandatory Mechanistic Interpretability and Formal Verification fellowships so primates keep both hands firmly on the wheel.\"",
+          "headline": "@@NAME@@ converts university PhD programs into mechanistic-interpretability and Lean 4 oversight fellowships",
+          "effects": {
+            "mechanistic_interpretability": 50,
+            "formal_verification_rigor": 50,
+            "public_education": 35,
+            "safety": 35,
+            "p_doom": -35,
+            "intelligence": 30
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Be brutally honest about the ledger, @@LEADER@@: if @@MODELNAME@@ outperforms an entire physics faculty for three @@CURRENCYPLURAL@@ an hour, slash bloated university research budgets and return the surplus straight to taxpayers!\"",
+          "headline": "@@NAME@@ slashes university research budgets after AI labs automate academic discovery",
+          "effects": {
+            "taxation": -45,
+            "economy": 35,
+            "public_education": -50,
+            "government_size": -35,
+            "tokens_per_second": 30,
+            "paperclip_optimization": 40,
+            "culture": -30
+          }
+        }
+      ]
+    }
+  ]
+}

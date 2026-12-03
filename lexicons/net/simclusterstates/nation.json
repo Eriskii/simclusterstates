@@ -1,0 +1,129 @@
+{
+  "lexicon": 1,
+  "id": "net.simclusterstates.nation",
+  "defs": {
+    "main": {
+      "type": "record",
+      "description": "A sovereign nation in sim(cluster)states stored on the player's ATProto Personal Data Server (rkey: 'self'). All stat scores are integers in 0..=1000 (tenths of a point, 0.0 to 100.0) for strict ATProto DAG-CBOR compliance.",
+      "key": "literal:self",
+      "record": {
+        "type": "object",
+        "required": [
+          "name",
+          "pretitle",
+          "motto",
+          "currency",
+          "animal",
+          "region",
+          "classification",
+          "population",
+          "flag",
+          "stats",
+          "createdAt",
+          "updatedAt"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 64
+          },
+          "pretitle": {
+            "type": "string",
+            "maxLength": 64
+          },
+          "motto": {
+            "type": "string",
+            "maxLength": 160
+          },
+          "currency": {
+            "type": "string",
+            "maxLength": 48
+          },
+          "animal": {
+            "type": "string",
+            "maxLength": 48
+          },
+          "capital": {
+            "type": "string",
+            "maxLength": 64
+          },
+          "leader": {
+            "type": "string",
+            "maxLength": 64
+          },
+          "religion": {
+            "type": "string",
+            "maxLength": 64
+          },
+          "region": {
+            "type": "string",
+            "maxLength": 64
+          },
+          "classification": {
+            "type": "string",
+            "maxLength": 80
+          },
+          "population": {
+            "type": "integer",
+            "minimum": 1000
+          },
+          "issuesAnswered": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "flag": {
+            "type": "ref",
+            "ref": "#flagSpec"
+          },
+          "stats": {
+            "type": "unknown",
+            "description": "Map of stat_id (string) -> integer score in 0..=1000 (representing 0.0 to 100.0)."
+          },
+          "recentHeadlines": {
+            "type": "array",
+            "maxLength": 20,
+            "items": {
+              "type": "string",
+              "maxLength": 300
+            }
+          },
+          "createdAt": {
+            "type": "string",
+            "format": "datetime"
+          },
+          "updatedAt": {
+            "type": "string",
+            "format": "datetime"
+          }
+        }
+      }
+    },
+    "flagSpec": {
+      "type": "object",
+      "required": ["pattern", "primary", "secondary", "accent"],
+      "properties": {
+        "pattern": {
+          "type": "string",
+          "maxLength": 32
+        },
+        "primary": {
+          "type": "string",
+          "maxLength": 16
+        },
+        "secondary": {
+          "type": "string",
+          "maxLength": 16
+        },
+        "accent": {
+          "type": "string",
+          "maxLength": 16
+        },
+        "emblem": {
+          "type": "string",
+          "maxLength": 32
+        }
+      }
+    }
+  }
+}

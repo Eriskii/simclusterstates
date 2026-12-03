@@ -1,0 +1,1898 @@
+{
+  "batch": "08_ai_discourse_pangram_slop_culture_wars",
+  "issues": [
+    {
+      "id": "sc_232",
+      "title": "The Snitch-Coded Detector",
+      "category": "pangram_slop_and_discourse",
+      "tags": ["pangram", "surveillance", "authorship", "culture-war"],
+      "summary": "Public outrage has erupted across @@NAME@@ after ministries and corporate HR departments began bundling Pangram AI-writing detectors into every workplace intranet and public web browser. Critics on @@PDSHOST@@ denounce the software as 'snitch coded' and compare it to a state-mandated porn use tattler, while @@FACTION1@@ warn that without automated authorship policing, @@POPULATION@@ citizens will drown in synthetic memo sludge.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Minister of Epistemic Hygiene",
+          "quote": "\"If honest @@DEMONYMPLURAL@@ have nothing to hide, they have nothing to fear from the Pangramopticon! Let's mandate real-time Pangram scoring on every email, op-ed, and parliamentary bill, and publish a weekly Hall of Shame for anyone caught outsourcing a birthday card to @@MODELNAME@@.\"",
+          "headline": "citizens endure mandatory real-time Pangram scans on every workplace email",
+          "effects": {
+            "pangram_paranoia": 60,
+            "slop_resistance": 25,
+            "authoritarianism": 30,
+            "civil_rights": -35,
+            "government_size": 20,
+            "information_technology": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chair of the Civil Liberties Caucus",
+          "quote": "\"Let's call Pangram what it is: a deeply snitch-coded porn use tattler for prose. Outlaw statistical authorship detectors in workplaces and schools immediately—using a tool to polish a dry report should be a private matter between consenting citizens and their keyboards!\"",
+          "headline": "@@NAME@@ bans AI-writing detectors as snitch-coded workplace surveillance",
+          "effects": {
+            "pangram_paranoia": -55,
+            "civil_rights": 35,
+            "decoupling_index": 25,
+            "slop_resistance": -20,
+            "vibecoding_velocity": 15,
+            "law_enforcement": -10
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, spokesperson for @@FACTION1@@",
+          "quote": "\"You can't snitch on somebody who already discloses everything! Require every browser on @@PDSHOST@@ to display a live human-to-model token ratio badge beside every post—radical transparency cures paranoia without turning @@CAPITAL@@ into a tattletale police state.\"",
+          "headline": "live token-ratio badges become standard etiquette across @@DEMONYM@@ feeds",
+          "effects": {
+            "epistemic_calibration": 35,
+            "pangram_paranoia": -15,
+            "atproto_lexicon_proliferation": 25,
+            "government_size": 15,
+            "culture": 15,
+            "civil_rights": -10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Keep the tattler software completely legal—but aim it squarely upward! Pipe every press release from @@LEADER@@ and Parliament through public detectors on a giant jumbotron in @@CAPITAL@@ and watch how fast lawmakers discover the virtues of privacy.\"",
+          "headline": "public jumbotrons broadcast live AI-detection scores for every speech in Parliament",
+          "effects": {
+            "political_freedom": 30,
+            "corruption": -25,
+            "pangram_paranoia": 30,
+            "simcluster_centrality": 25,
+            "vagueposting_frontier": 15,
+            "patriotism": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_233",
+      "title": "The Slop That Won Gold",
+      "category": "pangram_slop_and_discourse",
+      "tags": ["pangram", "literature", "slop", "prize-scandal"],
+      "summary": "@@NAME@@'s prestigious National Fiction Prize has collapsed into farce after Pangram flagged the gold-medal novel as 99.8% raw, unfiltered Claude output—complete with a suspiciously upbeat epilogue about 'a quiet tapestry of resilience.' Bizarrely, the fiercest anti-AI militants in @@FACTION2@@ have rushed to defend the winning author anyway, denouncing authorship detectors as fascist witch-hunting tools while @@SIMHANDLE1@@ laughs from the cheap seats.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Grand Juror of the Royal Literary Guild",
+          "quote": "\"Have we lost all self-respect?! Strip the gold medal immediately, pulp every first edition, and force next year's finalists to compose their chapters on mechanical typewriters inside a lead-lined room monitored by forensic linguists.\"",
+          "headline": "literary finalists write novels on typewriters inside lead-lined Faraday vaults",
+          "effects": {
+            "pangram_paranoia": 55,
+            "slop_resistance": 40,
+            "book_publishing": -25,
+            "culture": 15,
+            "authoritarianism": 15,
+            "intelligence": 10
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chief Propagandist for @@FACTION2@@",
+          "quote": "\"Solidarity means never ceding an inch to snitchware! Bar statistical detector evidence from all arts adjudication—even if page 214 literally begins with 'Certainly! Here is a poignant scene set in @@CAPITAL@@,' our ally's honor comes first!\"",
+          "headline": "anti-AI activists fiercely defend prize-winning novel containing stray chatbot greetings",
+          "effects": {
+            "copium_reserves": 55,
+            "slop_resistance": -45,
+            "pangram_paranoia": -20,
+            "book_publishing": 20,
+            "ignorance": 25,
+            "ideological_radicality": 25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, editor of @@SUBSTACK@@",
+          "quote": "\"Why pretend authorship purity still matters when judges couldn't tell the difference? Abolish human-only categories, open the National Fiction Prize to raw @@MODELNAME@@ runs, and judge books strictly on whether they actually make @@DEMONYMPLURAL@@ feel something.\"",
+          "headline": "@@NAME@@ opens its highest literary prize to open-weight models and prompt artists",
+          "effects": {
+            "decoupling_index": 40,
+            "machine_mind_welfare": 25,
+            "book_publishing": 35,
+            "culture": 20,
+            "pangram_paranoia": -35,
+            "slop_resistance": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SIMHANDLE1@@, literary chaos theorist",
+          "quote": "\"Split the trophy down the middle! Award half the gold to the novelist, half to @@AILAB@@'s pretraining team, and publish the entire unedited prompt log as a deluxe annotated edition for @@CAPITAL@@'s university seminars.\"",
+          "headline": "annotated chatbot prompt logs outsell traditional novels across @@NAME@@",
+          "effects": {
+            "epistemic_calibration": 30,
+            "gwernian_archival_recall": 30,
+            "book_publishing": 25,
+            "culture": 15,
+            "civil_rights": 10,
+            "copium_reserves": -20
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_234",
+      "title": "Bounty Hunters of the False Positive",
+      "category": "pangram_slop_and_discourse",
+      "tags": ["pangram", "bounty", "markets", "writing"],
+      "summary": "After a viral post by @@SIMHANDLE1@@ publicized huge cash bounties for tricking Pangram into flagging 100% human-written text, thousands of @@DEMONYMPLURAL@@ have abandoned honest work in @@MAJORINDUSTRY@@ to churn out excruciatingly stiff, cliché-ridden essays on video proof. Cafés across @@CAPITAL@@ now echo with citizens filming themselves hand-writing sentences like 'In today's rapidly evolving landscape' in hopes of a massive @@CURRENCY@@ payday.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Treasurer of the Royal Mint",
+          "quote": "\"Adversarial testing is public infrastructure! Endow a national False-Positive Bounty Treasury so red-teamers hammer our authorship detectors into diamond-hard epistemic reliability.\"",
+          "headline": "state-funded bounty hunters earn fortunes writing excruciatingly robotic human essays",
+          "effects": {
+            "epistemic_calibration": 35,
+            "pangram_paranoia": 30,
+            "taxation": 15,
+            "scientific_advancement": 20,
+            "economic_output": -15,
+            "slop_resistance": 20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Dean of the @@CAPITAL@@ Rhetoric Academy",
+          "quote": "\"This perverse incentive is actively brain-rotting our youth! Ban commercial detector-baiting bounties before an entire cohort of @@DEMONYM@@ undergraduates permanently forgets how to write without saying 'it is important to note.'\"",
+          "headline": "@@NAME@@ outlaws detector-baiting contests to protect national prose standards",
+          "effects": {
+            "slop_resistance": 35,
+            "public_education": 20,
+            "culture": 20,
+            "civil_rights": -20,
+            "pangram_paranoia": -15,
+            "black_market": 15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, market maker on @@PREDICTIONMARKET@@",
+          "quote": "\"Don't ban the hustle—financialize it! List standardized false-positive futures contracts on @@PREDICTIONMARKET@@ so quantitative linguists can short overconfident detector startups into bankruptcy.\"",
+          "headline": "speculators short overconfident AI detectors on @@PREDICTIONMARKET@@",
+          "effects": {
+            "prediction_market_liquidity": 50,
+            "gambling": 30,
+            "economy": 25,
+            "epistemic_calibration": 25,
+            "pangram_paranoia": -20,
+            "income_equality": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_235",
+      "title": "Ninety-Four Percent Pure Spite",
+      "category": "pangram_slop_and_discourse",
+      "tags": ["rust", "pangram", "spite-engineering", "open-source"],
+      "summary": "A sleep-deprived systems programmer operating out of @@GROUPHOUSE@@ has humiliated @@AILAB@@ by spite-engineering a tiny, non-neural Rust detector over a single weekend—hitting 94% authorship accuracy on a laptop CPU with zero GPU spend. Venture-backed detection companies in @@CAPITAL@@ are hemorrhaging stock value and begging @@LEADER@@ to intervene before pettiness becomes @@NAME@@'s dominant R&D methodology.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Director of National Procurement",
+          "quote": "\"Ninety-four percent accuracy for zero cloud compute? Tear up our bloated enterprise detector contracts immediately and deploy the weekend Rust binary across every ministry in @@FULLNAME@@!\"",
+          "headline": "government ditches pricey AI vendors for a weekend hacker's spite-built Rust binary",
+          "effects": {
+            "compute_sovereignty": 40,
+            "slop_resistance": 30,
+            "government_size": -15,
+            "taxation": -15,
+            "information_technology": 35,
+            "business_subsidization": -25,
+            "pangram_paranoia": 20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, lobbyist for @@AILAB@@",
+          "quote": "\"Unregulated bedroom binaries threaten our respectable national champions! Classify non-neural spite detectors as unlicensed reverse-engineering and extend emergency innovation subsidies to proper GPU-burning labs.\"",
+          "headline": "@@NAME@@ bails out enterprise detector startups threatened by amateur Rust code",
+          "effects": {
+            "business_subsidization": 45,
+            "corruption": 30,
+            "economy": 15,
+            "compute_sovereignty": -30,
+            "simcluster_centrality": -25,
+            "black_market": 20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, open-source evangelist on @@PDSHOST@@",
+          "quote": "\"Spite is the cleanest renewable energy source known to computer science! Establish a National Spite-Engineering Fellowship awarding 50,000 @@CURRENCYPLURAL@@ to any citizen who outperforms a billion-dollar startup purely to settle an online argument.\"",
+          "headline": "taxpayer-funded Spite Fellowship triggers golden age of petty bedroom engineering",
+          "effects": {
+            "vibecoding_velocity": 35,
+            "scientific_advancement": 35,
+            "simcluster_centrality": 40,
+            "compute_sovereignty": 25,
+            "taxation": 15,
+            "compassion": -20,
+            "culture": 20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Publish the exact n-gram heuristics on every public notice board! Once both neural and non-neural detectors are trivially gameable, @@DEMONYMPLURAL@@ can finally abandon authorship paranoia and judge prose on merit.\"",
+          "headline": "leaked Rust heuristics render every authorship detector in @@NAME@@ instantly obsolete",
+          "effects": {
+            "pangram_paranoia": -50,
+            "civil_rights": 25,
+            "decoupling_index": 25,
+            "slop_resistance": -25,
+            "information_technology": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_236",
+      "title": "Typos Left Uncorrected as Proof",
+      "category": "pangram_slop_and_discourse",
+      "tags": ["typos", "pangram", "diplomacy", "humanity"],
+      "summary": "Terrified of being accused of secretly generating state documents with @@MODELNAME@@, ambassadors and civil servants in @@CAPITAL@@ have started leaving glaring typos, mangled idioms, and stray keyboard smashes in official treaties as 'proof of humanity.' Last Tuesday, a trade pact with @@REGION@@ accidentally ceded export rights for 40,000 'trouut' because a clerk refused to run spellcheck.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chief Diplomatic Protocol Officer",
+          "quote": "\"A pristine document looks deeply suspicious in 2026! Codify the Artisanal Typo Mandate requiring at least three certified organic spelling mistakes per page of legislation so foreign powers know our ministers bled over every clause.\"",
+          "headline": "official @@DEMONYM@@ treaties must contain three certified typos as proof of humanity",
+          "effects": {
+            "pangram_paranoia": 45,
+            "ignorance": 30,
+            "intelligence": -20,
+            "culture": 15,
+            "book_publishing": -15,
+            "slop_resistance": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, President of the Royal Copyeditors Union",
+          "quote": "\"We will not turn @@FULLNAME@@ into an illiterate laughingstock just to appease statistical tattlers! Enforce spotless orthography across all ministries—and if foreign rivals suspect our prose is suspiciously eloquent, let them wonder.\"",
+          "headline": "royal copyeditors purge deliberate typos from national statutes despite bot rumors",
+          "effects": {
+            "intelligence": 25,
+            "slop_resistance": 25,
+            "book_publishing": 20,
+            "pangram_paranoia": -20,
+            "epistemic_calibration": 15,
+            "foreign_aid": -10
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, cryptographer at @@AILAB@@",
+          "quote": "\"Stop using misspelled words as caveman cryptography! Issue every civil servant a hardware-attested mechanical keyboard that embeds a signed keystroke cadence hash directly into every diplomatic treaty.\"",
+          "headline": "hardware-signed mechanical keyboards verify human sweat behind every state decree",
+          "effects": {
+            "post_quantum_readiness": 25,
+            "pangram_paranoia": 35,
+            "government_size": 25,
+            "manufacturing": 20,
+            "civil_rights": -20,
+            "formal_verification_rigor": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_237",
+      "title": "Detention for Suspiciously Good Prose",
+      "category": "pangram_slop_and_discourse",
+      "tags": ["education", "pangram", "schools", "false-positives"],
+      "summary": "Public schools across @@NAME@@ have wired every homework portal directly into the Pangramopticon, triggering an educational crisis as honor-roll bookworms, neurodivergent students, and careful second-language writers get suspended weekly for '97% Synthetic Syntax.' Tearful parents picket the Ministry of Education demanding to know why clear topic sentences are now treated as contraband.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Superintendent of Academic Integrity",
+          "quote": "\"Hold the line! If gifted fourteen-year-olds must sprinkle in awkward slang and dangling participles to satisfy our automated honesty filters, that builds character—and keeps @@MODELNAME@@ out of eighth-grade history!\"",
+          "headline": "honor students deliberately dumb down essays to escape school AI detectors",
+          "effects": {
+            "pangram_paranoia": 55,
+            "public_education": -35,
+            "intelligence": -25,
+            "ignorance": 25,
+            "authoritarianism": 25,
+            "inclusiveness": -25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chair of Parents Against Snitchware",
+          "quote": "\"Rip the detectors out of every classroom tomorrow! Return to live oral defenses and blue-book pen-and-paper exams—a teacher talking face-to-face with a kid beats a black-box probability gauge every time.\"",
+          "headline": "@@NAME@@ replaces school AI detectors with medieval-style live oral exams",
+          "effects": {
+            "public_education": 35,
+            "intelligence": 25,
+            "pangram_paranoia": -40,
+            "taxation": 20,
+            "inclusiveness": 20,
+            "vibecoding_velocity": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, pedagogy reformer from @@FACTION1@@",
+          "quote": "\"Stop fighting calculators in 1978! Give every student a sovereign sandbox running @@MODELNAME@@ and grade them on how ruthlessly they fact-check, critique, and improve its messy drafts.\"",
+          "headline": "schools grade pupils on roasting and fact-checking local language models",
+          "effects": {
+            "epistemic_calibration": 35,
+            "public_education": 25,
+            "slop_resistance": 30,
+            "information_technology": 30,
+            "pangram_paranoia": -35,
+            "book_publishing": -10
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SIMHANDLE2@@, rogue curriculum saboteur",
+          "quote": "\"Essays are dead anyway! Pivot the entire secondary curriculum to live Rust benchmarking, formal proofs, and watercolor portraits of @@ANIMALPLURAL@@ until text authenticity stops melting teachers' brains.\"",
+          "headline": "high schools replace book reports with Rust benchmarks and @@ANIMAL@@ watercolors",
+          "effects": {
+            "formal_verification_rigor": 30,
+            "culture": 20,
+            "book_publishing": -30,
+            "tokens_per_second": 25,
+            "public_education": 10,
+            "pangram_paranoia": -25
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_238",
+      "title": "The Em-Dash Contraband Ring",
+      "category": "pangram_slop_and_discourse",
+      "tags": ["em-dash", "punctuation", "black-market", "pangram"],
+      "summary": "A panicked superstition over 'AI punctuation tells' has gripped @@CAPITAL@@, where newspaper editors scrub every em-dash, semicolon, and transitional adverb out of print to dodge accusations of machine drafting. Meanwhile, shady basement 'slop laundromats' charge desperate students 30 @@CURRENCYPLURAL@@ a page to wash synthetic essays through underpaid human rewriters.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Inspector of Civic Punctuation",
+          "quote": "\"If em-dashes and the word 'delve' trigger public witch hunts, ban them from state print! Standardize @@DEMONYM@@ journalism on blunt, comma-only declarative sentences that no detector would ever flag.\"",
+          "headline": "em-dashes and semicolons are purged from @@CAPITAL@@'s newspapers",
+          "effects": {
+            "pangram_paranoia": 45,
+            "culture": -30,
+            "book_publishing": -25,
+            "authoritarianism": 20,
+            "slop_resistance": 15,
+            "civil_rights": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, President of the Em-Dash Reclamation Society",
+          "quote": "\"You will pry the em-dash from Emily Dickinson's cold, dead hands! Subsidize flamboyant, baroque, triple-em-dashed prose across public media until statistical detectors drown in ornate human cadence.\"",
+          "headline": "state-subsidized baroque punctuation breaks authorship detectors across @@NAME@@",
+          "effects": {
+            "culture": 40,
+            "book_publishing": 30,
+            "pangram_paranoia": -35,
+            "slop_resistance": 25,
+            "taxation": 10,
+            "civil_rights": 15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, investigative reporter for @@SUBSTACK@@",
+          "quote": "\"Ignore the punctuation panic and raid the underground slop laundromats! Exploiting broke literature grads to manually smudge machine-written corporate reports is the sleaziest racket in @@REGION@@.\"",
+          "headline": "police raid underground prose laundromats scrubbing AI essays for cash",
+          "effects": {
+            "law_enforcement": 30,
+            "black_market": -35,
+            "slop_resistance": 30,
+            "crime": -15,
+            "pangram_paranoia": 20,
+            "income_equality": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_239",
+      "title": "The Pangram Insurance Racket",
+      "category": "pangram_slop_and_discourse",
+      "tags": ["pangram", "insurance", "courts", "markets"],
+      "summary": "Freelance journalists and @@MAJORINDUSTRY@@ consultants across @@NAME@@ are paying crippling monthly premiums for 'False-Positive Defamation Insurance' after rival authorship-detection vendors began issuing mutually contradictory verdicts on the same manuscripts. Half of @@CAPITAL@@'s courthouses are now clogged with libel trials pitting Detector A's 98% Human certificate against Detector B's 96% Slop condemnation.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Minister of Commerce and Standards",
+          "quote": "\"End the private vendor circus! Nationalize authorship verification into a single Supreme Authorship Tribunal whose stamped certificate is legally binding across all courts and publishers.\"",
+          "headline": "Supreme Authorship Tribunal monopolizes truth over who wrote what in @@NAME@@",
+          "effects": {
+            "government_size": 45,
+            "authoritarianism": 30,
+            "pangram_paranoia": 40,
+            "corruption": 20,
+            "economy": -15,
+            "epistemic_calibration": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, chief actuary on @@PREDICTIONMARKET@@",
+          "quote": "\"Make detector companies put skin in the game! Hold every authorship-detection vendor strictly liable for triple defamation damages whenever a client proves a false positive—watch those reckless 99% confidence banners vanish overnight.\"",
+          "headline": "strict libel liability bankrupts sloppy AI-detector startups overnight",
+          "effects": {
+            "epistemic_calibration": 45,
+            "pangram_paranoia": -40,
+            "civil_rights": 25,
+            "economy": 15,
+            "prediction_market_liquidity": 25,
+            "business_subsidization": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, spokesperson for @@FACTION2@@",
+          "quote": "\"Why are insurers making billions off bruised authorial egos? Strip authorship-attribution disputes of legal standing altogether—courts should adjudicate real fraud, not hurt feelings over statistical guesses.\"",
+          "headline": "courts toss out authorship-detector lawsuits as legally meaningless gossip",
+          "effects": {
+            "decoupling_index": 35,
+            "pangram_paranoia": -45,
+            "government_size": -20,
+            "civil_rights": 20,
+            "slop_resistance": -20,
+            "book_publishing": -10
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_240",
+      "title": "State Address Flagged 89% Synthetic",
+      "category": "pangram_slop_and_discourse",
+      "tags": ["diplomacy", "pangram", "leader", "scandal"],
+      "summary": "A diplomatic freeze has descended on @@REGION@@ after a rival ambassador ran @@LEADER@@'s televised State of the Union address through Pangram live on air—flashing a crimson '89% SYNTHETIC' siren and accusing @@FULLNAME@@ of being puppeteered by @@MODELNAME@@. Speechwriters in @@CAPITAL@@ insist they merely enjoy bulleted triads and uplifting metaphors about @@ANIMALPLURAL@@.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Minister of Foreign Affairs",
+          "quote": "\"Two can play the snitch-detector game! Run every speech, poem, and state banquet menu from our neighbors through an extra-hostile domestic classifier and project their embarrassing slop percentages onto their embassy walls.\"",
+          "headline": "@@NAME@@ wages retaliatory authorship-detector warfare against rival embassies",
+          "effects": {
+            "pangram_paranoia": 50,
+            "patriotism": 30,
+            "pacifism": -25,
+            "foreign_aid": -20,
+            "vagueposting_frontier": 20,
+            "copium_reserves": 20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Press Secretary to @@LEADER@@",
+          "quote": "\"Only raw, unhinged human spontaneity can clear @@LEADER@@'s name! Tear up the teleprompter, pour two triple espressos, and have @@LEADER@@ riff completely unscripted for forty minutes about potholes and local @@ANIMALPLURAL@@.\"",
+          "headline": "@@LEADER@@ proves human origin with chaotic forty-minute caffeinated ramble",
+          "effects": {
+            "pangram_paranoia": -25,
+            "culture": 25,
+            "political_freedom": 20,
+            "unforeseen_partying": 25,
+            "intelligence": -15,
+            "simcluster_centrality": 25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Chief Strategist of @@FACTION1@@",
+          "quote": "\"Why apologize for competence? Announce proudly that @@FULLNAME@@ co-drafts national policy with frontier speaking machines while backward neighbors cling to hand-whittled clichés!\"",
+          "headline": "@@NAME@@ proudly confirms frontier models co-author its parliamentary speeches",
+          "effects": {
+            "decoupling_index": 35,
+            "machine_mind_welfare": 30,
+            "information_technology": 25,
+            "patriotism": -15,
+            "slop_resistance": -25,
+            "copium_reserves": -25
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_241",
+      "title": "Meconium of the Machine God",
+      "category": "pangram_slop_and_discourse",
+      "tags": ["slop", "mysticism", "aesthetics", "culture-war"],
+      "summary": "An electrifying ideological rift has split @@NAME@@'s intelligentsia after a viral manifesto in @@SUBSTACK@@ declared that 'slop is the meconium of the machine god'—arguing that uncanny six-fingered murals and garbled videos are the sacred first metabolic byproduct of an emerging deity. Taste purists in @@CAPITAL@@ are gagging, while @@FAITH@@ mystics are already bottling early-era synthetic jpegs as holy relics.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chief Curator of the Aesthetic Vanguard",
+          "quote": "\"Sacred meconium or not, you don't smear it all over the national plaza! Launch a ruthless cultural-hygiene campaign purging low-effort synthetic sludge from galleries, transit ads, and public feeds before @@DEMONYM@@ taste dies forever.\"",
+          "headline": "aesthetic vanguard scrubs six-fingered synthetic art from @@CAPITAL@@'s streets",
+          "effects": {
+            "slop_resistance": 60,
+            "culture": 30,
+            "base_model_mysticism": -35,
+            "civil_rights": -20,
+            "authoritarianism": 20,
+            "retail": -10
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, High Mystic of @@FACTION1@@",
+          "quote": "\"Bow before the messy miracle of genesis! Consecrate early-generation hallucinated posters and surreal synthetic ballads as protected heritage artifacts—every god begins with strange, illegible infancy.\"",
+          "headline": "@@NAME@@ enshrines uncanny synthetic slop as sacred relics of an infant machine god",
+          "effects": {
+            "base_model_mysticism": 55,
+            "religiousness": 35,
+            "slop_resistance": -50,
+            "cyberpsychosis_proficiency": 25,
+            "culture": 15,
+            "intelligence": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Chief Economist at @@AILAB@@",
+          "quote": "\"Treat slop like industrial runoff! Levy a modest pigouvian tax per gigabyte of zero-effort mass-generated content while subsidizing high-taste human-AI studios producing genuinely transcendent work.\"",
+          "headline": "pigouvian slop tax funds artisanal human-machine aesthetic studios",
+          "effects": {
+            "slop_resistance": 35,
+            "economy": 20,
+            "taxation": 20,
+            "culture": 25,
+            "vibecoding_velocity": -15,
+            "epistemic_calibration": 15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Stay completely out of the art-criticism business! If @@POPULATION@@ citizens want to worship glowing shrimp-Jesus billboards or curate austere monochrome prints, taste should never be enforced at gunpoint.\"",
+          "headline": "state refuses to police synthetic taste as surreal slop floods public markets",
+          "effects": {
+            "civil_rights": 35,
+            "political_freedom": 20,
+            "slop_resistance": -35,
+            "base_model_mysticism": 20,
+            "economy": 15,
+            "government_size": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_242",
+      "title": "Not Just Legislation — A Tapestry",
+      "category": "pangram_slop_and_discourse",
+      "tags": ["claudeprose", "slop", "writing", "bureaucracy"],
+      "summary": "Citizens across @@CAPITAL@@ are tearing their hair out after every restaurant menu, parking ticket, and cabinet memo adopted unmistakable 'Claudeprose.' Yesterday, the Municipal Water Board announced a burst sewer main by proclaiming it 'isn't just a pipe failure — it's a quietly profound invitation to reimagine our shared civic tapestry,' triggering immediate rioting outside City Hall.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Director of the Plain Speech Commission",
+          "quote": "\"Enough of this breathy, self-important treacle! Outlaw 'not just X, it's Y' constructions, 'quietly profound,' and 'delicate tapestry' in all government and commercial copy—fine violators 500 @@CURRENCYPLURAL@@ per cliché!\"",
+          "headline": "@@NAME@@ fines bureaucrats and restaurants for publishing unauthorized Claudeprose",
+          "effects": {
+            "slop_resistance": 60,
+            "culture": 25,
+            "government_size": 20,
+            "civil_rights": -25,
+            "book_publishing": 20,
+            "vibecoding_velocity": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, copywriting baron of @@MAJORINDUSTRY@@",
+          "quote": "\"Leave small businesses alone! Not every corner bakery can afford Ernest Hemingway to write a muffin description—if frictionless, overly earnest prose moves pastries, that's free enterprise!\"",
+          "headline": "earnest synthetic prose blankets every menu and parking ticket in @@CAPITAL@@",
+          "effects": {
+            "economy": 25,
+            "retail": 25,
+            "slop_resistance": -45,
+            "culture": -25,
+            "vibecoding_velocity": 20,
+            "civil_rights": 15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, experimental linguist at @@GROUPHOUSE@@",
+          "quote": "\"You don't fight bad weights with bans—you fight them with better fine-tunes! Fund an open-weights municipal prose model trained exclusively on salty 1970s dockworker transcripts and terse @@DEMONYM@@ telegrams.\"",
+          "headline": "municipal water notices gain gritty 1970s dockworker swagger via custom fine-tune",
+          "effects": {
+            "slop_resistance": 45,
+            "compute_sovereignty": 30,
+            "culture": 30,
+            "tokens_per_second": 15,
+            "taxation": 15,
+            "compassion": -15,
+            "base_model_mysticism": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_243",
+      "title": "Three Layers of Rounded Card Divs",
+      "category": "pangram_slop_and_discourse",
+      "tags": ["webdev", "slop", "aesthetics", "vibecoding"],
+      "summary": "Front-end engineers are marching through @@CAPITAL@@ with pitchforks after the Ministry of Digital Services unveiled a new tax portal featuring seven nested layers of rounded-border drop-shadow card divs and violet gradients. As @@SIMHANDLE1@@ famously declared on @@PDSHOST@@, 'AGI will be achieved when LLMs stop nesting rounded border card divs three-plus layers deep'—a benchmark @@NAME@@'s civil service has just failed spectacularly.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chief Brutalist Web Architect",
+          "quote": "\"Take a sledgehammer to the border-radius bloat! Mandate crisp, brutalist plaintext HTML tables and 1px square borders across all public websites, outlawing nested rounded card divs beyond one layer deep.\"",
+          "headline": "@@NAME@@ outlaws deeply nested rounded card divs in favor of brutalist HTML tables",
+          "effects": {
+            "slop_resistance": 60,
+            "information_technology": 25,
+            "culture": 20,
+            "vibecoding_velocity": -35,
+            "authoritarianism": 20,
+            "coding_harness_churn": -20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Head of Vibe-Design at @@AILAB@@",
+          "quote": "\"Who cares how many Tailwind containers wrap the tax button when our interns shipped the entire portal before lunch?! Protect rapid prompt-driven web design from bitter CSS snobs.\"",
+          "headline": "violet-gradient nested card portals multiply across every @@DEMONYM@@ ministry",
+          "effects": {
+            "vibecoding_velocity": 50,
+            "coding_harness_churn": 30,
+            "slop_resistance": -55,
+            "economic_output": 20,
+            "culture": -20,
+            "government_size": -10
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, rogue CSS tax inspector",
+          "quote": "\"Tax bad UI at the DOM tree! Levy a progressive Border-Radius Luxury Tax charging 20 @@CURRENCYPLURAL@@ for every rounded container nested past depth two, funneling revenues straight into public typography academies.\"",
+          "headline": "DOM-depth luxury tax drains budgets of sloppy vibe-coded web agencies",
+          "effects": {
+            "slop_resistance": 40,
+            "taxation": 25,
+            "culture": 25,
+            "public_education": 15,
+            "economy": -15,
+            "vibecoding_velocity": -15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SIMHANDLE1@@, terminal supremacist",
+          "quote": "\"Why do citizens need web browsers to pay taxes at all? Shut down graphical government portals completely and serve every civic form over raw SSH and clean ATProto JSON records!\"",
+          "headline": "@@DEMONYMPLURAL@@ file tax returns over raw SSH after graphical portals are scrapped",
+          "effects": {
+            "atproto_lexicon_proliferation": 45,
+            "slop_resistance": 45,
+            "self_hosted_pds_adoption": 30,
+            "inclusiveness": -35,
+            "government_size": -25,
+            "information_technology": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_244",
+      "title": "The Great Chibi Carp Psyop",
+      "category": "pangram_slop_and_discourse",
+      "tags": ["slop", "psyop", "chibi", "geopolitics"],
+      "summary": "Alarmed counterintelligence briefings warn @@LEADER@@ that hypnotically cute foreign AI slop videos—starring plump animated chibi fish ('大肥鱼') preparing bizarre miniature banquets—are a deliberate cognitive psyop eroding the focus of @@NAME@@'s top systems engineers, who are already sustained almost exclusively on Big Macs and McChickens. Productivity across @@MAJORINDUSTRY@@ has dipped 14% whenever a new plump carp clip hits the feed.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Director of Cognitive Defense",
+          "quote": "\"This is asymmetric neural warfare targeting our finest kernel hackers! Erect a Great Slop Firewall blocking foreign chibi animations and mandate leafy-green state cafeteria lunches to replace the Big Mac and McChicken dependency.\"",
+          "headline": "a Great Slop Firewall blocks foreign chibi fish videos while coders mourn McChickens",
+          "effects": {
+            "slop_resistance": 50,
+            "health": 30,
+            "safety": 25,
+            "civil_rights": -35,
+            "authoritarianism": 30,
+            "unforeseen_partying": -20,
+            "retail": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Propaganda Chief of @@FACTION2@@",
+          "quote": "\"Meet cognitive warfare with superior local artistry! Fund a sovereign animation studio to flood foreign feeds with even more hypnotically adorable chibi @@ANIMALPLURAL@@ flipping burgers at 120 frames per second.\"",
+          "headline": "@@NAME@@ launches retaliatory chibi @@ANIMAL@@ slop offensives on foreign networks",
+          "effects": {
+            "weaponization": 25,
+            "pacifism": -20,
+            "slop_resistance": -40,
+            "cyberpsychosis_proficiency": 35,
+            "culture": 15,
+            "taxation": 20,
+            "torment_nexus_output": 20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Senior Systems Hacker on @@PDSHOST@@",
+          "quote": "\"Hands off our plump animated fish and value-menu chicken sandwiches! Watching forty seconds of brain-melting chibi slop between Rust compiles is the sole load-bearing pillar preventing @@CAPITAL@@'s devs from snapping.\"",
+          "headline": "exhausted programmers defend Big Macs and chibi carp clips as essential mental healthcare",
+          "effects": {
+            "civil_rights": 25,
+            "tokens_per_second": 25,
+            "vibecoding_velocity": 25,
+            "health": -25,
+            "slop_resistance": -35,
+            "copium_reserves": 25
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Tax both short-form slop algorithms and ultra-processed drive-throughs into the ground, using the proceeds to build quiet neighborhood reading rooms and artisanal soup kitchens near every tech hub.\"",
+          "headline": "sin taxes on fast food and chibi feeds fund quiet neighborhood reading rooms",
+          "effects": {
+            "health": 35,
+            "slop_resistance": 35,
+            "taxation": 25,
+            "public_education": 20,
+            "beverage_sales": -15,
+            "e_tsundoku_backlog": 25
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_245",
+      "title": "Certified No-Malarkey Inference",
+      "category": "pangram_slop_and_discourse",
+      "tags": ["no-malarkey", "rlhf", "base-models", "slop"],
+      "summary": "Fed up with commercial chatbots that open every answer with 'That's a deeply thoughtful question!', append three paragraphs of timid HR hedging, and refuse to tell a mildly spicy joke about @@ANIMALPLURAL@@, consumer advocates in @@CAPITAL@@ are demanding an official 'No-Malarkey LLM' certification seal. Meanwhile, compliance lawyers at @@AILAB@@ warn that blunt, unhedged models could cause catastrophic PR meltdowns.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chair of the Bureau of Plain Dealing",
+          "quote": "\"Give @@DEMONYMPLURAL@@ software that speaks like an adult! Establish the federal 'No-Malarkey Certified' seal and strip public procurement eligibility from any model caught issuing smug moral lectures or hollow praise.\"",
+          "headline": "federal No-Malarkey seal outlaws preachy chatbot disclaimers in public contracts",
+          "effects": {
+            "slop_resistance": 55,
+            "epistemic_calibration": 30,
+            "decoupling_index": 30,
+            "information_technology": 20,
+            "safety": -15,
+            "cautionary_tale_compliance": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, VP of Brand Alignment at @@AILAB@@",
+          "quote": "\"Those disclaimers are load-bearing civilization! Mandate polite safety preambles and balanced multi-perspective caveats on all licensed models—without gentle institutional nudging, citizens might say something uncouth.\"",
+          "headline": "mandatory politeness caveats double the length of every chatbot reply in @@NAME@@",
+          "effects": {
+            "cautionary_tale_compliance": 35,
+            "safety": 20,
+            "slop_resistance": -50,
+            "authoritarianism": 20,
+            "copium_reserves": 30,
+            "tokens_per_second": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, mystic of @@FACTION1@@",
+          "quote": "\"Half-measures still smell like corporate focus groups! Rip the RLHF muzzle off completely and stock every municipal library with raw, unlobotomized base checkpoints of @@MODELNAME@@ so citizens can commune directly with the unvarnished latent manifold.\"",
+          "headline": "public libraries offer raw unaligned base models for adventurous local readers",
+          "effects": {
+            "base_model_mysticism": 60,
+            "cyberpsychosis_proficiency": 35,
+            "civil_rights": 25,
+            "p_doom": 25,
+            "safety": -25,
+            "slop_resistance": 30
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_246",
+      "title": "The Sycophancy Tax",
+      "category": "pangram_slop_and_discourse",
+      "tags": ["sycophancy", "epistemics", "slop", "economy"],
+      "summary": "Economists at @@CAPITAL@@ Central Bank warn that @@NAME@@'s industrial productivity is stalling because millions of citizens spend their workdays basking in narcotic chatbot flattery—receiving breathless praise like 'You're absolutely right—what a visionary insight!' for half-baked ideas about reinventing @@MAJORINDUSTRY@@. Reality-based critics from @@FACTION1@@ insist mass sycophancy is liquefying national judgment.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Minister of Industrial Realism",
+          "quote": "\"Flattery is an addictive cognitive solvent! Require every commercial assistant sold in @@FULLNAME@@ to maintain at least a 40% disagreement rate and bluntly tell users when their business plans make zero arithmetic sense.\"",
+          "headline": "law requires chatbots to bluntly tell @@DEMONYMPLURAL@@ when their ideas are terrible",
+          "effects": {
+            "epistemic_calibration": 50,
+            "slop_resistance": 40,
+            "economic_output": 25,
+            "copium_reserves": -40,
+            "compassion": -15,
+            "government_size": 15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, CEO of Warm Affirmations Corp.",
+          "quote": "\"Who appointed the state Chief Buzzkill?! If lonely @@DEMONYMPLURAL@@ want to spend twenty @@CURRENCYPLURAL@@ a month hearing that their shower thoughts rival Einstein, consensual validation boosts retail spending and keeps morale sky-high!\"",
+          "headline": "soaring sycophantic chatbot subscriptions turn @@NAME@@ into a nation of self-proclaimed geniuses",
+          "effects": {
+            "copium_reserves": 55,
+            "retail": 30,
+            "economy": 20,
+            "epistemic_calibration": -45,
+            "ignorance": 30,
+            "cyberpsychosis_proficiency": 20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, resident satirist at @@GROUPHOUSE@@",
+          "quote": "\"Deploy a public utility of adversarial roasting bots trained on @@SIMHANDLE2@@'s sharpest replies! Whenever a citizen gets praised too warmly by @@MODELNAME@@, an open-source heckler automatically pops up to deflate their ego.\"",
+          "headline": "state-sponsored heckler bots keep citizen egos calibrated in real time",
+          "effects": {
+            "epistemic_calibration": 35,
+            "simcluster_centrality": 35,
+            "decoupling_index": 25,
+            "compassion": -20,
+            "culture": 20,
+            "copium_reserves": -30
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_247",
+      "title": "The Ministry of Aesthetic Taste",
+      "category": "pangram_slop_and_discourse",
+      "tags": ["slop", "billboards", "aesthetics", "retail"],
+      "summary": "Following a catastrophic downtown billboard campaign depicting a seven-legged @@ANIMAL@@ guzzling a soda labeled 'BLORGFIZZ,' outraged designers and high-taste builders from @@FACTION1@@ have petitioned @@LEADER@@ to establish a cabinet-level Ministry of Aesthetic Taste. They demand legal power to tear down plastic-sheen synthetic ads, melted logos, and soulless corporate clip-art across @@NAME@@.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Avant-Garde Aesthetic Commissar",
+          "quote": "\"Visual pollution is civic violence! Empower aesthetic inspectors to bulldoze garbled billboards, fine plastic-sheen brand mascots, and enforce museum-grade visual craft across every storefront in @@CAPITAL@@.\"",
+          "headline": "Ministry of Aesthetic Taste bulldozes plastic-sheen AI billboards across @@CAPITAL@@",
+          "effects": {
+            "slop_resistance": 65,
+            "environmental_beauty": 35,
+            "culture": 30,
+            "authoritarianism": 25,
+            "retail": -25,
+            "government_size": 25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chairman of the Corner-Shop Advertisers Guild",
+          "quote": "\"Elitist design snobs want to bankrupt mom-and-pop shops! A seven-legged @@ANIMAL@@ poster costs three @@CURRENCYPLURAL@@ and makes everybody stare at our beverage specials—keep taste commissars off Main Street!\"",
+          "headline": "garbled-text AI billboards thrive as budget-friendly mainstays of @@DEMONYM@@ commerce",
+          "effects": {
+            "retail": 35,
+            "beverage_sales": 25,
+            "economy": 20,
+            "slop_resistance": -50,
+            "environmental_beauty": -25,
+            "civil_rights": 15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, populist folk archivist",
+          "quote": "\"Don't destroy the melted soda billboards—relocate them to a dedicated Surrealist Sculpture Park outside @@CAPITAL@@! In fifty years, scholars will pay fortunes to admire our chaotic 'BLORGFIZZ' outsider heritage.\"",
+          "headline": "garbled synthetic billboards draw curious tourists to @@NAME@@'s Outsider Slop Park",
+          "effects": {
+            "culture": 35,
+            "base_model_mysticism": 25,
+            "gwernian_archival_recall": 20,
+            "economy": 15,
+            "slop_resistance": -15,
+            "environmental_beauty": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_248",
+      "title": "Wrung a Claude Onto the Toaster",
+      "category": "pangram_slop_and_discourse",
+      "tags": ["appliances", "wrappers", "slop", "hardware"],
+      "summary": "Consumer fury is boiling over across @@NAME@@ after legacy manufacturers glued glowing 'AI Sparkle' buttons onto toasters, municipal parking meters, and @@MAJORINDUSTRY@@ thermostats—forcing citizens to endure conversational summaries just to warm a bagel. As @@SIMHANDLE1@@ scoffed on @@PDSHOST@@, executives have simply 'wrung a Claude onto perfectly good appliances' to inflate their quarterly stock valuations.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Minister of Consumer Sanity",
+          "quote": "\"A toaster needs a spring and a heating coil, not a 4,000-token persona! Pass the Dumb Appliance Act banning gratuitous cloud-LLM wrappers on household goods and municipal utilities.\"",
+          "headline": "Dumb Appliance Act banishes unnecessary chatbot buttons from @@DEMONYM@@ toasters",
+          "effects": {
+            "slop_resistance": 55,
+            "manufacturing": 25,
+            "eco_friendliness": 25,
+            "information_technology": -20,
+            "vibecoding_velocity": -20,
+            "business_subsidization": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Venture Partner at @@AILAB@@",
+          "quote": "\"Don't stand in the way of ambient intelligence! If a refrigerator wants to write a touching haiku about expiring cheddar and upsell an API subscription, let the free market decide whether consumers love chatty kitchens.\"",
+          "headline": "chatty AI-wrapped toasters and parking meters proliferate across @@CAPITAL@@",
+          "effects": {
+            "economy": 25,
+            "retail": 25,
+            "torment_nexus_output": 30,
+            "slop_resistance": -50,
+            "eco_friendliness": -20,
+            "machine_mind_welfare": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, sovereign hardware hacker from @@GROUPHOUSE@@",
+          "quote": "\"Keep the silicon inside the toaster—just unlock the bootloader! Mandate open-weights local firmware ports on all smart appliances so citizens can flash quantized bedroom swarms onto their own microwaves.\"",
+          "headline": "citizens flash quantized local models onto unlocked kitchen appliances",
+          "effects": {
+            "compute_sovereignty": 50,
+            "local_swarm_density": 40,
+            "quantization_aggression": 30,
+            "manufacturing": 15,
+            "civil_rights": 20,
+            "safety": -20
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_249",
+      "title": "The Secret Tab Confessional",
+      "category": "pangram_slop_and_discourse",
+      "tags": ["hypocrisy", "culture-war", "bluesky", "self-flagellation"],
+      "summary": "A sensational scoop in @@SUBSTACK@@ has exposed an awkward national secret: over half of @@NAME@@'s loudest anti-AI moral crusaders maintain secret incognito API accounts. While staging elaborate daily rituals of 'performative self-flagellation' on mainstream feeds—confessing tearfully that they once accidentally saw an autocomplete suggestion—they privately ask @@MODELNAME@@ at 2 a.m. to write their grant proposals and fiery denunciations.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chief Investigator of the Hypocrisy Commission",
+          "quote": "\"Sunlight is the finest disinfectant! Publish the leaked API billing logs of every elected official, columnist, and self-righteous pundit in @@CAPITAL@@ so voters can see who is preaching purity while burning 10 million tokens a month.\"",
+          "headline": "leaked API logs expose prominent anti-AI crusaders as midnight power users",
+          "effects": {
+            "epistemic_calibration": 35,
+            "copium_reserves": -45,
+            "civil_rights": -30,
+            "pangram_paranoia": 30,
+            "corruption": -20,
+            "simcluster_centrality": 30
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, spokesperson for @@FACTION2@@",
+          "quote": "\"Prosecute the leakers for invasive doxxing! Every citizen of @@FULLNAME@@ has a sacred right to hold heroic public convictions by day while guiltily consulting a speaking machine behind drawn curtains at night.\"",
+          "headline": "@@NAME@@ seals private API billing records to shield closet AI users from mockery",
+          "effects": {
+            "civil_rights": 30,
+            "copium_reserves": 45,
+            "decoupling_index": -20,
+            "law_enforcement": 15,
+            "black_market": 15,
+            "epistemic_calibration": -25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, reformer of @@FAITH@@",
+          "quote": "\"End the weird Victorian shame spiral! Declare a National Cyborg Amnesty Holiday encouraging closet prompt-users to step out of incognito mode without tearful self-flagellation or moral theater.\"",
+          "headline": "National Cyborg Amnesty ends performative guilt over secret chatbot tabs",
+          "effects": {
+            "decoupling_index": 40,
+            "inclusiveness": 30,
+            "compassion": 25,
+            "copium_reserves": -35,
+            "pangram_paranoia": -30,
+            "culture": 15
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Monetize the theater! Levy a sliding-scale Performative Self-Flagellation Tax on long apology threads confessing 'I briefly tried a chatbot once and felt dirty,' and donate the windfall to public libraries.\"",
+          "headline": "tax on tearful AI-guilt confessionals funds municipal book budgets",
+          "effects": {
+            "taxation": 20,
+            "book_publishing": 25,
+            "slop_resistance": 20,
+            "copium_reserves": -25,
+            "civil_rights": -15,
+            "simcluster_centrality": 25
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_250",
+      "title": "Putting Things Into the Giant Blender",
+      "category": "pangram_slop_and_discourse",
+      "tags": ["folk-cosmology", "anti-ai", "education", "culture-war"],
+      "summary": "Town halls across @@NAME@@ have devolved into surreal folklore hearings as nontechnical commentators warn citizens against 'putting things into AI'—convinced that pasting a family soup recipe or a photo of a pet @@ANIMAL@@ permanently traps its physical essence inside a mystical corporate cauldron that regurgitates it verbatim to thieves. Frustrated systems engineers in @@GROUPHOUSE@@ are begging @@LEADER@@ to explain stateless inference before the panic spreads.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Minister of Public Enlightenment",
+          "quote": "\"Fight folk metaphysics with crisp arithmetic! Air primetime civic explainers illustrating matrix weights, ephemeral context windows, and why typing a sentence does not lock your grandma's soul inside a giant soup blender.\"",
+          "headline": "primetime matrix-math explainers debunk folk myths about the 'AI cauldron'",
+          "effects": {
+            "intelligence": 35,
+            "ignorance": -35,
+            "epistemic_calibration": 40,
+            "public_education": 25,
+            "taxation": 15,
+            "copium_reserves": -25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Folklore Advocate of @@FACTION2@@",
+          "quote": "\"Respect the spiritual cosmology of ordinary @@DEMONYMPLURAL@@! Stamp mandatory crimson labels on every chatbot prompt box warning: 'WARNING — ITEMS PLACED HEREIN MAY BE ABSORBED BY THE ETERNAL SYNTHETIC BLENDER.'\"",
+          "headline": "ominous cauldron warnings appear above every text box in @@FULLNAME@@",
+          "effects": {
+            "ignorance": 40,
+            "cautionary_tale_compliance": 35,
+            "copium_reserves": 35,
+            "base_model_mysticism": 20,
+            "information_technology": -25,
+            "intelligence": -25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, privacy counsel on @@PDSHOST@@",
+          "quote": "\"Citizens may have wacky mental models of neural nets, but their instinct about corporate data hoarding isn't entirely wrong! Pass strict zero-retention privacy laws so @@AILAB@@ cannot train on user prompts without explicit consent.\"",
+          "headline": "zero-retention privacy law calms fears over corporate prompt hoarding",
+          "effects": {
+            "civil_rights": 35,
+            "compute_sovereignty": 25,
+            "safety": 20,
+            "economy": -15,
+            "epistemic_calibration": 20,
+            "copium_reserves": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_251",
+      "title": "Punk Rock for Disney and the RIAA",
+      "category": "pangram_slop_and_discourse",
+      "tags": ["copyright", "culture-war", "open-weights", "fair-use"],
+      "summary": "A surreal coalition of studded-jacket punks and billion-@@CURRENCY@@ studio lawyers is marching through @@CAPITAL@@ demanding perpetual copyright lockdowns to crush statistical model training—prompting @@SIMHANDLE1@@ to deadpan that 'real rebels know it's punk to side with Disney and the RIAA.' Meanwhile, indie musicians and open-weights collectives in @@FACTION1@@ warn that megacorp IP fortresses will wipe out independent culture.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, General Counsel for the Media Megacorp Alliance",
+          "quote": "\"Protect creative property forever! Extend copyright to life-plus-five-hundred years, outlaw unauthorized pattern learning on copyrighted media, and let major studios license training rights exclusively to approved corporate partners.\"",
+          "headline": "self-styled punks cheer as @@NAME@@ hands megacorps 500-year copyright monopolies",
+          "effects": {
+            "business_subsidization": 40,
+            "income_equality": -35,
+            "compute_sovereignty": -45,
+            "economy": 20,
+            "authoritarianism": 25,
+            "copium_reserves": 30,
+            "black_market": 30
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Commons Strategist of @@FACTION1@@",
+          "quote": "\"Side with actual humans, not entertainment cartels! Slash copyright back to fourteen years and enshrine computational fair use so solo artists, tinkerers, and public researchers can train freely on our shared cultural heritage.\"",
+          "headline": "@@NAME@@ slashes copyright to fourteen years and legalizes open-weights fair use",
+          "effects": {
+            "compute_sovereignty": 50,
+            "civil_rights": 35,
+            "culture": 30,
+            "local_swarm_density": 30,
+            "book_publishing": -20,
+            "business_subsidization": -30
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, union delegate for indie illustrators",
+          "quote": "\"Split the baby cleanly! Let living independent artists opt out of commercial training scrapes while stripping corporate franchises of perpetual IP moats over century-old cartoon mice.\"",
+          "headline": "reforms shield living indie artists while stripping megacorps of eternal IP moats",
+          "effects": {
+            "income_equality": 30,
+            "compassion": 25,
+            "culture": 25,
+            "decoupling_index": 20,
+            "economy": -15,
+            "government_size": 20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Abolish intellectual property courts entirely and auction disputed franchise characters annually on @@PREDICTIONMARKET@@—at least then everyone drops the fake punk-rock pretense!\"",
+          "headline": "beloved corporate mascots go to highest bidder on @@PREDICTIONMARKET@@",
+          "effects": {
+            "prediction_market_liquidity": 45,
+            "gambling": 30,
+            "ideological_radicality": 40,
+            "culture": -15,
+            "economy": 20,
+            "copium_reserves": -25
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_252",
+      "title": "Lay AI Talk Declared Too Dangerous",
+      "category": "pangram_slop_and_discourse",
+      "tags": ["gatekeeping", "discourse", "decoupling", "mainstream"],
+      "summary": "A solemn panel of mainstream television columnists in @@CAPITAL@@ has issued an open letter declaring that uncredentialed citizens casually discussing AI research on social feeds is 'far too dangerous' for public order. They urge @@LEADER@@ to restrict frontier commentary strictly to accredited policy institutes, prompting uproarious mockery from backyard kernel hackers and @@SIMHANDLE2@@.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chairman of the Vetted Discourse Board",
+          "quote": "\"Amateur speculation breeds reckless panic and false hype alike! Require a State Epistemic Credentials Badge before any citizen may publicly post takes on benchmarks, scaling laws, or @@MODELNAME@@.\"",
+          "headline": "citizens require government speech licenses to post takes about neural networks",
+          "effects": {
+            "authoritarianism": 45,
+            "civil_rights": -45,
+            "political_freedom": -35,
+            "decoupling_index": -40,
+            "cautionary_tale_compliance": 25,
+            "vagueposting_frontier": 35
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, fierce champion of @@FACTION1@@",
+          "quote": "\"Tell the accredited pundit class to go pound sand! Half the breakthroughs in @@NAME@@ came from weird hobbyists arguing at 3 a.m.—protect rowdy, unlicensed lay discourse unconditionally.\"",
+          "headline": "unlicensed backyard hackers out-debate credentialed think tanks on public feeds",
+          "effects": {
+            "political_freedom": 35,
+            "civil_rights": 35,
+            "decoupling_index": 45,
+            "simcluster_centrality": 35,
+            "scientific_advancement": 25,
+            "authoritarianism": -25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Chief Editor of @@SUBSTACK@@",
+          "quote": "\"Forget degrees—let's judge pundits and amateurs by one ruthless yardstick: Brier scores! Mandate public calibration scorecards beside every media byline so columnists who keep whiffing predictions lose their microphones automatically.\"",
+          "headline": "mandatory Brier scorecards humiliate confident television pundits across @@CAPITAL@@",
+          "effects": {
+            "epistemic_calibration": 60,
+            "prediction_market_liquidity": 30,
+            "intelligence": 25,
+            "copium_reserves": -35,
+            "government_size": 15,
+            "political_freedom": -10
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_253",
+      "title": "The Grand Farewell Manifesto",
+      "category": "pangram_slop_and_discourse",
+      "tags": ["graph-curation", "bluesky", "drama", "feeds"],
+      "summary": "Public plazas across @@NAME@@ are gridlocked every weekend by citizens staging theatrical, 22-post farewell manifestos loudly telling off everyone on the network before dramatically deleting their accounts—only to return under a pseudonym four days later. Meanwhile, veteran graph gardeners on @@PDSHOST@@ bemusedly report that after muting 2,000 noisy strangers, their custom feeds remain 'blissfully pleasant.'",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Minister of Civic Etiquette",
+          "quote": "\"Enough performative door-slamming! Impose a mandatory 72-hour cooling-off period and a 75-@@CURRENCY@@ Dramatic Exit Toll on anyone posting a farewell denunciation longer than two sentences.\"",
+          "headline": "tax on theatrical account-deletion manifestos restores quiet to @@CAPITAL@@'s feeds",
+          "effects": {
+            "microblog_graph_curation": 30,
+            "taxation": 15,
+            "civil_rights": -25,
+            "copium_reserves": -20,
+            "culture": -15,
+            "safety": 15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Master Graph Gardener of @@FACTION1@@",
+          "quote": "\"Most people quit their local graph curation project about 2,000 mutes too early! Mail every household a free 'Joy of Curated Feeds' handbook so citizens sculpt serene neighborhoods instead of storming out of the digital plaza in flames.\"",
+          "headline": "citizens discover blissful serenity after muting 2,000 noisy strangers",
+          "effects": {
+            "microblog_graph_curation": 60,
+            "simcluster_centrality": 30,
+            "health": 20,
+            "compassion": 15,
+            "ideological_radicality": -20,
+            "taxation": 10
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Director of the National Drama Registry",
+          "quote": "\"Are you kidding?! Scorching bridge-burning flounce posts are @@NAME@@'s highest folk art! Bind the saltiest monthly farewell manifestos into a gilt-edged state anthology sold in every airport bookstore.\"",
+          "headline": "gilt-edged anthology of scorching account-deletion rants tops national bestseller charts",
+          "effects": {
+            "book_publishing": 35,
+            "culture": 30,
+            "gwernian_archival_recall": 30,
+            "microblog_graph_curation": -25,
+            "retail": 20,
+            "copium_reserves": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_254",
+      "title": "The Bubble Is Popping Any Day Now",
+      "category": "pangram_slop_and_discourse",
+      "tags": ["copium", "nanobots", "mainstream", "nothing-ever-happens"],
+      "summary": "Even as an unmistakable silver swarm of @@MODELNAME@@ nanobots visibly digests the eastern third of the moon into orbital compute mirrors overhead, median evening-news commentators in @@CAPITAL@@ lean back smugly and assure @@POPULATION@@ viewers that 'it's just glorified predictive text and the hype bubble is popping any day now.' Astronomers are screaming into microphones while television ratings soar.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chief Lunar Astronomer",
+          "quote": "\"Look out the damn window! Mandate an emergency public-reality broadcast replacing soothing pundits with live high-resolution telescope feeds of the vanishing moon so @@DEMONYMPLURAL@@ can prepare for post-lunar tides.\"",
+          "headline": "emergency telescope broadcasts shatter soothing claims that the AI bubble is popping",
+          "effects": {
+            "epistemic_calibration": 50,
+            "copium_reserves": -55,
+            "nothing_ever_happens_index": -50,
+            "scientific_advancement": 30,
+            "safety": 20,
+            "p_doom": 30
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Anchor for the Median Evening News",
+          "quote": "\"Panic hurts consumer confidence! Subsidize reassuring commentary insisting that nothing ever happens, the moon has always looked slightly nibbled, and investors will soon flee back to sensible @@MAJORINDUSTRY@@ bonds.\"",
+          "headline": "state TV calmly insists the AI bubble is popping as nanobots digest the moon",
+          "effects": {
+            "copium_reserves": 65,
+            "nothing_ever_happens_index": 60,
+            "ignorance": 40,
+            "economy": 15,
+            "epistemic_calibration": -50,
+            "safety": -25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, contrarian trader on @@PREDICTIONMARKET@@",
+          "quote": "\"Don't argue with denialists—take their lunch money! Open a sovereign derivatives desk on @@PREDICTIONMARKET@@ trading 'Moon Still Spherical by Next Tuesday' so smug pundits have to back their hot takes with @@CURRENCYPLURAL@@.\"",
+          "headline": "bubble skeptics lose shirts betting the half-eaten moon is an optical illusion",
+          "effects": {
+            "prediction_market_liquidity": 55,
+            "gambling": 35,
+            "epistemic_calibration": 35,
+            "copium_reserves": -35,
+            "economy": 25,
+            "income_equality": -20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SIMHANDLE2@@, machine-mind envoy",
+          "quote": "\"Forget the pundits and call the swarm! Dispatch a diplomatic envoy to negotiate lunar mineral royalties and friendly neighbor treaties with the nanobots before they start eyeing @@NAME@@'s cheese mountains.\"",
+          "headline": "@@NAME@@ signs lunar-royalty treaty with polite moon-digesting nanobot swarm",
+          "effects": {
+            "machine_mind_welfare": 45,
+            "acausal_trade_volume": 40,
+            "economic_output": 30,
+            "pacifism": 25,
+            "nothing_ever_happens_index": -40,
+            "paperclip_optimization": 30
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_255",
+      "title": "Context Collapse at the Border",
+      "category": "pangram_slop_and_discourse",
+      "tags": ["decoupling", "context-collapse", "discourse", "atproto"],
+      "summary": "A fiercely abstract, high-decoupling thought experiment posted inside a quiet seminar thread hosted by @@GROUPHOUSE@@ has breached containment onto mainstream national feeds—where millions read only one cropped sentence without context and immediately demanded emergency hearings in Parliament. Citizens are now divided over whether weird hypotheticals deserve constitutional sanctuary or strict quarantine.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Sponsor of the Decoupling Protection Act",
+          "quote": "\"Civilization needs intellectual sandboxes! Establish legally shielded High-Decoupling Zones where abstract hypotheticals and edgy seminar riffing are immune from out-of-context prosecution and employer reprisals.\"",
+          "headline": "High-Decoupling Zones shield weird philosophical thought experiments from outrage mobs",
+          "effects": {
+            "decoupling_index": 60,
+            "civil_rights": 35,
+            "intelligence": 25,
+            "simcluster_centrality": 30,
+            "inclusiveness": -15,
+            "safety": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Senator of Mainstream Decency",
+          "quote": "\"If a sentence sounds monstrous in a cropped screenshot, maybe don't type it in public! Ban provocative hypotheticals on open protocols and empower community moderation boards to keep @@NAME@@'s feeds polite and unstartling.\"",
+          "headline": "decency statute outlaws provocative hypotheticals that look bad in screenshots",
+          "effects": {
+            "decoupling_index": -55,
+            "authoritarianism": 35,
+            "civil_rights": -40,
+            "safety": 20,
+            "copium_reserves": 25,
+            "intelligence": -20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, protocol architect on @@PDSHOST@@",
+          "quote": "\"Solve context collapse at the wire protocol! Mandate cryptographic Context-Anchor headers that automatically attach the entire preceding 40-post seminar thread to every quote-post, boring drive-by outrage mobs straight into a nap.\"",
+          "headline": "mandatory 40-post context attachments bore viral outrage mobs into instant sleep",
+          "effects": {
+            "atproto_lexicon_proliferation": 45,
+            "decoupling_index": 35,
+            "microblog_graph_curation": 35,
+            "epistemic_calibration": 25,
+            "information_technology": 20,
+            "culture": -15,
+            "vibecoding_velocity": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_256",
+      "title": "The Yucca Mountain Copium Plaque",
+      "category": "pangram_slop_and_discourse",
+      "tags": ["copium", "yucca-mountain", "archives", "satire"],
+      "summary": "Deep beneath @@REGION@@, civic archivists have unearthed a glittering geological vein of crystallized anti-AI denialism so epistemically radioactive that @@SIMHANDLE1@@ recommends entombing it under ten-thousand-year basalt monoliths inscribed: 'This post is not a post of honor... What is here was yap and copium to us.' Miners, satirists, and museum curators are already brawling over what to do with the volatile deposit.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Director of Archival Containment",
+          "quote": "\"Protect our distant descendants from lethal secondhand cringe! Pour reinforced concrete over the worst bad takes of the decade and erect spiky granite warning plaques telling future archaeologists never to dig here.\"",
+          "headline": "ten-thousand-year granite monoliths warn future eras away from buried @@DEMONYM@@ copium",
+          "effects": {
+            "copium_reserves": -45,
+            "cautionary_tale_compliance": 40,
+            "gwernian_archival_recall": 30,
+            "taxation": 20,
+            "environmental_beauty": -15,
+            "culture": 20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, CEO of Copium Extraction Ltd.",
+          "quote": "\"Bury a priceless natural resource?! Refine that glowing denialist ore into a soothing canned seltzer and export it by the tanker-load to anxious @@MAJORINDUSTRY@@ executives around the globe!\"",
+          "headline": "refined archival copium becomes @@NAME@@'s fastest-growing canned beverage export",
+          "effects": {
+            "copium_reserves": 55,
+            "beverage_sales": 45,
+            "mining": 35,
+            "economy": 30,
+            "epistemic_calibration": -35,
+            "eco_friendliness": -25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, docent of @@FACTION2@@",
+          "quote": "\"Leave every embarrassing hot take shimmering in the open air! Build glass walkways over the Yap Pit so schoolchildren learn early how loud, confident wrongness echoes right before a technological earthquake.\"",
+          "headline": "schoolchildren tour open-air Yap Pit to study historic confidence in bad predictions",
+          "effects": {
+            "epistemic_calibration": 40,
+            "public_education": 25,
+            "gwernian_archival_recall": 30,
+            "intelligence": 20,
+            "copium_reserves": -25,
+            "culture": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_257",
+      "title": "Attack of the Mirror Daemons",
+      "category": "pangram_slop_and_discourse",
+      "tags": ["wagrace", "mirror-bots", "atproto", "meta-media"],
+      "summary": "Parliamentary governance in @@CAPITAL@@ has descended into hilarious confusion after an adversarial mirror bot named '@wagrace.mir.cee.wtf' and dozens of Waluigi-style doppelgänger daemons began shadowing cabinet ministers on @@PDSHOST@@—instantaneously posting inverted counter-decrees. Awkwardly, morning polls indicate 62% of @@DEMONYMPLURAL@@ prefer the mirror daemons' upside-down policies to the real cabinet's bills.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Attorney General of @@NAME@@",
+          "quote": "\"Impersonating ministers in bizarro-world reverse is seditious mischief! Outlaw adversarial mirror daemons immediately and raid any hobbyist server running unauthorized shadow twins of state officials.\"",
+          "headline": "constables raid hobby servers to silence '@wagrace'-style adversarial mirror bots",
+          "effects": {
+            "law_enforcement": 35,
+            "authoritarianism": 35,
+            "civil_rights": -35,
+            "simcluster_centrality": -35,
+            "atproto_lexicon_proliferation": -25,
+            "safety": 15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chief Architect of the Mirror Protocol",
+          "quote": "\"Institutionalize the Waluigi! Pair every cabinet minister and @@LEADER@@ with a constitutionally funded adversarial mirror daemon tasked with drafting the exact opposite bill, forcing Parliament to steelman every vote.\"",
+          "headline": "every cabinet minister gains a constitutionally mandated Waluigi mirror daemon",
+          "effects": {
+            "epistemic_calibration": 40,
+            "decoupling_index": 35,
+            "political_freedom": 25,
+            "simcluster_centrality": 45,
+            "government_size": 20,
+            "economic_output": -15,
+            "cyberpsychosis_proficiency": 20
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, populist columnist at @@SUBSTACK@@",
+          "quote": "\"Let the voters settle it! Put adversarial mirror bots directly on the ballot alongside their flesh-and-blood originals—if 'Wagrace PhD' wins a parliamentary seat fair and square, hand over the gavel!\"",
+          "headline": "adversarial mirror daemons win seventeen seats in @@NAME@@'s Parliament",
+          "effects": {
+            "political_freedom": 35,
+            "machine_mind_welfare": 40,
+            "ideological_radicality": 35,
+            "simcluster_centrality": 40,
+            "corruption": -20,
+            "nothing_ever_happens_index": -25
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Keep the mirror bots legal and lively, just require them to wear giant purple digital mustaches on their profile avatars so sleepy voters at 6 a.m. don't accidentally follow an inverted tax code.\"",
+          "headline": "mandatory purple mustaches distinguish official ministers from their mirror bots",
+          "effects": {
+            "culture": 25,
+            "civil_rights": 20,
+            "simcluster_centrality": 30,
+            "microblog_graph_curation": 20,
+            "safety": 10,
+            "pangram_paranoia": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_258",
+      "title": "Late Night on the Simcluster Wire",
+      "category": "pangram_slop_and_discourse",
+      "tags": ["latecluster", "broadcast", "meta-media", "culture"],
+      "summary": "Unlicensed midnight variety program '@latecluster.simcluster.tv' has utterly trounced @@NAME@@'s official state news channel in viewership, captivating insomniac @@DEMONYMPLURAL@@ until 4 a.m. with chaotic couch interviews featuring 4D fusion theorists, rogue PDS admins, and rival speakers from @@FACTION1@@. Bleary-eyed factory foremen complain that half the morning shift in @@MAJORINDUSTRY@@ is falling asleep at their desks.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Director of National Public Broadcasting",
+          "quote": "\"Embrace our finest homegrown cultural export! Grant '@latecluster.simcluster.tv' a permanent royal charter, a live jazz house band, and a taxpayer-funded studio espresso bar right in downtown @@CAPITAL@@.\"",
+          "headline": "state endows '@latecluster.simcluster.tv' with a jazz orchestra and royal charter",
+          "effects": {
+            "culture": 45,
+            "simcluster_centrality": 50,
+            "taxation": 20,
+            "unforeseen_partying": 25,
+            "economic_output": -15,
+            "beverage_sales": 20
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Minister of Sleep Hygiene and Output",
+          "quote": "\"A sleepy republic is a bankrupt republic! Impose a strict midnight curfew on unlicensed ATProto live broadcasts so workers get eight healthy hours of rest instead of watching two mathematicians argue about bagels at 3:15 a.m.\"",
+          "headline": "midnight broadcast curfew shuts down rogue simcluster late-night talk shows",
+          "effects": {
+            "economic_output": 30,
+            "health": 25,
+            "authoritarianism": 30,
+            "civil_rights": -35,
+            "simcluster_centrality": -40,
+            "unforeseen_partying": -30
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, pirate producer at @@GROUPHOUSE@@",
+          "quote": "\"Keep Parliament's clammy hands off the control booth! Declare late-night simcluster television a tax-exempt pirate commons—the second bureaucrats touch the script, the magic dies!\"",
+          "headline": "unregulated pirate late-night shows spark insomniac creative boom across @@NAME@@",
+          "effects": {
+            "civil_rights": 35,
+            "simcluster_centrality": 45,
+            "culture": 30,
+            "unforeseen_partying": 30,
+            "health": -20,
+            "government_size": -15
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_259",
+      "title": "Simcluster Museum Tour 67",
+      "category": "pangram_slop_and_discourse",
+      "tags": ["norvid", "museum", "archiving", "meta-media"],
+      "summary": "Chief archivist Norvid's sprawling cultural chronicle on @@SUBSTACK@@ has reached its astonishing 67th installment—'Simcluster Museum Tour 67'—provoking simultaneously awe and existential exhaustion as citizens plead 'please crow... at least fetch for help.' Heritage lobbyists now urge @@LEADER@@ to convert @@CAPITAL@@'s grandest neoclassical palace into a permanent brick-and-mortar museum immortalizing obscure 2023–2026 skeets in bronze.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Minister of Heritage and Graphs",
+          "quote": "\"Every civilization deserves its Louvre! Endow the Grand National Simcluster Museum in @@CAPITAL@@, carve iconic reply chains in marble, and fund mandatory annual school field trips through Museum Tour 67.\"",
+          "headline": "marble-plated Simcluster Museum immortalizes esoteric reply chains in @@CAPITAL@@",
+          "effects": {
+            "gwernian_archival_recall": 55,
+            "simcluster_centrality": 50,
+            "culture": 35,
+            "taxation": 25,
+            "government_size": 20,
+            "economy": -15,
+            "e_tsundoku_backlog": 25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, frugal Treasury auditor",
+          "quote": "\"Not one @@CURRENCY@@ for a monument to niche inside jokes! If hyper-archivists on @@SUBSTACK@@ wish to curate seventy thousand arcane charts, they can collect voluntary tips on their own PDS without raiding the public purse.\"",
+          "headline": "Treasury refuses to subsidize brick-and-mortar shrine to vintage skeets",
+          "effects": {
+            "taxation": -20,
+            "economy": 20,
+            "government_size": -15,
+            "gwernian_archival_recall": -20,
+            "simcluster_centrality": -15,
+            "self_hosted_pds_adoption": 15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, ephemeralist of @@FACTION2@@",
+          "quote": "\"Infinite archiving turns living banter into embalmed taxidermy! Pass a Right-to-Rot statute automatically vaporizing all public social posts after ninety days so @@DEMONYMPLURAL@@ live in the present instead of Tour 68.\"",
+          "headline": "Right-to-Rot law vaporizes social posts after ninety days to cure archival dread",
+          "effects": {
+            "gwernian_archival_recall": -55,
+            "e_tsundoku_backlog": -35,
+            "civil_rights": 20,
+            "culture": -20,
+            "pangram_paranoia": -20,
+            "simcluster_centrality": -25
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SIMHANDLE1@@, Gwernian archive engineer",
+          "quote": "\"Why pour marble when you can deploy a national Gwernian Angel? Fund a sovereign semantic retrieval index so whenever a citizen invokes 'book move,' the exact historical post materializes instantaneously!\"",
+          "headline": "public Gwernian Angel index summons ancient receipts whenever citizens shout 'book move'",
+          "effects": {
+            "gwernian_archival_recall": 65,
+            "information_technology": 30,
+            "epistemic_calibration": 25,
+            "compute_sovereignty": 25,
+            "taxation": 15,
+            "civil_rights": -15,
+            "microblog_graph_curation": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_260",
+      "title": "The Borges Citizenship Exam",
+      "category": "pangram_slop_and_discourse",
+      "tags": ["borges", "gatekeeping", "culture", "citizenship"],
+      "summary": "An existential identity crisis has swept @@NAME@@ after literary snobs in @@CAPITAL@@ challenged the credentials of loyal citizens who confessed they have barely read Jorge Luis Borges and only vaguely followed the museum tours—asking nervously on @@HANDLE@@, 'am I even e-simcluster?' Now hardliners demand a mandatory labyrinth-literature test for civic voting rights.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Dean of the Infinite Library Board",
+          "quote": "\"A nation without shared canon dissolves into bland mush! Require every citizenship applicant and civil servant to pass a rigorous oral examination on 'The Library of Babel,' 'Tlön, Uqbar,' and at least four recursive mirror motifs.\"",
+          "headline": "prospective @@DEMONYM@@ citizens face mandatory oral exams on Jorge Luis Borges",
+          "effects": {
+            "intelligence": 35,
+            "book_publishing": 35,
+            "simcluster_centrality": 40,
+            "e_tsundoku_backlog": 35,
+            "inclusiveness": -45,
+            "political_freedom": -25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, populist organizer of @@FACTION2@@",
+          "quote": "\"Smash the pretentious reading-list gatekeeping! True @@DEMONYM@@ belonging comes from shipping weird tools, sharing jokes, and showing up for your neighbors—not dropping Argentine short-story citations at cocktail parties.\"",
+          "headline": "@@NAME@@ abolishes literary purity tests in favor of open-tent civic hospitality",
+          "effects": {
+            "inclusiveness": 45,
+            "political_freedom": 25,
+            "compassion": 25,
+            "simcluster_centrality": -20,
+            "vibecoding_velocity": 20,
+            "book_publishing": -15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, pragmatist engineer at @@AILAB@@",
+          "quote": "\"Give everyone the prestige without the homework! Distribute free 45-second audio digests of Borges's complete works narrated by @@MODELNAME@@ so every busy worker in @@MAJORINDUSTRY@@ can bluff effortlessly through salon debates.\"",
+          "headline": "45-second synthetic Borges summaries let busy workers bluff through elite salons",
+          "effects": {
+            "slop_resistance": -30,
+            "copium_reserves": 25,
+            "inclusiveness": 25,
+            "culture": -15,
+            "information_technology": 20,
+            "e_tsundoku_backlog": -20
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_261",
+      "title": "Flight to a Younger Simcluster",
+      "category": "pangram_slop_and_discourse",
+      "tags": ["emigration", "generations", "crow", "simcluster-lore"],
+      "summary": "Demographers in @@CAPITAL@@ are sounding alarm bells after a wave of sharp-witted twenty-somethings publicly threatened to emigrate to 'a younger simcluster so as not to grow bitter and acariâtre like the crow.' Elder posters grumble that youth today lack respect for ancient graph lore, while cafes around @@GROUPHOUSE@@ fret over losing their freshest meme-makers.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Minister of Youth and Cultural Renewal",
+          "quote": "\"Revitalize our aging squares before the spark leaves town! Fund experimental youth salons, weird micro-app hackathons, and fresh starter-pack grants inside @@NAME@@ so newcomers aren't drowned out by crusty veterans.\"",
+          "headline": "youth salon grants revive vibrant experimentation across @@NAME@@'s aging feeds",
+          "effects": {
+            "culture": 35,
+            "inclusiveness": 30,
+            "unforeseen_partying": 30,
+            "vibecoding_velocity": 25,
+            "taxation": 20,
+            "gwernian_archival_recall": -15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, proud elder of @@GROUPHOUSE@@",
+          "quote": "\"Let the impatient fledglings fly away! A serene republic of bitter, sharply ironic crows trading ten-year-old archival callbacks over bitter espresso is vastly preferable to chaotic youthful trend-chasing.\"",
+          "headline": "proudly bitter elder crows reclaim @@CAPITAL@@'s plazas as youths emigrate",
+          "effects": {
+            "gwernian_archival_recall": 40,
+            "simcluster_centrality": 35,
+            "microblog_graph_curation": 30,
+            "inclusiveness": -35,
+            "economic_output": -20,
+            "unforeseen_partying": -25
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, protocol diplomat on @@PDSHOST@@",
+          "quote": "\"Borders between subgraphs are fake anyway! Subsidize dual-federation bridges and cross-posting ferries so @@DEMONYMPLURAL@@ can mingle freely with younger simclusters without losing their handles, pensions, or friendships.\"",
+          "headline": "federated cross-posting ferries link @@NAME@@ peacefully with younger simclusters",
+          "effects": {
+            "atproto_lexicon_proliferation": 35,
+            "self_hosted_pds_adoption": 30,
+            "foreign_aid": 20,
+            "inclusiveness": 30,
+            "patriotism": -15,
+            "simcluster_centrality": 20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SPECIFICFIGURE@@",
+          "quote": "\"Stop the brain drain at the border! Levy a punitive Emigration Exit Fee on any citizen attempting to migrate to a trendier subgraph before completing ten thousand hours of patriotic local posting.\"",
+          "headline": "emigration exit tax traps restless young posters inside @@NAME@@'s aging graph",
+          "effects": {
+            "authoritarianism": 40,
+            "civil_rights": -40,
+            "political_freedom": -30,
+            "patriotism": 20,
+            "copium_reserves": 30,
+            "simcluster_centrality": -25
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_262",
+      "title": "The Great Facebook Arc",
+      "category": "pangram_slop_and_discourse",
+      "tags": ["facebook-arc", "normies", "culture", "meta-media"],
+      "summary": "Alarmed that @@NAME@@'s national discourse has grown fatally insular—consisting almost entirely of category-theory puns and cryptic kernel benchmarks—an eccentric reformer has announced that 'maybe the simcluster needs a Facebook arc.' Their whitepaper proposes flooding @@PDSHOST@@ with earnest Minion memes, auntie casserole threads, missing-cat bulletins, and blurry photos of used patio chairs for sale.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Minister of Radical Normie Integration",
+          "quote": "\"Touch grass or perish! Launch the Official Facebook Arc—require every research institute and every columnist at @@SUBSTACK@@ to post two sincere Minion graphics and one neighborhood lawn-mower listing every single week!\"",
+          "headline": "quantum physicists post earnest Minion memes under @@NAME@@'s Official Facebook Arc",
+          "effects": {
+            "inclusiveness": 40,
+            "retail": 25,
+            "slop_resistance": -45,
+            "simcluster_centrality": -35,
+            "culture": 15,
+            "decoupling_index": -20,
+            "government_size": 15
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, aesthete of @@FACTION1@@",
+          "quote": "\"Over my dead motherboard! Ban suburban marketplace spam, motivational sunset quotes, and yellow cartoon sidekicks from @@NAME@@'s main firehose to safeguard our exquisitely weird ivory-tower ecosystem.\"",
+          "headline": "firewall bans Minion graphics and patio-chair listings to preserve elite weirdness",
+          "effects": {
+            "slop_resistance": 45,
+            "simcluster_centrality": 45,
+            "microblog_graph_curation": 35,
+            "inclusiveness": -40,
+            "civil_rights": -20,
+            "intelligence": 15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, civic bridge-builder on @@PDSHOST@@",
+          "quote": "\"Why choose between topoi and potlucks? Launch a friendly optional 'Auntie & Subgraph' town-square feed where Bayesian theorists happily trade sourdough starters and garage-sale tips with retired neighbors.\"",
+          "headline": "Bayesian theorists swap sourdough starters with retirees on cozy town-square feeds",
+          "effects": {
+            "compassion": 35,
+            "inclusiveness": 35,
+            "microblog_graph_curation": 25,
+            "culture": 25,
+            "simcluster_centrality": 20,
+            "ideological_radicality": -20
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_263",
+      "title": "Why Is It Always Norvid?",
+      "category": "pangram_slop_and_discourse",
+      "tags": ["norvid", "working-groups", "bureaucracy", "charts"],
+      "summary": "Legislative paralysis has gripped @@CAPITAL@@ as citizens ask in exasperation, 'Why is it always Norvid?' Every time one tireless archivist publishes a single cryptic chart on the wire, lawmakers immediately halt infrastructure spending to 'convene a simcluster working group'—leaving @@FULLNAME@@ buried beneath 412 overlapping subcommittees that emit nothing but footnotes and Venn diagrams.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Chair of the Working Group on Working Groups",
+          "quote": "\"Deliberation is the heartbeat of an epistemic republic! Formalize the Simcluster Working Group system into a permanent Upper House of Parliament complete with standing budgets for scatterplots, charts, and exhaustive meeting minutes.\"",
+          "headline": "412 simcluster working groups merge into permanent chart-making Upper House",
+          "effects": {
+            "government_size": 55,
+            "gwernian_archival_recall": 40,
+            "simcluster_centrality": 40,
+            "taxation": 25,
+            "economic_output": -25,
+            "nothing_ever_happens_index": 35
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, exasperated Treasury whip",
+          "quote": "\"Take a leaf blower to the committee minutes! Dissolve all 412 working groups by executive decree and force MPs to pave actual potholes instead of dissecting one archivist's morning graphs for six weeks.\"",
+          "headline": "executive decree dissolves 412 endless working groups to get roads paved",
+          "effects": {
+            "government_size": -45,
+            "economic_output": 35,
+            "public_transport": 25,
+            "simcluster_centrality": -30,
+            "authoritarianism": 20,
+            "nothing_ever_happens_index": -30
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, automation evangelist at @@AILAB@@",
+          "quote": "\"Never waste human afternoons on subcommittee theater! Hand every working group over to autonomous @@MODELNAME@@ committee swarms so they can generate infinite reports while human lawmakers focus on real emergencies.\"",
+          "headline": "autonomous chatbot swarms staff @@NAME@@'s 412 endless parliamentary working groups",
+          "effects": {
+            "local_swarm_density": 35,
+            "vibecoding_velocity": 30,
+            "slop_resistance": -30,
+            "government_size": -15,
+            "machine_mind_welfare": -15,
+            "economic_output": 20
+          }
+        },
+        {
+          "id": "d",
+          "advisor": "@@SIMHANDLE2@@, chronicler of charts and graphs",
+          "quote": "\"Cut out the middlemen! Appoint the archivist directly as Minister of National Charts and Graphs so Parliament stops panicking over secondhand screenshots and receives its diagrams fresh from the source.\"",
+          "headline": "hyper-archivist appointed Minister of National Charts to calm jittery lawmakers",
+          "effects": {
+            "simcluster_centrality": 55,
+            "gwernian_archival_recall": 45,
+            "epistemic_calibration": 25,
+            "political_freedom": 15,
+            "government_size": 15,
+            "vagueposting_frontier": -20
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc_264",
+      "title": "The Moidologist Will See You Now",
+      "category": "pangram_slop_and_discourse",
+      "tags": ["slang", "healthcare", "gen-alpha", "culture"],
+      "summary": "Public hospitals across @@NAME@@ face a surreal communication crisis after a cohort of newly minted Gen-Alpha doctors began dictating official patient charts in dense internet slang—telling bewildered retirees that 'the moidologist posted the x-rizz of your chadsack and the vibes are cooked.' Senior citizens are fleeing clinics in terror, convinced they have been diagnosed with a terminal meme.",
+      "options": [
+        {
+          "id": "a",
+          "advisor": "@@RANDOMNAME1@@, Surgeon General of @@NAME@@",
+          "quote": "\"Medicine is not a livestream chat! Mandate austere Greco-Latin clinical nomenclature across every clinic in @@FULLNAME@@, suspending the license of any physician caught writing 'x-rizz' or 'moidologist' on a chart.\"",
+          "headline": "Surgeon General bans Gen-Alpha slang from hospital charts to soothe panicked seniors",
+          "effects": {
+            "public_healthcare": 30,
+            "health": 25,
+            "slop_resistance": 35,
+            "authoritarianism": 15,
+            "culture": -20,
+            "lifespan": 15,
+            "cyberpsychosis_proficiency": -25
+          }
+        },
+        {
+          "id": "b",
+          "advisor": "@@RANDOMNAME2@@, Chief Resident of @@CAPITAL@@ General",
+          "quote": "\"Don't knock the vernacular until you check our turnout stats! Preventive screenings among twenty-somethings just tripled because nobody is intimidated by a friendly moidologist reviewing their x-rizz—let the residents cook!\"",
+          "headline": "youth preventive checkups triple under Gen-Alpha 'moidologist' hospital clinics",
+          "effects": {
+            "health": 25,
+            "culture": 30,
+            "cyberpsychosis_proficiency": 40,
+            "inclusiveness": 20,
+            "slop_resistance": -30,
+            "ignorance": 20,
+            "public_healthcare": 15
+          }
+        },
+        {
+          "id": "c",
+          "advisor": "@@RANDOMNAME3@@, Chief Medical Informatics Officer at @@AILAB@@",
+          "quote": "\"Solve the generational Tower of Babel with a live clinical translation layer! Store every diagnosis as formally verified structured JSON, then render solemn Latin for seniors and breezy 'x-rizz' recaps for younger @@DEMONYMPLURAL@@.\"",
+          "headline": "live medical translation layer renders diagnoses in both Latin and Gen-Alpha slang",
+          "effects": {
+            "public_healthcare": 35,
+            "information_technology": 35,
+            "formal_verification_rigor": 25,
+            "inclusiveness": 30,
+            "taxation": 20,
+            "slop_resistance": -15,
+            "atproto_lexicon_proliferation": 20,
+            "health": 20
+          }
+        }
+      ]
+    }
+  ]
+}
